@@ -17,11 +17,11 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out SylenceRule main branch
+      - name: Check out SynlenceRule main branch
         uses: actions/checkout@v4
         with:
           ref: main
-          path: sylencerule
+          path: synlencerule
 
       - name: Clone upstream (sparse, only the rule directory)
         run: |
@@ -33,12 +33,12 @@ jobs:
 
       - name: Copy rule into Rules folder
         run: |
-          mkdir -p sylencerule/Rules
-          rsync -a --delete upstream/rule/ sylencerule/Rules/
+          mkdir -p synlencerule/Rules
+          rsync -a --delete upstream/rule/ synlencerule/Rules/
 
       - name: Commit and push only if changed
         run: |
-          cd sylencerule
+          cd synlencerule
           git config user.name "SynlenceLab"
           git config user.email "synlencelab@gmail.com"
           git add -A
