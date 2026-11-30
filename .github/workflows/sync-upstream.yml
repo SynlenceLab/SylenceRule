@@ -1,7 +1,8 @@
 name: Sync upstream ios_rule_script
 
 # Manual-only trigger. Scheduled runs only execute from the default
-# branch, so this file lives on main; the sync target is the Release branch.
+# branch, so this file lives on main; the sync target is the Rules folder
+# on the main branch.
 on:
   workflow_dispatch:
 
@@ -16,10 +17,10 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out SylenceRule Release branch
+      - name: Check out SylenceRule main branch
         uses: actions/checkout@v4
         with:
-          ref: Release
+          ref: main
           path: sylencerule
 
       - name: Clone upstream (sparse, only the rule directory)
@@ -30,14 +31,10 @@ jobs:
           git sparse-checkout set rule
           git rev-parse HEAD > ../upstream-sha.txt
 
-      - name: Copy rule into Release root
+      - name: Copy rule into Rules folder
         run: |
-          mkdir -p sylencerule/rule
-          rsync -a --delete upstream/rule/ sylencerule/rule/
-
-      - name: Remove rewrite and script if present
-        run: |
-          rm -rf sylencerule/rewrite sylencerule/script
+          mkdir -p sylencerule/Rules
+          rsync -a --delete upstream/rule/ sylencerule/Rules/
 
       - name: Commit and push only if changed
         run: |
@@ -51,4 +48,4 @@ jobs:
           fi
           UPSTREAM_SHA=$(cat ../upstream-sha.txt)
           git commit -m "Sync rule from blackmatrix7/ios_rule_script@${UPSTREAM_SHA}"
-          git push origin Release
+          git push origin main
