@@ -19,6 +19,11 @@
 # The built ruleset is staged in /tmp/Rules-new and rsynced into
 # Rules/, so a failed build never leaves a half-written Rules/ behind.
 # Nothing is committed when the output is unchanged.
+# Two best-effort inputs feed the generator: the fork's latest commit
+# date (--base-date, the UPSTREAM date for base-only services) and
+# service metadata from MagicRule's public index (--meta-file: Chinese
+# names + icon URLs for the Rules/index.md table; rules never come
+# from MagicRule).
 
 name: Build rules from live sources
 
@@ -116,6 +121,25 @@ jobs:
           curl -fsSL -o refine/gfwlist/gfwlist.txt \
             https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt
 
+      - name: Prepare base date and service metadata
+        # UPSTREAM date: the fork's latest commit date (the frozen base
+        # snapshot). Metadata: Chinese names + icon URLs extracted from
+        # MagicRule's public Shadowrocket index (metadata only, not
+        # rules). Both are best-effort: a failed metadata fetch just
+        # means this run's index ships without Chinese names/icons.
+        run: |
+          BASE_DATE=$(git -C base log -1 --format=%cs)
+          echo "BASE_DATE=$BASE_DATE" >> "$GITHUB_ENV"
+          META_ARGS=""
+          if curl -fsSL --max-time 60 -o magicrule-index.json \
+              https://magicrule.pages.dev/data/index/Shadowrocket.json; then
+            python3 -c "import json; d=json.load(open('magicrule-index.json')); meta={r['name'].lower(): {'chinese_name': r.get('chinese_name') or '', 'icon_url': r.get('icon_url') or ''} for r in d.get('rules', [])}; json.dump(meta, open('meta.json','w'), ensure_ascii=False); print('metadata services:', len(meta))"
+            META_ARGS="--meta-file meta.json"
+          else
+            echo "warning: MagicRule index fetch failed, continuing without metadata"
+          fi
+          echo "META_ARGS=$META_ARGS" >> "$GITHUB_ENV"
+
       - name: Run generator
         run: |
           python3 synlencerule/tools/generator.py \
@@ -123,7 +147,9 @@ jobs:
             --skeleton-dir skeleton \
             --refine-dir refine \
             --source-dir synlencerule/source \
-            --out-dir /tmp/Rules-new
+            --out-dir /tmp/Rules-new \
+            --base-date "$BASE_DATE" \
+            $META_ARGS
 
       - name: Validate the rebuilt ruleset
         # Guard against a broken upstream fetch producing an empty or
