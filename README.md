@@ -54,7 +54,7 @@ domain-list-community 的 1,558 个分类与 geoip 的国家分类也作为服�
 ```text
 SynlenceRule
 ├── README.md                    # 本文件
-├── Rules/                       # 重建后的规则集（主分支，每天原地替换）
+├── Rules/                       # 规则集（主分支，每日自动重建）
 │   ├── Shadowrocket/            # <Service>.list + <Service>_Resolve.list
 │   ├── Surge/                   # 同上，另附 ASN 行
 │   ├── Loon/                    # 同 Shadowrocket
@@ -196,7 +196,7 @@ https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/AdGuard/Ad
 > 背景：上游 `blackmatrix7/ios_rule_script` 已于 2026-11-28 被作者归档为
 > 只读，不再更新。本仓库原为其最终快照（8,844 个文件，提交 `0b6897dc`）；
 > 2026-12-01 起，本仓库改为重建路线：以自有 fork 为基地、以上述活跃来源为更新依据，
-> 每日自动重建，`main/Rules` 原地替换。
+> 每日自动重建。
 
 ---
 
@@ -258,7 +258,7 @@ python3 tools/generator.py \
 ## 更新机制
 
 - 每日 04:00 UTC 自动重建一次；上游无变化时不产生提交。
-- `main/Rules` 是唯一输出位置，原地替换；如需旧版快照，请按提交历史
+- `main/Rules` 是唯一输出位置；如需旧版快照，请按提交历史
   回溯（首次重建提交为 `32662ccc`，重建前最后快照为提交 `4c280970`
   的 `main` 状态）。
 - 生成器或工作流的改动亦提交至 `main` 分支，需单独确认后推送；
