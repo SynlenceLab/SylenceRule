@@ -335,6 +335,10 @@ def check_regression(new_dir, old_dir):
     new_services = sorted(os.listdir(os.path.join(new_dir, "Shadowrocket")))
     old_set, new_set = set(old_services), set(new_services)
     missing = sorted(old_set - new_set)
+    # Intentionally excluded services (generator.EXCLUDED_SERVICES,
+    # e.g. ad-blocking) are not a regression: they were removed by
+    # design, so they do not count as disappeared.
+    missing = [s for s in missing if s not in gen.EXCLUDED_SERVICES]
     # A service whose directory exists but whose .list file is gone is
     # just as lost as one whose directory is gone.
     for service in sorted(old_set & new_set):
