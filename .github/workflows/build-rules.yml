@@ -123,20 +123,21 @@ jobs:
 
       - name: Prepare base date and service metadata
         # UPSTREAM date: the fork's latest commit date (the frozen base
-        # snapshot). Metadata: Chinese names + icon URLs extracted from
-        # MagicRule's public Shadowrocket index (metadata only, not
-        # rules). Both are best-effort: a failed metadata fetch just
-        # means this run's index ships without Chinese names/icons.
+        # snapshot). Metadata: Chinese names + icon URLs. Try the live
+        # MagicRule index first; if that fetch fails (it returned 404
+        # from a runner on 2026-12-01), fall back to the metadata
+        # snapshot committed in this repo (tools/meta.json). Rules
+        # never come from MagicRule, only display metadata.
         run: |
           BASE_DATE=$(git -C base log -1 --format=%cs)
           echo "BASE_DATE=$BASE_DATE" >> "$GITHUB_ENV"
-          META_ARGS=""
+          META_ARGS="--meta-file synlencerule/tools/meta.json"
           if curl -fsSL --max-time 60 -o magicrule-index.json \
               https://magicrule.pages.dev/data/index/Shadowrocket.json; then
             python3 -c "import json; d=json.load(open('magicrule-index.json')); meta={r['name'].lower(): {'chinese_name': r.get('chinese_name') or '', 'icon_url': r.get('icon_url') or ''} for r in d.get('rules', [])}; json.dump(meta, open('meta.json','w'), ensure_ascii=False); print('metadata services:', len(meta))"
             META_ARGS="--meta-file meta.json"
           else
-            echo "warning: MagicRule index fetch failed, continuing without metadata"
+            echo "warning: MagicRule index fetch failed, using repo metadata snapshot"
           fi
           echo "META_ARGS=$META_ARGS" >> "$GITHUB_ENV"
 
