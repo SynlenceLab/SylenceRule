@@ -6,7 +6,7 @@ Automated, deduplicated proxy rulesets with clean &amp; stable links. 静默构�
 
 > SynlenceRule 是一套为 Shadowrocket、Surge、Loon、QuantumultX、Clash 与 AdGuard
 > 构建的分流规则集：按服务（Service）分文件，按平台输出，经过合并去重，
-> 每天自动从活跃上游重建一次，有变化才提交。
+> 每日自动从活跃上游重建一次，仅在内容发生变化时提交。
 
 ---
 
@@ -27,7 +27,7 @@ Automated, deduplicated proxy rulesets with clean &amp; stable links. 静默构�
 ## 规则集规模
 
 首次重建后的规则集（提交 `32662ccc`，2026-12-01，全量运行
-`46546997737` 成功落盘）规模如下：
+`46546997737` 成功完成）规模如下：
 
 | 平台 | 文件数 | 说明 |
 | --- | --- | --- |
@@ -76,7 +76,7 @@ SynlenceRule
 ```
 
 每个平台目录下另有 `index.md`（服务索引），列出该平台全部服务、规则数与
-文件链接。GitHub 网页目录只显示前 1,000 条，浏览全部服务请用索引页：
+文件链接。GitHub 网页目录只显示前 1,000 条，浏览全部服务请使用索引页：
 
 - [Shadowrocket 索引](Rules/Shadowrocket/index.md)
 - [Surge 索引](Rules/Surge/index.md)
@@ -85,11 +85,11 @@ SynlenceRule
 - [Clash 索引](Rules/Clash/index.md)
 - [AdGuard 索引](Rules/AdGuard/index.md)
 
-`_Resolve` 变体说明：默认的 `.list` 里 IP 规则带 `,no-resolve`
-（直接按 IP 段匹配，不触发 DNS 解析）；`_Resolve` 变体去掉
+`_Resolve` 变体说明：默认的 `.list` 中，IP 规则带有 `,no-resolve`
+（直接按 IP 段匹配，不触发 DNS 解析）；`_Resolve` 变体移除
 `,no-resolve`，由引擎解析后再匹配，适用于需要解析的场景。
-Clash 与之相反：默认 `.yaml` 不带 `no-resolve`（解析），
-`_No_Resolve.yaml` 加上 `,no-resolve`；`_Domain` 变体仅含域名规则。
+Clash 与之相反：默认 `.yaml` 不含 `no-resolve`（解析），
+`_No_Resolve.yaml` 附加 `,no-resolve`；`_Domain` 变体仅含域名规则。
 
 ---
 
@@ -146,7 +146,7 @@ https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Quantumult
 
 ### Clash
 
-Clash 提供两种引用方式，二选一：
+Clash 提供两种引用方式，任选其一：
 
 - 经典规则集（`classical`）：引用 `Rules/Clash/<Service>/<Service>.yaml`；
 - 域名规则集：引用 `Rules/Clash/<Service>/<Service>_Domain.yaml`（仅域名）或
@@ -176,9 +176,9 @@ https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/AdGuard/Ad
 
 ## 数据来源与许可证
 
-本规则集不生产原始域名数据，而是把以下活跃来源按黑矩阵的做法
-聚合、去重、按平台转换后输出。各来源的许可证不同，沿用上游做法，
-在生成文件的头部与本节列出数据来源；再发布时请遵守各来源的许可证。
+本规则集不直接收录原始域名数据，而是将以下活跃来源按黑矩阵的做法
+聚合、去重并按平台转换后输出。各来源的许可证不同，沿用上游做法，
+在生成文件的头部与本节列出数据来源；再次发布时请遵守各来源的许可证。
 
 | 来源 | 用途 | 许可证 |
 | --- | --- | --- |
@@ -195,8 +195,8 @@ https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/AdGuard/Ad
 
 > 背景：上游 `blackmatrix7/ios_rule_script` 已于 2026-11-28 被作者归档为
 > 只读，不再更新。本仓库原为其最终快照（8,844 个文件，提交 `0b6897dc`）；
-> 2026-12-01 起改走重建路线：以自有 fork 为基地、以上述活跃来源为更新依据，
-> 每天自动重建，`main/Rules` 原地替换。
+> 2026-12-01 起，本仓库改为重建路线：以自有 fork 为基地、以上述活跃来源为更新依据，
+> 每日自动重建，`main/Rules` 原地替换。
 
 ---
 
@@ -231,19 +231,19 @@ python3 tools/generator.py \
 - 步骤：检出本仓库 `main` → 稀疏检出 fork 基地 → 安装 Go →
   下载 `dlc.dat` / `geoip.dat` → 构建 `rulegen` 生成骨架 →
   拉取全部精修源 → 运行生成器 → 校验（服务数 ≥ 100 且文件数 ≥ 1,000，
-  否则不提交）→ `rsync` 替换 `Rules/` → 有变化才提交推送。
-- 构建在 `/tmp/Rules-new` 暂存，成功后才替换 `Rules/`，
-  失败的构建不会留下写一半的规则集；无变化时不产生提交。
-- 旧的同步工作流 `sync-upstream.yml` 已删除：它会把已归档的上游快照
-  重新同步回来，覆盖重建后的规则集。
+  否则不予提交）→ `rsync` 替换 `Rules/` → 仅在有变化时提交并推送。
+- 构建在 `/tmp/Rules-new` 暂存，构建成功后方替换 `Rules/`；
+  构建失败时，不会将未完成的规则集写入 `Rules/`；无变化时不产生提交。
+- 旧的同步工作流 `sync-upstream.yml` 已删除：该工作流会将已归档的上游快照
+  重新同步，覆盖重建后的规则集。
 
 ---
 
 ## 手工清单 source/
 
 `source/` 下每个文件对应一个服务，一行一条规则，支持的写法与生成器
-可解析的格式一致（域名、域名后缀、IP 段、关键词等）。新增服务只需
-新增一个同名文件，下次定时构建即会并入规则集。
+可解析的格式一致（域名、域名后缀、IP 段、关键词等）。新增服务时，仅需
+添加一个同名文件，下次定时构建即会将其并入规则集。
 
 | 文件 | 用途 |
 | --- | --- |
@@ -257,11 +257,11 @@ python3 tools/generator.py \
 
 ## 更新机制
 
-- 每天 04:00 UTC 自动重建一次；上游无变化时不产生提交。
+- 每日 04:00 UTC 自动重建一次；上游无变化时不产生提交。
 - `main/Rules` 是唯一输出位置，原地替换；如需旧版快照，请按提交历史
   回溯（首次重建提交为 `32662ccc`，重建前最后快照为提交 `4c280970`
   的 `main` 状态）。
-- 生成器或工作流的改动同样走 `main` 分支，需单独确认后推送；
+- 生成器或工作流的改动亦提交至 `main` 分支，需单独确认后推送；
   改动生成器后建议先本地抽样测试，再手动触发一次全量运行核对。
 
 ---
@@ -270,24 +270,24 @@ python3 tools/generator.py \
 
 **规则文件每天都会变吗？**
 
-不一定。只有上游来源或手工清单发生变化时，构建才会产生新提交；
-无变化的日期没有提交，Raw 链接内容保持不变。
+并非每日都会变化。仅在上游来源或手工清单发生变化时，构建产生新提交；
+无变化的日期不产生提交，Raw 链接内容保持不变。
 
 **为什么服务数比黑矩阵原版多？**
 
-原版约 670 个按服务精修的规则；重建版另把 DLC 的 1,558 个分类与
-geoip 的国家分类作为服务并入，合计 2,137 个服务。DLC 分类是机器生成的
+原版约 670 个按服务精修的规则；重建版另将 DLC 的 1,558 个分类与
+geoip 的国家分类作为服务并入，合计 2,137 个服务。DLC 分类为机器生成的
 分类骨架，精修程度不及人工逐服务规则，两者合并去重后输出。
 
 **`_Resolve` 与默认文件有什么区别？**
 
-默认文件的 IP 规则带 `,no-resolve`，直接按 IP 段匹配，不触发 DNS
-解析；`_Resolve` 变体去掉 `,no-resolve`，由引擎解析后再匹配。
+默认文件的 IP 规则带有 `,no-resolve`，直接按 IP 段匹配，不触发 DNS
+解析；`_Resolve` 变体移除 `,no-resolve`，由引擎解析后再匹配。
 Clash 与之相反：默认 `.yaml` 解析，`_No_Resolve.yaml` 不解析。
 
 **某个服务缺失或规则有误怎么办？**
 
-先在 `source/` 的对应手工清单里补充，或在 Issues 中注明服务名与
+可在 `source/` 的对应手工清单中补充，或在 Issues 中注明服务名与
 缺失/错误的域名；生成器层面的问题请附复现的最小输入。
 
 **与黑矩阵原版规则是否完全一致？**
@@ -306,4 +306,4 @@ Clash 与之相反：默认 `.yaml` 解析，`_No_Resolve.yaml` 不解析。
 
 ---
 
-*SynlenceLab · 规则每日静默重建，有变化才提交。*
+*SynlenceLab · 规则每日静默重建，仅在有变化时提交。*
