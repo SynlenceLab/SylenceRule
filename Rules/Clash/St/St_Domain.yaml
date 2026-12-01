@@ -4,10 +4,8 @@
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
 # DOMAIN-SUFFIX: 2
-# IP-CIDR: 18
-# IP-CIDR6: 63
-# TOTAL: 83
-# SOURCES: dlc, geoip
+# TOTAL: 2
+# SOURCES: dlc
 payload:
   - '+.st.com'
   - '+.stmicroelectronics.com.cn'
