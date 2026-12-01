@@ -1252,6 +1252,34 @@ def _write(path, lines):
         fh.write("\n")
 
 
+def _emit_platform_index(out_dir, platform, entries, date):
+    """Write <Platform>/index.md: every service in that platform with a
+    link to its primary file and its rule count. GitHub's web directory
+    listing truncates at 1,000 entries, so this page is the complete
+    browsable list for the platform."""
+    primary = {
+        "Shadowrocket": lambda n: f"{n}/{n}.list",
+        "Surge": lambda n: f"{n}/{n}.list",
+        "Loon": lambda n: f"{n}/{n}.list",
+        "QuantumultX": lambda n: f"{n}/{n}.list",
+        "Clash": lambda n: f"{n}/{n}.yaml",
+        "AdGuard": lambda n: f"{n}/{n}.txt",
+    }[platform]
+    lines = [
+        f"# {platform} — 服务索引",
+        "",
+        f"共 {len(entries)} 个服务，更新于 {date}。GitHub 网页目录只显示前 "
+        "1,000 条，本页列出全部服务，点击服务名打开对应规则文件。",
+        "",
+        "| 服务 | 规则数 |",
+        "| --- | ---: |",
+    ]
+    for name, count in entries:
+        lines.append(f"| [{name}]({primary(name)}) | {count} |")
+    lines.append("")
+    _write(os.path.join(out_dir, platform, "index.md"), lines)
+
+
 def build(services, out_dir, platforms, date, stats, only=None):
     """Dedup, fold sub-rules and emit every service for every platform.
     Returns (services_built, files_written, per_service_report)."""
@@ -1261,6 +1289,7 @@ def build(services, out_dir, platforms, date, stats, only=None):
     report = {}
     files_written = 0
     built = 0
+    platform_services = collections.defaultdict(list)
     for name in sorted(services):
         if only and name not in only:
             continue
@@ -1317,6 +1346,16 @@ def build(services, out_dir, platforms, date, stats, only=None):
                 _write(os.path.join(pdir, f"{name}.txt"),
                        emit_adguard(rules, name, date, svc["sources"]))
                 files_written += 1
+            # Index count = the rule lines in this platform's primary
+            # file (the header TOTAL), not the service's overall total:
+            # each platform drops the types it does not support.
+            usable = {r for r in rules if r.rtype in PLATFORM_TYPES[platform]}
+            count = sum(_header_counts(usable, platform).values())
+            platform_services[platform].append((name, count))
+    for platform in platforms:
+        _emit_platform_index(out_dir, platform,
+                             platform_services[platform], date)
+        files_written += 1
     return built, files_written, report
 
 
