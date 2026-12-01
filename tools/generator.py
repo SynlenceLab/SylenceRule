@@ -177,6 +177,18 @@ REFINE_FILENAME_MAP = {
 # (e.g. "CN" is the IP list; "China" is the domain list).
 GEOIP_SERVICE_PREFIX = ""
 
+# Country codes excluded from the GeoIP load. Each code collides
+# (case-insensitively) with a domain service of the same name, and
+# the case-insensitive merge in _add_rules would fold the country's
+# IP ranges into that service's rule set:
+#   AI - Anguilla IPs into the AI-services service
+#   HM - Heard Island IPs into H&M (hm.com)
+#   SB - Solomon Islands IPs into the .sb-domain service (dns.sb, ip.sb)
+#   ST - Sao Tome and Principe IPs into STMicroelectronics (st.com)
+# These are small countries whose ranges are not needed for routing,
+# so the codes are skipped instead of renaming the services.
+GEOIP_EXCLUDE_CODES = frozenset({"AI", "HM", "SB", "ST"})
+
 
 @dataclass(frozen=True)
 class Rule:
@@ -1174,6 +1186,8 @@ def load_skeleton(services, skeleton_dir, stats):
             stem = fname[:-len(".list")]
             # GeoIP country codes become their own services (e.g. "CN").
             service = stem.strip().upper()
+            if service in GEOIP_EXCLUDE_CODES:
+                continue
             fpath = os.path.join(idir, fname)
             try:
                 rules, _fmt = parse_file(fpath, "geoip", stats)
