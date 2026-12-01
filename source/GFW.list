@@ -1,0 +1,9 @@
+# Handmade list for the GFW service (SynlenceRule source/).
+# Domains known to be blocked that the GFWList and the Loyalsoldier
+# gfw list do not cover. This service does not exist in the fork base,
+# so it is created by this list plus those two update sources.
+# (Well-known blocked news sites, used as a starter template.)
+DOMAIN-SUFFIX,nytimes.com
+DOMAIN-SUFFIX,bbc.com
+DOMAIN-SUFFIX,theguardian.com
+DOMAIN-SUFFIX,washingtonpost.com
