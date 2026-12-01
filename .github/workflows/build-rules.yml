@@ -152,6 +152,23 @@ jobs:
             --base-date "$BASE_DATE" \
             $META_ARGS
 
+      - name: Cross-verify against live upstreams
+        # tools/verify.py checks the rebuilt ruleset against the LIVE
+        # upstreams only (skeleton/DLC+geoip, each refine source,
+        # handmade source/): per-source coverage, regression vs the
+        # previous build, and canary domains. The fork base is frozen
+        # and serves only as the foundation files, so it is never a
+        # verification reference. A non-zero exit stops the job here:
+        # nothing is rsynced and nothing is committed, and the failed
+        # run is the warning.
+        run: |
+          python3 synlencerule/tools/verify.py \
+            --new-dir /tmp/Rules-new \
+            --old-dir synlencerule/Rules \
+            --skeleton-dir skeleton \
+            --refine-dir refine \
+            --source-dir synlencerule/source
+
       - name: Validate the rebuilt ruleset
         # Guard against a broken upstream fetch producing an empty or
         # near-empty ruleset. The fork base alone has ~670 services and
