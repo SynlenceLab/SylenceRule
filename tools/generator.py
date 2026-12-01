@@ -120,6 +120,24 @@ PLATFORM_TYPES = {
 
 # Lowercase category/file names that do not capitalise to blackmatrix7's
 # service names.
+# Services excluded from the build entirely (2026-12-01, user decision:
+# remove all ad-blocking rules). Their fork snapshots and live sources
+# are dropped; they are not emitted and not listed in the index.
+EXCLUDED_SERVICES = frozenset({
+    "AdGuardSDNSFilter",
+    "Adguard",
+    "Advertising",
+    "AdvertisingLite",
+    "AdvertisingMiTV",
+    "AdvertisingTest",
+    "BlockHttpDNS",
+    "EasyPrivacy",
+    "Hijacking",
+    "MIUIPrivacy",
+    "Privacy",
+    "ZhihuAds",
+})
+
 SERVICE_ALIASES = {
     "cn": "China",
     "gfw": "GFW",
@@ -1385,6 +1403,13 @@ def build(services, out_dir, platforms, date, stats, only=None,
     `base_date` is the frozen fork snapshot date; a service whose rules
     come only from the fork gets UPSTREAM=base_date, otherwise
     UPSTREAM=date (a live source contributed)."""
+    # Drop excluded services (ad-blocking) before anything else, so
+    # they are neither emitted nor listed in the index, and do not
+    # take part in sub-service folding.
+    for name in list(services):
+        if name in EXCLUDED_SERVICES:
+            del services[name]
+    stats["excluded_services"] = sorted(EXCLUDED_SERVICES)
     # Op 7: fold sub-services fully contained in their parent.
     folded = op_fold_sub_rules(services)
     stats["folded_sub_services"] = folded
