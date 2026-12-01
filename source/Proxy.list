@@ -1,0 +1,7 @@
+# Handmade list for the Proxy service (SynlenceRule source/).
+# Domains that must go through the proxy and are not covered by the
+# GFW list or the Loyalsoldier proxy list. Merged into Proxy.
+# (Well-known blocked news sites, used as a template.)
+DOMAIN-SUFFIX,nytimes.com
+DOMAIN-SUFFIX,bbc.com
+DOMAIN-SUFFIX,theguardian.com
