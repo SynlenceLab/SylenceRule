@@ -25,7 +25,7 @@ Automated, deduplicated proxy rulesets with clean &amp; stable links. 静默构�
 
 ## 服务索引
 
-全部 2,137 个服务见 [服务索引](Rules/README.md)，含图标、中文名与各平台
+全部 2,133 个服务见 [服务索引](Rules/README.md)，含图标、中文名与各平台
 规则文件链接。打开 Rules/ 目录时索引自动显示在下方；GitHub 网页单目录
 只显示前 1,000 条，索引列出全部服务。
 
@@ -100,14 +100,17 @@ rule-providers:
 
 | 平台 | 文件数 | 说明 |
 | --- | --- | --- |
-| Shadowrocket | 4,274 | 每个服务 `<Service>.list` 与 `<Service>_Resolve.list` |
-| Surge | 4,274 | 与 Shadowrocket 相同，另附 ASN 行 |
-| Loon | 4,274 | 与 Shadowrocket 相同 |
-| QuantumultX | 2,137 | 每个服务一个 `<Service>.list` |
-| Clash | 10,685 | 每个服务 `.list`、`.yaml`、`_No_Resolve.yaml`、`_Domain.yaml`、`_Domain.txt` |
-| **合计** | **25,645** | **2,137 个服务，含服务索引 1 个** |
+| Shadowrocket | 4,266 | 每个服务 `<Service>.list` 与 `<Service>_Resolve.list` |
+| Surge | 4,266 | 与 Shadowrocket 相同，另附 ASN 行 |
+| Loon | 4,266 | 与 Shadowrocket 相同 |
+| QuantumultX | 2,133 | 每个服务一个 `<Service>.list` |
+| Clash | 10,665 | 每个服务 `.list`、`.yaml`、`_No_Resolve.yaml`、`_Domain.yaml`、`_Domain.txt` |
+| Stash | 2,133 | 每个服务一个 `<Service>.yaml`（与 Clash classical 相同，含 USER-AGENT） |
+| Sing-box | 2,133 | 每个服务一个 `<Service>.json`（version 5） |
+| Egern | 2,133 | 每个服务一个 `<Service>.yaml`（集合格式） |
+| **合计** | **32,024** | **2,133 个服务，含服务索引 28 个与 `state.json` 1 个** |
 
-2,137 个服务由约 670 个精修规则与 v2fly domain-list-community 的
+2,133 个服务由约 670 个精修规则与 v2fly domain-list-community 的
 1,558 个分类、geoip 的国家分类合并去重后组成。
 
 ---
@@ -127,9 +130,12 @@ rule-providers:
 | `SukkaW/ruleset.skk.moe` | 域名集精修叠加 | AGPL-3.0 |
 | `Loyalsoldier/surge-rules` | GFW / Proxy / Reject / Direct 精修叠加 | GPL-3.0 |
 | `QuixoticHeart/rule-set` | Telegram、Apple 等服务精修叠加 | GPL-3.0 |
-| `privacy-protection-tools/anti-AD` | 广告域名精修叠加 | MIT |
+| `LM-Firefly/Rules` | 320 个服务精修叠加（Domestic-Services、Global-Services 等） | 未声明 |
+| `iab0x00/ProxyRules` | AI 服务精修叠加（`AI.txt`） | 未声明 |
+| `ddgksf2013.top` | AI 服务精修叠加（`Ai.yaml`） | 未声明 |
+| `fmz200/wool_scripts` | AI 服务精修叠加（Loon `AI.list`） | 未声明 |
 | `gfwlist/gfwlist` | GFW 服务精修叠加 | LGPL-2.1 |
-| 本仓库 `source/` 手工清单 | 人工维护的补充条目（China、Advertising、Proxy、BlackList、GFW） | 与本仓库相同 |
+| 本仓库 `source/` 手工清单 | 人工维护的补充条目（China、Proxy、BlackList、GFW） | 与本仓库相同 |
 
 > 背景：本规则集的方法与基地源自 `blackmatrix7/ios_rule_script`。
 > blackmatrix7 长期维护该仓库，建成按服务分文件、按平台输出的规则集
@@ -175,7 +181,7 @@ rule-providers:
 
 - [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) —— 本规则集的方法与基地来源；上游已于 2026-11-28 归档。
 - [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community) 与 [v2fly/geoip](https://github.com/v2fly/geoip) —— 规模骨架。
-- [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR)、[SukkaW/ruleset.skk.moe](https://github.com/SukkaLab/ruleset.skk.moe)、[Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules)、[QuixoticHeart/rule-set](https://github.com/QuixoticHeart/rule-set)、[privacy-protection-tools/anti-AD](https://github.com/privacy-protection-tools/anti-AD)、[gfwlist/gfwlist](https://github.com/gfwlist/gfwlist) —— 精修数据源。
+- [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR)、[SukkaW/ruleset.skk.moe](https://github.com/SukkaLab/ruleset.skk.moe)、[Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules)、[QuixoticHeart/rule-set](https://github.com/QuixoticHeart/rule-set)、[LM-Firefly/Rules](https://github.com/LM-Firefly/Rules)、[gfwlist/gfwlist](https://github.com/gfwlist/gfwlist) —— 精修数据源。
 - [ddranic/ios-proxy-rules](https://github.com/ddranic/ios-proxy-rules) —— `rulegen` 骨架生成器。
 
 ---
