@@ -144,6 +144,9 @@ jobs:
       - name: Commit and push only if changed
         # Same pattern as the old sync-upstream.yml: stage everything,
         # and skip the commit entirely when nothing changed.
+        # Pull --rebase first: a push to main during the run (for
+        # example a README edit) would otherwise reject this push as
+        # non-fast-forward, as happened on 2026-12-01 (run 46554392331).
         run: |
           cd synlencerule
           git config user.name "SynlenceLab"
@@ -154,4 +157,5 @@ jobs:
             exit 0
           fi
           git commit -m "Rebuild rules from live sources"
+          git pull --rebase origin main
           git push origin main
