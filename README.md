@@ -24,8 +24,9 @@ Automated, deduplicated proxy rulesets with clean &amp; stable links. 静默构�
 
 ## 服务索引
 
-全部 2,137 个服务见 [服务索引](Rules/index.md)，含图标、中文名与各平台
-规则文件链接。GitHub 网页单目录只显示前 1,000 条，浏览全部服务请用索引页。
+全部 2,137 个服务见 [服务索引](Rules/README.md)，含图标、中文名与各平台
+规则文件链接。打开 Rules/ 目录时索引自动显示在下方；GitHub 网页单目录
+只显示前 1,000 条，索引列出全部服务。
 
 ---
 
