@@ -287,12 +287,41 @@ SERVICE_DIFFERENCES = {
 }
 
 
+def _rules_covered_by_suffixes(rules, suffixes):
+    """Return the subset of `rules` whose domain is covered by any
+    DOMAIN-SUFFIX in `suffixes` (the domain equals the suffix or is
+    a subdomain of it). Only DOMAIN, DOMAIN-SUFFIX and
+    DOMAIN-WILDCARD rules have a domain to check; other types are
+    never covered."""
+    covered = set()
+    for rule in rules:
+        if rule.rtype in ("DOMAIN", "DOMAIN-SUFFIX"):
+            domain = rule.value
+        elif rule.rtype == "DOMAIN-WILDCARD":
+            domain = rule.value[2:] if rule.value.startswith("*.") \
+                else rule.value
+        else:
+            continue
+        parts = domain.split(".")
+        for i in range(len(parts)):
+            if ".".join(parts[i:]) in suffixes:
+                covered.add(rule)
+                break
+    return covered
+
+
 def apply_differences(services, stats):
     """Replace each difference target's rules with its parent
     service's rules minus its exclusion services' rules (the
     target's own fork snapshot is dropped). A missing parent keeps
     the target's fork snapshot; a missing exclusion service is
-    skipped with a warning."""
+    skipped with a warning. The subtraction is suffix-aware: a
+    DOMAIN-SUFFIX exclusion also removes any parent rule whose
+    domain falls under that suffix (child suffixes, exact domains,
+    wildcards). Without this, removing a parent suffix (e.g.
+    youku.com) leaves its child suffixes (e.g.
+    statis.api.3g.youku.com) in the result, which the fork's
+    ChinaNoMedia does not contain."""
     lower_map = {}
     for key in services:
         lower_map.setdefault(key.lower(), key)
@@ -308,16 +337,23 @@ def apply_differences(services, stats):
         rules = set(services[actual_parent]["rules"])
         sources = set(services[actual_parent]["sources"])
         missing = []
+        exclusion_rules = set()
         for exc in exclusions:
             actual = lower_map.get(exc.lower())
             if actual is not None and actual in services:
-                rules -= services[actual]["rules"]
+                exclusion_rules |= services[actual]["rules"]
                 sources.add(f"minus {actual}")
             else:
                 missing.append(exc)
         if missing:
             print(f"warning: difference {target}: missing exclusions "
                   f"{missing}, using the rest")
+        # Exact set subtraction, then suffix-aware subtraction.
+        rules -= exclusion_rules
+        suffixes = {r.value for r in exclusion_rules
+                    if r.rtype == "DOMAIN-SUFFIX"}
+        if suffixes:
+            rules -= _rules_covered_by_suffixes(rules, suffixes)
         services[target]["rules"] = rules
         services[target]["sources"] = sources
         applied.append(target)
