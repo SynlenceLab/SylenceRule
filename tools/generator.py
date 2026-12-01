@@ -1224,31 +1224,37 @@ def _write(path, lines):
         fh.write("\n")
 
 
-def _emit_platform_index(out_dir, platform, entries, date):
-    """Write <Platform>/index.md: every service in that platform with a
-    link to its primary file and its rule count. GitHub's web directory
-    listing truncates at 1,000 entries, so this page is the complete
-    browsable list for the platform."""
+def _emit_rules_index(out_dir, platforms, entries, date):
+    """Write Rules/index.md: every service with a link to each
+    platform's primary file. This is the single index for the whole
+    ruleset. It lives in Rules/ (which holds only the platform
+    directories, so it stays visible), because a per-platform index.md
+    is hidden by GitHub's 1,000-entry directory truncation: it sorts
+    after the 2,137 service directories and is cut off."""
     primary = {
-        "Shadowrocket": lambda n: f"{n}/{n}.list",
-        "Surge": lambda n: f"{n}/{n}.list",
-        "Loon": lambda n: f"{n}/{n}.list",
-        "QuantumultX": lambda n: f"{n}/{n}.list",
-        "Clash": lambda n: f"{n}/{n}.yaml",
-    }[platform]
+        "Shadowrocket": lambda n: f"Shadowrocket/{n}/{n}.list",
+        "Surge": lambda n: f"Surge/{n}/{n}.list",
+        "Loon": lambda n: f"Loon/{n}/{n}.list",
+        "QuantumultX": lambda n: f"QuantumultX/{n}/{n}.list",
+        "Clash": lambda n: f"Clash/{n}/{n}.yaml",
+    }
     lines = [
-        f"# {platform} — 服务索引",
+        "# 规则集索引",
         "",
-        f"共 {len(entries)} 个服务，更新于 {date}。GitHub 网页目录只显示前 "
-        "1,000 条，本页列出全部服务，点击服务名打开对应规则文件。",
+        f"共 {len(entries)} 个服务，更新于 {date}。各平台目录在 GitHub 网页上"
+        "只显示前 1,000 条，本页列出全部服务，点击链接打开对应平台的规则文件。",
         "",
-        "| 服务 | 规则数 |",
-        "| --- | ---: |",
+        "| 服务 | " + " | ".join(platforms) + " |",
+        "| --- | " + " | ".join([":---:"] * len(platforms)) + " |",
     ]
-    for name, count in entries:
-        lines.append(f"| [{name}]({primary(name)}) | {count} |")
+    for name in entries:
+        cells = [name]
+        for platform in platforms:
+            path = primary[platform](name)
+            cells.append(f"[{path.split('/')[-1]}]({path})")
+        lines.append("| " + " | ".join(cells) + " |")
     lines.append("")
-    _write(os.path.join(out_dir, platform, "index.md"), lines)
+    _write(os.path.join(out_dir, "index.md"), lines)
 
 
 def build(services, out_dir, platforms, date, stats, only=None):
@@ -1260,7 +1266,7 @@ def build(services, out_dir, platforms, date, stats, only=None):
     report = {}
     files_written = 0
     built = 0
-    platform_services = collections.defaultdict(list)
+    built_services = []
     for name in sorted(services):
         if only and name not in only:
             continue
@@ -1276,6 +1282,7 @@ def build(services, out_dir, platforms, date, stats, only=None):
         if not rules:
             continue
         built += 1
+        built_services.append(name)
         for platform in platforms:
             pdir = os.path.join(out_dir, platform, name)
             if platform in ("Shadowrocket", "Surge", "Loon"):
@@ -1311,16 +1318,8 @@ def build(services, out_dir, platforms, date, stats, only=None):
                 _write(os.path.join(pdir, f"{name}_Domain.txt"),
                        emit_clash_domain_txt(rules, name))
                 files_written += 1
-            # Index count = the rule lines in this platform's primary
-            # file (the header TOTAL), not the service's overall total:
-            # each platform drops the types it does not support.
-            usable = {r for r in rules if r.rtype in PLATFORM_TYPES[platform]}
-            count = sum(_header_counts(usable, platform).values())
-            platform_services[platform].append((name, count))
-    for platform in platforms:
-        _emit_platform_index(out_dir, platform,
-                             platform_services[platform], date)
-        files_written += 1
+    _emit_rules_index(out_dir, platforms, built_services, date)
+    files_written += 1
     return built, files_written, report
 
 
