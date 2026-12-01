@@ -19,8 +19,7 @@ Pipeline (follows blackmatrix7's method, with live inputs):
 Rule model types: DOMAIN, DOMAIN-SUFFIX, DOMAIN-KEYWORD, URL-REGEX,
 DOMAIN-WILDCARD, IP-CIDR, IP-CIDR6, IP-ASN, USER-AGENT, PROCESS-NAME.
 URL-REGEX is kept verbatim (case-sensitive) for Shadowrocket/Surge/Loon
-and QuantumultX; Clash and AdGuard have no equivalent, so it is dropped
-there. DOMAIN-REGEX, Surge AND()/OR() compound lines and gfwlist
+and QuantumultX; Clash has no equivalent, so it is dropped there. DOMAIN-REGEX, Surge AND()/OR() compound lines and gfwlist
 `/regex/` lines are not expressible in the model and are skipped.
 
 Output layout (per service, per platform):
@@ -31,7 +30,6 @@ Output layout (per service, per platform):
     Rules/Clash/<Service>/<Service>_No_Resolve.yaml
     Rules/Clash/<Service>/<Service>_Domain.yaml    (domain behaviour)
     Rules/Clash/<Service>/<Service>_Domain.txt     (bare domains)
-    Rules/AdGuard/<Service>/<Service>.txt          (AdGuard ||domain^, ad services only)
 
 Conventions verified against blackmatrix7's files (2026-12-01):
 - Default .list files carry `,no-resolve` on IP-CIDR/IP-CIDR6/IP-ASN lines;
@@ -64,7 +62,7 @@ from dataclasses import dataclass
 AUTHOR = "SynlenceLab"
 REPO = "https://github.com/SynlenceLab/SynlenceRule"
 
-PLATFORMS = ["Shadowrocket", "Surge", "Loon", "QuantumultX", "Clash", "AdGuard"]
+PLATFORMS = ["Shadowrocket", "Surge", "Loon", "QuantumultX", "Clash"]
 
 # Canonical sort order for the rule model (used for deterministic output).
 TYPE_ORDER = {
@@ -97,7 +95,6 @@ PLATFORM_ORDER = {
     "Clash": ["DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD",
               "DOMAIN-WILDCARD", "IP-CIDR", "IP-CIDR6", "PROCESS-NAME",
               "IP-ASN"],
-    "AdGuard": ["DOMAIN-SUFFIX", "DOMAIN"],
 }
 
 # Types each platform supports. Anything outside the list is dropped for
@@ -117,12 +114,7 @@ PLATFORM_TYPES = {
                     "IP-CIDR", "IP-CIDR6", "IP-ASN"},
     "Clash": {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD",
               "IP-CIDR", "IP-CIDR6", "IP-ASN", "PROCESS-NAME"},
-    "AdGuard": {"DOMAIN-SUFFIX", "DOMAIN"},
 }
-
-# Services that get AdGuard output (mirrors the fork's AdGuard directory).
-ADGUARD_SERVICES = {"Advertising", "AdvertisingLite", "AdvertisingMiTV",
-                    "AdvertisingTest", "BlockHttpDNS", "Privacy"}
 
 # Lowercase category/file names that do not capitalise to blackmatrix7's
 # service names.
@@ -474,8 +466,8 @@ def parse_clash_yaml_text(text, source, stats):
     return rules
 
 
-def parse_adguard_text(text, source, stats):
-    """Parse an AdGuard filter list: `||example.com^` (suffix),
+def parse_filter_list_text(text, source, stats):
+    """Parse a filter list: `||example.com^` (suffix),
     `|http://example.com` (exact), `@@` exceptions are skipped."""
     rules = set()
     for raw in text.splitlines():
@@ -691,7 +683,7 @@ def sniff_format(path, text):
     if name.endswith((".yaml", ".yml")):
         return "clash_yaml"
     if "||" in head and "^" in head:
-        return "adguard"
+        return "filter_list"
     if re.search(r"^HOST(-SUFFIX|-KEYWORD|-WILDCARD)?,", head, re.M):
         return "qx"
     if re.search(r"^(full|domain|keyword|regexp|include):", head, re.M):
@@ -713,7 +705,7 @@ _PARSERS = {
     "list": parse_list_text,
     "qx": parse_qx_text,
     "clash_yaml": parse_clash_yaml_text,
-    "adguard": parse_adguard_text,
+    "filter_list": parse_filter_list_text,
     "dlc": parse_dlc_text,
     "gfwlist": parse_gfwlist_text,
     "domainset": parse_domainset_text,
@@ -1006,26 +998,6 @@ def emit_clash_domain_txt(rules, service):
     return list(usable)
 
 
-def emit_adguard(rules, service, date, sources):
-    """Emit an AdGuard filter list: `||domain^` for suffixes,
-    `|http://domain^` for exact domains."""
-    usable = {r for r in rules if r.rtype in ("DOMAIN-SUFFIX", "DOMAIN")}
-    lines = [
-        f"! Title: {service}",
-        f"! Author: {AUTHOR}",
-        f"! Homepage: {REPO}",
-        f"! Updated: {date}",
-        f"! Total: {len(usable)}",
-        "",
-    ]
-    for rule in sorted(usable, key=lambda r: (r.rtype, r.value)):
-        if rule.rtype == "DOMAIN-SUFFIX":
-            lines.append(f"||{rule.value}^")
-        else:
-            lines.append(f"|http://{rule.value}^")
-    return lines
-
-
 # ---------------------------------------------------------------------------
 # Loading. Each loader returns nothing; it merges into `services`
 # (name -> {"rules": set, "sources": set}) and records per-source counts
@@ -1134,8 +1106,8 @@ def load_base(services, base_dir, stats):
                     else:
                         fixed.add(rule)
                 collected |= fixed
-            # AdGuard service files are already in AdGuard format; the
-            # generic parser handles them via sniffing.
+            # Filter-list (.txt) files are already in filter-list format;
+            # the generic parser handles them via sniffing.
             _add_rules(services, service, collected, "fork", stats)
     return
 
@@ -1263,7 +1235,6 @@ def _emit_platform_index(out_dir, platform, entries, date):
         "Loon": lambda n: f"{n}/{n}.list",
         "QuantumultX": lambda n: f"{n}/{n}.list",
         "Clash": lambda n: f"{n}/{n}.yaml",
-        "AdGuard": lambda n: f"{n}/{n}.txt",
     }[platform]
     lines = [
         f"# {platform} — 服务索引",
@@ -1306,8 +1277,6 @@ def build(services, out_dir, platforms, date, stats, only=None):
             continue
         built += 1
         for platform in platforms:
-            if platform == "AdGuard" and name not in ADGUARD_SERVICES:
-                continue
             pdir = os.path.join(out_dir, platform, name)
             if platform in ("Shadowrocket", "Surge", "Loon"):
                 _write(os.path.join(pdir, f"{name}.list"),
@@ -1341,10 +1310,6 @@ def build(services, out_dir, platforms, date, stats, only=None):
                 files_written += 1
                 _write(os.path.join(pdir, f"{name}_Domain.txt"),
                        emit_clash_domain_txt(rules, name))
-                files_written += 1
-            elif platform == "AdGuard":
-                _write(os.path.join(pdir, f"{name}.txt"),
-                       emit_adguard(rules, name, date, svc["sources"]))
                 files_written += 1
             # Index count = the rule lines in this platform's primary
             # file (the header TOTAL), not the service's overall total:
