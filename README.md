@@ -38,9 +38,8 @@ Automated, deduplicated proxy rulesets with clean &amp; stable links. 静默构�
 | Clash | 10,685 | 每个服务 `.list`、`.yaml`、`_No_Resolve.yaml`、`_Domain.yaml`、`_Domain.txt` |
 | **合计** | **25,644** | **2,137 个服务** |
 
-服务数高于原黑矩阵基线（约 670 个服务），原因是 v2fly
-domain-list-community 的 1,558 个分类与 geoip 的国家分类也作为服务并入，
-与原有按服务精修的规则合并去重后输出。
+2,137 个服务由约 670 个按服务精修的规则与 v2fly
+domain-list-community 的 1,558 个分类、geoip 的国家分类合并去重后组成。
 
 本地 9 服务抽样测试结果（`TEST-REPORT.md`）：800,230 条规则经去重合并后
 剩 485,292 条，减少 314,938 条；全量首次运行加载 2,140 个服务、
@@ -163,13 +162,13 @@ rule-providers:
 
 ## 数据来源与许可证
 
-本规则集不直接收录原始域名数据，而是将以下活跃来源按黑矩阵的做法
-聚合、去重并按平台转换后输出。各来源的许可证不同，沿用上游做法，
-在生成文件的头部与本节列出数据来源；再次发布时请遵守各来源的许可证。
+本规则集不直接收录原始域名数据，而是将以下活跃来源
+聚合、去重并按平台转换后输出。各来源的许可证不同，
+生成文件的头部与本节列出数据来源；再次发布时请遵守各来源的许可证。
 
 | 来源 | 用途 | 许可证 |
 | --- | --- | --- |
-| `SynlenceLab/ios_rule_script`（自有 fork，基地） | 规则集基地：约 670 个服务的完整结构与精修规则，与上游最终提交 `0b6897dc` 完全一致 | GPL-2.0 |
+| `SynlenceLab/ios_rule_script`（自有 fork，基地） | 规则集基地：约 670 个服务的完整结构与精修规则 | GPL-2.0 |
 | `v2fly/domain-list-community`（经 ddranic `rulegen` 转 `.list`） | 规模骨架：1,558 个分类 | MIT |
 | `v2fly/geoip`（经 ddranic `rulegen` 转 `.list`） | 国家 IP 段骨架（`CN` 等新服务） | CC-BY-SA-4.0 |
 | `ACL4SSR/ACL4SSR` | 每服务精修叠加（159 个 `.list`） | CC-BY-SA-4.0 |
@@ -179,11 +178,6 @@ rule-providers:
 | `privacy-protection-tools/anti-AD` | 广告域名精修叠加 | MIT |
 | `gfwlist/gfwlist` | GFW 服务精修叠加 | LGPL-2.1 |
 | 本仓库 `source/` 手工清单 | 人工维护的补充条目 | 与本仓库相同 |
-
-> 背景：上游 `blackmatrix7/ios_rule_script` 已于 2026-11-28 被作者归档为
-> 只读，不再更新。本仓库原为其最终快照（8,844 个文件，提交 `0b6897dc`）；
-> 2026-12-01 起，本仓库改为重建路线：以自有 fork 为基地、以上述活跃来源为更新依据，
-> 每日自动重建，`main/Rules` 原地替换。
 
 ---
 
@@ -195,7 +189,7 @@ rule-providers:
 - 输入三层：基地（fork 的 `rule/`）、骨架（`rulegen` 输出的 DLC/geoip
   `.list`）、精修源（ACL4SSR、SukkaW、Loyalsoldier、QuixoticHeart、
   anti-AD、gfwlist）与手工 `source/` 清单。
-- 执行黑矩阵的 7 项去重/合并操作，包括：合并同类规则、删除被父规则
+- 执行 7 项去重/合并操作，包括：合并同类规则、删除被父规则
   覆盖的子规则、收纳地区子服务（如 `TelegramNL` 归入 `Telegram`）、
   拆分大小写敏感的域名、清洗 MITM 配置误解析、校验 URL 正则等。
 - 输出 5 个平台的规则文件、文件头注释（含服务名、作者、仓库地址、
@@ -221,8 +215,7 @@ python3 tools/generator.py \
   否则不予提交）→ `rsync` 替换 `Rules/` → 仅在有变化时提交并推送。
 - 构建在 `/tmp/Rules-new` 暂存，构建成功后方替换 `Rules/`；
   构建失败时，不会将未完成的规则集写入 `Rules/`；无变化时不产生提交。
-- 旧的同步工作流 `sync-upstream.yml` 已删除：该工作流会将已归档的上游快照
-  重新同步，覆盖重建后的规则集。
+- 旧的同步工作流 `sync-upstream.yml` 已删除：它会覆盖重建后的规则集。
 
 ---
 
@@ -245,9 +238,8 @@ python3 tools/generator.py \
 ## 更新机制
 
 - 每日 04:00 UTC 自动重建一次；上游无变化时不产生提交。
-- `main/Rules` 是唯一输出位置，原地替换；如需旧版快照，请按提交历史
-  回溯（首次重建提交为 `32662ccc`，重建前最后快照为提交 `4c280970`
-  的 `main` 状态）。
+- `main/Rules` 是唯一输出位置，原地替换；如需旧版，请按提交历史
+  回溯（首次重建提交为 `32662ccc`）。
 - 生成器或工作流的改动亦提交至 `main` 分支，需单独确认后推送；
   改动生成器后建议先本地抽样测试，再手动触发一次全量运行核对。
 
@@ -260,11 +252,11 @@ python3 tools/generator.py \
 并非每日都会变化。仅在上游来源或手工清单发生变化时，构建产生新提交；
 无变化的日期不产生提交，Raw 链接内容保持不变。
 
-**为什么服务数比黑矩阵原版多？**
+**为什么服务数是 2,137 个？**
 
-原版约 670 个按服务精修的规则；重建版另将 DLC 的 1,558 个分类与
-geoip 的国家分类作为服务并入，合计 2,137 个服务。DLC 分类为机器生成的
-分类骨架，精修程度不及人工逐服务规则，两者合并去重后输出。
+2,137 个服务由约 670 个按服务精修的规则与 DLC 的 1,558 个分类、
+geoip 的国家分类合并去重后组成。DLC 分类为机器生成的分类骨架，
+精修程度不及人工逐服务规则，两者合并去重后输出。
 
 **`_Resolve` 与默认文件有什么区别？**
 
@@ -277,16 +269,10 @@ Clash 与之相反：默认 `.yaml` 解析，`_No_Resolve.yaml` 不解析。
 可在 `source/` 的对应手工清单中补充，或在 Issues 中注明服务名与
 缺失/错误的域名；生成器层面的问题请附复现的最小输入。
 
-**与黑矩阵原版规则是否完全一致？**
-
-不一致。本仓库不再是上游快照，而是以 fork 为基地、叠加多个活跃来源
-重建的新规则集；文件头注明数据来源，服务结构与平台划分沿用原版做法。
-
 ---
 
 ## 致谢
 
-- [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) —— 本规则集的方法与基地来源；上游已于 2026-11-28 归档。
 - [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community) 与 [v2fly/geoip](https://github.com/v2fly/geoip) —— 规模骨架。
 - [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR)、[SukkaW/ruleset.skk.moe](https://github.com/SukkaLab/ruleset.skk.moe)、[Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules)、[QuixoticHeart/rule-set](https://github.com/QuixoticHeart/rule-set)、[privacy-protection-tools/anti-AD](https://github.com/privacy-protection-tools/anti-AD)、[gfwlist/gfwlist](https://github.com/gfwlist/gfwlist) —— 精修数据源。
 - [ddranic/ios-proxy-rules](https://github.com/ddranic/ios-proxy-rules) —— `rulegen` 骨架生成器。
