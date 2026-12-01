@@ -62,6 +62,7 @@ from dataclasses import dataclass
 
 AUTHOR = "SynlenceLab"
 REPO = "https://github.com/SynlenceLab/SynlenceRule"
+RAW_BASE = "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/"
 
 PLATFORMS = ["Shadowrocket", "Surge", "Loon", "QuantumultX", "Clash"]
 
@@ -894,19 +895,24 @@ def _header_counts(rules, platform):
     return counts
 
 
-def _header(service, rules, sources, date, platform, upstream_date=None):
+def _header(service, rules, sources, date, platform, upstream_date=None,
+            icon_url=None):
     """blackmatrix7-style header comment block.
     UPDATED is the generation date; UPSTREAM is the date the upstream
     data for this service is current as of (the frozen fork snapshot
     date for base-only services, the generation date when a live
-    source contributed)."""
+    source contributed). ICON is the service icon URL (from MagicRule
+    metadata) when one is known, so a proxy client can display the
+    service icon for the rule file."""
     counts = _header_counts(rules, platform)
     lines = [
         f"# NAME: {service}",
         f"# AUTHOR: {AUTHOR}",
         f"# REPO: {REPO}",
-        f"# UPDATED: {date}",
     ]
+    if icon_url:
+        lines.append(f"# ICON: {icon_url}")
+    lines.append(f"# UPDATED: {date}")
     if upstream_date:
         lines.append(f"# UPSTREAM: {upstream_date}")
     for name in sorted(counts):
@@ -933,13 +939,14 @@ def _list_line(rule, platform, resolve):
 
 
 def emit_list(rules, service, platform, resolve, date, sources,
-              upstream_date=None):
+              upstream_date=None, icon_url=None):
     """Emit a .list file for Shadowrocket, Surge, Loon or Clash.
     `resolve=False` is the default (IP lines carry ,no-resolve)."""
     supported = PLATFORM_TYPES[platform]
     usable = {r for r in rules if r.rtype in supported}
     order = PLATFORM_ORDER[platform]
-    lines = _header(service, usable, sources, date, platform, upstream_date)
+    lines = _header(service, usable, sources, date, platform, upstream_date,
+                    icon_url)
     asns = sorted(
         (r for r in usable if r.rtype == "IP-ASN"),
         key=lambda r: int(r.value))
@@ -952,14 +959,15 @@ def emit_list(rules, service, platform, resolve, date, sources,
     return lines
 
 
-def emit_qx(rules, service, date, sources, upstream_date=None):
+def emit_qx(rules, service, date, sources, upstream_date=None,
+            icon_url=None):
     """Emit a QuantumultX .list file: HOST/HOST-SUFFIX/... lines with the
     service name appended as the policy. No no-resolve, no PROCESS-NAME."""
     supported = PLATFORM_TYPES["QuantumultX"]
     usable = {r for r in rules if r.rtype in supported}
     order = PLATFORM_ORDER["QuantumultX"]
     lines = _header(service, usable, sources, date, "QuantumultX",
-                    upstream_date)
+                    upstream_date, icon_url)
     for rule in sort_rules(usable, order):
         qtype = QX_TYPE_NAMES[rule.rtype]
         lines.append(f"{qtype},{rule.value},{service}")
@@ -967,7 +975,7 @@ def emit_qx(rules, service, date, sources, upstream_date=None):
 
 
 def emit_clash_yaml(rules, service, resolve, date, sources, behaviour,
-                    upstream_date=None):
+                    upstream_date=None, icon_url=None):
     """Emit a Clash yaml payload.
     behaviour 'classical': all rules as `  - TYPE,value` lines.
     behaviour 'domain': only DOMAIN / DOMAIN-SUFFIX as bare domains."""
@@ -975,7 +983,7 @@ def emit_clash_yaml(rules, service, resolve, date, sources, behaviour,
         usable = {r for r in rules
                   if r.rtype in ("DOMAIN", "DOMAIN-SUFFIX")}
         lines = _header(service, rules, sources, date, "Clash",
-                        upstream_date)
+                        upstream_date, icon_url)
         lines.append("payload:")
         for rule in sort_rules(usable, PLATFORM_ORDER["Clash"]):
             if rule.rtype == "DOMAIN":
@@ -986,7 +994,8 @@ def emit_clash_yaml(rules, service, resolve, date, sources, behaviour,
     supported = PLATFORM_TYPES["Clash"]
     usable = {r for r in rules if r.rtype in supported}
     order = PLATFORM_ORDER["Clash"]
-    lines = _header(service, usable, sources, date, "Clash", upstream_date)
+    lines = _header(service, usable, sources, date, "Clash", upstream_date,
+                    icon_url)
     lines.append("payload:")
     for rule in sort_rules(usable, order):
         if rule.rtype == "DOMAIN-WILDCARD":
@@ -1247,7 +1256,9 @@ def _emit_rules_index(out_dir, platforms, entries, date, meta=None):
     fits the display width without a horizontal scrollbar. A separate
     column per platform made the table wider than the viewport, and
     GitHub puts the horizontal scrollbar at the very bottom of the
-    table, hiding the right-hand columns.
+    table, hiding the right-hand columns. Links are full Raw URLs
+    (raw.githubusercontent.com), not relative paths, so a link can be
+    copied straight into a proxy client as a rule-set subscription.
     `meta` maps lowercase service name -> {"chinese_name", "icon_url"}
     (from MagicRule's index); services without metadata get empty
     icon / Chinese-name cells."""
@@ -1263,7 +1274,8 @@ def _emit_rules_index(out_dir, platforms, entries, date, meta=None):
         "# 规则集索引",
         "",
         f"共 {len(entries)} 个服务，更新于 {date}。各平台目录在 GitHub 网页上"
-        "只显示前 1,000 条，本页列出全部服务，点击链接打开对应平台的规则文件。",
+        "只显示前 1,000 条，本页列出全部服务；链接为 Raw 地址，复制后可直接"
+        "粘贴到代理软件中订阅对应平台的规则文件。",
         "",
         "| 图标 | 服务 | 中文名 | 规则文件 |",
         "| :---: | --- | --- | --- |",
@@ -1277,7 +1289,7 @@ def _emit_rules_index(out_dir, platforms, entries, date, meta=None):
         links = []
         for platform in platforms:
             label, path_fn = primary[platform]
-            links.append(f"[{label}]({path_fn(name)})")
+            links.append(f"[{label}]({RAW_BASE}{path_fn(name)})")
         lines.append("| " + " | ".join([icon_cell, name, cn,
                                         " ".join(links)]) + " |")
     lines.append("")
@@ -1341,41 +1353,42 @@ def build(services, out_dir, platforms, date, stats, only=None,
         built_services.append(name)
         upstream_date = (base_date if svc["sources"] == {"fork"}
                          else date)
+        icon_url = (meta or {}).get(name.lower(), {}).get("icon_url")
         for platform in platforms:
             pdir = os.path.join(out_dir, platform, name)
             if platform in ("Shadowrocket", "Surge", "Loon"):
                 _write(os.path.join(pdir, f"{name}.list"),
                        emit_list(rules, name, platform, False, date,
-                                 svc["sources"], upstream_date))
+                                 svc["sources"], upstream_date, icon_url))
                 files_written += 1
                 _write(os.path.join(pdir, f"{name}_Resolve.list"),
                        emit_list(rules, name, platform, True, date,
-                                 svc["sources"], upstream_date))
+                                 svc["sources"], upstream_date, icon_url))
                 files_written += 1
             elif platform == "QuantumultX":
                 _write(os.path.join(pdir, f"{name}.list"),
                        emit_qx(rules, name, date, svc["sources"],
-                               upstream_date))
+                               upstream_date, icon_url))
                 files_written += 1
             elif platform == "Clash":
                 _write(os.path.join(pdir, f"{name}.list"),
                        emit_list(rules, name, "Clash", False, date,
-                                 svc["sources"], upstream_date))
+                                 svc["sources"], upstream_date, icon_url))
                 files_written += 1
                 _write(os.path.join(pdir, f"{name}.yaml"),
                        emit_clash_yaml(rules, name, True, date,
                                        svc["sources"], "classical",
-                                       upstream_date))
+                                       upstream_date, icon_url))
                 files_written += 1
                 _write(os.path.join(pdir, f"{name}_No_Resolve.yaml"),
                        emit_clash_yaml(rules, name, False, date,
                                        svc["sources"], "classical",
-                                       upstream_date))
+                                       upstream_date, icon_url))
                 files_written += 1
                 _write(os.path.join(pdir, f"{name}_Domain.yaml"),
                        emit_clash_yaml(rules, name, True, date,
                                        svc["sources"], "domain",
-                                       upstream_date))
+                                       upstream_date, icon_url))
                 files_written += 1
                 _write(os.path.join(pdir, f"{name}_Domain.txt"),
                        emit_clash_domain_txt(rules, name))
