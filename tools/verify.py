@@ -152,6 +152,22 @@ def read_output_total(new_dir, service):
     return None
 
 
+def read_output_sources(base_dir, service):
+    """SOURCES list from a service's Shadowrocket .list header.
+    Returns a list of source labels, or None when the file is
+    missing or has no SOURCES line."""
+    path = os.path.join(base_dir, "Shadowrocket", service,
+                        f"{service}.list")
+    if not os.path.isfile(path):
+        return None
+    with open(path, encoding="utf-8", errors="replace") as fh:
+        for line in fh:
+            if line.startswith("# SOURCES:"):
+                return [s.strip() for s in
+                        line.split(":", 1)[1].split(",") if s.strip()]
+    return None
+
+
 def domain_covered(out, domain):
     """Whether a canary domain is present: exact DOMAIN, exact
     DOMAIN-SUFFIX, or under a broader DOMAIN-SUFFIX."""
@@ -340,6 +356,23 @@ def check_regression(new_dir, old_dir):
         if old_total is None or new_total is None or old_total == 0:
             continue
         if (old_total - new_total) / old_total > DROP_THRESHOLD:
+            # One-time exemption for the intentional GeoIP exclusion
+            # (generator.GEOIP_EXCLUDE_CODES): the old build carried
+            # the country's IP ranges, the new build does not, so the
+            # steep drop is the removal itself, not a regression.
+            # This is self-limiting: once the new build lands, the
+            # old baseline no longer has geoip, so the exemption
+            # stops applying and future drops are caught normally.
+            old_sources = read_output_sources(old_dir, service) or []
+            new_sources = read_output_sources(new_dir, service) or []
+            if (service.upper() in gen.GEOIP_EXCLUDE_CODES
+                    and "geoip" in old_sources
+                    and "geoip" not in new_sources):
+                report.append(
+                    f"  {service}: {old_total} -> {new_total} "
+                    f"(-{(old_total - new_total) / old_total:.0%}, "
+                    f"geoip excluded by design)")
+                continue
             drops.append((service, old_total, new_total))
     drops.sort(key=lambda d: (d[1] - d[2]) / d[1], reverse=True)
     for service, old_total, new_total in drops[:10]:
