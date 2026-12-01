@@ -72,14 +72,9 @@ SynlenceRule
         └── build-rules.yml      # 每天 04:00 UTC 定时 + 手动触发
 ```
 
-每个平台目录下另有 `index.md`（服务索引），列出该平台全部服务、规则数与
-文件链接。GitHub 网页目录只显示前 1,000 条，浏览全部服务请使用索引页：
-
-- [Shadowrocket 索引](Rules/Shadowrocket/index.md)
-- [Surge 索引](Rules/Surge/index.md)
-- [Loon 索引](Rules/Loon/index.md)
-- [QuantumultX 索引](Rules/QuantumultX/index.md)
-- [Clash 索引](Rules/Clash/index.md)
+规则集根目录下有 [`index.md`](Rules/index.md)（服务索引），列出全部 2,137
+个服务与各平台规则文件链接。各平台目录在 GitHub 网页上只显示前 1,000
+条，浏览全部服务请使用索引页：[服务索引](Rules/index.md)
 
 `_Resolve` 变体说明：默认的 `.list` 中，IP 规则带有 `,no-resolve`
 （直接按 IP 段匹配，不触发 DNS 解析）；`_Resolve` 变体移除
