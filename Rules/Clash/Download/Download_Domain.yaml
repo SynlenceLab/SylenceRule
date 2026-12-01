@@ -4,10 +4,10 @@
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
 # DOMAIN-KEYWORD: 5
-# DOMAIN-SUFFIX: 1965
+# DOMAIN-SUFFIX: 1966
 # PROCESS-NAME: 30
 # URL-REGEX: 7
-# TOTAL: 2007
+# TOTAL: 2008
 # SOURCES: acl4ssr, fork, lmfirefly, sukkaw
 payload:
   - '+.1fichier.com'
@@ -1462,6 +1462,7 @@ payload:
   - '+.release.arcboxcdn.com'
   - '+.release.runcloud.io'
   - '+.releases.arc.net'
+  - '+.releases.astral.sh'
   - '+.releases.claude.com'
   - '+.releases.grapheneos.org'
   - '+.releases.hashicorp.com'

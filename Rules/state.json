@@ -5,7 +5,7 @@
     {
       "path": "README.md",
       "size": 1234,
-      "sha256": "f2e173671eab4bda7d39e7dfc9c873fe4e8c4cb5a71f90d405f70162779a859f"
+      "sha256": "67bed9a710f2650e402ff9911d9fc5834c6562dfbc68cea22e51e8187086ef3e"
     },
     {
       "path": "index-0.md",
@@ -89,8 +89,8 @@
     },
     {
       "path": "index-P.md",
-      "size": 85593,
-      "sha256": "2983446287bc68763b6b5286a6b0ecb036c2c1d6f96d21e07776aa13565a23db"
+      "size": 84672,
+      "sha256": "97def1661006829cf7be52ae9ec3a53ba5f15827c25886f14ca1f93285dbbfa5"
     },
     {
       "path": "index-Q.md",
@@ -3604,8 +3604,8 @@
     },
     {
       "path": "Egern/ChinaNoMedia/ChinaNoMedia.yaml",
-      "size": 62001,
-      "sha256": "e25c4e4f3e3be66b37cc75cfde913394e0a39b084c225be113f7a59ea86ed2c7"
+      "size": 1841274,
+      "sha256": "5d5a310537218d822b39d2ca1320a2321a8462c4abaf1e4b074dda471c5672fe"
     },
     {
       "path": "Egern/PF/PF.yaml",
@@ -4818,11 +4818,6 @@
       "sha256": "1191812ddbbc9ba1c308195c03cc1178bd7031044f62be72c538a2f4d60f8fb7"
     },
     {
-      "path": "Egern/ProxyLite/ProxyLite.yaml",
-      "size": 441874,
-      "sha256": "9298911f2595883523d570b6f2e93726687ca0484b3d7662f7b27fb00dcebb1b"
-    },
-    {
       "path": "Egern/Flutter/Flutter.yaml",
       "size": 246,
       "sha256": "0f99b08f3de579cc3b88ba9c8a9746f2d02667c70dac297e64363c51a3308e5f"
@@ -4854,8 +4849,8 @@
     },
     {
       "path": "Egern/Download/Download.yaml",
-      "size": 53221,
-      "sha256": "5247aa7d8f2fc867fd5f6e7022092d7a859623b321823365ae2c43a02186b7b3"
+      "size": 53244,
+      "sha256": "27724b8b731050597de1b06d42fa42793f8768123afec1ae8797cf02ca5814e9"
     },
     {
       "path": "Egern/Aerogard/Aerogard.yaml",
@@ -14269,8 +14264,8 @@
     },
     {
       "path": "SingBox/ChinaNoMedia/ChinaNoMedia.json",
-      "size": 86396,
-      "sha256": "4a7fe033a46a778644035120a6ec5018448424d487d5c6e3f1e9a91cf3690d46"
+      "size": 2614121,
+      "sha256": "526ecc06f3e0b4a16945bb631b96244dcb8f39e807fc53e3a19e067357fc3e4d"
     },
     {
       "path": "SingBox/PF/PF.json",
@@ -15483,11 +15478,6 @@
       "sha256": "7ee36a0ff3afde779444cd853e97eb386ddbf63771443dcd32c0e8dae2250720"
     },
     {
-      "path": "SingBox/ProxyLite/ProxyLite.json",
-      "size": 612850,
-      "sha256": "620144868749e231d746d268a2abdb2dc01d68da15464f367d0edea3453f16da"
-    },
-    {
       "path": "SingBox/Flutter/Flutter.json",
       "size": 149,
       "sha256": "93af61068faea391259550706c8c9013c58d2d3116d2816b131706a6f6c73600"
@@ -15519,8 +15509,8 @@
     },
     {
       "path": "SingBox/Download/Download.json",
-      "size": 67134,
-      "sha256": "32593feeddb79854d4bcd4c29bd0974c09345f0686251ab1a772c746eaf3c87a"
+      "size": 67164,
+      "sha256": "d17c9016083fb18fc4b85debd5b77ea04e206b9f83f15160b8069ec0d6e2e1bc"
     },
     {
       "path": "SingBox/Aerogard/Aerogard.json",
@@ -28394,13 +28384,13 @@
     },
     {
       "path": "Shadowrocket/ChinaNoMedia/ChinaNoMedia.list",
-      "size": 98343,
-      "sha256": "db5bd11573d181eca4a701e476568ee0dade368ba0b277bcd98b691b16c62420"
+      "size": 2947101,
+      "sha256": "67513570209c7e74e6fdfc0c023b992a656d84f2e8c7852f2223ecc467934690"
     },
     {
       "path": "Shadowrocket/ChinaNoMedia/ChinaNoMedia_Resolve.list",
-      "size": 98178,
-      "sha256": "b6b983c22597d9f0ddd4ea55079ff314b922b65cfb23696b0ac0a84f1629aac8"
+      "size": 2946936,
+      "sha256": "46c7bca5853d7afad52ed9e8ea626d6402aa9cd7616c3628078abcf8256961be"
     },
     {
       "path": "Shadowrocket/PF/PF.list",
@@ -30823,16 +30813,6 @@
       "sha256": "e7a6305518cb5e50b1293493aba2fad4168d9c5694c21dbe83b0fdb0c70aabb4"
     },
     {
-      "path": "Shadowrocket/ProxyLite/ProxyLite.list",
-      "size": 686826,
-      "sha256": "8266ea0d8c820a8477eeb5da8908859d3bb2fd47ab1803e3340997c0c2c9a31d"
-    },
-    {
-      "path": "Shadowrocket/ProxyLite/ProxyLite_Resolve.list",
-      "size": 685803,
-      "sha256": "0a245f7e3a42ee7c39538bf604dd8975b61222e89e6e3f541a408c0ca1fdf748"
-    },
-    {
       "path": "Shadowrocket/Flutter/Flutter.list",
       "size": 257,
       "sha256": "885e11c36cfd20f0d68827f005894d54e8b3a5fdf9e861f2fd7e65321b953512"
@@ -30894,13 +30874,13 @@
     },
     {
       "path": "Shadowrocket/Download/Download.list",
-      "size": 72895,
-      "sha256": "cebc28f4091a0e966dc1da59f509ac626e10d7331d05977b4046b9698896dc18"
+      "size": 72928,
+      "sha256": "593f94c32434eade60f40b3338795cbb24cd91f723c58aea7ed85fa3bbd73c1d"
     },
     {
       "path": "Shadowrocket/Download/Download_Resolve.list",
-      "size": 72895,
-      "sha256": "cebc28f4091a0e966dc1da59f509ac626e10d7331d05977b4046b9698896dc18"
+      "size": 72928,
+      "sha256": "593f94c32434eade60f40b3338795cbb24cd91f723c58aea7ed85fa3bbd73c1d"
     },
     {
       "path": "Shadowrocket/Aerogard/Aerogard.list",
@@ -46264,8 +46244,8 @@
     },
     {
       "path": "QuantumultX/ChinaNoMedia/ChinaNoMedia.list",
-      "size": 138487,
-      "sha256": "fa36e53842a6ca7f7461080e21e219ff20631291f0661efc0919e40d1f2d16be"
+      "size": 4163704,
+      "sha256": "a3157c7241111e8bd9115ad5bc8752fb25e5f696b15a19367ac8fa5ae0c7b7b3"
     },
     {
       "path": "QuantumultX/PF/PF.list",
@@ -47478,11 +47458,6 @@
       "sha256": "27857ad0a55e3d3c6a41e04787a2a0de2d9fab9c10d6c4e91a5d89786904e4cf"
     },
     {
-      "path": "QuantumultX/ProxyLite/ProxyLite.list",
-      "size": 881829,
-      "sha256": "2b8e67d586913e07fbee0556525b5ec9d39e0c7e62b8197e4b20b22a67dd26ca"
-    },
-    {
       "path": "QuantumultX/Flutter/Flutter.list",
       "size": 273,
       "sha256": "a7b3dbe1de2a029bd4941b888d1d05bcf4f2a61ebf1f81e3c122fa5f81d8eef9"
@@ -47514,8 +47489,8 @@
     },
     {
       "path": "QuantumultX/Download/Download.list",
-      "size": 86744,
-      "sha256": "22c629fd980475d2327c32c7c0c26f41452d9ca153d46ab5498e41f6e005de30"
+      "size": 86784,
+      "sha256": "c36dae9d19ad9ffb18f07956e8f3b7335cdad9ad8d14463a654a30f00f3e6005"
     },
     {
       "path": "QuantumultX/Aerogard/Aerogard.list",
@@ -56929,8 +56904,8 @@
     },
     {
       "path": "Stash/ChinaNoMedia/ChinaNoMedia.yaml",
-      "size": 112821,
-      "sha256": "d5f266fd9a36fbfb82bc5575d5c0f595ceb9dd8101fcb812fba37b0d3a10edf4"
+      "size": 3389134,
+      "sha256": "3c8f251ff5c2598bf9de4c2b3e6d8a96e1e72df9dfbd869aa39f6706db811232"
     },
     {
       "path": "Stash/PF/PF.yaml",
@@ -58143,11 +58118,6 @@
       "sha256": "d18560ea371c7e7ef75ec7cd26acd8fd11fd3ebeea2ac31c02467da155ab7704"
     },
     {
-      "path": "Stash/ProxyLite/ProxyLite.yaml",
-      "size": 783738,
-      "sha256": "12a850f0c7e08235955cb15529d5ce6a063b569a7747aa342c2d79ce8ee9f80c"
-    },
-    {
       "path": "Stash/Flutter/Flutter.yaml",
       "size": 278,
       "sha256": "c031382aa972efd7a6581d73e26643c50c1bc84e4234e081fa1cb6a2706a62fb"
@@ -58179,8 +58149,8 @@
     },
     {
       "path": "Stash/Download/Download.yaml",
-      "size": 81226,
-      "sha256": "3e6559d19a6a16d184bdd170aeabe11fd0dee28b1f8f00ebbacca85ea8775e22"
+      "size": 81263,
+      "sha256": "4da7570e307c08b4e4cde158dcd05eab96b57397e03b0d88f19d94d3f2e545eb"
     },
     {
       "path": "Stash/Aerogard/Aerogard.yaml",
@@ -71054,13 +71024,13 @@
     },
     {
       "path": "Surge/ChinaNoMedia/ChinaNoMedia.list",
-      "size": 98361,
-      "sha256": "f0f1076c28d4e7beea86836bc971296a83c46eefaf92bf55c42ddf777dc97706"
+      "size": 2947119,
+      "sha256": "ab920527fd85157073e9dd765575b424b5556e6b9f510aa0a4b29fea65756b0e"
     },
     {
       "path": "Surge/ChinaNoMedia/ChinaNoMedia_Resolve.list",
-      "size": 98196,
-      "sha256": "7ae13136f8b9e511b9780f1e993ceb9dbbe4affc87b5c9288ec0aa9682963578"
+      "size": 2946954,
+      "sha256": "d7300df3f32b55a84da547039018d6462e0912c1a0a8fac431501933ea8d63c3"
     },
     {
       "path": "Surge/PF/PF.list",
@@ -73483,16 +73453,6 @@
       "sha256": "e7a6305518cb5e50b1293493aba2fad4168d9c5694c21dbe83b0fdb0c70aabb4"
     },
     {
-      "path": "Surge/ProxyLite/ProxyLite.list",
-      "size": 686844,
-      "sha256": "fb2b22e79af99abacc0b179ba86d463f5f1fc55d10a4dcd8094350a2ac570891"
-    },
-    {
-      "path": "Surge/ProxyLite/ProxyLite_Resolve.list",
-      "size": 685821,
-      "sha256": "6c551d7ac070da0fcf45cb1981cf3cee294fb0a8ca5f068fc4975bc6dcb1c8eb"
-    },
-    {
       "path": "Surge/Flutter/Flutter.list",
       "size": 257,
       "sha256": "885e11c36cfd20f0d68827f005894d54e8b3a5fdf9e861f2fd7e65321b953512"
@@ -73554,13 +73514,13 @@
     },
     {
       "path": "Surge/Download/Download.list",
-      "size": 73692,
-      "sha256": "904f9ea7237c6f5f0c18ddc931e25778b48a9fbf89c0b787f2d837abd78cf2fe"
+      "size": 73725,
+      "sha256": "fe7ee0fca7b68abedb39123b863a0d42ef19855175b5d32b6b7862d15282ab31"
     },
     {
       "path": "Surge/Download/Download_Resolve.list",
-      "size": 73692,
-      "sha256": "904f9ea7237c6f5f0c18ddc931e25778b48a9fbf89c0b787f2d837abd78cf2fe"
+      "size": 73725,
+      "sha256": "fe7ee0fca7b68abedb39123b863a0d42ef19855175b5d32b6b7862d15282ab31"
     },
     {
       "path": "Surge/Aerogard/Aerogard.list",
@@ -102764,28 +102724,28 @@
     },
     {
       "path": "Clash/ChinaNoMedia/ChinaNoMedia.list",
-      "size": 97503,
-      "sha256": "015f85e32bc29051948c3b1f0540b3431c641481718ff9597d86a85d8bd0adc4"
+      "size": 2946156,
+      "sha256": "76dd16072febe6f94dcf93e393d3abe875496ba7d285c94a827e0c87c0a2fced"
     },
     {
       "path": "Clash/ChinaNoMedia/ChinaNoMedia.yaml",
-      "size": 111839,
-      "sha256": "d477c46f4a667f271493b7e3b546e6ceab887b9b3b4f6ca601922e0509f4a2ec"
+      "size": 3388300,
+      "sha256": "9101a90efd876c5816f8c5b9b1dbbcf4471b03a0023bc351b9e1b2b625322eb2"
     },
     {
       "path": "Clash/ChinaNoMedia/ChinaNoMedia_Domain.txt",
-      "size": 46103,
-      "sha256": "dbf31a6cedb1ed2298bc09c6bc758a75a3d7ae2f437df0444053ea6978e039c5"
+      "size": 1397376,
+      "sha256": "7708071cde108a056c6e166e65f82ce01b0f6637fa46e0e83603cd23c8d1b9af"
     },
     {
       "path": "Clash/ChinaNoMedia/ChinaNoMedia_Domain.yaml",
-      "size": 75190,
-      "sha256": "43f620621aebaf468517b5e230eba18df4afade65981c8722f7f25a24143d2b2"
+      "size": 2282193,
+      "sha256": "07d8310af2195716681fcfc29abc231685c3ec6ce153ee50831a77da9e9fceb8"
     },
     {
       "path": "Clash/ChinaNoMedia/ChinaNoMedia_No_Resolve.yaml",
-      "size": 112004,
-      "sha256": "6ce9b3ff411c3d0c6de8f17b72df55873cfa2a544185c17a6eac189c51baacff"
+      "size": 3388465,
+      "sha256": "bac36952123d2dcb8bc27873d30c62ec9dc001a4f036538f181613b6e27361d3"
     },
     {
       "path": "Clash/PF/PF.list",
@@ -108838,31 +108798,6 @@
       "sha256": "d18560ea371c7e7ef75ec7cd26acd8fd11fd3ebeea2ac31c02467da155ab7704"
     },
     {
-      "path": "Clash/ProxyLite/ProxyLite.list",
-      "size": 686697,
-      "sha256": "a8f588ece75140469e4551854d2445a792686ba200c211ec67294e02a4398f53"
-    },
-    {
-      "path": "Clash/ProxyLite/ProxyLite.yaml",
-      "size": 783567,
-      "sha256": "82eaed80c9ab33d8749b6caae0dc4cf830131e24ee8c4771760d2c17d4f34f92"
-    },
-    {
-      "path": "Clash/ProxyLite/ProxyLite_Domain.txt",
-      "size": 341873,
-      "sha256": "c7421c9dbcadbab7c7ea6274049100ea2a3bf6d9184a501aefddc18a6a0a28a7"
-    },
-    {
-      "path": "Clash/ProxyLite/ProxyLite_Domain.yaml",
-      "size": 536975,
-      "sha256": "89e4a847015225925320b748462ca23413747633ba3639722d3f4c2e326c98e8"
-    },
-    {
-      "path": "Clash/ProxyLite/ProxyLite_No_Resolve.yaml",
-      "size": 784590,
-      "sha256": "dbdcaa9aad6cd1d96f793d2ff0bc40795ddee16fb273c15a9da2644504dc92e5"
-    },
-    {
       "path": "Clash/Flutter/Flutter.list",
       "size": 257,
       "sha256": "885e11c36cfd20f0d68827f005894d54e8b3a5fdf9e861f2fd7e65321b953512"
@@ -109014,28 +108949,28 @@
     },
     {
       "path": "Clash/Download/Download.list",
-      "size": 73217,
-      "sha256": "90c0893f7450124655800f0694fcb1a76c65973c4d7fd035033133b2d2bc3e3f"
+      "size": 73250,
+      "sha256": "e18f9bf47abab6e2f821543b8b753c4e0b2c148862b31a490e3c2947b71601ad"
     },
     {
       "path": "Clash/Download/Download.yaml",
-      "size": 81226,
-      "sha256": "3e6559d19a6a16d184bdd170aeabe11fd0dee28b1f8f00ebbacca85ea8775e22"
+      "size": 81263,
+      "sha256": "4da7570e307c08b4e4cde158dcd05eab96b57397e03b0d88f19d94d3f2e545eb"
     },
     {
       "path": "Clash/Download/Download_Domain.txt",
-      "size": 44562,
-      "sha256": "04ed79283164eabc053d901757e46f5194cc4b7c1048bc2427172b5247659bb7"
+      "size": 44581,
+      "sha256": "d5b9984808e1320154546a90c3abd604bdf50cefc52f08aef7b68478a1d6a022"
     },
     {
       "path": "Clash/Download/Download_Domain.yaml",
-      "size": 60561,
-      "sha256": "f77d5e8cc7c14bf8d71144325ff48fa33ef339ce65f88c8c77752bd828c68a18"
+      "size": 60588,
+      "sha256": "d206d254f3cc82457983f7cac0210cc22e49f6108706cfa12664f559f41a6ac6"
     },
     {
       "path": "Clash/Download/Download_No_Resolve.yaml",
-      "size": 81226,
-      "sha256": "3e6559d19a6a16d184bdd170aeabe11fd0dee28b1f8f00ebbacca85ea8775e22"
+      "size": 81263,
+      "sha256": "4da7570e307c08b4e4cde158dcd05eab96b57397e03b0d88f19d94d3f2e545eb"
     },
     {
       "path": "Clash/Aerogard/Aerogard.list",
@@ -145709,13 +145644,13 @@
     },
     {
       "path": "Loon/ChinaNoMedia/ChinaNoMedia.list",
-      "size": 98361,
-      "sha256": "f0f1076c28d4e7beea86836bc971296a83c46eefaf92bf55c42ddf777dc97706"
+      "size": 2947119,
+      "sha256": "ab920527fd85157073e9dd765575b424b5556e6b9f510aa0a4b29fea65756b0e"
     },
     {
       "path": "Loon/ChinaNoMedia/ChinaNoMedia_Resolve.list",
-      "size": 98196,
-      "sha256": "7ae13136f8b9e511b9780f1e993ceb9dbbe4affc87b5c9288ec0aa9682963578"
+      "size": 2946954,
+      "sha256": "d7300df3f32b55a84da547039018d6462e0912c1a0a8fac431501933ea8d63c3"
     },
     {
       "path": "Loon/PF/PF.list",
@@ -148138,16 +148073,6 @@
       "sha256": "e7a6305518cb5e50b1293493aba2fad4168d9c5694c21dbe83b0fdb0c70aabb4"
     },
     {
-      "path": "Loon/ProxyLite/ProxyLite.list",
-      "size": 686844,
-      "sha256": "fb2b22e79af99abacc0b179ba86d463f5f1fc55d10a4dcd8094350a2ac570891"
-    },
-    {
-      "path": "Loon/ProxyLite/ProxyLite_Resolve.list",
-      "size": 685821,
-      "sha256": "6c551d7ac070da0fcf45cb1981cf3cee294fb0a8ca5f068fc4975bc6dcb1c8eb"
-    },
-    {
       "path": "Loon/Flutter/Flutter.list",
       "size": 257,
       "sha256": "885e11c36cfd20f0d68827f005894d54e8b3a5fdf9e861f2fd7e65321b953512"
@@ -148209,13 +148134,13 @@
     },
     {
       "path": "Loon/Download/Download.list",
-      "size": 72895,
-      "sha256": "cebc28f4091a0e966dc1da59f509ac626e10d7331d05977b4046b9698896dc18"
+      "size": 72928,
+      "sha256": "593f94c32434eade60f40b3338795cbb24cd91f723c58aea7ed85fa3bbd73c1d"
     },
     {
       "path": "Loon/Download/Download_Resolve.list",
-      "size": 72895,
-      "sha256": "cebc28f4091a0e966dc1da59f509ac626e10d7331d05977b4046b9698896dc18"
+      "size": 72928,
+      "sha256": "593f94c32434eade60f40b3338795cbb24cd91f723c58aea7ed85fa3bbd73c1d"
     },
     {
       "path": "Loon/Aerogard/Aerogard.list",

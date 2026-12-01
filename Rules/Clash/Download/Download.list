@@ -4,9 +4,9 @@
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
 # DOMAIN-KEYWORD: 5
-# DOMAIN-SUFFIX: 1965
+# DOMAIN-SUFFIX: 1966
 # PROCESS-NAME: 30
-# TOTAL: 2000
+# TOTAL: 2001
 # SOURCES: acl4ssr, fork, lmfirefly, sukkaw
 DOMAIN-SUFFIX,1fichier.com
 DOMAIN-SUFFIX,1fichier.info
@@ -1460,6 +1460,7 @@ DOMAIN-SUFFIX,release-assets.githubusercontent.com
 DOMAIN-SUFFIX,release.arcboxcdn.com
 DOMAIN-SUFFIX,release.runcloud.io
 DOMAIN-SUFFIX,releases.arc.net
+DOMAIN-SUFFIX,releases.astral.sh
 DOMAIN-SUFFIX,releases.claude.com
 DOMAIN-SUFFIX,releases.grapheneos.org
 DOMAIN-SUFFIX,releases.hashicorp.com

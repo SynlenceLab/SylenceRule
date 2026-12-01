@@ -4,9 +4,9 @@
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
 # HOST-KEYWORD: 5
-# HOST-SUFFIX: 1965
+# HOST-SUFFIX: 1966
 # URL-REGEX: 7
-# TOTAL: 1977
+# TOTAL: 1978
 # SOURCES: acl4ssr, fork, lmfirefly, sukkaw
 HOST-SUFFIX,1fichier.com,Download
 HOST-SUFFIX,1fichier.info,Download
@@ -1460,6 +1460,7 @@ HOST-SUFFIX,release-assets.githubusercontent.com,Download
 HOST-SUFFIX,release.arcboxcdn.com,Download
 HOST-SUFFIX,release.runcloud.io,Download
 HOST-SUFFIX,releases.arc.net,Download
+HOST-SUFFIX,releases.astral.sh,Download
 HOST-SUFFIX,releases.claude.com,Download
 HOST-SUFFIX,releases.grapheneos.org,Download
 HOST-SUFFIX,releases.hashicorp.com,Download
