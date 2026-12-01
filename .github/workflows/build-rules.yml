@@ -129,11 +129,18 @@ jobs:
           curl -fsSL -o refine/fmz200/AI.list \
             https://raw.githubusercontent.com/fmz200/wool_scripts/refs/heads/main/Loon/rule/AI.list
           # LM-Firefly per-service lists (Domestic/Global Services, Game,
-          # Apple, Special) — a live source for many fork-only services
-          git clone --depth 1 --filter=blob:none --sparse \
-            https://github.com/LM-Firefly/Rules.git lmfirefly-src
-          cd lmfirefly-src && git sparse-checkout set Domestic-Services Global-Services Game Apple Special && cd ..
-          cp lmfirefly-src/Domestic-Services/*.list lmfirefly-src/Global-Services/*.list lmfirefly-src/Game/*.list lmfirefly-src/Apple/*.list lmfirefly-src/Special/*.list refine/lmfirefly/
+          # Apple, Special) — a live source for many fork-only services.
+          # Resilient fetch (borrowed from MultiClientProxyCore's
+          # per-rule fallback idea): if the clone fails, continue
+          # without LM-Firefly instead of aborting the whole build;
+          # verification still guards against significant data loss.
+          if git clone --depth 1 --filter=blob:none --sparse \
+            https://github.com/LM-Firefly/Rules.git lmfirefly-src 2>/dev/null; then
+            (cd lmfirefly-src && git sparse-checkout set Domestic-Services Global-Services Game Apple Special)
+            cp lmfirefly-src/Domestic-Services/*.list lmfirefly-src/Global-Services/*.list lmfirefly-src/Game/*.list lmfirefly-src/Apple/*.list lmfirefly-src/Special/*.list refine/lmfirefly/
+          else
+            echo "warning: LM-Firefly clone failed, continuing without it"
+          fi
 
       - name: Prepare base date and service metadata
         # UPSTREAM date: the fork's latest commit date (the frozen base
