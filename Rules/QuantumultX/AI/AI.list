@@ -3,18 +3,18 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# HOST: 41
-# HOST-KEYWORD: 8
-# HOST-SUFFIX: 91
+# HOST: 48
+# HOST-KEYWORD: 7
+# HOST-SUFFIX: 120
 # HOST-WILDCARD: 3
-# TOTAL: 143
-# SOURCES: acl4ssr, ddgksf2013, iab0x00
+# IP-CIDR: 1
+# IP6-CIDR: 1
+# TOTAL: 180
+# SOURCES: acl4ssr, ddgksf2013, fmz200, iab0x00
 HOST,ai.google.dev,AI
 HOST,aistudio.google.com,AI
 HOST,anthropic-com.ghost.io,AI
 HOST,anthropic.com.cdn.cloudflare.net,AI
-HOST,antigravity-unleash.goog,AI
-HOST,antigravity.google,AI
 HOST,api.groq.com,AI
 HOST,api.msn.com,AI
 HOST,api.statsig.com,AI
@@ -27,21 +27,30 @@ HOST,cdn.usefathom.com,AI
 HOST,connect.facebook.net,AI
 HOST,console.groq.com,AI
 HOST,copilot-proxy.githubusercontent.com,AI
+HOST,copilot-telemetry-service.githubusercontent.com,AI
+HOST,copilot-telemetry.githubusercontent.com,AI
+HOST,copilot-workspace.githubnext.com,AI
+HOST,copilotprodattachments.blob.core.windows.net,AI
 HOST,gateway.bingviz.microsoft.net,AI
 HOST,gateway.bingviz.microsoftapp.net,AI
 HOST,gemini.gstatic.com,AI
 HOST,geminiweb-pa.clients.google.com,AI
 HOST,gspe1-ssl.ls.apple.com,AI
 HOST,guzzoni.apple.com,AI
+HOST,hatch.ecto1.ai,AI
 HOST,in.appcenter.ms,AI
 HOST,jules.google.com,AI
 HOST,location.microsoft.com,AI
 HOST,meta-ohttp-config-prod.fastly-edge.com,AI
 HOST,meta-ohttp-relay-prod.fastly-edge.com,AI
+HOST,node.hatch.one,AI
 HOST,odc.officeapps.live.com,AI
+HOST,openai.com.cdn.cloudflare.net,AI
+HOST,openaiassets.blob.core.windows.net,AI
 HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,AI
 HOST,openaicomproductionae4b.blob.core.windows.net,AI
 HOST,pplx-res.cloudinary.com,AI
+HOST,production-copilot-host-westus.webpubsub.azure.com,AI
 HOST,production.museai.com,AI
 HOST,r.bing.com,AI
 HOST,self.events.data.microsoft.com,AI
@@ -52,9 +61,15 @@ HOST,sydney.bing.com,AI
 HOST,www.bing.com,AI
 HOST-SUFFIX,ai.azure.com,AI
 HOST-SUFFIX,ai.com,AI
+HOST-SUFFIX,ai.studio,AI
 HOST-SUFFIX,algolia.net,AI
 HOST-SUFFIX,amazonaws.com,AI
+HOST-SUFFIX,ant.dev,AI
 HOST-SUFFIX,anthropic.com,AI
+HOST-SUFFIX,anthropic.team,AI
+HOST-SUFFIX,antigravity-unleash.goog,AI
+HOST-SUFFIX,antigravity.google,AI
+HOST-SUFFIX,antspace.dev,AI
 HOST-SUFFIX,api.microsoftapp.net,AI
 HOST-SUFFIX,apis.google.com,AI
 HOST-SUFFIX,arkoselabs.com,AI
@@ -63,26 +78,35 @@ HOST-SUFFIX,auth0.com,AI
 HOST-SUFFIX,azureedge.net,AI
 HOST-SUFFIX,bard.google.com,AI
 HOST-SUFFIX,bing-shopping.microsoft-falcon.io,AI
+HOST-SUFFIX,cerebras.ai,AI
 HOST-SUFFIX,chat.com,AI
 HOST-SUFFIX,chatgpt.com,AI
 HOST-SUFFIX,clau.de,AI
 HOST-SUFFIX,claude.ai,AI
+HOST-SUFFIX,claude.app,AI
 HOST-SUFFIX,claude.com,AI
+HOST-SUFFIX,claude.dev,AI
+HOST-SUFFIX,claude.new,AI
+HOST-SUFFIX,claude.site,AI
 HOST-SUFFIX,claudemcpclient.com,AI
 HOST-SUFFIX,claudemcpcontent.com,AI
+HOST-SUFFIX,claudepages.dev,AI
 HOST-SUFFIX,claudeusercontent.com,AI
 HOST-SUFFIX,clients4.google.com,AI
 HOST-SUFFIX,clients6.google.com,AI
 HOST-SUFFIX,cloudflare.com,AI
 HOST-SUFFIX,colab.google.com,AI
 HOST-SUFFIX,colab.research.google.com,AI
+HOST-SUFFIX,copilot-stg.com,AI
 HOST-SUFFIX,copilot.cloud.microsoft,AI
+HOST-SUFFIX,copilot.com,AI
 HOST-SUFFIX,copilot.microsoft.com,AI
 HOST-SUFFIX,cursor-cdn.com,AI
 HOST-SUFFIX,cursor.com,AI
 HOST-SUFFIX,cursor.sh,AI
 HOST-SUFFIX,cursorapi.com,AI
 HOST-SUFFIX,cursorvm.com,AI
+HOST-SUFFIX,customer.prod.willow606.com,AI
 HOST-SUFFIX,deepmind.com,AI
 HOST-SUFFIX,deepmind.google,AI
 HOST-SUFFIX,developerprofiles.google.com,AI
@@ -91,8 +115,10 @@ HOST-SUFFIX,edgeservices.bing.com,AI
 HOST-SUFFIX,facebook.com,AI
 HOST-SUFFIX,fbcdn.net,AI
 HOST-SUFFIX,featuregates.org,AI
+HOST-SUFFIX,flow.google,AI
 HOST-SUFFIX,gemini.google,AI
 HOST-SUFFIX,gemini.google.com,AI
+HOST-SUFFIX,gemma.ai,AI
 HOST-SUFFIX,generativeai.google,AI
 HOST-SUFFIX,githubcopilot.com,AI
 HOST-SUFFIX,googleapis.com,AI
@@ -100,6 +126,11 @@ HOST-SUFFIX,googleusercontent.com,AI
 HOST-SUFFIX,grazie.ai,AI
 HOST-SUFFIX,grazie.aws.intellij.net,AI
 HOST-SUFFIX,grok.com,AI
+HOST-SUFFIX,grok.x.com,AI
+HOST-SUFFIX,grokbot.com,AI
+HOST-SUFFIX,grokcli.io,AI
+HOST-SUFFIX,grokipedia.com,AI
+HOST-SUFFIX,grokusercontent.com,AI
 HOST-SUFFIX,hf.co,AI
 HOST-SUFFIX,hf.space,AI
 HOST-SUFFIX,huggingface.co,AI
@@ -108,6 +139,8 @@ HOST-SUFFIX,imgix.net,AI
 HOST-SUFFIX,intercom.io,AI
 HOST-SUFFIX,intercomcdn.com,AI
 HOST-SUFFIX,jetbrains.ai,AI
+HOST-SUFFIX,jules.google,AI
+HOST-SUFFIX,labs.google,AI
 HOST-SUFFIX,launchdarkly.com,AI
 HOST-SUFFIX,livekit.cloud,AI
 HOST-SUFFIX,llama.com,AI
@@ -117,6 +150,7 @@ HOST-SUFFIX,manus.im,AI
 HOST-SUFFIX,manuscdn.com,AI
 HOST-SUFFIX,meta.ai,AI
 HOST-SUFFIX,meta.com,AI
+HOST-SUFFIX,metaaiusercontent.com,AI
 HOST-SUFFIX,metaaivm.com,AI
 HOST-SUFFIX,midjourney.com,AI
 HOST-SUFFIX,mistral.ai,AI
@@ -124,8 +158,11 @@ HOST-SUFFIX,muse.ai,AI
 HOST-SUFFIX,notebooklm.google,AI
 HOST-SUFFIX,notebooklm.google.com,AI
 HOST-SUFFIX,oaistatic.com,AI
+HOST-SUFFIX,oaistatsig.com,AI
 HOST-SUFFIX,oaiusercontent.com,AI
+HOST-SUFFIX,opal.google,AI
 HOST-SUFFIX,openai.com,AI
+HOST-SUFFIX,openai.org,AI
 HOST-SUFFIX,openrouter.ai,AI
 HOST-SUFFIX,perplexity.ai,AI
 HOST-SUFFIX,perplexity.com,AI
@@ -137,6 +174,7 @@ HOST-SUFFIX,sentry.io,AI
 HOST-SUFFIX,smoot.apple.com,AI
 HOST-SUFFIX,sora.com,AI
 HOST-SUFFIX,statsigapi.net,AI
+HOST-SUFFIX,stitch.withgoogle.com,AI
 HOST-SUFFIX,stripe.com,AI
 HOST-SUFFIX,wp.com,AI
 HOST-SUFFIX,x.ai,AI
@@ -144,7 +182,6 @@ HOST-SUFFIX,zed.dev,AI
 HOST-KEYWORD,anthropic,AI
 HOST-KEYWORD,antigravity,AI
 HOST-KEYWORD,claude,AI
-HOST-KEYWORD,labs.google,AI
 HOST-KEYWORD,museai,AI
 HOST-KEYWORD,openai,AI
 HOST-KEYWORD,openaiapi,AI
@@ -152,3 +189,5 @@ HOST-KEYWORD,openaicom,AI
 HOST-WILDCARD,*.*mask*.apple-dns.net,AI
 HOST-WILDCARD,*.*mask*.icloud.com,AI
 HOST-WILDCARD,*.*siri*.apple.com,AI
+IP-CIDR,160.79.104.0/21,AI
+IP6-CIDR,2607:6bc0::/32,AI
