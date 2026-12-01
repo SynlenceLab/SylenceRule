@@ -162,7 +162,95 @@ EXCLUDED_SERVICES = frozenset({
     "MIUIPrivacy",
     "Privacy",
     "ZhihuAds",
+    # Fine-grained sub-services with no reliable dedicated source
+    # (2026-12-01, user decision: drop them, keep the parent service
+    # which already covers their domains): Siri -> Apple,
+    # XiamiMusic -> Alibaba, Peacock -> Nbcuniversal, Weibo -> Sina,
+    # WildRift -> Tencentlolm/Riot, Migu -> Chinamobile.
+    "Siri",
+    "XiamiMusic",
+    "Peacock",
+    "Weibo",
+    "WildRift",
+    "Migu",
 })
+
+# Composite services (2026-12-01, user decision: rebuild the >=90%
+# fork-only services from live sources, accepting the bloat where a
+# component is a much larger parent service). A composite target's
+# fork snapshot is skipped; its rules are the union of the listed
+# component services' rules (each component is itself a live service
+# built from the same inputs). Component names are the generator's
+# normalized service names. "CN" is the geoip service (IP rules
+# only) and supplies the IP part for ChinaMax / ChinaMaxNoMedia.
+SERVICE_COMPOSITES = {
+    "AppleFirmware": ["Apple"],
+    "AppleHardware": ["Apple"],
+    "BardAI": ["Gemini"],
+    "BiliBiliIntl": ["Bilibilihmt"],
+    "Bootcss": ["Bootcdn"],
+    "CEB": ["Everbright"],
+    "CHT": ["Hinet", "Litv"],
+    "ChinaMax": ["China", "CN"],
+    "ChinaMaxNoIP": ["China"],
+    "ChinaMaxNoMedia": ["China", "CN"],
+    "ChinaTest": ["China"],
+    "ChunYou": ["4399"],
+    "Cryptocurrency": ["Crypto"],
+    "DiLianWangLuo": ["Dwion"],
+    "Game": ["CategoryGames"],
+    "GaoDe": ["Amap"],
+    "HBOAsia": ["HboGoHkg"],
+    "HBOUSA": ["Hbo"],
+    "HKOpenTV": ["Cabletv"],
+    "HuluUSA": ["Hulu"],
+    "JiGuangTuiSong": ["Jiguang"],
+    "JingDong": ["Jd"],
+    "Lan": ["Private"],
+    "MOMOShop": ["Momo"],
+    "ParamountPlus": ["Cbs"],
+    "ShiJiChaoXing": ["Chaoxing"],
+    "UBI": ["Ubisoft"],
+    "USMedia": ["Hulu", "Cbs", "Disney"],
+    "VOA": ["Voanews"],
+    "VipShop": ["Vip"],
+    "WenJuanXing": ["Wjx"],
+    "XieCheng": ["Ctrip"],
+    "XingKongWuXian": ["Xingkongwuxianmedia"],
+    "YiChe": ["Bitauto"],
+    "ZhongGuoShiHua": ["Sinopec"],
+    "iQIYIIntl": ["Iqiyi", "Iqiyihmt"],
+}
+
+
+def apply_composites(services, stats):
+    """Replace each composite target's rules with the union of its
+    component services' rules (the target's own fork snapshot is
+    dropped), and set its sources to the union of the components'
+    sources. A missing component is skipped with a warning, not an
+    error, so a renamed component cannot break the build. Returns
+    the list of composite targets applied."""
+    applied = []
+    for target, components in sorted(SERVICE_COMPOSITES.items()):
+        if target not in services:
+            continue
+        rules = set()
+        sources = set()
+        missing = []
+        for comp in components:
+            if comp in services:
+                rules |= services[comp]["rules"]
+                sources |= services[comp]["sources"]
+            else:
+                missing.append(comp)
+        if missing:
+            print(f"warning: composite {target}: missing components "
+                  f"{missing}, using the rest")
+        services[target]["rules"] = rules
+        services[target]["sources"] = sources
+        applied.append(target)
+    stats["composite_services"] = applied
+    return applied
 
 SERVICE_ALIASES = {
     "cn": "China",
@@ -1569,6 +1657,9 @@ def build(services, out_dir, platforms, date, stats, only=None,
         if name in EXCLUDED_SERVICES:
             del services[name]
     stats["excluded_services"] = sorted(EXCLUDED_SERVICES)
+    # Composite services: replace each target's fork snapshot with
+    # the union of its live component services' rules.
+    apply_composites(services, stats)
     # Op 7: fold sub-services fully contained in their parent.
     folded = op_fold_sub_rules(services)
     stats["folded_sub_services"] = folded
