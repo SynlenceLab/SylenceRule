@@ -179,6 +179,15 @@ rule-providers:
 | `gfwlist/gfwlist` | GFW 服务精修叠加 | LGPL-2.1 |
 | 本仓库 `source/` 手工清单 | 人工维护的补充条目 | 与本仓库相同 |
 
+> 背景：本规则集的方法与基地源自 `blackmatrix7/ios_rule_script`。
+> blackmatrix7 长期维护该仓库，建成按服务分文件、按平台输出的规则集体
+> 系，确立 7 项去重与合并操作、文件头注释与 `_Resolve` 变体等格式约定，
+> 最终规模为 8,844 个文件（提交 `0b6897dc`）。作者已于 2026-11-28 将其
+> 归档为只读，不再更新。本仓库引用该仓库的方式为：以自有 fork
+> （`SynlenceLab/ios_rule_script`，与上游最终提交完全一致）为基地，沿用
+> 其方法，叠加多个活跃来源每日重建；数据来源与许可证见上表，生成文件的
+> 文件头注明各服务的来源。
+
 ---
 
 ## 构建方式
@@ -273,6 +282,7 @@ Clash 与之相反：默认 `.yaml` 解析，`_No_Resolve.yaml` 不解析。
 
 ## 致谢
 
+- [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) —— 本规则集的方法与基地来源。blackmatrix7 长期维护该仓库，建成按服务分文件、按平台输出的规则集体系，确立 7 项去重与合并操作及文件格式约定；本仓库以其 fork 为基地、沿用其方法重建，并在数据来源表与生成文件的文件头中注明引用。上游已于 2026-11-28 归档。
 - [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community) 与 [v2fly/geoip](https://github.com/v2fly/geoip) —— 规模骨架。
 - [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR)、[SukkaW/ruleset.skk.moe](https://github.com/SukkaLab/ruleset.skk.moe)、[Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules)、[QuixoticHeart/rule-set](https://github.com/QuixoticHeart/rule-set)、[privacy-protection-tools/anti-AD](https://github.com/privacy-protection-tools/anti-AD)、[gfwlist/gfwlist](https://github.com/gfwlist/gfwlist) —— 精修数据源。
 - [ddranic/ios-proxy-rules](https://github.com/ddranic/ios-proxy-rules) —— `rulegen` 骨架生成器。
