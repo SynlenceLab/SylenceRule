@@ -1242,15 +1242,21 @@ def _emit_rules_index(out_dir, platforms, entries, date, meta=None):
     automatically at the bottom of the Rules/ directory page; an
     index.md would only be reachable by clicking it, and a per-platform
     index.md is hidden by GitHub's 1,000-entry directory truncation.
+    The table has four columns only (icon, service, Chinese name,
+    rule files): the five platform links share one cell, so the table
+    fits the display width without a horizontal scrollbar. A separate
+    column per platform made the table wider than the viewport, and
+    GitHub puts the horizontal scrollbar at the very bottom of the
+    table, hiding the right-hand columns.
     `meta` maps lowercase service name -> {"chinese_name", "icon_url"}
     (from MagicRule's index); services without metadata get empty
     icon / Chinese-name cells."""
     primary = {
-        "Shadowrocket": lambda n: f"Shadowrocket/{n}/{n}.list",
-        "Surge": lambda n: f"Surge/{n}/{n}.list",
-        "Loon": lambda n: f"Loon/{n}/{n}.list",
-        "QuantumultX": lambda n: f"QuantumultX/{n}/{n}.list",
-        "Clash": lambda n: f"Clash/{n}/{n}.yaml",
+        "Shadowrocket": ("Shadowrocket", lambda n: f"Shadowrocket/{n}/{n}.list"),
+        "Surge": ("Surge", lambda n: f"Surge/{n}/{n}.list"),
+        "Loon": ("Loon", lambda n: f"Loon/{n}/{n}.list"),
+        "QuantumultX": ("QX", lambda n: f"QuantumultX/{n}/{n}.list"),
+        "Clash": ("Clash", lambda n: f"Clash/{n}/{n}.yaml"),
     }
     meta = meta or {}
     lines = [
@@ -1259,9 +1265,8 @@ def _emit_rules_index(out_dir, platforms, entries, date, meta=None):
         f"共 {len(entries)} 个服务，更新于 {date}。各平台目录在 GitHub 网页上"
         "只显示前 1,000 条，本页列出全部服务，点击链接打开对应平台的规则文件。",
         "",
-        "| 图标 | 服务 | 中文名 | " + " | ".join(platforms) + " |",
-        "| :---: | --- | --- | " + " | ".join([":---:"] * len(platforms))
-        + " |",
+        "| 图标 | 服务 | 中文名 | 规则文件 |",
+        "| :---: | --- | --- | --- |",
     ]
     for name in entries:
         m = meta.get(name.lower(), {})
@@ -1269,11 +1274,12 @@ def _emit_rules_index(out_dir, platforms, entries, date, meta=None):
         icon_cell = (f'<img src="{icon}" width="20" height="20" alt="">'
                      if icon else "")
         cn = m.get("chinese_name", "")
-        cells = [icon_cell, name, cn]
+        links = []
         for platform in platforms:
-            path = primary[platform](name)
-            cells.append(f"[{path.split('/')[-1]}]({path})")
-        lines.append("| " + " | ".join(cells) + " |")
+            label, path_fn = primary[platform]
+            links.append(f"[{label}]({path_fn(name)})")
+        lines.append("| " + " | ".join([icon_cell, name, cn,
+                                        " ".join(links)]) + " |")
     lines.append("")
     _write(os.path.join(out_dir, "README.md"), lines)
 
