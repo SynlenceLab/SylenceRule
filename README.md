@@ -73,7 +73,7 @@ SynlenceRule
 ```
 
 规则集根目录下有 [`index.md`](Rules/index.md)（服务索引），列出全部 2,137
-个服务与各平台规则文件链接。各平台目录在 GitHub 网页上只显示前 1,000
+个服务，含图标、中文名与各平台规则文件链接。各平台目录在 GitHub 网页上只显示前 1,000
 条，浏览全部服务请使用索引页：[服务索引](Rules/index.md)
 
 `_Resolve` 变体说明：默认的 `.list` 中，IP 规则带有 `,no-resolve`
@@ -197,8 +197,11 @@ rule-providers:
   覆盖的子规则、收纳地区子服务（如 `TelegramNL` 归入 `Telegram`）、
   拆分大小写敏感的域名、清洗 MITM 配置误解析、校验 URL 正则等。
 - 输出 5 个平台的规则文件、文件头注释（含服务名、作者、仓库地址、
-  更新日期与各类规则计数）、`_Resolve` 变体与 Clash 的 classical /
-  domain 拆分。
+  更新日期、上游数据截止日期与各类规则计数）、`_Resolve` 变体与 Clash 的 classical /
+  domain 拆分。文件头中 `UPDATED` 为本次生成日期，`UPSTREAM` 为该服务
+  的上游数据截止日期：仅来自基地的服务取基地快照日期，其余服务取本
+  次生成日期（上游数据为当日拉取）。索引页的中文名与图标取自
+  MagicRule 公开索引（仅作展示元数据，规则本身不取自 MagicRule）。
 - 本地测试命令（9 服务抽样，见 `TEST-REPORT.md`）：
 
 ```bash
