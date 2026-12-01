@@ -90,7 +90,8 @@ jobs:
         run: |
           mkdir -p refine/acl4ssr refine/loyalsoldier refine/sukkaw \
                    refine/quixoticheart refine/gfwlist \
-                   refine/iab0x00 refine/ddgksf2013 refine/fmz200
+                   refine/iab0x00 refine/ddgksf2013 refine/fmz200 \
+                   refine/lmfirefly
           # ACL4SSR per-service lists (Clash/Ruleset/*.list)
           git clone --depth 1 --filter=blob:none --sparse \
             https://github.com/ACL4SSR/ACL4SSR.git acl4ssr-src
@@ -127,6 +128,12 @@ jobs:
           # fmz200 AI rules (Loon .list, feeds the AI service)
           curl -fsSL -o refine/fmz200/AI.list \
             https://raw.githubusercontent.com/fmz200/wool_scripts/refs/heads/main/Loon/rule/AI.list
+          # LM-Firefly per-service lists (Domestic/Global Services, Game,
+          # Apple, Special) — a live source for many fork-only services
+          git clone --depth 1 --filter=blob:none --sparse \
+            https://github.com/LM-Firefly/Rules.git lmfirefly-src
+          cd lmfirefly-src && git sparse-checkout set Domestic-Services Global-Services Game Apple Special && cd ..
+          cp lmfirefly-src/Domestic-Services/*.list lmfirefly-src/Global-Services/*.list lmfirefly-src/Game/*.list lmfirefly-src/Apple/*.list lmfirefly-src/Special/*.list refine/lmfirefly/
 
       - name: Prepare base date and service metadata
         # UPSTREAM date: the fork's latest commit date (the frozen base
