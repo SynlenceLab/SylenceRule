@@ -1236,12 +1236,12 @@ def _write(path, lines):
 
 
 def _emit_rules_index(out_dir, platforms, entries, date, meta=None):
-    """Write Rules/index.md: every service with a link to each
+    """Write Rules/README.md: every service with a link to each
     platform's primary file. This is the single index for the whole
-    ruleset. It lives in Rules/ (which holds only the platform
-    directories, so it stays visible), because a per-platform index.md
-    is hidden by GitHub's 1,000-entry directory truncation: it sorts
-    after the 2,137 service directories and is cut off.
+    ruleset. It is a README.md (not index.md) so GitHub renders it
+    automatically at the bottom of the Rules/ directory page; an
+    index.md would only be reachable by clicking it, and a per-platform
+    index.md is hidden by GitHub's 1,000-entry directory truncation.
     `meta` maps lowercase service name -> {"chinese_name", "icon_url"}
     (from MagicRule's index); services without metadata get empty
     icon / Chinese-name cells."""
@@ -1275,7 +1275,7 @@ def _emit_rules_index(out_dir, platforms, entries, date, meta=None):
             cells.append(f"[{path.split('/')[-1]}]({path})")
         lines.append("| " + " | ".join(cells) + " |")
     lines.append("")
-    _write(os.path.join(out_dir, "index.md"), lines)
+    _write(os.path.join(out_dir, "README.md"), lines)
 
 
 def load_meta(path):
