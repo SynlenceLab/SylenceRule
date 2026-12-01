@@ -35,9 +35,8 @@ Conventions verified against blackmatrix7's files (2026-12-01):
 - Default .list files carry `,no-resolve` on IP-CIDR/IP-CIDR6/IP-ASN lines;
   the `_Resolve` variant omits it. Clash is the opposite: the default
   `.yaml` omits no-resolve and `_No_Resolve.yaml` adds it.
-- .list files write IPv6 CIDRs as `IP-CIDR6` on every platform
-  (Shadowrocket included; this corrects blackmatrix7's convention,
-  which wrote them as `IP-CIDR`).
+- .list files write IPv6 CIDRs as `IP-CIDR` (no IP-CIDR6 type);
+  Surge/Loon/Clash/QX split IP-CIDR and IP-CIDR6.
 - Surge merges multiple IP-ASN into one trailing
   `OR,((IP-ASN,1,no-resolve),(IP-ASN,2,no-resolve),...)` line.
 - PROCESS-NAME appears only in Surge and Clash output.
@@ -881,10 +880,12 @@ QX_TYPE_NAMES = {
 
 def _header_counts(rules, platform):
     """Per-type counts for a file header, alphabetical by the platform's
-    type names."""
+    type names. .list merges IP-CIDR6 into the IP-CIDR count."""
     counts = collections.Counter()
     for rule in rules:
-        if platform == "QuantumultX":
+        if platform == "Shadowrocket" and rule.rtype == "IP-CIDR6":
+            counts["IP-CIDR"] += 1
+        elif platform == "QuantumultX":
             counts[QX_TYPE_NAMES[rule.rtype]] += 1
         else:
             counts[rule.rtype] += 1
@@ -931,6 +932,8 @@ def _list_line(rule, platform, resolve):
     """One .list rule line for Shadowrocket/Surge/Loon/Clash."""
     rtype = rule.rtype
     value = rule.value
+    if platform == "Shadowrocket" and rtype == "IP-CIDR6":
+        rtype = "IP-CIDR"
     if rtype in ("IP-CIDR", "IP-CIDR6", "IP-ASN"):
         return f"{rtype},{value}{_ip_suffix(resolve)}"
     return f"{rtype},{value}"
