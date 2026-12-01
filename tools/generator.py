@@ -838,7 +838,7 @@ def op_fold_sub_rules(services):
     names = set(services)
     for name in sorted(names):
         parent = is_sub_service(name, names)
-        if parent and services[name].rules <= services[parent].rules:
+        if parent and services[name]["rules"] <= services[parent]["rules"]:
             folded.append(name)
     for name in folded:
         del services[name]
