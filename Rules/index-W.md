@@ -66,3 +66,5 @@
 |  | Wwe |  | [Shadowrocket](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Wwe/Wwe.list) [Surge](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Surge/Wwe/Wwe.list) [Loon](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Wwe/Wwe.list) [QX](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/QuantumultX/Wwe/Wwe.list) [Clash](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/Wwe/Wwe.yaml) |
 |  | Wynd |  | [Shadowrocket](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Wynd/Wynd.list) [Surge](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Surge/Wynd/Wynd.list) [Loon](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Wynd/Wynd.list) [QX](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/QuantumultX/Wynd/Wynd.list) [Clash](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/Wynd/Wynd.yaml) |
 
+下一页：[X](index-X.md)
+

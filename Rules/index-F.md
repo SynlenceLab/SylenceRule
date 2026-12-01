@@ -84,3 +84,5 @@
 |  | Fzdm | 泛宅 | [Shadowrocket](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Fzdm/Fzdm.list) [Surge](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Surge/Fzdm/Fzdm.list) [Loon](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Fzdm/Fzdm.list) [QX](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/QuantumultX/Fzdm/Fzdm.list) [Clash](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/Fzdm/Fzdm.yaml) |
 |  | friDay | friDay影音 | [Shadowrocket](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/friDay/friDay.list) [Surge](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Surge/friDay/friDay.list) [Loon](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/friDay/friDay.list) [QX](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/QuantumultX/friDay/friDay.list) [Clash](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/friDay/friDay.yaml) |
 
+下一页：[G](index-G.md)
+

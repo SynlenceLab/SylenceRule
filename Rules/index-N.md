@@ -78,3 +78,5 @@
 |  | Nvidia | 英伟达 | [Shadowrocket](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Nvidia/Nvidia.list) [Surge](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Surge/Nvidia/Nvidia.list) [Loon](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Nvidia/Nvidia.list) [QX](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/QuantumultX/Nvidia/Nvidia.list) [Clash](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/Nvidia/Nvidia.yaml) |
 |  | Nyaa |  | [Shadowrocket](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Nyaa/Nyaa.list) [Surge](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Surge/Nyaa/Nyaa.list) [Loon](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Nyaa/Nyaa.list) [QX](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/QuantumultX/Nyaa/Nyaa.list) [Clash](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/Nyaa/Nyaa.yaml) |
 
+下一页：[O](index-O.md)
+

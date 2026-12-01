@@ -42,3 +42,5 @@
 |  | Zynga | Zynga社交游戏 | [Shadowrocket](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Zynga/Zynga.list) [Surge](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Surge/Zynga/Zynga.list) [Loon](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Zynga/Zynga.list) [QX](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/QuantumultX/Zynga/Zynga.list) [Clash](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/Zynga/Zynga.yaml) |
 |  | zhanqi |  | [Shadowrocket](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/zhanqi/zhanqi.list) [Surge](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Surge/zhanqi/zhanqi.list) [Loon](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/zhanqi/zhanqi.list) [QX](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/QuantumultX/zhanqi/zhanqi.list) [Clash](https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/zhanqi/zhanqi.yaml) |
 
+下一页：[总索引](README.md)
+
