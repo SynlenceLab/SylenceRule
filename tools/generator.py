@@ -30,6 +30,10 @@ Output layout (per service, per platform):
     Rules/Clash/<Service>/<Service>_No_Resolve.yaml
     Rules/Clash/<Service>/<Service>_Domain.yaml    (domain behaviour)
     Rules/Clash/<Service>/<Service>_Domain.txt     (bare domains)
+    Rules/Stash/<Service>/<Service>.yaml           (classical + USER-AGENT)
+    Rules/SingBox/<Service>/<Service>.json         (sing-box rule-set v5)
+    Rules/Egern/<Service>/<Service>.yaml           (egern rule-set YAML)
+    Rules/state.json                               (integrity manifest)
 
 Conventions verified against blackmatrix7's files (2026-12-01):
 - Default .list files carry `,no-resolve` on IP-CIDR/IP-CIDR6/IP-ASN lines;
@@ -53,6 +57,7 @@ are local directories prepared by the caller (see build-rules.yml).
 import argparse
 import base64
 import collections
+import hashlib
 import ipaddress
 import json
 import os
@@ -64,7 +69,8 @@ AUTHOR = "SynlenceLab"
 REPO = "https://github.com/SynlenceLab/SynlenceRule"
 RAW_BASE = "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/"
 
-PLATFORMS = ["Shadowrocket", "Surge", "Loon", "QuantumultX", "Clash"]
+PLATFORMS = ["Shadowrocket", "Surge", "Loon", "QuantumultX", "Clash",
+             "Stash", "SingBox", "Egern"]
 
 # Canonical sort order for the rule model (used for deterministic output).
 TYPE_ORDER = {
@@ -97,6 +103,20 @@ PLATFORM_ORDER = {
     "Clash": ["DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD",
               "DOMAIN-WILDCARD", "IP-CIDR", "IP-CIDR6", "PROCESS-NAME",
               "IP-ASN"],
+    # Stash is Clash classical plus USER-AGENT (MultiClientProxyCore
+    # emits Clash without USER-AGENT, Stash with it).
+    "Stash": ["DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD",
+              "DOMAIN-WILDCARD", "IP-CIDR", "IP-CIDR6", "PROCESS-NAME",
+              "IP-ASN", "USER-AGENT"],
+    # Sing-box rule-set v5 JSON: only the fields below are emitted
+    # (DOMAIN-WILDCARD, URL-REGEX and IP-ASN are dropped, matching
+    # MultiClientProxyCore's emitter).
+    "SingBox": ["DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD",
+                "IP-CIDR", "IP-CIDR6", "PROCESS-NAME"],
+    # Egern rule-set YAML sets, in MultiClientProxyCore's order.
+    "Egern": ["DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD",
+              "DOMAIN-WILDCARD", "IP-CIDR", "IP-CIDR6", "IP-ASN",
+              "URL-REGEX", "USER-AGENT"],
 }
 
 # Types each platform supports. Anything outside the list is dropped for
@@ -116,6 +136,12 @@ PLATFORM_TYPES = {
                     "IP-CIDR", "IP-CIDR6", "IP-ASN"},
     "Clash": {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD",
               "IP-CIDR", "IP-CIDR6", "IP-ASN", "PROCESS-NAME"},
+    "Stash": {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD",
+              "IP-CIDR", "IP-CIDR6", "IP-ASN", "PROCESS-NAME", "USER-AGENT"},
+    "SingBox": {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD",
+                "IP-CIDR", "IP-CIDR6", "PROCESS-NAME"},
+    "Egern": {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD",
+              "IP-CIDR", "IP-CIDR6", "IP-ASN", "URL-REGEX", "USER-AGENT"},
 }
 
 # Lowercase category/file names that do not capitalise to blackmatrix7's
@@ -1054,6 +1080,102 @@ def emit_clash_domain_txt(rules, service):
     return list(usable)
 
 
+def emit_stash(rules, service, resolve, date, sources,
+               upstream_date=None, icon_url=None):
+    """Emit a Stash yaml payload. Identical to Clash classical, except
+    USER-AGENT rules are kept (MultiClientProxyCore emits Clash without
+    USER-AGENT and Stash with it)."""
+    supported = PLATFORM_TYPES["Stash"]
+    usable = {r for r in rules if r.rtype in supported}
+    order = PLATFORM_ORDER["Stash"]
+    lines = _header(service, usable, sources, date, "Stash", upstream_date,
+                    icon_url)
+    lines.append("payload:")
+    for rule in sort_rules(usable, order):
+        if rule.rtype == "DOMAIN-WILDCARD":
+            # Stash, like Clash, has no wildcard type; `*.domain` is a
+            # suffix.
+            lines.append(f"  - DOMAIN-SUFFIX,{rule.value[2:]}")
+            continue
+        if rule.rtype in ("IP-CIDR", "IP-CIDR6", "IP-ASN"):
+            lines.append(
+                f"  - {rule.rtype},{rule.value}{_ip_suffix(resolve)}")
+            continue
+        lines.append(f"  - {rule.rtype},{rule.value}")
+    return lines
+
+
+def emit_singbox_json(rules, service):
+    """Emit a sing-box rule-set JSON (version 5, source format).
+    Mirrors MultiClientProxyCore's emitter: DOMAIN-WILDCARD, URL-REGEX
+    and IP-ASN are dropped (not expressible in a sing-box rule set);
+    IP-CIDR and IP-CIDR6 merge into one sorted `ip_cidr` array."""
+    supported = PLATFORM_TYPES["SingBox"]
+    usable = {r for r in rules if r.rtype in supported}
+    rule = {}
+    for rtype, key in (("DOMAIN", "domain"),
+                       ("DOMAIN-SUFFIX", "domain_suffix"),
+                       ("DOMAIN-KEYWORD", "domain_keyword")):
+        vals = sorted({r.value for r in usable if r.rtype == rtype})
+        if vals:
+            rule[key] = vals
+    ips = sorted({r.value for r in usable
+                  if r.rtype in ("IP-CIDR", "IP-CIDR6")})
+    if ips:
+        rule["ip_cidr"] = ips
+    procs = sorted({r.value for r in usable if r.rtype == "PROCESS-NAME"})
+    if procs:
+        rule["process_name"] = procs
+    text = json.dumps({"version": 5, "rules": [rule]}, indent=2,
+                      ensure_ascii=False)
+    # Return lines (not a single string): _write joins the list with
+    # newlines, so a bare string would be split character by character.
+    return text.split("\n")
+
+
+# Egern rule-set YAML sets, in MultiClientProxyCore's order.
+EGERN_SETS = (("DOMAIN", "domain_set"),
+              ("DOMAIN-SUFFIX", "domain_suffix_set"),
+              ("DOMAIN-KEYWORD", "domain_keyword_set"),
+              ("DOMAIN-WILDCARD", "domain_wildcard_set"),
+              ("IP-CIDR", "ip_cidr_set"),
+              ("IP-CIDR6", "ip_cidr6_set"),
+              ("IP-ASN", "asn_set"),
+              ("URL-REGEX", "url_regex_set"),
+              ("USER-AGENT", "user_agent_set"))
+
+
+def _egern_quote(value, set_name):
+    """YAML-quote a value when the set or the value needs it (IPv6
+    colons, regexes and wildcards)."""
+    if (set_name in ("ip_cidr6_set", "url_regex_set")
+            or "*" in value):
+        return '"' + value.replace("\\", "\\\\").replace('"', '\\"') + '"'
+    return value
+
+
+def emit_egern(rules, service, date, sources,
+               upstream_date=None, icon_url=None):
+    """Emit an Egern rule-set YAML. Mirrors MultiClientProxyCore's
+    emitter; PROCESS-NAME is dropped (not supported by Egern rule
+    sets). `no_resolve: true` is written when the service has IP
+    rules."""
+    supported = PLATFORM_TYPES["Egern"]
+    usable = {r for r in rules if r.rtype in supported}
+    lines = _header(service, usable, sources, date, "Egern", upstream_date,
+                    icon_url)
+    if any(r.rtype in ("IP-CIDR", "IP-CIDR6") for r in usable):
+        lines.append("no_resolve: true")
+    for rtype, set_name in EGERN_SETS:
+        vals = sorted({r.value for r in usable if r.rtype == rtype})
+        if not vals:
+            continue
+        lines.append(f"{set_name}:")
+        for value in vals:
+            lines.append(f"  - {_egern_quote(value, set_name)}")
+    return lines
+
+
 # ---------------------------------------------------------------------------
 # Loading. Each loader returns nothing; it merges into `services`
 # (name -> {"rules": set, "sources": set}) and records per-source counts
@@ -1282,6 +1404,40 @@ def _write(path, lines):
         fh.write("\n")
 
 
+def _emit_state_json(out_dir, date):
+    """Write state.json: an integrity manifest of every file this build
+    wrote (path, size, SHA-256), borrowing MultiClientProxyCore's
+    state.json idea so a downloaded file can be checked against the
+    build that produced it. The manifest itself is not listed.
+    Returns the number of files written (1)."""
+    entries = []
+    for root, _dirs, files in os.walk(out_dir):
+        for fname in sorted(files):
+            if fname == "state.json":
+                continue
+            fpath = os.path.join(root, fname)
+            rel = os.path.relpath(fpath, out_dir)
+            digest = hashlib.sha256()
+            with open(fpath, "rb") as fh:
+                for chunk in iter(lambda: fh.read(1 << 20), b""):
+                    digest.update(chunk)
+            entries.append({
+                "path": rel.replace(os.sep, "/"),
+                "size": os.path.getsize(fpath),
+                "sha256": digest.hexdigest(),
+            })
+    state = {
+        "version": 1,
+        "generated_at": date,
+        "files": entries,
+    }
+    with open(os.path.join(out_dir, "state.json"), "w",
+              encoding="utf-8") as fh:
+        json.dump(state, fh, ensure_ascii=False, indent=2)
+        fh.write("\n")
+    return 1
+
+
 def _emit_rules_index(out_dir, platforms, entries, date, meta=None):
     """Write the service index. GitHub truncates the rendered view of a
     single very large Markdown file (the 2,137-service table is about
@@ -1306,6 +1462,9 @@ def _emit_rules_index(out_dir, platforms, entries, date, meta=None):
         "Loon": ("Loon", lambda n: f"Loon/{n}/{n}.list"),
         "QuantumultX": ("QX", lambda n: f"QuantumultX/{n}/{n}.list"),
         "Clash": ("Clash", lambda n: f"Clash/{n}/{n}.yaml"),
+        "Stash": ("Stash", lambda n: f"Stash/{n}/{n}.yaml"),
+        "SingBox": ("SingBox", lambda n: f"SingBox/{n}/{n}.json"),
+        "Egern": ("Egern", lambda n: f"Egern/{n}/{n}.yaml"),
     }
     meta = meta or {}
 
@@ -1475,8 +1634,23 @@ def build(services, out_dir, platforms, date, stats, only=None,
                 _write(os.path.join(pdir, f"{name}_Domain.txt"),
                        emit_clash_domain_txt(rules, name))
                 files_written += 1
+            elif platform == "Stash":
+                _write(os.path.join(pdir, f"{name}.yaml"),
+                       emit_stash(rules, name, True, date,
+                                  svc["sources"], upstream_date, icon_url))
+                files_written += 1
+            elif platform == "SingBox":
+                _write(os.path.join(pdir, f"{name}.json"),
+                       emit_singbox_json(rules, name))
+                files_written += 1
+            elif platform == "Egern":
+                _write(os.path.join(pdir, f"{name}.yaml"),
+                       emit_egern(rules, name, date,
+                                  svc["sources"], upstream_date, icon_url))
+                files_written += 1
     _emit_rules_index(out_dir, platforms, built_services, date, meta)
     files_written += 1
+    files_written += _emit_state_json(out_dir, date)
     return built, files_written, report
 
 
