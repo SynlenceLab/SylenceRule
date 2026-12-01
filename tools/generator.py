@@ -178,6 +178,15 @@ EXCLUDED_SERVICES = frozenset({
     # Microsoft, Google and unreachable domains"; users can subscribe
     # to Proxy instead.
     "ProxyLite",
+    # DmcaSensitive, VideoCrack (2026-12-01, user decision: remove
+    # both LM-Firefly services). DmcaSensitive is download-tool
+    # PROCESS-NAME rules (Xunlei, uTorrent, qBittorrent, aria2c, ...)
+    # plus Xunlei domains (1,118 lines); VideoCrack is video-parsing
+    # / paywall-bypass site domains (72 lines). Neither fits the
+    # rule set; the LM-Firefly source stays connected for its other
+    # 12 new services.
+    "DmcaSensitive",
+    "VideoCrack",
 })
 
 # Composite services (2026-12-01, user decision: rebuild the >=90%
