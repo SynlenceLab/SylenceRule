@@ -227,9 +227,17 @@ def apply_composites(services, stats):
     """Replace each composite target's rules with the union of its
     component services' rules (the target's own fork snapshot is
     dropped), and set its sources to the union of the components'
-    sources. A missing component is skipped with a warning, not an
-    error, so a renamed component cannot break the build. Returns
-    the list of composite targets applied."""
+    sources. Component names are resolved case-insensitively: the
+    services dict keys carry the fork's original spelling (HBO, CBS,
+    iQIYI), while SERVICE_COMPOSITES uses the generator's normalized
+    names (Hbo, Cbs, Iqiyi). A missing component is skipped with a
+    warning; if every component is missing, the target keeps its
+    fork snapshot instead of silently becoming an empty service."""
+    # Lowercase service name -> actual dict key (first spelling wins,
+    # matching _add_rules' case-insensitive merge).
+    lower_map = {}
+    for key in services:
+        lower_map.setdefault(key.lower(), key)
     applied = []
     for target, components in sorted(SERVICE_COMPOSITES.items()):
         if target not in services:
@@ -238,14 +246,19 @@ def apply_composites(services, stats):
         sources = set()
         missing = []
         for comp in components:
-            if comp in services:
-                rules |= services[comp]["rules"]
-                sources |= services[comp]["sources"]
+            actual = lower_map.get(comp.lower())
+            if actual is not None and actual in services:
+                rules |= services[actual]["rules"]
+                sources |= services[actual]["sources"]
             else:
                 missing.append(comp)
         if missing:
             print(f"warning: composite {target}: missing components "
                   f"{missing}, using the rest")
+        if not rules and not sources:
+            print(f"warning: composite {target}: all components "
+                  f"missing, keeping its fork snapshot")
+            continue
         services[target]["rules"] = rules
         services[target]["sources"] = sources
         applied.append(target)
