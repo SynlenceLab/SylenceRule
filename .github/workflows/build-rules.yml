@@ -89,7 +89,7 @@ jobs:
       - name: Fetch refinement sources
         run: |
           mkdir -p refine/acl4ssr refine/loyalsoldier refine/sukkaw \
-                   refine/quixoticheart refine/anti-ad refine/gfwlist \
+                   refine/quixoticheart refine/gfwlist \
                    refine/iab0x00 refine/ddgksf2013 refine/fmz200
           # ACL4SSR per-service lists (Clash/Ruleset/*.list)
           git clone --depth 1 --filter=blob:none --sparse \
@@ -115,9 +115,6 @@ jobs:
             https://github.com/QuixoticHeart/rule-set.git qx-src
           cd qx-src && git sparse-checkout set custom && cd ..
           cp qx-src/custom/*.list refine/quixoticheart/
-          # anti-AD (Surge list)
-          curl -fsSL -o refine/anti-ad/anti-ad-surge.txt \
-            https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge.txt
           # gfwlist (base64)
           curl -fsSL -o refine/gfwlist/gfwlist.txt \
             https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt
