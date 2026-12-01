@@ -4,7 +4,7 @@
 
 Automated, deduplicated proxy rulesets with clean &amp; stable links. 静默构建的纯净规则集
 
-> SynlenceRule 是一套为 Shadowrocket、Surge、Loon、QuantumultX、Clash 与 AdGuard
+> SynlenceRule 是一套为 Shadowrocket、Surge、Loon、QuantumultX、Clash
 > 构建的分流规则集：按服务（Service）分文件，按平台输出，经过合并去重，
 > 每日自动从活跃上游重建一次，仅在内容发生变化时提交。
 
@@ -36,8 +36,7 @@ Automated, deduplicated proxy rulesets with clean &amp; stable links. 静默构�
 | Loon | 4,274 | 与 Shadowrocket 相同 |
 | QuantumultX | 2,137 | 每个服务一个 `<Service>.list` |
 | Clash | 10,685 | 每个服务 `.list`、`.yaml`、`_No_Resolve.yaml`、`_Domain.yaml`、`_Domain.txt` |
-| AdGuard | 6 | `Advertising.txt` 等广告过滤规则（`||domain^` 格式） |
-| **合计** | **25,650** | **2,137 个服务** |
+| **合计** | **25,644** | **2,137 个服务** |
 
 服务数高于原黑矩阵基线（约 670 个服务），原因是 v2fly
 domain-list-community 的 1,558 个分类与 geoip 的国家分类也作为服务并入，
@@ -54,14 +53,13 @@ domain-list-community 的 1,558 个分类与 geoip 的国家分类也作为服�
 ```text
 SynlenceRule
 ├── README.md                    # 本文件
-├── Rules/                       # 规则集（主分支，每日自动重建）
+├── Rules/                       # 重建后的规则集（主分支，每天原地替换）
 │   ├── Shadowrocket/            # <Service>.list + <Service>_Resolve.list
 │   ├── Surge/                   # 同上，另附 ASN 行
 │   ├── Loon/                    # 同 Shadowrocket
 │   ├── QuantumultX/             # <Service>.list
-│   ├── Clash/                   # .list / .yaml / _No_Resolve.yaml /
-│   │                            # _Domain.yaml / _Domain.txt
-│   └── AdGuard/                 # Advertising.txt 等
+│   └── Clash/                   # .list / .yaml / _No_Resolve.yaml /
+│                                # _Domain.yaml / _Domain.txt
 ├── tools/
 │   └── generator.py             # 生成器（Python 3，仅标准库，1,416 行）
 ├── source/                      # 手工清单（见下）
@@ -83,7 +81,6 @@ SynlenceRule
 - [Loon 索引](Rules/Loon/index.md)
 - [QuantumultX 索引](Rules/QuantumultX/index.md)
 - [Clash 索引](Rules/Clash/index.md)
-- [AdGuard 索引](Rules/AdGuard/index.md)
 
 `_Resolve` 变体说明：默认的 `.list` 中，IP 规则带有 `,no-resolve`
 （直接按 IP 段匹配，不触发 DNS 解析）；`_Resolve` 变体移除
@@ -162,16 +159,6 @@ rule-providers:
     interval: 86400
 ```
 
-### AdGuard
-
-AdGuard 仅提供广告过滤规则，引用：
-
-```text
-https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/AdGuard/Advertising/Advertising.txt
-```
-
-规则格式为 `||domain^`。
-
 ---
 
 ## 数据来源与许可证
@@ -196,7 +183,7 @@ https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/AdGuard/Ad
 > 背景：上游 `blackmatrix7/ios_rule_script` 已于 2026-11-28 被作者归档为
 > 只读，不再更新。本仓库原为其最终快照（8,844 个文件，提交 `0b6897dc`）；
 > 2026-12-01 起，本仓库改为重建路线：以自有 fork 为基地、以上述活跃来源为更新依据，
-> 每日自动重建。
+> 每日自动重建，`main/Rules` 原地替换。
 
 ---
 
@@ -211,7 +198,7 @@ https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/AdGuard/Ad
 - 执行黑矩阵的 7 项去重/合并操作，包括：合并同类规则、删除被父规则
   覆盖的子规则、收纳地区子服务（如 `TelegramNL` 归入 `Telegram`）、
   拆分大小写敏感的域名、清洗 MITM 配置误解析、校验 URL 正则等。
-- 输出 6 个平台的规则文件、文件头注释（含服务名、作者、仓库地址、
+- 输出 5 个平台的规则文件、文件头注释（含服务名、作者、仓库地址、
   更新日期与各类规则计数）、`_Resolve` 变体与 Clash 的 classical /
   domain 拆分。
 - 本地测试命令（9 服务抽样，见 `TEST-REPORT.md`）：
@@ -258,7 +245,7 @@ python3 tools/generator.py \
 ## 更新机制
 
 - 每日 04:00 UTC 自动重建一次；上游无变化时不产生提交。
-- `main/Rules` 是唯一输出位置；如需旧版快照，请按提交历史
+- `main/Rules` 是唯一输出位置，原地替换；如需旧版快照，请按提交历史
   回溯（首次重建提交为 `32662ccc`，重建前最后快照为提交 `4c280970`
   的 `main` 状态）。
 - 生成器或工作流的改动亦提交至 `main` 分支，需单独确认后推送；
