@@ -70,13 +70,13 @@ CANARIES = [
 # Output reading
 # ---------------------------------------------------------------------------
 
-def read_output_rules(new_dir, service):
-    """Parse a service's new Shadowrocket .list into a per-service
+def read_output_rules(new_dir, service, platform="Shadowrocket"):
+    """Parse a service's new <platform> .list into a per-service
     index: the (rtype, value) set, the DOMAIN-SUFFIX value set, and the
     IP network lists (for containment checks). IP-CIDR6 is written as
     IP-CIDR in .list files, so both spellings are kept for lookup.
     Returns None when the file is missing (service absent)."""
-    path = os.path.join(new_dir, "Shadowrocket", service,
+    path = os.path.join(new_dir, platform, service,
                         f"{service}.list")
     if not os.path.isfile(path):
         return None
@@ -236,19 +236,63 @@ def check_coverage(new_dir, live):
     """Check 1: per-live-source sampled coverage in the new output."""
     failures = []
     report = []
+    # Output service names, keyed by lowercase for case-insensitive
+    # lookup (the generator merges service names case-insensitively,
+    # so the output spelling can differ from a source filename).
+    shadowrocket_dir = os.path.join(new_dir, "Shadowrocket")
+    output_names = set()
+    if os.path.isdir(shadowrocket_dir):
+        output_names = set(os.listdir(shadowrocket_dir))
+    lower_to_canonical = {n.lower(): n for n in output_names}
     output_cache = {}
+    surge_cache = {}
+
+    def resolve_output_service(service):
+        """Map a source service to the output service whose .list holds
+        its rules: exact name, case-insensitive match, or the parent
+        service when the generator folded a regional sub-service
+        (op7: a sub-service is dropped only when its rules are a
+        subset of the parent's). Returns None when no output service
+        holds the rules."""
+        if service in output_names:
+            return service
+        if service.lower() in lower_to_canonical:
+            return lower_to_canonical[service.lower()]
+        parent = gen.is_sub_service(service, output_names)
+        if parent:
+            return parent
+        parent_lower = gen.is_sub_service(service.lower(),
+                                          {n.lower() for n in output_names})
+        if parent_lower:
+            return lower_to_canonical.get(parent_lower, parent_lower)
+        return None
+
     for label, svcmap in sorted(live.items()):
         total_rules = sum(len(s["rules"]) for s in svcmap.values())
         checked = 0
         covered = 0
         for service in sorted(svcmap):
             rules = svcmap[service]["rules"]
-            if service not in output_cache:
-                output_cache[service] = read_output_rules(new_dir, service)
-            out = output_cache[service]
+            resolved = resolve_output_service(service)
+            if resolved is None:
+                # No output service holds this service's rules at all.
+                checked += len(sample_rules(rules, SAMPLE_PER_SOURCE))
+                continue
+            if resolved not in output_cache:
+                output_cache[resolved] = read_output_rules(new_dir,
+                                                           resolved)
+            out = output_cache[resolved]
+            if resolved not in surge_cache:
+                surge_cache[resolved] = read_output_rules(new_dir,
+                                                          resolved,
+                                                          "Surge")
+            out_surge = surge_cache[resolved]
             for rule in sample_rules(rules, SAMPLE_PER_SOURCE):
                 checked += 1
-                if rule_covered(rule, out):
+                # PROCESS-NAME is not a Shadowrocket rule type (only
+                # Surge and Clash emit it), so check it in Surge.
+                target = out_surge if rule.rtype == "PROCESS-NAME" else out
+                if rule_covered(rule, target):
                     covered += 1
         cov = (covered / checked) if checked else 0.0
         report.append(
