@@ -54,6 +54,7 @@ import argparse
 import base64
 import collections
 import ipaddress
+import json
 import os
 import re
 import sys
@@ -893,8 +894,12 @@ def _header_counts(rules, platform):
     return counts
 
 
-def _header(service, rules, sources, date, platform):
-    """blackmatrix7-style header comment block."""
+def _header(service, rules, sources, date, platform, upstream_date=None):
+    """blackmatrix7-style header comment block.
+    UPDATED is the generation date; UPSTREAM is the date the upstream
+    data for this service is current as of (the frozen fork snapshot
+    date for base-only services, the generation date when a live
+    source contributed)."""
     counts = _header_counts(rules, platform)
     lines = [
         f"# NAME: {service}",
@@ -902,6 +907,8 @@ def _header(service, rules, sources, date, platform):
         f"# REPO: {REPO}",
         f"# UPDATED: {date}",
     ]
+    if upstream_date:
+        lines.append(f"# UPSTREAM: {upstream_date}")
     for name in sorted(counts):
         lines.append(f"# {name}: {counts[name]}")
     lines.append(f"# TOTAL: {sum(counts.values())}")
@@ -925,13 +932,14 @@ def _list_line(rule, platform, resolve):
     return f"{rtype},{value}"
 
 
-def emit_list(rules, service, platform, resolve, date, sources):
+def emit_list(rules, service, platform, resolve, date, sources,
+              upstream_date=None):
     """Emit a .list file for Shadowrocket, Surge, Loon or Clash.
     `resolve=False` is the default (IP lines carry ,no-resolve)."""
     supported = PLATFORM_TYPES[platform]
     usable = {r for r in rules if r.rtype in supported}
     order = PLATFORM_ORDER[platform]
-    lines = _header(service, usable, sources, date, platform)
+    lines = _header(service, usable, sources, date, platform, upstream_date)
     asns = sorted(
         (r for r in usable if r.rtype == "IP-ASN"),
         key=lambda r: int(r.value))
@@ -944,27 +952,30 @@ def emit_list(rules, service, platform, resolve, date, sources):
     return lines
 
 
-def emit_qx(rules, service, date, sources):
+def emit_qx(rules, service, date, sources, upstream_date=None):
     """Emit a QuantumultX .list file: HOST/HOST-SUFFIX/... lines with the
     service name appended as the policy. No no-resolve, no PROCESS-NAME."""
     supported = PLATFORM_TYPES["QuantumultX"]
     usable = {r for r in rules if r.rtype in supported}
     order = PLATFORM_ORDER["QuantumultX"]
-    lines = _header(service, usable, sources, date, "QuantumultX")
+    lines = _header(service, usable, sources, date, "QuantumultX",
+                    upstream_date)
     for rule in sort_rules(usable, order):
         qtype = QX_TYPE_NAMES[rule.rtype]
         lines.append(f"{qtype},{rule.value},{service}")
     return lines
 
 
-def emit_clash_yaml(rules, service, resolve, date, sources, behaviour):
+def emit_clash_yaml(rules, service, resolve, date, sources, behaviour,
+                    upstream_date=None):
     """Emit a Clash yaml payload.
     behaviour 'classical': all rules as `  - TYPE,value` lines.
     behaviour 'domain': only DOMAIN / DOMAIN-SUFFIX as bare domains."""
     if behaviour == "domain":
         usable = {r for r in rules
                   if r.rtype in ("DOMAIN", "DOMAIN-SUFFIX")}
-        lines = _header(service, rules, sources, date, "Clash")
+        lines = _header(service, rules, sources, date, "Clash",
+                        upstream_date)
         lines.append("payload:")
         for rule in sort_rules(usable, PLATFORM_ORDER["Clash"]):
             if rule.rtype == "DOMAIN":
@@ -975,7 +986,7 @@ def emit_clash_yaml(rules, service, resolve, date, sources, behaviour):
     supported = PLATFORM_TYPES["Clash"]
     usable = {r for r in rules if r.rtype in supported}
     order = PLATFORM_ORDER["Clash"]
-    lines = _header(service, usable, sources, date, "Clash")
+    lines = _header(service, usable, sources, date, "Clash", upstream_date)
     lines.append("payload:")
     for rule in sort_rules(usable, order):
         if rule.rtype == "DOMAIN-WILDCARD":
@@ -1224,13 +1235,16 @@ def _write(path, lines):
         fh.write("\n")
 
 
-def _emit_rules_index(out_dir, platforms, entries, date):
+def _emit_rules_index(out_dir, platforms, entries, date, meta=None):
     """Write Rules/index.md: every service with a link to each
     platform's primary file. This is the single index for the whole
     ruleset. It lives in Rules/ (which holds only the platform
     directories, so it stays visible), because a per-platform index.md
     is hidden by GitHub's 1,000-entry directory truncation: it sorts
-    after the 2,137 service directories and is cut off."""
+    after the 2,137 service directories and is cut off.
+    `meta` maps lowercase service name -> {"chinese_name", "icon_url"}
+    (from MagicRule's index); services without metadata get empty
+    icon / Chinese-name cells."""
     primary = {
         "Shadowrocket": lambda n: f"Shadowrocket/{n}/{n}.list",
         "Surge": lambda n: f"Surge/{n}/{n}.list",
@@ -1238,17 +1252,24 @@ def _emit_rules_index(out_dir, platforms, entries, date):
         "QuantumultX": lambda n: f"QuantumultX/{n}/{n}.list",
         "Clash": lambda n: f"Clash/{n}/{n}.yaml",
     }
+    meta = meta or {}
     lines = [
         "# 规则集索引",
         "",
         f"共 {len(entries)} 个服务，更新于 {date}。各平台目录在 GitHub 网页上"
         "只显示前 1,000 条，本页列出全部服务，点击链接打开对应平台的规则文件。",
         "",
-        "| 服务 | " + " | ".join(platforms) + " |",
-        "| --- | " + " | ".join([":---:"] * len(platforms)) + " |",
+        "| 图标 | 服务 | 中文名 | " + " | ".join(platforms) + " |",
+        "| :---: | --- | --- | " + " | ".join([":---:"] * len(platforms))
+        + " |",
     ]
     for name in entries:
-        cells = [name]
+        m = meta.get(name.lower(), {})
+        icon = m.get("icon_url", "")
+        icon_cell = (f'<img src="{icon}" width="20" height="20" alt="">'
+                     if icon else "")
+        cn = m.get("chinese_name", "")
+        cells = [icon_cell, name, cn]
         for platform in platforms:
             path = primary[platform](name)
             cells.append(f"[{path.split('/')[-1]}]({path})")
@@ -1257,9 +1278,38 @@ def _emit_rules_index(out_dir, platforms, entries, date):
     _write(os.path.join(out_dir, "index.md"), lines)
 
 
-def build(services, out_dir, platforms, date, stats, only=None):
+def load_meta(path):
+    """Load service metadata (Chinese name + icon URL) from a JSON file
+    mapping lowercase service name -> {"chinese_name", "icon_url"}.
+    Returns {} on any error so a missing/unreachable metadata source
+    never breaks the build."""
+    if not path:
+        return {}
+    try:
+        with open(path, encoding="utf-8") as fh:
+            data = json.load(fh)
+        meta = {}
+        for key, val in data.items():
+            if isinstance(val, dict):
+                meta[str(key).lower()] = {
+                    "chinese_name": val.get("chinese_name", "") or "",
+                    "icon_url": val.get("icon_url", "") or "",
+                }
+        print(f"metadata loaded: {len(meta)} services from {path}")
+        return meta
+    except Exception as exc:  # noqa: BLE001 - metadata is best-effort
+        print(f"warning: metadata not loaded ({path}): {exc}",
+              file=sys.stderr)
+        return {}
+
+
+def build(services, out_dir, platforms, date, stats, only=None,
+          base_date=None, meta=None):
     """Dedup, fold sub-rules and emit every service for every platform.
-    Returns (services_built, files_written, per_service_report)."""
+    Returns (services_built, files_written, per_service_report).
+    `base_date` is the frozen fork snapshot date; a service whose rules
+    come only from the fork gets UPSTREAM=base_date, otherwise
+    UPSTREAM=date (a live source contributed)."""
     # Op 7: fold sub-services fully contained in their parent.
     folded = op_fold_sub_rules(services)
     stats["folded_sub_services"] = folded
@@ -1283,42 +1333,48 @@ def build(services, out_dir, platforms, date, stats, only=None):
             continue
         built += 1
         built_services.append(name)
+        upstream_date = (base_date if svc["sources"] == {"fork"}
+                         else date)
         for platform in platforms:
             pdir = os.path.join(out_dir, platform, name)
             if platform in ("Shadowrocket", "Surge", "Loon"):
                 _write(os.path.join(pdir, f"{name}.list"),
                        emit_list(rules, name, platform, False, date,
-                                 svc["sources"]))
+                                 svc["sources"], upstream_date))
                 files_written += 1
                 _write(os.path.join(pdir, f"{name}_Resolve.list"),
                        emit_list(rules, name, platform, True, date,
-                                 svc["sources"]))
+                                 svc["sources"], upstream_date))
                 files_written += 1
             elif platform == "QuantumultX":
                 _write(os.path.join(pdir, f"{name}.list"),
-                       emit_qx(rules, name, date, svc["sources"]))
+                       emit_qx(rules, name, date, svc["sources"],
+                               upstream_date))
                 files_written += 1
             elif platform == "Clash":
                 _write(os.path.join(pdir, f"{name}.list"),
                        emit_list(rules, name, "Clash", False, date,
-                                 svc["sources"]))
+                                 svc["sources"], upstream_date))
                 files_written += 1
                 _write(os.path.join(pdir, f"{name}.yaml"),
                        emit_clash_yaml(rules, name, True, date,
-                                       svc["sources"], "classical"))
+                                       svc["sources"], "classical",
+                                       upstream_date))
                 files_written += 1
                 _write(os.path.join(pdir, f"{name}_No_Resolve.yaml"),
                        emit_clash_yaml(rules, name, False, date,
-                                       svc["sources"], "classical"))
+                                       svc["sources"], "classical",
+                                       upstream_date))
                 files_written += 1
                 _write(os.path.join(pdir, f"{name}_Domain.yaml"),
                        emit_clash_yaml(rules, name, True, date,
-                                       svc["sources"], "domain"))
+                                       svc["sources"], "domain",
+                                       upstream_date))
                 files_written += 1
                 _write(os.path.join(pdir, f"{name}_Domain.txt"),
                        emit_clash_domain_txt(rules, name))
                 files_written += 1
-    _emit_rules_index(out_dir, platforms, built_services, date)
+    _emit_rules_index(out_dir, platforms, built_services, date, meta)
     files_written += 1
     return built, files_written, report
 
@@ -1346,6 +1402,13 @@ def main(argv=None):
                         help="Comma-separated platforms to emit.")
     parser.add_argument("--date", default=None,
                         help="UPDATED date (YYYY-MM-DD, default today UTC).")
+    parser.add_argument("--base-date", default="2026-10-27",
+                        help="Frozen fork snapshot date (YYYY-MM-DD); used "
+                             "as UPSTREAM for base-only services.")
+    parser.add_argument("--meta-file", default=None,
+                        help="JSON metadata file: lowercase service name -> "
+                             "{chinese_name, icon_url}; best-effort, a "
+                             "missing file just omits names/icons.")
     parser.add_argument("--services", default=None,
                         help="Comma-separated services to build (default all).")
     parser.add_argument("--stats-only", action="store_true",
@@ -1392,7 +1455,8 @@ def main(argv=None):
         return 0
 
     built, files_written, report = build(
-        services, args.out_dir, platforms, date, stats, only)
+        services, args.out_dir, platforms, date, stats, only,
+        base_date=args.base_date, meta=load_meta(args.meta_file))
     print(f"services built: {built}")
     print(f"files written: {files_written}")
     if stats.get("folded_sub_services"):
