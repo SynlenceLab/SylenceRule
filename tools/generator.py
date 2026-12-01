@@ -342,9 +342,14 @@ def _split_list_line(line):
     rtype, value = line.split(",", 1)
     rtype = rtype.strip().upper()
     value = value.strip()
-    if rtype in ("IP-CIDR", "IP-CIDR6", "IP-ASN") and \
-            value.lower().endswith(",no-resolve"):
-        value = value[:-len(",no-resolve")].rstrip()
+    if rtype in ("IP-CIDR", "IP-CIDR6", "IP-ASN"):
+        # Strip a trailing ",no-resolve". Loon-style files write it
+        # with a space after the comma (", no-resolve").
+        low = value.lower()
+        if low.endswith(",no-resolve"):
+            value = value[:-len(",no-resolve")].rstrip()
+        elif low.endswith(", no-resolve"):
+            value = value[:-len(", no-resolve")].rstrip()
     return rtype, value
 
 
