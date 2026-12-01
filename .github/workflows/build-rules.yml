@@ -22,7 +22,7 @@
 # Two best-effort inputs feed the generator: the fork's latest commit
 # date (--base-date, the UPSTREAM date for base-only services) and
 # service metadata from MagicRule's public index (--meta-file: Chinese
-# names + icon URLs for the Rules/index.md table; rules never come
+# names + icon URLs for the Rules/README.md table; rules never come
 # from MagicRule).
 
 name: Build rules from live sources
