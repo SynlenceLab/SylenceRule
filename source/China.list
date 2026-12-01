@@ -1,0 +1,12 @@
+# Handmade list for the China service (SynlenceRule source/).
+# Domains that belong to the China service but are not covered by the
+# upstream geosite data. Add entries here; they are merged into China
+# on every build. Format is the same .list syntax as the rule files.
+DOMAIN-SUFFIX,china.com.cn
+DOMAIN-SUFFIX,chinadaily.com.cn
+DOMAIN-SUFFIX,people.com.cn
+DOMAIN-SUFFIX,xinhuanet.com
+DOMAIN-SUFFIX,cctv.com
+DOMAIN-SUFFIX,cri.cn
+DOMAIN-SUFFIX,china.org.cn
+DOMAIN-SUFFIX,gmw.cn
