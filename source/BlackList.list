@@ -1,0 +1,10 @@
+# Handmade list for the BlackList service (SynlenceRule source/).
+# Domains to block outright. This service does not exist in the fork
+# base, so it is created by this list (plus any future update sources
+# that map to it). Merged into BlackList on every build.
+# (Well-known ad/tracker domains, used as a starter template.)
+DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,googlesyndication.com
+DOMAIN-SUFFIX,adnxs.com
+DOMAIN-SUFFIX,criteo.com
+DOMAIN,taboola.com
