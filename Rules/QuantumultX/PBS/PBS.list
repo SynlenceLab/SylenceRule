@@ -7,6 +7,6 @@
 # HOST-SUFFIX: 1
 # USER-AGENT: 1
 # TOTAL: 2
-# SOURCES: acl4ssr, dlc, fork
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 HOST-SUFFIX,pbs.org,PBS
 USER-AGENT,PBS*,PBS

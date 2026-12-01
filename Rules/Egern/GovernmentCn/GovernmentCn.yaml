@@ -1,0 +1,25 @@
+# NAME: GovernmentCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: lmfirefly
+domain_suffix_set:
+  - 91huayi.cn
+  - 91huayi.com
+  - 91huayi.net
+  - gov.cn
+  - heart301.cn
+  - henancme.net
+  - huayi.cn
+  - huayiweibo.com
+  - huayiyuan.com
+  - robot301.net
+  - roboticsurg301.net
+  - scncrc.com
+  - shiyanma.org.cn
+  - sqpx.org
+  - wsglw.com
+  - wsglw.net

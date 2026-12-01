@@ -1,0 +1,49 @@
+# NAME: PrimeVideo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/6d/40/dc6d4063-dafb-0c03-baaf-520f217cc639/AppIconPrime-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 14
+# DOMAIN-KEYWORD: 1
+# DOMAIN-SUFFIX: 16
+# USER-AGENT: 2
+# TOTAL: 33
+# SOURCES: dlc, fork
+domain_set:
+  - atv-ps.amazon.com
+  - avodmp4s3ww-a.akamaihd.net
+  - d1v5ir2lpwr8os.cloudfront.net
+  - d22qjgkvxw22r6.cloudfront.net
+  - d25xi40x97liuc.cloudfront.net
+  - d27xxe7juh1us6.cloudfront.net
+  - dmqdd6hw24ucf.cloudfront.net
+  - fls-na.amazon.com
+  - images-eu.ssl-images-amazon.com
+  - images-fe.ssl-images-amazon.com
+  - images-na.ssl-images-amazon.com
+  - msh.amazon.co.uk
+  - static.siege-amazon.com
+  - www.amazon.com
+domain_suffix_set:
+  - aiv-cdn.net
+  - aiv-delivery.net
+  - amazonprimevideo.cn
+  - amazonprimevideo.com.cn
+  - amazonprimevideos.com
+  - amazonvideo.cc
+  - amazonvideo.com
+  - media-amazon.com
+  - prime-video.com
+  - primevideo.cc
+  - primevideo.com
+  - primevideo.info
+  - primevideo.org
+  - primevideo.tv
+  - prod.service.minerva.devices.a2z.com
+  - pv-cdn.net
+domain_keyword_set:
+  - avoddashs
+user_agent_set:
+  - "InstantVideo.US*"
+  - "Prime%20Video*"

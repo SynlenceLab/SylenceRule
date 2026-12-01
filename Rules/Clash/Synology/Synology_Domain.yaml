@@ -6,9 +6,9 @@
 # UPSTREAM: 2026-12-01
 # DOMAIN: 1
 # DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 25
-# TOTAL: 27
-# SOURCES: dlc, fork
+# DOMAIN-SUFFIX: 30
+# TOTAL: 32
+# SOURCES: dlc, fork, lmfirefly
 payload:
   - 'd2f0395ykn6hxb.cloudfront.net'
   - '+.diskstation.me'
@@ -34,5 +34,10 @@ payload:
   - '+.synology.cn'
   - '+.synology.com'
   - '+.synology.me'
+  - '+.synologycare.cn'
   - '+.synologydownload.com'
+  - '+.synologyssb.cn'
+  - '+.synologyssb.com'
   - '+.synologyupdate.com'
+  - '+.synosh.cn'
+  - '+.synozh.cn'

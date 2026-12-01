@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-01
 # DOMAIN-SUFFIX: 12
 # TOTAL: 12
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 DOMAIN-SUFFIX,juejin.cn
 DOMAIN-SUFFIX,juejin.im
 DOMAIN-SUFFIX,p1-juejin.byteimg.com

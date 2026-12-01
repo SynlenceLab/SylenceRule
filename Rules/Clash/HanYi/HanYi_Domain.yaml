@@ -6,7 +6,7 @@
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 8
 # TOTAL: 10
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 payload:
   - 'hellofontpreview.oss-cn-beijing.aliyuncs.com'
   - 'hellowebfonts.oss-cn-beijing.aliyuncs.com'

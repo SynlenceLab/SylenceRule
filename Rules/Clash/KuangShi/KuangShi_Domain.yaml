@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
+# UPSTREAM: 2026-12-01
 # DOMAIN-SUFFIX: 23
 # IP-CIDR: 2
 # TOTAL: 25
-# SOURCES: fork
+# SOURCES: fork, lmfirefly
 payload:
   - '+.brainplusplus.com.cn'
   - '+.brainpp.cn'

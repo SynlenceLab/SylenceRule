@@ -11,7 +11,7 @@
 # URL-REGEX: 1
 # USER-AGENT: 6
 # TOTAL: 65
-# SOURCES: acl4ssr, dlc, fork
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - '+.71.am'
   - '+.71.am.com'

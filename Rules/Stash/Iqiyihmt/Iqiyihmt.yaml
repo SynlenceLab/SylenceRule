@@ -1,0 +1,12 @@
+# NAME: Iqiyihmt
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 1
+# TOTAL: 2
+# SOURCES: acl4ssr
+payload:
+  - DOMAIN,cache.video.iqiyi.com
+  - DOMAIN-SUFFIX,iq.com

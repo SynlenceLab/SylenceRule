@@ -1,0 +1,15 @@
+# NAME: Sonemic
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+domain_suffix_set:
+  - glitchwave.com
+  - rateyourmusic.com
+  - rym.fm
+  - snmc.io
+  - sonematic.net
+  - sonemic.com

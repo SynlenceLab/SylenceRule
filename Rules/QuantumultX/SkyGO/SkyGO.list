@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
+# UPSTREAM: 2026-12-01
 # HOST: 3
 # HOST-KEYWORD: 3
 # HOST-SUFFIX: 10
 # TOTAL: 16
-# SOURCES: fork
+# SOURCES: fork, lmfirefly
 HOST,7d1732c7c34624df5f1270e29cf8d1ea78695fd5.cws.conviva.com,SkyGO
 HOST,clientstream.launchdarkly.com,SkyGO
 HOST,sky.com.ssl.d1.sc.omtrdc.net,SkyGO

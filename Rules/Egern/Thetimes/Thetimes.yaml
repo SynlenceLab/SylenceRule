@@ -1,0 +1,18 @@
+# NAME: Thetimes
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+domain_suffix_set:
+  - driving.co.uk
+  - mytimesplus.co.uk
+  - sportswomanoftheyear.co.uk
+  - sportswomenoftheyear.co.uk
+  - the-tls.co.uk
+  - thesundaytimes.co.uk
+  - thetimes.co.uk
+  - thetimes.ie
+  - timesmembership.com

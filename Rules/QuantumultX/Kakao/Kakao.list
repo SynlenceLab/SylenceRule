@@ -3,9 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# HOST-SUFFIX: 57
-# TOTAL: 57
-# SOURCES: dlc
+# HOST-SUFFIX: 59
+# IP-CIDR: 6
+# TOTAL: 65
+# SOURCES: dlc, lmfirefly
 HOST-SUFFIX,1thek.com,Kakao
 HOST-SUFFIX,antenna.co.kr,Kakao
 HOST-SUFFIX,awesomeent.co.kr,Kakao
@@ -14,6 +15,7 @@ HOST-SUFFIX,daum.net,Kakao
 HOST-SUFFIX,daumcdn.net,Kakao
 HOST-SUFFIX,daumkakao.io,Kakao
 HOST-SUFFIX,daumpcbang.com,Kakao
+HOST-SUFFIX,daumpotplayer.com,Kakao
 HOST-SUFFIX,dolphiners.com,Kakao
 HOST-SUFFIX,fashionbykakao.com,Kakao
 HOST-SUFFIX,gleline.com,Kakao
@@ -56,6 +58,7 @@ HOST-SUFFIX,onkakao.net,Kakao
 HOST-SUFFIX,ootbstudio.co.kr,Kakao
 HOST-SUFFIX,pastahealth.com,Kakao
 HOST-SUFFIX,posty.kr,Kakao
+HOST-SUFFIX,potplayer.tv,Kakao
 HOST-SUFFIX,sena.co.kr,Kakao
 HOST-SUFFIX,shownote.com,Kakao
 HOST-SUFFIX,starship-ent.com,Kakao
@@ -63,3 +66,9 @@ HOST-SUFFIX,stuidok110.com,Kakao
 HOST-SUFFIX,vastenm.com,Kakao
 HOST-SUFFIX,zigzag.kr,Kakao
 HOST-SUFFIX,zipcine.com,Kakao
+IP-CIDR,1.201.0.0/24,Kakao
+IP-CIDR,27.0.236.0/22,Kakao
+IP-CIDR,103.27.148.0/22,Kakao
+IP-CIDR,103.246.56.0/22,Kakao
+IP-CIDR,110.76.140.0/22,Kakao
+IP-CIDR,113.61.104.0/22,Kakao

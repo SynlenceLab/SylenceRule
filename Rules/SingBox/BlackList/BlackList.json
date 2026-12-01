@@ -1,0 +1,16 @@
+{
+  "version": 5,
+  "rules": [
+    {
+      "domain": [
+        "taboola.com"
+      ],
+      "domain_suffix": [
+        "adnxs.com",
+        "criteo.com",
+        "doubleclick.net",
+        "googlesyndication.com"
+      ]
+    }
+  ]
+}

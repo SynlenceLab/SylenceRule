@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-01
 # DOMAIN-SUFFIX: 19
 # TOTAL: 19
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 payload:
   - '+.bkrent.cn'
   - '+.g1d.net'

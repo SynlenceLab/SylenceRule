@@ -1,0 +1,24 @@
+# NAME: GovernmentCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# HOST-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: lmfirefly
+HOST-SUFFIX,91huayi.cn,GovernmentCn
+HOST-SUFFIX,91huayi.com,GovernmentCn
+HOST-SUFFIX,91huayi.net,GovernmentCn
+HOST-SUFFIX,gov.cn,GovernmentCn
+HOST-SUFFIX,heart301.cn,GovernmentCn
+HOST-SUFFIX,henancme.net,GovernmentCn
+HOST-SUFFIX,huayi.cn,GovernmentCn
+HOST-SUFFIX,huayiweibo.com,GovernmentCn
+HOST-SUFFIX,huayiyuan.com,GovernmentCn
+HOST-SUFFIX,robot301.net,GovernmentCn
+HOST-SUFFIX,roboticsurg301.net,GovernmentCn
+HOST-SUFFIX,scncrc.com,GovernmentCn
+HOST-SUFFIX,shiyanma.org.cn,GovernmentCn
+HOST-SUFFIX,sqpx.org,GovernmentCn
+HOST-SUFFIX,wsglw.com,GovernmentCn
+HOST-SUFFIX,wsglw.net,GovernmentCn

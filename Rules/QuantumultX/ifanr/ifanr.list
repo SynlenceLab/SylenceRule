@@ -4,9 +4,9 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/23/2a/78/232a78b9-b9fc-daf8-ee9d-94b4ffbc1934/AppIcon-0-0-1x_U007emarketing-0-5-0-0-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# HOST-SUFFIX: 35
-# TOTAL: 35
-# SOURCES: dlc, fork
+# HOST-SUFFIX: 36
+# TOTAL: 36
+# SOURCES: dlc, fork, lmfirefly
 HOST-SUFFIX,01hub.com,ifanr
 HOST-SUFFIX,app.so,ifanr
 HOST-SUFFIX,appsolution.cc,ifanr
@@ -42,3 +42,4 @@ HOST-SUFFIX,wuzhii.com,ifanr
 HOST-SUFFIX,xiaoapp.io,ifanr
 HOST-SUFFIX,xiaoma.io,ifanr
 HOST-SUFFIX,zhixiaochengxu.com,ifanr
+HOST-SUFFIX,爱范儿.com,ifanr

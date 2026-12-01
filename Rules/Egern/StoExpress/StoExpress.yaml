@@ -1,0 +1,16 @@
+# NAME: StoExpress
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/5a/b2/cf5ab2ca-6a0e-fa6a-1ec2-54528f55d184/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+domain_suffix_set:
+  - sto-express.cn
+  - sto-express.com
+  - sto-express.com.cn
+  - sto.cn
+  - stointl.com
+  - stosolution.com

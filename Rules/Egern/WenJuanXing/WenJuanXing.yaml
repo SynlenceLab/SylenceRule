@@ -1,0 +1,14 @@
+# NAME: WenJuanXing
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3c/44/6c/3c446cac-a2b7-0a6a-5314-6bba4f3987de/AppIcon-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+domain_suffix_set:
+  - sojump.com
+  - wjx.cn
+  - wjx.com
+  - wjx.top

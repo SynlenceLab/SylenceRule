@@ -1,0 +1,16 @@
+# NAME: CWSeed
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 3
+# TOTAL: 5
+# SOURCES: fork, lmfirefly
+domain_set:
+  - cwtv-amd-akamai.akamaized.net
+  - edge.cwtv-vod-ext.top.comcast.net
+domain_suffix_set:
+  - cwseed.com
+  - cwtv.com
+  - thecwvideo.com

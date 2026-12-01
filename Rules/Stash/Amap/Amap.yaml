@@ -1,0 +1,20 @@
+# NAME: Amap
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc
+payload:
+  - DOMAIN-SUFFIX,a-map.cn
+  - DOMAIN-SUFFIX,a-map.co
+  - DOMAIN-SUFFIX,a-map.link
+  - DOMAIN-SUFFIX,a-map.vip
+  - DOMAIN-SUFFIX,acloudrender.com
+  - DOMAIN-SUFFIX,amap.com
+  - DOMAIN-SUFFIX,amap.net
+  - DOMAIN-SUFFIX,amapauto.com
+  - DOMAIN-SUFFIX,anav.com
+  - DOMAIN-SUFFIX,autonavi.com
+  - DOMAIN-SUFFIX,gaode.com

@@ -1,0 +1,20 @@
+{
+  "version": 5,
+  "rules": [
+    {
+      "domain_suffix": [
+        "alltuu.cn",
+        "alltuu.com",
+        "guituu.com",
+        "piufoto.com",
+        "piuphoto.com",
+        "showmephoto.com",
+        "singaphoto.com",
+        "tupianzhibo.com",
+        "vphant.cn",
+        "vphant.com",
+        "xxalbum.com"
+      ]
+    }
+  ]
+}

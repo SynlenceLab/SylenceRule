@@ -1,0 +1,12 @@
+# NAME: Duyoukeji
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: lmfirefly
+HOST-SUFFIX,antpcdn.com,Duyoukeji
+HOST-SUFFIX,dyp365.com,Duyoukeji
+HOST-SUFFIX,pan-ics.com,Duyoukeji
+HOST-SUFFIX,wangpan.com,Duyoukeji

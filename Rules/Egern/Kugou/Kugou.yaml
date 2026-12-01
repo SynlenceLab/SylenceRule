@@ -1,0 +1,25 @@
+# NAME: Kugou
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: dlc
+domain_suffix_set:
+  - fanxingliveshow.com
+  - kgimg.com
+  - kglink.cn
+  - ktv.com
+  - kugoo.com
+  - kugou.com
+  - kugou.net
+  - kugouaudio.com
+  - kugouipv6.com
+  - kugoukid.com
+  - kugouliveshow.com
+  - kugouringtone.com
+  - kugousenior.com
+  - kugoustore.com
+  - kugouvoice.com
+  - kugouyouth.com

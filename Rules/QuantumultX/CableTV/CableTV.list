@@ -5,7 +5,7 @@
 # UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 5
 # TOTAL: 5
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 HOST-SUFFIX,cabletv.com.hk,CableTV
 HOST-SUFFIX,fantv.hk,CableTV
 HOST-SUFFIX,hkopentv.com,CableTV

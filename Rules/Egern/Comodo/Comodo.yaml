@@ -1,0 +1,16 @@
+# NAME: Comodo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://www.google.com/s2/favicons?domain_url=comodo.com&sz=256
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc, fork
+domain_suffix_set:
+  - comodo.com
+  - comodo.net
+  - comodoca.com
+  - comodoca2.com
+  - comodoca3.com
+  - comodoca4.com

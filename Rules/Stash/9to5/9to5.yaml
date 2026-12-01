@@ -1,0 +1,24 @@
+# NAME: 9to5
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/27/a7/dc27a7bf-a6c1-b99b-064b-75c5e3897a43/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc, fork
+payload:
+  - DOMAIN-SUFFIX,9to5google.com
+  - DOMAIN-SUFFIX,9to5google.com,9to5
+  - DOMAIN-SUFFIX,9to5mac.com
+  - DOMAIN-SUFFIX,9to5mac.com,9to5
+  - DOMAIN-SUFFIX,9to5terminal.com
+  - DOMAIN-SUFFIX,9to5terminal.com,9to5
+  - DOMAIN-SUFFIX,9to5toys.com
+  - DOMAIN-SUFFIX,9to5toys.com,9to5
+  - DOMAIN-SUFFIX,dronedj.com
+  - DOMAIN-SUFFIX,dronedj.com,9to5
+  - DOMAIN-SUFFIX,electrek.co
+  - DOMAIN-SUFFIX,electrek.co,9to5
+  - DOMAIN-SUFFIX,spaceexplored.com
+  - DOMAIN-SUFFIX,spaceexplored.com,9to5

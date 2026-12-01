@@ -2,19 +2,46 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
-# HOST: 4
-# HOST-SUFFIX: 5
+# UPSTREAM: 2026-12-01
+# HOST: 1
+# HOST-SUFFIX: 35
 # USER-AGENT: 1
-# TOTAL: 10
-# SOURCES: fork
-HOST,cbsi.live.ott.irdeto.com,ParamountPlus
-HOST,cbsplaylistserver.aws.syncbak.com,ParamountPlus
-HOST,cbsservice.aws.syncbak.com,ParamountPlus
+# TOTAL: 37
+# SOURCES: dlc, fork, lmfirefly
 HOST,link.theplatform.com,ParamountPlus
+HOST-SUFFIX,amlg.io,ParamountPlus
+HOST-SUFFIX,cbs,ParamountPlus
+HOST-SUFFIX,cbs.com,ParamountPlus
 HOST-SUFFIX,cbsaavideo.com,ParamountPlus
+HOST-SUFFIX,cbscorporation.com,ParamountPlus
 HOST-SUFFIX,cbsi.com,ParamountPlus
+HOST-SUFFIX,cbsi.live.ott.irdeto.com,ParamountPlus
+HOST-SUFFIX,cbsi.video,ParamountPlus
+HOST-SUFFIX,cbsiam.com,ParamountPlus
+HOST-SUFFIX,cbsig.net,ParamountPlus
+HOST-SUFFIX,cbsimg.net,ParamountPlus
+HOST-SUFFIX,cbsinteractive.com,ParamountPlus
+HOST-SUFFIX,cbsistatic.com,ParamountPlus
 HOST-SUFFIX,cbsivideo.com,ParamountPlus
+HOST-SUFFIX,cbsnews.com,ParamountPlus
+HOST-SUFFIX,cbsplaylistserver.aws.syncbak.com,ParamountPlus
+HOST-SUFFIX,cbspressexpress.com,ParamountPlus
+HOST-SUFFIX,cbsradio.com,ParamountPlus
+HOST-SUFFIX,cbsservice.aws.syncbak.com,ParamountPlus
+HOST-SUFFIX,cbssports.com,ParamountPlus
+HOST-SUFFIX,cbsstatic.com,ParamountPlus
+HOST-SUFFIX,cbsstore.com,ParamountPlus
+HOST-SUFFIX,cbssvideo.com,ParamountPlus
+HOST-SUFFIX,cbstelevisioncity.com,ParamountPlus
+HOST-SUFFIX,mtvnservices.com,ParamountPlus
+HOST-SUFFIX,paramount.com,ParamountPlus
 HOST-SUFFIX,paramountplus.com,ParamountPlus
+HOST-SUFFIX,pluto.tv,ParamountPlus
+HOST-SUFFIX,plutotv.net,ParamountPlus
 HOST-SUFFIX,pplusstatic.com,ParamountPlus
+HOST-SUFFIX,showtime.com,ParamountPlus
+HOST-SUFFIX,viacbs.com,ParamountPlus
+HOST-SUFFIX,viacom.com,ParamountPlus
+HOST-SUFFIX,viacomcbs.com,ParamountPlus
+HOST-SUFFIX,viacomcbspressexpress.com,ParamountPlus
 USER-AGENT,PPlus*,ParamountPlus

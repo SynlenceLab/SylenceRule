@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 30
+# DOMAIN-SUFFIX: 31
 # URL-REGEX: 3
-# TOTAL: 33
-# SOURCES: dlc
+# TOTAL: 34
+# SOURCES: dlc, lmfirefly
 payload:
   - '+.3lateral.com'
   - '+.artstation.com'
@@ -24,6 +24,7 @@ payload:
   - '+.fab.com'
   - '+.fortnite-vod.akamaized.net'
   - '+.fortnite.com'
+  - '+.helpshift.com'
   - '+.hyprsense.com'
   - '+.paragon.com'
   - '+.playparagon.com'

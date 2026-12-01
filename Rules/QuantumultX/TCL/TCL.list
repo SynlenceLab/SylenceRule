@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 11
 # TOTAL: 11
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 HOST-SUFFIX,alcatel-home.com,TCL
 HOST-SUFFIX,alcatelmobile.com,TCL
 HOST-SUFFIX,blackberry.com,TCL

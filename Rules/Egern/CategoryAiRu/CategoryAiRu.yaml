@@ -1,0 +1,22 @@
+# NAME: CategoryAiRu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+domain_suffix_set:
+  - aiesa.ru
+  - alice.yandex.net
+  - alice.yandex.ru
+  - alicepro.yandex.ru
+  - copymonkey.app
+  - devmachine.ai
+  - gerwin.io
+  - giga.chat
+  - gptunnel.ru
+  - polza.ai
+  - robotext.io
+  - rugpt.io
+  - tokenator.top

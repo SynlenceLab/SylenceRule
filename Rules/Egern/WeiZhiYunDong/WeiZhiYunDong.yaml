@@ -1,0 +1,13 @@
+# NAME: WeiZhiYunDong
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: fork, lmfirefly
+domain_suffix_set:
+  - dicom365.com
+  - dycom365.com
+  - wedcm.com
+  - weiyunyingxiang.com

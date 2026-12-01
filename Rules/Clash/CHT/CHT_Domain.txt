@@ -4,4 +4,6 @@ emome.net
 gtlsca.nat.gov.tw
 hinet.net
 litv.tv
+litvfreepc.akamaized.net
+ofiii.com
 xuite.net

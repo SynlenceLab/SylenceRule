@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 38
 # TOTAL: 38
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 HOST-SUFFIX,51hr.com,51Job
 HOST-SUFFIX,51hr.com,51job,51Job
 HOST-SUFFIX,51ideal.com,51Job

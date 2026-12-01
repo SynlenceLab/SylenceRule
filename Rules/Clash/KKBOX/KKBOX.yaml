@@ -5,7 +5,7 @@
 # UPSTREAM: 2026-12-01
 # DOMAIN-SUFFIX: 9
 # TOTAL: 9
-# SOURCES: acl4ssr, dlc, fork
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - DOMAIN-SUFFIX,kfs.io
   - DOMAIN-SUFFIX,kk.stream

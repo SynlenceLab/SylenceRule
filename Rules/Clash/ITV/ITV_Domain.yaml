@@ -8,7 +8,7 @@
 # DOMAIN-SUFFIX: 2
 # USER-AGENT: 1
 # TOTAL: 4
-# SOURCES: acl4ssr, fork
+# SOURCES: acl4ssr, fork, lmfirefly
 payload:
   - 'itvpnpmobile-a.akamaihd.net'
   - '+.itv.com'

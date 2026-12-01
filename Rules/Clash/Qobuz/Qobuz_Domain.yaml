@@ -7,7 +7,7 @@
 # DOMAIN-SUFFIX: 31
 # IP-CIDR: 2
 # TOTAL: 33
-# SOURCES: acl4ssr, fork
+# SOURCES: acl4ssr, fork, lmfirefly
 payload:
   - '+.cobeuz.fr'
   - '+.cobuz.fr'

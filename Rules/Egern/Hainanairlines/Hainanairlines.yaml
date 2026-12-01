@@ -1,0 +1,14 @@
+# NAME: Hainanairlines
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/ea/22/5fea22c2-f5ce-090a-0b9c-2ebac14c12fb/AppIcon-1x_U007emarketing-0-6-0-0-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+domain_suffix_set:
+  - 10044.cn
+  - hainanairlines.com
+  - hnacargo.com
+  - hnair.com

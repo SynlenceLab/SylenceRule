@@ -1,0 +1,12 @@
+# NAME: Flowus
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/ba/5f/28ba5f1b-c25e-baf7-ee1e-c688cf7cc597/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+domain_suffix_set:
+  - allflow.cn
+  - flowus.cn

@@ -7,7 +7,7 @@
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 2
 # TOTAL: 3
-# SOURCES: acl4ssr, fork
+# SOURCES: acl4ssr, fork, lmfirefly
 DOMAIN,itvpnpmobile-a.akamaihd.net
 DOMAIN-SUFFIX,itv.com
 DOMAIN-SUFFIX,itvstatic.com

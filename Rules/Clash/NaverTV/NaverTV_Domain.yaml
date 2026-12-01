@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
+# UPSTREAM: 2026-12-01
 # DOMAIN-SUFFIX: 2
 # USER-AGENT: 1
 # TOTAL: 3
-# SOURCES: fork
+# SOURCES: fork, lmfirefly
 payload:
   - '+.naver.com'
   - '+.smartmediarep.com'

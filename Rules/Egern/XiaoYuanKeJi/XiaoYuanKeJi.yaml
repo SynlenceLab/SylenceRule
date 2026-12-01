@@ -1,0 +1,14 @@
+# NAME: XiaoYuanKeJi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: fork, lmfirefly
+domain_suffix_set:
+  - 10010mx.com
+  - 5gimos.com
+  - bizport.cn
+  - mfexcel.com
+  - microfountain.com

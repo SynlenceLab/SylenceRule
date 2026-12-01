@@ -1,0 +1,25 @@
+# NAME: Reddit
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/d6/48/90d64816-fefe-5c21-57d7-cfa373f8d64c/AppIcon-0-0-1x_U007ephone-0-1-85-220.jpeg/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 15
+# TOTAL: 15
+# SOURCES: acl4ssr, dlc, fork
+domain_suffix_set:
+  - redd.it
+  - reddit.app.link
+  - reddit.com
+  - reddit.map.fastly.net
+  - redditblog.com
+  - reddithelp.com
+  - redditinc.com
+  - redditmail.com
+  - redditmedia.com
+  - redditspace.com
+  - redditstatic.com
+  - redditstatus.com
+  - reddituploads.com
+  - reddituploads.com.cdn-cf.behance.net
+  - reddituploads.com.cdn-cf.dropbox.com

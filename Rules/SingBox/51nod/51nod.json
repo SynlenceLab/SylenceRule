@@ -1,0 +1,11 @@
+{
+  "version": 5,
+  "rules": [
+    {
+      "domain_suffix": [
+        "51nod.com",
+        "51nod.com,51nod"
+      ]
+    }
+  ]
+}

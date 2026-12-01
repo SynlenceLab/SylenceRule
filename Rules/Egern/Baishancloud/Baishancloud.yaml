@@ -1,0 +1,18 @@
+# NAME: Baishancloud
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+domain_suffix_set:
+  - baishan.com
+  - baishancdnx.cn
+  - baishancloud.com
+  - bsclink.cn
+  - qingcdn.com
+  - saxyit.com
+  - trpcdn.com
+  - trpcdn.net
+  - yundun.com

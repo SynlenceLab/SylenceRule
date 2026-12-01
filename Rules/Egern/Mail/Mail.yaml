@@ -1,0 +1,23 @@
+# NAME: Mail
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN: 9
+# DOMAIN-SUFFIX: 3
+# TOTAL: 12
+# SOURCES: fork
+domain_set:
+  - apple.imap.mail.yahoo.com
+  - apple.smtp.mail.yahoo.com
+  - imap-mail.outlook.com
+  - imap.gmail.com
+  - outlook.office365.com
+  - pop.gmail.com
+  - smtp-mail.outlook.com
+  - smtp.gmail.com
+  - smtp.office365.com
+domain_suffix_set:
+  - imap.yandex.com
+  - m.hotmail.com
+  - smtp.yandex.com

@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-01
 # DOMAIN-SUFFIX: 136
 # TOTAL: 136
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 payload:
   - '+.58.com'
   - '+.58.com,58tongcheng'

@@ -1,0 +1,38 @@
+# NAME: TVB
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/96/37/95/9637958c-a2b4-8077-d0b9-224536000e22/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 19
+# USER-AGENT: 2
+# TOTAL: 24
+# SOURCES: dlc, fork, lmfirefly
+domain_set:
+  - bcbolt446c5271-a.akamaihd.net
+  - edge.api.brightcove.com
+  - tvbtracking.azurewebsites.net
+domain_suffix_set:
+  - bigbigchannel.com.hk
+  - bigbigshop.com
+  - content.jwplatform.com
+  - encoretvb.com
+  - mytvsuper.com
+  - mytvsuperlimited.hb.omtrdc.net
+  - mytvsuperlimited.sc.omtrdc.net
+  - neigbuy.com
+  - tvb.com
+  - tvb.com.au
+  - tvbanywhere.com
+  - tvbanywhere.com.sg
+  - tvbc.com.cn
+  - tvbeventpower.com.hk
+  - tvbusa.com
+  - tvbweekly.com
+  - tvmedia.net.au
+  - videos-f.jwpsrv.com
+  - youboranqs01.com
+user_agent_set:
+  - "encoreTVB*"
+  - "mytv*"

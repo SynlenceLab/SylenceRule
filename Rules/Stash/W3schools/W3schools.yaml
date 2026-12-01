@@ -1,0 +1,10 @@
+# NAME: W3schools
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc, fork
+payload:
+  - DOMAIN-SUFFIX,w3schools.com

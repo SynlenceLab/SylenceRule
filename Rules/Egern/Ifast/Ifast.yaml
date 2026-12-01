@@ -1,0 +1,24 @@
+# NAME: Ifast
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/5f/28/c75f28d3-68ec-2e87-a659-029b9d09f304/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc
+domain_suffix_set:
+  - fsmone.com
+  - fsmone.com.hk
+  - fsmone.com.my
+  - fundsupermart.com
+  - ifastcapital.com.my
+  - ifastcorp.com
+  - ifastfinancial.co.in
+  - ifastfinancial.com.hk
+  - ifastgb.com
+  - ifastgp.com
+  - ifastgp.com.hk
+  - ifastnetwork.com
+  - ifastps.com.cn
+  - ifasttv.com

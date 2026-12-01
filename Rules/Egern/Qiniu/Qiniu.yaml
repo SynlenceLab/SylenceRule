@@ -1,0 +1,19 @@
+# NAME: Qiniu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc
+domain_suffix_set:
+  - qbox.me
+  - qiniu.com
+  - qiniucdn.com
+  - qiniudn.com
+  - qiniudns.com
+  - qiniup.com
+  - qnsdk.com
+  - qnssl.com
+  - staticfile.net
+  - staticfile.org

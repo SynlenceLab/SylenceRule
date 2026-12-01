@@ -1,0 +1,18 @@
+# NAME: Osu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 9
+# TOTAL: 9
+# SOURCES: dlc
+domain_set:
+  - a.ppy.sh
+  - assets.ppy.sh
+  - c.ppy.sh
+  - lazer.ppy.sh
+  - m1.ppy.sh
+  - notify.ppy.sh
+  - osu.ppy.sh
+  - sentry.ppy.sh
+  - spectator.ppy.sh

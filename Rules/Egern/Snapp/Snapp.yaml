@@ -1,0 +1,27 @@
+# NAME: Snapp
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 18
+# TOTAL: 18
+# SOURCES: dlc
+domain_suffix_set:
+  - cdnsnapptrip.com
+  - snapp-box.com
+  - snapp.cab
+  - snapp.doctor
+  - snapp.express
+  - snapp.ir
+  - snapp.ninja
+  - snapp.site
+  - snapp.supply
+  - snapp.taxi
+  - snapp.tech
+  - snappcloud.io
+  - snappfood.dev
+  - snappfood.ir
+  - snappmaps.ir
+  - snapproom.com
+  - snappshop.ir
+  - snapptrip.com

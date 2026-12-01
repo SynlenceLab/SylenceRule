@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# HOST-SUFFIX: 23
+# HOST-SUFFIX: 26
 # URL-REGEX: 1
-# TOTAL: 24
-# SOURCES: dlc
+# TOTAL: 27
+# SOURCES: dlc, lmfirefly
 HOST-SUFFIX,benghuai.com,Mihoyo
 HOST-SUFFIX,bh3.com,Mihoyo
 HOST-SUFFIX,bhsr.com,Mihoyo
@@ -16,6 +16,7 @@ HOST-SUFFIX,honkaistarrail.com,Mihoyo
 HOST-SUFFIX,hoyo.link,Mihoyo
 HOST-SUFFIX,hoyolab.com,Mihoyo
 HOST-SUFFIX,hoyoverse.com,Mihoyo
+HOST-SUFFIX,hygxbgd.com,Mihoyo
 HOST-SUFFIX,juequling.com,Mihoyo
 HOST-SUFFIX,mhystatic.com,Mihoyo
 HOST-SUFFIX,mhyurl.cn,Mihoyo
@@ -23,10 +24,12 @@ HOST-SUFFIX,mihayo.com,Mihoyo
 HOST-SUFFIX,mihayou.com,Mihoyo
 HOST-SUFFIX,mihoyo.com,Mihoyo
 HOST-SUFFIX,mihoyocg.com,Mihoyo
+HOST-SUFFIX,mihoyocloud.com,Mihoyo
 HOST-SUFFIX,mihoyogift.com,Mihoyo
 HOST-SUFFIX,mihoyomall.com,Mihoyo
 HOST-SUFFIX,miyoushe.com,Mihoyo
 HOST-SUFFIX,n0vadesktop.com,Mihoyo
+HOST-SUFFIX,starrails.com,Mihoyo
 HOST-SUFFIX,themisweeps.com,Mihoyo
 HOST-SUFFIX,yuanshen.com,Mihoyo
 HOST-SUFFIX,zenlesszonezero.com,Mihoyo

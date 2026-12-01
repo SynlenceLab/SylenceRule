@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
+# UPSTREAM: 2026-12-01
 # DOMAIN-SUFFIX: 19
 # TOTAL: 19
-# SOURCES: fork
+# SOURCES: dlc
 payload:
   - DOMAIN-SUFFIX,avstar01.me
   - DOMAIN-SUFFIX,avstar02.me

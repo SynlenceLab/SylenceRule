@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
+# UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 14
 # TOTAL: 14
-# SOURCES: fork
+# SOURCES: fork, lmfirefly
 HOST-SUFFIX,huangka.com,YiXiaKeJi
 HOST-SUFFIX,iyuezhang.net,YiXiaKeJi
 HOST-SUFFIX,miaokan.com,YiXiaKeJi

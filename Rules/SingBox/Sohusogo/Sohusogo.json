@@ -1,0 +1,19 @@
+{
+  "version": 5,
+  "rules": [
+    {
+      "domain_suffix": [
+        "go2map.com",
+        "sogo.com",
+        "sogou.com",
+        "sogoucdn.com",
+        "sohu-inc.com",
+        "sohu.com",
+        "sohucs.com",
+        "sohuno.com",
+        "sohurdc.com",
+        "v-56.com"
+      ]
+    }
+  ]
+}

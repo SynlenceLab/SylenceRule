@@ -1,0 +1,16 @@
+{
+  "version": 5,
+  "rules": [
+    {
+      "domain": [
+        "aida.googleapis.com",
+        "android.googlesource.com"
+      ],
+      "domain_suffix": [
+        "android",
+        "android.com",
+        "androidify.com"
+      ]
+    }
+  ]
+}

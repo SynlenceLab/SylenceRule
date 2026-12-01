@@ -1,0 +1,21 @@
+# NAME: Stripe
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-KEYWORD: 1
+# DOMAIN-SUFFIX: 9
+# TOTAL: 10
+# SOURCES: acl4ssr, dlc, fork
+domain_suffix_set:
+  - link.com
+  - stripe-terminal-local-reader.net
+  - stripe.com
+  - stripe.dev
+  - stripe.events
+  - stripe.global
+  - stripe.network
+  - stripeassets.com
+  - stripecdn.com
+domain_keyword_set:
+  - stripe

@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 18
 # TOTAL: 18
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 HOST-SUFFIX,bbf.org.cn,CNKI
 HOST-SUFFIX,bjsbnet.com,CNKI
 HOST-SUFFIX,chndoi.cn,CNKI

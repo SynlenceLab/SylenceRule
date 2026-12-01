@@ -1,0 +1,32 @@
+# NAME: Rarbg
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 23
+# TOTAL: 23
+# SOURCES: dlc, fork
+domain_suffix_set:
+  - dyncdn.me
+  - proxyrarbg.org
+  - rarbg.bypassed.org
+  - rarbg.is
+  - rarbg.link
+  - rarbg.me
+  - rarbg.to
+  - rarbg.unblocked.vc
+  - rarbgaccess.org
+  - rarbgaccessed.org
+  - rarbgget.org
+  - rarbggo.org
+  - rarbgmirror.com
+  - rarbgmirror.org
+  - rarbgmirror.xyz
+  - rarbgproxy.org
+  - rarbgprx.org
+  - rarbgs.com
+  - rarbgto.org
+  - rarbgunblock.com
+  - rarbgunblock.org
+  - rarbgunblocked.org
+  - rarbgway.org

@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-01
 # DOMAIN-SUFFIX: 518
 # TOTAL: 518
-# SOURCES: acl4ssr, fork
+# SOURCES: acl4ssr, fork, lmfirefly
 payload:
   - '+.0360.cn'
   - '+.0360.cn,360'

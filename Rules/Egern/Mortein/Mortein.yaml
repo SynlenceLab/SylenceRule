@@ -1,0 +1,20 @@
+# NAME: Mortein
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc
+domain_suffix_set:
+  - mortein.cn
+  - mortein.co.in
+  - mortein.co.nz
+  - mortein.co.za
+  - mortein.com
+  - mortein.com.au
+  - mortein.com.br
+  - mortein.com.ng
+  - mortein.com.pk
+  - morteincam.com
+  - pifpafarabia.com

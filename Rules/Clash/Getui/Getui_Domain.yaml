@@ -3,14 +3,30 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 7
-# TOTAL: 7
-# SOURCES: dlc
+# DOMAIN-SUFFIX: 23
+# TOTAL: 23
+# SOURCES: dlc, lmfirefly
 payload:
+  - '+.12322app.com'
+  - '+.abeacon.cn'
+  - '+.abeacon.com'
+  - '+.acloud.com'
+  - '+.applk.cn'
+  - '+.baywest.ac'
+  - '+.cooltui.com'
+  - '+.fangyi.cn'
+  - '+.ge.cn'
+  - '+.geatmap.com'
+  - '+.geindex.com'
   - '+.gepush.com'
+  - '+.geseek.com'
   - '+.getui.cn'
   - '+.getui.com'
   - '+.getui.net'
+  - '+.huadan.in'
   - '+.igehuo.com'
   - '+.igetui.com'
   - '+.igexin.com'
+  - '+.lmmindex.com'
+  - '+.pusure.com'
+  - '+.viyouhui.com'

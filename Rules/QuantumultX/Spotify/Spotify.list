@@ -5,12 +5,12 @@
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
 # HOST: 5
-# HOST-KEYWORD: 2
+# HOST-KEYWORD: 3
 # HOST-SUFFIX: 24
 # IP-CIDR: 2
 # USER-AGENT: 1
-# TOTAL: 34
-# SOURCES: acl4ssr, dlc, fork
+# TOTAL: 35
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 HOST,audio4-ak-spotify-com.akamaized.net,Spotify
 HOST,cdn-spotify-experiments.conductrics.com,Spotify
 HOST,heads-ak-spotify-com.akamaized.net,Spotify
@@ -41,6 +41,7 @@ HOST-SUFFIX,spotifynewsroom.jp,Spotify
 HOST-SUFFIX,spotilocal.com,Spotify
 HOST-SUFFIX,tospotify.com,Spotify
 HOST-KEYWORD,-spotify-,Spotify
+HOST-KEYWORD,-spotify-com,Spotify
 HOST-KEYWORD,spotify,Spotify
 IP-CIDR,35.186.224.47/32,Spotify
 IP-CIDR,104.154.127.126/32,Spotify

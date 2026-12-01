@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-01
 # DOMAIN-SUFFIX: 39
 # TOTAL: 39
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 payload:
   - '+.8008205555.cn'
   - '+.8008205555.com'

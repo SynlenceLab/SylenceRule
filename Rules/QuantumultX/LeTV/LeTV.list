@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 13
 # TOTAL: 13
-# SOURCES: acl4ssr, fork
+# SOURCES: acl4ssr, fork, lmfirefly
 HOST-SUFFIX,le.com,LeTV
 HOST-SUFFIX,lecloud.com,LeTV
 HOST-SUFFIX,lelecdn.com,LeTV

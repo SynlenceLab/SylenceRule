@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 23
 # TOTAL: 23
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 HOST-SUFFIX,atomgit.com,CSDN
 HOST-SUFFIX,codechina.net,CSDN
 HOST-SUFFIX,csdn.com,CSDN

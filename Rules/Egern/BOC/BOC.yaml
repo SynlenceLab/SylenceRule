@@ -1,0 +1,32 @@
+# NAME: BOC
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/a1/36/34a136e3-8db4-f13d-8e66-befc31a77f4f/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 22
+# TOTAL: 22
+# SOURCES: dlc, fork, lmfirefly
+domain_suffix_set:
+  - bank-of-china.com
+  - bankofchina.com
+  - boc.cn
+  - bocamchina.com
+  - bocaviation.com
+  - boccfc.cc
+  - boccfc.cn
+  - bocfullertonbank.com
+  - bocgi.com
+  - bocgins.com
+  - bochk.com
+  - bochkonline.com
+  - bocichina.cn
+  - bocichina.com
+  - bocichina.com.cn
+  - bocifunds.cn
+  - bocifunds.com
+  - bocifunds.com.cn
+  - bocigroup.com
+  - bocim.com
+  - bocservices.com.cn
+  - ftcwifi.com

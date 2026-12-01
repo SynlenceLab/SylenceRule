@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 40
 # TOTAL: 40
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 HOST-SUFFIX,apple-cloudkit.com,AppleDev
 HOST-SUFFIX,apple-mapkit.com,AppleDev
 HOST-SUFFIX,apple.com.akadns.net,AppleDev

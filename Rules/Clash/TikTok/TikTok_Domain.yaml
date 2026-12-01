@@ -4,12 +4,12 @@
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
 # DOMAIN: 8
-# DOMAIN-KEYWORD: 2
-# DOMAIN-SUFFIX: 50
+# DOMAIN-KEYWORD: 3
+# DOMAIN-SUFFIX: 51
 # PROCESS-NAME: 1
 # USER-AGENT: 1
-# TOTAL: 62
-# SOURCES: acl4ssr, dlc, fork
+# TOTAL: 64
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - 'lf16-effectcdn.byteeffecttos-g.com'
   - 'lf16-pkgcdn.pitaya-clientai.com'
@@ -26,6 +26,7 @@ payload:
   - '+.capcut.com'
   - '+.capcutapi.com'
   - '+.capcutapi.us'
+  - '+.capcutcdn-us.com'
   - '+.capcutstatic.com'
   - '+.ibytedtos.com'
   - '+.ibyteimg.com'

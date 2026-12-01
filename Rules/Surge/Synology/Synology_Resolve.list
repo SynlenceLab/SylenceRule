@@ -6,9 +6,9 @@
 # UPSTREAM: 2026-12-01
 # DOMAIN: 1
 # DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 25
-# TOTAL: 27
-# SOURCES: dlc, fork
+# DOMAIN-SUFFIX: 30
+# TOTAL: 32
+# SOURCES: dlc, fork, lmfirefly
 DOMAIN,d2f0395ykn6hxb.cloudfront.net
 DOMAIN-SUFFIX,diskstation.me
 DOMAIN-SUFFIX,dscloud.biz
@@ -33,6 +33,11 @@ DOMAIN-SUFFIX,synodns.com
 DOMAIN-SUFFIX,synology.cn
 DOMAIN-SUFFIX,synology.com
 DOMAIN-SUFFIX,synology.me
+DOMAIN-SUFFIX,synologycare.cn
 DOMAIN-SUFFIX,synologydownload.com
+DOMAIN-SUFFIX,synologyssb.cn
+DOMAIN-SUFFIX,synologyssb.com
 DOMAIN-SUFFIX,synologyupdate.com
+DOMAIN-SUFFIX,synosh.cn
+DOMAIN-SUFFIX,synozh.cn
 DOMAIN-KEYWORD,synology

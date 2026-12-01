@@ -5,6 +5,6 @@
 # UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 2
 # TOTAL: 2
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 HOST-SUFFIX,op.gg,OP
 HOST-SUFFIX,opgg-static.akamaized.net,OP

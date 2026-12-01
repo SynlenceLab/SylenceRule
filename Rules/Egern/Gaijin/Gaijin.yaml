@@ -1,0 +1,23 @@
+# NAME: Gaijin
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/cc/84/2d/cc842dcd-ccc5-f1b5-d224-a25d0e46fb24/AppIcon-0-1x_U007epad-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+domain_suffix_set:
+  - acesofthunder.net
+  - activematter.game
+  - artstorm.com
+  - crossout.net
+  - crsed.net
+  - cubicodyssey.game
+  - enlisted.net
+  - gaijin.net
+  - gaijinent.com
+  - modernwarships.com
+  - star-conflict.com
+  - warthunder.com
+  - wtmobile.com

@@ -5,7 +5,7 @@
 # UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 10
 # TOTAL: 10
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 HOST-SUFFIX,8btc.com,8btc
 HOST-SUFFIX,8btc.com,8btc,8btc
 HOST-SUFFIX,bystack.com,8btc

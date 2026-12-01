@@ -2,8 +2,8 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
+# UPSTREAM: 2026-12-01
 # DOMAIN-SUFFIX: 1
 # TOTAL: 1
-# SOURCES: fork
+# SOURCES: fork, lmfirefly
 DOMAIN-SUFFIX,americasvoice.news

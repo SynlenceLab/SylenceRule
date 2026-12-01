@@ -5,7 +5,7 @@
 # UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 18
 # TOTAL: 18
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 HOST-SUFFIX,huffingtonpost.ca,Huffpost
 HOST-SUFFIX,huffingtonpost.co.uk,Huffpost
 HOST-SUFFIX,huffingtonpost.co.za,Huffpost

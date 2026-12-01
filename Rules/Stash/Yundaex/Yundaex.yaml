@@ -1,0 +1,18 @@
+# NAME: Yundaex
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+payload:
+  - DOMAIN-SUFFIX,udalogistic.cn
+  - DOMAIN-SUFFIX,udalogistic.com
+  - DOMAIN-SUFFIX,ydsys.cn
+  - DOMAIN-SUFFIX,yunda56.com
+  - DOMAIN-SUFFIX,yundaex.cn
+  - DOMAIN-SUFFIX,yundaex.com
+  - DOMAIN-SUFFIX,yundalog.com
+  - DOMAIN-SUFFIX,yundaltl.com
+  - DOMAIN-SUFFIX,yundasys.com

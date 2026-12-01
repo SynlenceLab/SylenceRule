@@ -11,7 +11,7 @@
 # IP-CIDR6: 1
 # USER-AGENT: 7
 # TOTAL: 193
-# SOURCES: acl4ssr, dlc, fork
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 DOMAIN,yt3.googleusercontent.com
 DOMAIN-SUFFIX,ggpht.cn
 DOMAIN-SUFFIX,ggpht.com

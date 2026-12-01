@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
+# UPSTREAM: 2026-12-01
 # DOMAIN-SUFFIX: 17
 # TOTAL: 17
-# SOURCES: fork
+# SOURCES: fork, lmfirefly
 DOMAIN-SUFFIX,afdvr.cc
 DOMAIN-SUFFIX,aiwei365.com.cn
 DOMAIN-SUFFIX,aiwei365.net.cn

@@ -1,0 +1,25 @@
+# NAME: Hdrezka
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: dlc
+domain_suffix_set:
+  - hdrezka-home.tv
+  - hdrezka.ac
+  - hdrezka.ag
+  - hdrezka.cm
+  - hdrezka.co
+  - hdrezka.me
+  - hdrezka.org
+  - hdrezka.site
+  - hdrzk.org
+  - rezka.ag
+  - rezka.fi
+  - static.voidboost.com
+  - statichdrezka.ac
+  - stream.voidboost.cc
+  - stream.voidboost.one
+  - voidslam.org

@@ -1,0 +1,22 @@
+# NAME: JueJin
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f0/60/8e/f0608ecb-4fa4-4783-467c-869135418609/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc, fork, lmfirefly
+domain_suffix_set:
+  - juejin.cn
+  - juejin.im
+  - p1-juejin.byteimg.com
+  - p2-juejin.byteimg.com
+  - p3-juejin.byteimg.com
+  - p4-juejin.byteimg.com
+  - p5-juejin.byteimg.com
+  - p6-juejin.byteimg.com
+  - p7-juejin.byteimg.com
+  - p8-juejin.byteimg.com
+  - p9-juejin.byteimg.com
+  - xitu.io

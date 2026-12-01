@@ -1,0 +1,18 @@
+# NAME: Matrix
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+domain_suffix_set:
+  - arewereadyyet.com
+  - cinny.in
+  - element.io
+  - fluffychat.im
+  - matrix.org
+  - matrix.to
+  - modular.im
+  - riot.im
+  - vector.im

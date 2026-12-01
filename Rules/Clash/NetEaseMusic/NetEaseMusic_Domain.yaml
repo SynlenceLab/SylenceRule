@@ -9,7 +9,7 @@
 # IP-CIDR: 18
 # USER-AGENT: 2
 # TOTAL: 30
-# SOURCES: acl4ssr, fork
+# SOURCES: acl4ssr, fork, lmfirefly
 payload:
   - 'netease.ugcvideoss.ourdvs.com'
   - '+.163yun.com'

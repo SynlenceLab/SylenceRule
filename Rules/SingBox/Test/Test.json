@@ -1,0 +1,13 @@
+{
+  "version": 5,
+  "rules": [
+    {
+      "domain": [
+        "test.example.com"
+      ],
+      "ip_cidr": [
+        "127.0.0.0/8"
+      ]
+    }
+  ]
+}

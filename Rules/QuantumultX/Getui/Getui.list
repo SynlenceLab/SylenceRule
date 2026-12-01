@@ -3,13 +3,29 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# HOST-SUFFIX: 7
-# TOTAL: 7
-# SOURCES: dlc
+# HOST-SUFFIX: 23
+# TOTAL: 23
+# SOURCES: dlc, lmfirefly
+HOST-SUFFIX,12322app.com,Getui
+HOST-SUFFIX,abeacon.cn,Getui
+HOST-SUFFIX,abeacon.com,Getui
+HOST-SUFFIX,acloud.com,Getui
+HOST-SUFFIX,applk.cn,Getui
+HOST-SUFFIX,baywest.ac,Getui
+HOST-SUFFIX,cooltui.com,Getui
+HOST-SUFFIX,fangyi.cn,Getui
+HOST-SUFFIX,ge.cn,Getui
+HOST-SUFFIX,geatmap.com,Getui
+HOST-SUFFIX,geindex.com,Getui
 HOST-SUFFIX,gepush.com,Getui
+HOST-SUFFIX,geseek.com,Getui
 HOST-SUFFIX,getui.cn,Getui
 HOST-SUFFIX,getui.com,Getui
 HOST-SUFFIX,getui.net,Getui
+HOST-SUFFIX,huadan.in,Getui
 HOST-SUFFIX,igehuo.com,Getui
 HOST-SUFFIX,igetui.com,Getui
 HOST-SUFFIX,igexin.com,Getui
+HOST-SUFFIX,lmmindex.com,Getui
+HOST-SUFFIX,pusure.com,Getui
+HOST-SUFFIX,viyouhui.com,Getui

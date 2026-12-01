@@ -1,0 +1,14 @@
+# NAME: Claude
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 2
+# TOTAL: 3
+# SOURCES: acl4ssr, fork
+domain_set:
+  - cdn.usefathom.com
+domain_suffix_set:
+  - anthropic.com
+  - claude.ai

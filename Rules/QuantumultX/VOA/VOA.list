@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
-# HOST-SUFFIX: 51
-# TOTAL: 51
-# SOURCES: fork
+# UPSTREAM: 2026-12-01
+# HOST-SUFFIX: 48
+# TOTAL: 48
+# SOURCES: dlc
 HOST-SUFFIX,amerikaninsesi.com,VOA
 HOST-SUFFIX,amerikaninsesi.org,VOA
 HOST-SUFFIX,amerikaovozi.com,VOA
@@ -24,9 +24,7 @@ HOST-SUFFIX,pashtovoa.com,VOA
 HOST-SUFFIX,persagg.com,VOA
 HOST-SUFFIX,radiyoyacuvoa.com,VOA
 HOST-SUFFIX,urduvoa.com,VOA
-HOST-SUFFIX,voa-11.akacast.akamaistream.net,VOA
 HOST-SUFFIX,voa.gov,VOA
-HOST-SUFFIX,voa.mobi,VOA
 HOST-SUFFIX,voaafaanoromoo.com,VOA
 HOST-SUFFIX,voaafrique.com,VOA
 HOST-SUFFIX,voabambara.com,VOA
@@ -34,7 +32,6 @@ HOST-SUFFIX,voabangla.com,VOA
 HOST-SUFFIX,voacambodia.com,VOA
 HOST-SUFFIX,voacantonese.com,VOA
 HOST-SUFFIX,voachinese.com,VOA
-HOST-SUFFIX,voachineseblog.com,VOA
 HOST-SUFFIX,voadeewanews.com,VOA
 HOST-SUFFIX,voadeewaradio.com,VOA
 HOST-SUFFIX,voahausa.com,VOA

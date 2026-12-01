@@ -1,0 +1,21 @@
+{
+  "version": 5,
+  "rules": [
+    {
+      "domain_suffix": [
+        "botmechanic.io",
+        "ceosummit.ru",
+        "mind-box.ru",
+        "mindbox-notifications.ru",
+        "mindbox.cloud",
+        "mindbox.group",
+        "mindbox.ru",
+        "mindbox.site",
+        "mindbox.so",
+        "popmechanic.io",
+        "popmechanic.ru",
+        "summitceo.ru"
+      ]
+    }
+  ]
+}

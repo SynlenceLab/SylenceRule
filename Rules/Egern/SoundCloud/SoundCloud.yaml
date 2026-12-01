@@ -1,0 +1,17 @@
+# NAME: SoundCloud
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/6a/3d/896a3db9-77eb-d7c4-90b3-e5d906811af5/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 4
+# USER-AGENT: 1
+# TOTAL: 5
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
+domain_suffix_set:
+  - p-cdn.us
+  - sndcdn.com
+  - soundcloud.cloud
+  - soundcloud.com
+user_agent_set:
+  - "SoundCloud*"

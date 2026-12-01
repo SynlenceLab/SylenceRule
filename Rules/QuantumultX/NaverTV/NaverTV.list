@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
+# UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 2
 # USER-AGENT: 1
 # TOTAL: 3
-# SOURCES: fork
+# SOURCES: fork, lmfirefly
 HOST-SUFFIX,naver.com,NaverTV
 HOST-SUFFIX,smartmediarep.com,NaverTV
 USER-AGENT,Naver%20TV*,NaverTV

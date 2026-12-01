@@ -1,0 +1,44 @@
+# NAME: DMM
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/e7/03/79e70391-c433-aec0-6d08-2250635d50bd/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 29
+# IP-CIDR: 2
+# TOTAL: 31
+# SOURCES: acl4ssr, dlc, fork
+no_resolve: true
+domain_suffix_set:
+  - akabeesoft2.com
+  - akabeesoft3.com
+  - akatsukiworks.com
+  - alicesoft.com
+  - api-p.videomarket.jp
+  - bluekai.com
+  - cosmiccute.com
+  - ddo.jp
+  - dmm-extension.com
+  - dmm.co.jp
+  - dmm.com
+  - dmm.hk
+  - dmmapis.com
+  - dmmrex.com
+  - fanza.jp
+  - fout.jp
+  - gmossp-sp.jp
+  - hibiki-site.com
+  - i-mobile.co.jp
+  - im-apps.net
+  - impact-ad.jp
+  - ladsp.com
+  - microad.co.jp
+  - microad.jp
+  - minori.ph
+  - navismithapis-cdn.com
+  - socdm.com
+  - tenco.cc
+  - wheel-soft.com
+ip_cidr_set:
+  - 125.6.189.7/32
+  - 203.104.209.7/32

@@ -1,0 +1,14 @@
+# NAME: CGB
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/45/03/e5450317-a7c2-14de-a332-a6d9d2b4a7da/AppIcon-1x_U007emarketing-0-8-0-sRGB-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: fork, lmfirefly
+domain_suffix_set:
+  - 95508.com
+  - cgbchina.cn
+  - cgbchina.com.cn
+  - gdb.com.cn

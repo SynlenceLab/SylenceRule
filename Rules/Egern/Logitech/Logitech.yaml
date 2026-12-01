@@ -1,0 +1,22 @@
+# NAME: Logitech
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc, fork
+domain_suffix_set:
+  - logi.com
+  - logicool.co.jp
+  - logicoolg.com
+  - logitech.biz
+  - logitech.com
+  - logitech.com.cn
+  - logitech.fr
+  - logitech.io
+  - logitechg.com
+  - logitechg.com.cn
+  - logitechg.fr
+  - logitechio.com.cn
+  - worldsfastestgamer.net

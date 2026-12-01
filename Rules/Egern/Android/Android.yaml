@@ -1,0 +1,17 @@
+# NAME: Android
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/android.svg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 3
+# TOTAL: 5
+# SOURCES: dlc, fork
+domain_set:
+  - aida.googleapis.com
+  - android.googlesource.com
+domain_suffix_set:
+  - android
+  - android.com
+  - androidify.com

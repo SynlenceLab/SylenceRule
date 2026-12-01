@@ -9,7 +9,7 @@
 # URL-REGEX: 1
 # USER-AGENT: 1
 # TOTAL: 238
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 payload:
   - '+.112263.com'
   - '+.20thcenturystudios.com'

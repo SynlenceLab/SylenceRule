@@ -4,10 +4,10 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/2a/b1/a32ab1e5-cd01-25e3-723a-d8fd05d35089/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 2595
+# DOMAIN-SUFFIX: 2601
 # IP-CIDR: 20
-# TOTAL: 2615
-# SOURCES: acl4ssr, dlc, fork
+# TOTAL: 2621
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - DOMAIN-SUFFIX,001dl.cn
   - DOMAIN-SUFFIX,002dl.cn
@@ -1016,6 +1016,7 @@ payload:
   - DOMAIN-SUFFIX,qcloudcdn.cn
   - DOMAIN-SUFFIX,qcloudcdn.com
   - DOMAIN-SUFFIX,qcloudcdn.com.cn
+  - DOMAIN-SUFFIX,qcloudcdn.中国
   - DOMAIN-SUFFIX,qcloudcdnsrc.com
   - DOMAIN-SUFFIX,qcloudcdntest.cn
   - DOMAIN-SUFFIX,qcloudcjgj.cn
@@ -1106,6 +1107,7 @@ payload:
   - DOMAIN-SUFFIX,qq.wang
   - DOMAIN-SUFFIX,qq.xn--fiqs8s
   - DOMAIN-SUFFIX,qq.zone
+  - DOMAIN-SUFFIX,qq.中国
   - DOMAIN-SUFFIX,qqbrowser.mobi
   - DOMAIN-SUFFIX,qqcfw.net
   - DOMAIN-SUFFIX,qqclass.com
@@ -1145,6 +1147,7 @@ payload:
   - DOMAIN-SUFFIX,qqwebapp.com
   - DOMAIN-SUFFIX,qqwiki.com
   - DOMAIN-SUFFIX,qqwinner.com
+  - DOMAIN-SUFFIX,qq邮箱.中国
   - DOMAIN-SUFFIX,qrobot.com
   - DOMAIN-SUFFIX,qstatic.com
   - DOMAIN-SUFFIX,qtslog.com
@@ -2206,6 +2209,7 @@ payload:
   - DOMAIN-SUFFIX,trpc.center
   - DOMAIN-SUFFIX,trpc.group
   - DOMAIN-SUFFIX,trpc.tech
+  - DOMAIN-SUFFIX,trpc.中国
   - DOMAIN-SUFFIX,trtccloud.com
   - DOMAIN-SUFFIX,trtccloud.net
   - DOMAIN-SUFFIX,trtcrecover.com
@@ -2604,6 +2608,8 @@ payload:
   - DOMAIN-SUFFIX,zw-tencentclb.work
   - DOMAIN-SUFFIX,zxgcloud.com
   - DOMAIN-SUFFIX,zxgstock.com
+  - DOMAIN-SUFFIX,云游明长城.cn
+  - DOMAIN-SUFFIX,腾讯.中国
   - IP-CIDR,27.159.95.0/32
   - IP-CIDR,58.58.81.129/32
   - IP-CIDR,101.32.104.4/32

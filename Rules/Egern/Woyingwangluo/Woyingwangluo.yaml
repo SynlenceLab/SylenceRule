@@ -1,0 +1,20 @@
+# NAME: Woyingwangluo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: lmfirefly
+domain_suffix_set:
+  - alltuu.cn
+  - alltuu.com
+  - guituu.com
+  - piufoto.com
+  - piuphoto.com
+  - showmephoto.com
+  - singaphoto.com
+  - tupianzhibo.com
+  - vphant.cn
+  - vphant.com
+  - xxalbum.com

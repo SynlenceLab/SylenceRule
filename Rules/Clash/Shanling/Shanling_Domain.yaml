@@ -2,10 +2,13 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
-# DOMAIN-SUFFIX: 2
-# TOTAL: 2
-# SOURCES: fork
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: fork, lmfirefly
 payload:
   - '+.onixhiend.com'
   - '+.shanling.com'
+  - '+.山灵.com'
+  - '+.山灵数码.com'
+  - '+.山灵音响.com'

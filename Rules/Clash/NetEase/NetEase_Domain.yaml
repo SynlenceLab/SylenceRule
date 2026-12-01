@@ -5,10 +5,10 @@
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 125
+# DOMAIN-SUFFIX: 137
 # IP-CIDR: 28
-# TOTAL: 154
-# SOURCES: acl4ssr, dlc, fork
+# TOTAL: 166
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - 'netease.ugcvideoss.ourdvs.com'
   - '+.126.am'
@@ -136,3 +136,15 @@ payload:
   - '+.yunxinvideo.com'
   - '+.yysls.cn'
   - '+.zhuanzfx.com'
+  - '+.大话西游.cn'
+  - '+.大话西游.com'
+  - '+.大话西游.net'
+  - '+.大话西游.中国'
+  - '+.梦幻西游.cn'
+  - '+.梦幻西游.com'
+  - '+.梦幻西游.net'
+  - '+.梦幻西游.中国'
+  - '+.飞飞.cn'
+  - '+.飞飞.com'
+  - '+.飞飞.net'
+  - '+.飞飞.中国'

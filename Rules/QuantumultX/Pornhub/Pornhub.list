@@ -3,15 +3,17 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# HOST-SUFFIX: 9
-# TOTAL: 9
-# SOURCES: acl4ssr, dlc
+# HOST-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: acl4ssr, dlc, lmfirefly
 HOST-SUFFIX,gaytube.com,Pornhub
 HOST-SUFFIX,phncdn.com,Pornhub
 HOST-SUFFIX,phprcdn.com,Pornhub
+HOST-SUFFIX,porhub.com,Pornhub
 HOST-SUFFIX,porngub.com,Pornhub
 HOST-SUFFIX,pornhub-deutsch.net,Pornhub
 HOST-SUFFIX,pornhub.com,Pornhub
 HOST-SUFFIX,pornhub.org,Pornhub
 HOST-SUFFIX,pornhubapparel.com,Pornhub
 HOST-SUFFIX,pornhubpremium.com,Pornhub
+HOST-SUFFIX,pronstore.com,Pornhub

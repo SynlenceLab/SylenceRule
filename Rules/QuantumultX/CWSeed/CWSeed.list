@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
+# UPSTREAM: 2026-12-01
 # HOST: 2
 # HOST-SUFFIX: 3
 # TOTAL: 5
-# SOURCES: fork
+# SOURCES: fork, lmfirefly
 HOST,cwtv-amd-akamai.akamaized.net,CWSeed
 HOST,edge.cwtv-vod-ext.top.comcast.net,CWSeed
 HOST-SUFFIX,cwseed.com,CWSeed

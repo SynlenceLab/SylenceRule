@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/a4/cc/24a4ccc5-3fad-9236-e301-272b4838e640/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
-# HOST-SUFFIX: 29
-# TOTAL: 29
-# SOURCES: fork
+# UPSTREAM: 2026-12-01
+# HOST-SUFFIX: 39
+# TOTAL: 39
+# SOURCES: dlc
 HOST-SUFFIX,c-ctrip.com,XieCheng
 HOST-SUFFIX,colinker.com,XieCheng
 HOST-SUFFIX,ctrip.cn,XieCheng
@@ -19,6 +19,10 @@ HOST-SUFFIX,ctrip.my,XieCheng
 HOST-SUFFIX,ctrip.sg,XieCheng
 HOST-SUFFIX,ctripbiz.com,XieCheng
 HOST-SUFFIX,ctripbuy.hk,XieCheng
+HOST-SUFFIX,ctripgslb.cn,XieCheng
+HOST-SUFFIX,ctripgslb.com,XieCheng
+HOST-SUFFIX,ctripgslb.com.cn,XieCheng
+HOST-SUFFIX,ctripgslb.net,XieCheng
 HOST-SUFFIX,ctripteam.com,XieCheng
 HOST-SUFFIX,doticloud.com,XieCheng
 HOST-SUFFIX,easytrip.com,XieCheng
@@ -26,6 +30,11 @@ HOST-SUFFIX,hhtravel.com,XieCheng
 HOST-SUFFIX,hhtravel.com.tw,XieCheng
 HOST-SUFFIX,izuchebao.com,XieCheng
 HOST-SUFFIX,lvtds.com,XieCheng
+HOST-SUFFIX,opsai.cn,XieCheng
+HOST-SUFFIX,qunaer.com,XieCheng
+HOST-SUFFIX,qunar.com,XieCheng
+HOST-SUFFIX,qunarcdn.com,XieCheng
+HOST-SUFFIX,qunarzz.com,XieCheng
 HOST-SUFFIX,shuntu.cn,XieCheng
 HOST-SUFFIX,skysea.com,XieCheng
 HOST-SUFFIX,suanya.cn,XieCheng
@@ -34,5 +43,6 @@ HOST-SUFFIX,tieyou.com,XieCheng
 HOST-SUFFIX,toptown.cn,XieCheng
 HOST-SUFFIX,toursbms.com,XieCheng
 HOST-SUFFIX,trip.com,XieCheng
+HOST-SUFFIX,tripcdn.cn,XieCheng
 HOST-SUFFIX,tripcdn.com,XieCheng
 HOST-SUFFIX,vipdlt.com,XieCheng

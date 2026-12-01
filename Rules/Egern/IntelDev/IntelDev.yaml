@@ -1,0 +1,26 @@
+# NAME: IntelDev
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 17
+# TOTAL: 17
+# SOURCES: dlc
+domain_suffix_set:
+  - 01.org
+  - acpica.com
+  - clearlinux.org
+  - hyperscan.io
+  - intellinuxgraphics.com
+  - intellinuxgraphics.net
+  - oneapi.com
+  - oneapi.io
+  - opencas.io
+  - opendroneid.org
+  - openvino.ai
+  - openvinotoolkit.org
+  - ospray.net
+  - ospray.org
+  - renderingtoolkit.org
+  - snap-telemetry.io
+  - universalscalablefirmware.org

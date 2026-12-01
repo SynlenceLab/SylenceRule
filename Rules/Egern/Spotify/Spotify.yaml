@@ -1,0 +1,54 @@
+# NAME: Spotify
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/53/3e/7b533e8e-b429-5460-f900-26ce1f64b202/AppIcon-0-1x_U007ephone-0-1-0-85-220-0.jpeg/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 5
+# DOMAIN-KEYWORD: 3
+# DOMAIN-SUFFIX: 24
+# IP-CIDR: 2
+# USER-AGENT: 1
+# TOTAL: 35
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
+no_resolve: true
+domain_set:
+  - audio4-ak-spotify-com.akamaized.net
+  - cdn-spotify-experiments.conductrics.com
+  - heads-ak-spotify-com.akamaized.net
+  - spotify.map.fastly.net
+  - spotify.map.fastlylb.net
+domain_suffix_set:
+  - audio-ak-spotify-com.akamaized.net
+  - byspotify.com
+  - heads4-ak-spotify-com.akamaized.net
+  - lifeatspotify.com
+  - pscdn.co
+  - scdn.co
+  - spoti.fi
+  - spotify-com.akamaized.net
+  - spotify-everywhere.com
+  - spotify.app.link
+  - spotify.com
+  - spotify.com.edgesuite.net
+  - spotify.design
+  - spotify.link
+  - spotifycdn.com
+  - spotifycdn.net
+  - spotifycharts.com
+  - spotifycodes.com
+  - spotifyforbrands.com
+  - spotifyforvendors.com
+  - spotifyjobs.com
+  - spotifynewsroom.jp
+  - spotilocal.com
+  - tospotify.com
+domain_keyword_set:
+  - -spotify-
+  - -spotify-com
+  - spotify
+ip_cidr_set:
+  - 104.154.127.126/32
+  - 35.186.224.47/32
+user_agent_set:
+  - "Spotify*"

@@ -7,7 +7,7 @@
 # DOMAIN-SUFFIX: 4
 # USER-AGENT: 2
 # TOTAL: 6
-# SOURCES: acl4ssr, dlc, fork
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 DOMAIN-SUFFIX,tidal-cms.s3.amazonaws.com
 DOMAIN-SUFFIX,tidal.com
 DOMAIN-SUFFIX,tidalhifi.com

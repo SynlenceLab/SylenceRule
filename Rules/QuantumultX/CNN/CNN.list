@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 9
 # TOTAL: 9
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 HOST-SUFFIX,cnn.com,CNN
 HOST-SUFFIX,cnn.io,CNN
 HOST-SUFFIX,cnn.it,CNN

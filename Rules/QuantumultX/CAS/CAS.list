@@ -5,7 +5,7 @@
 # UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 44
 # TOTAL: 44
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 HOST-SUFFIX,acas.ac.cn,CAS
 HOST-SUFFIX,agklab.cn,CAS
 HOST-SUFFIX,berlin8.org,CAS

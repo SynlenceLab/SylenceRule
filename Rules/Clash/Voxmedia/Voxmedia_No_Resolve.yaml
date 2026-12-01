@@ -5,7 +5,7 @@
 # UPSTREAM: 2026-12-01
 # DOMAIN-SUFFIX: 16
 # TOTAL: 16
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 payload:
   - DOMAIN-SUFFIX,cstatic.net
   - DOMAIN-SUFFIX,curbed.com

@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 12
 # TOTAL: 12
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 HOST-SUFFIX,afpchinesesports.com,Hupu
 HOST-SUFFIX,goalhi.cn,Hupu
 HOST-SUFFIX,hellof1.com,Hupu

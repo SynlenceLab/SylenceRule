@@ -1,0 +1,25 @@
+# NAME: Japonx
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-KEYWORD: 2
+# DOMAIN-SUFFIX: 12
+# TOTAL: 14
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
+domain_suffix_set:
+  - japonx.com
+  - japonx.net
+  - japonx.tv
+  - japonx.vip
+  - japronx.com
+  - japronx.net
+  - japronx.tv
+  - japronx.vip
+  - x18r.co
+  - x18r.com
+  - z18r.co
+  - z18r.com
+domain_keyword_set:
+  - japonx
+  - japronx

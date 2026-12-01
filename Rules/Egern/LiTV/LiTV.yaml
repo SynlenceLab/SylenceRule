@@ -1,0 +1,23 @@
+# NAME: LiTV
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 9
+# DOMAIN-SUFFIX: 3
+# TOTAL: 12
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
+domain_set:
+  - litvfreemobile-hichannel.cdn.hinet.net
+  - ntdfreemobile-tgc.cdn.hinet.net
+  - ntdfreepc-tgc.cdn.hinet.net
+  - ntdfreetv-tgc.cdn.hinet.net
+  - ntdfreevcpc-tgc.cdn.hinet.net
+  - ntdofifreemobile-tgc.cdn.hinet.net
+  - ntdofifreepc-tgc.cdn.hinet.net
+  - ntdofifreetv-tgc.cdn.hinet.net
+  - ntdofifreevcpc-tgc.cdn.hinet.net
+domain_suffix_set:
+  - litv.tv
+  - litvfreepc.akamaized.net
+  - ofiii.com

@@ -4,13 +4,16 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/bd/08/78bd08fc-8f6c-be2b-7ea4-59483f77d373/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# DOMAIN: 6
-# DOMAIN-SUFFIX: 1035
+# DOMAIN: 8
+# DOMAIN-KEYWORD: 1
+# DOMAIN-SUFFIX: 1061
 # IP-CIDR: 1
 # USER-AGENT: 1
-# TOTAL: 1043
-# SOURCES: acl4ssr, dlc, fork
+# TOTAL: 1072
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 DOMAIN,bytedance.map.fastly.net
+DOMAIN,lf16-effectcdn.byteeffecttos-g.com
+DOMAIN,lf16-pkgcdn.pitaya-clientai.com
 DOMAIN,p16-tiktokcdn-com.akamaized.net
 DOMAIN,roovza-launches.appsflyersdk.com
 DOMAIN,roovza.inapps.appsflyersdk.com
@@ -95,6 +98,8 @@ DOMAIN-SUFFIX,bfcdnrd.com
 DOMAIN-SUFFIX,bfcdnsc.com
 DOMAIN-SUFFIX,bhgslb.com
 DOMAIN-SUFFIX,bhgtm.com
+DOMAIN-SUFFIX,blkcan.cn
+DOMAIN-SUFFIX,blkcan.com
 DOMAIN-SUFFIX,blmpb.com
 DOMAIN-SUFFIX,boxdouyin.com
 DOMAIN-SUFFIX,bpgslbcn.com
@@ -200,6 +205,7 @@ DOMAIN-SUFFIX,byteimgc.com
 DOMAIN-SUFFIX,byteinspire.cn
 DOMAIN-SUFFIX,byteinspire.com
 DOMAIN-SUFFIX,byteintl.net
+DOMAIN-SUFFIX,byteintlapi.com
 DOMAIN-SUFFIX,bytelb.com
 DOMAIN-SUFFIX,bytelb.net
 DOMAIN-SUFFIX,bytelb000.net
@@ -253,7 +259,10 @@ DOMAIN-SUFFIX,cache4ever.com
 DOMAIN-SUFFIX,cache666.com
 DOMAIN-SUFFIX,capcut.cn
 DOMAIN-SUFFIX,capcut.com
+DOMAIN-SUFFIX,capcutapi.com
+DOMAIN-SUFFIX,capcutapi.us
 DOMAIN-SUFFIX,capcutcdn-us.com
+DOMAIN-SUFFIX,capcutstatic.com
 DOMAIN-SUFFIX,capturetheflag.fun
 DOMAIN-SUFFIX,cdn-build.com
 DOMAIN-SUFFIX,cdn-build.net
@@ -332,6 +341,7 @@ DOMAIN-SUFFIX,douyinstatic.com
 DOMAIN-SUFFIX,douyinvideo.net
 DOMAIN-SUFFIX,douyinvod.com
 DOMAIN-SUFFIX,draftstatic.com
+DOMAIN-SUFFIX,dreamina.cn
 DOMAIN-SUFFIX,druid.vip
 DOMAIN-SUFFIX,duoshan.com
 DOMAIN-SUFFIX,dycloud.run
@@ -347,6 +357,8 @@ DOMAIN-SUFFIX,ecombdstatic.com
 DOMAIN-SUFFIX,ecombdvod.com
 DOMAIN-SUFFIX,edge-byted.com
 DOMAIN-SUFFIX,edgeceler.com
+DOMAIN-SUFFIX,editorjianying.com
+DOMAIN-SUFFIX,editorjianyingk.com
 DOMAIN-SUFFIX,emr-volces.com
 DOMAIN-SUFFIX,faceu.com
 DOMAIN-SUFFIX,faceu.com.cn
@@ -426,6 +438,11 @@ DOMAIN-SUFFIX,hapierxia.com
 DOMAIN-SUFFIX,hapipixia.com
 DOMAIN-SUFFIX,hapiyixia.com
 DOMAIN-SUFFIX,healthybaike.com
+DOMAIN-SUFFIX,heiguantou.cn
+DOMAIN-SUFFIX,hey-can.cn
+DOMAIN-SUFFIX,hey-can.com
+DOMAIN-SUFFIX,hey-creator.cn
+DOMAIN-SUFFIX,hey-creator.com
 DOMAIN-SUFFIX,heycan.com
 DOMAIN-SUFFIX,hi-butterfly.cn
 DOMAIN-SUFFIX,hijackorg.net
@@ -498,6 +515,7 @@ DOMAIN-SUFFIX,inluckcalendar.com
 DOMAIN-SUFFIX,inspirecloud.cn
 DOMAIN-SUFFIX,inspirecloud.com
 DOMAIN-SUFFIX,instreet.com
+DOMAIN-SUFFIX,ipstatp.com
 DOMAIN-SUFFIX,isealsuite.com
 DOMAIN-SUFFIX,itmanager.club
 DOMAIN-SUFFIX,itoutiaoliving.com
@@ -508,7 +526,11 @@ DOMAIN-SUFFIX,ixgvideo.com
 DOMAIN-SUFFIX,ixigua.com
 DOMAIN-SUFFIX,ixiguavideo.com
 DOMAIN-SUFFIX,jianying.com
+DOMAIN-SUFFIX,jianyingmicro.com
+DOMAIN-SUFFIX,jimeng.cn
 DOMAIN-SUFFIX,jimeng.com
+DOMAIN-SUFFIX,jimeng.com.cn
+DOMAIN-SUFFIX,jimengai.com.cn
 DOMAIN-SUFFIX,jinritemai-inc.com
 DOMAIN-SUFFIX,jinritemai.com
 DOMAIN-SUFFIX,jinritoutiao.com
@@ -671,6 +693,7 @@ DOMAIN-SUFFIX,qznovel.com
 DOMAIN-SUFFIX,qznovelpic.com
 DOMAIN-SUFFIX,qznovelstatic.com
 DOMAIN-SUFFIX,qznovelvod.com
+DOMAIN-SUFFIX,retouchpics.com
 DOMAIN-SUFFIX,ribaoapi.com
 DOMAIN-SUFFIX,ribaocdn.com
 DOMAIN-SUFFIX,rsproxy.cn
@@ -683,6 +706,7 @@ DOMAIN-SUFFIX,searchtoutiaolive.com
 DOMAIN-SUFFIX,securityfeishu.cn
 DOMAIN-SUFFIX,securityfs.cn
 DOMAIN-SUFFIX,semi.design
+DOMAIN-SUFFIX,sgpstatp.com
 DOMAIN-SUFFIX,shidianguji.com
 DOMAIN-SUFFIX,shoppingads.cn
 DOMAIN-SUFFIX,sinf-test.net
@@ -737,6 +761,7 @@ DOMAIN-SUFFIX,tiktokw.eu
 DOMAIN-SUFFIX,tiktokw.us
 DOMAIN-SUFFIX,tiquality.cn
 DOMAIN-SUFFIX,tiquality.com.cn
+DOMAIN-SUFFIX,tiquality.中国
 DOMAIN-SUFFIX,tlbapm.com
 DOMAIN-SUFFIX,toscdn.com
 DOMAIN-SUFFIX,toutiao.com
@@ -800,10 +825,13 @@ DOMAIN-SUFFIX,ugsdk.cn
 DOMAIN-SUFFIX,ugshare-img.com
 DOMAIN-SUFFIX,ugurl.cc
 DOMAIN-SUFFIX,ugurl.cn
+DOMAIN-SUFFIX,ulikeapi.com
 DOMAIN-SUFFIX,ulikecam.cn
 DOMAIN-SUFFIX,ulikecam.com
 DOMAIN-SUFFIX,ulikecam.mobi
 DOMAIN-SUFFIX,ulikecam.net
+DOMAIN-SUFFIX,ulikepic.com
+DOMAIN-SUFFIX,ulikestatic.com
 DOMAIN-SUFFIX,ulpay.com
 DOMAIN-SUFFIX,ultracachenode.com
 DOMAIN-SUFFIX,v2ig.cn
@@ -1009,6 +1037,7 @@ DOMAIN-SUFFIX,xiguashipin.net
 DOMAIN-SUFFIX,xiguavideo.cn
 DOMAIN-SUFFIX,xiguavideo.net
 DOMAIN-SUFFIX,xingtu.cn
+DOMAIN-SUFFIX,xingtupics.com
 DOMAIN-SUFFIX,xitu.io
 DOMAIN-SUFFIX,xsgtvacct.com
 DOMAIN-SUFFIX,xyf61.cn
@@ -1051,5 +1080,6 @@ DOMAIN-SUFFIX,zlinkurl.cn
 DOMAIN-SUFFIX,zlinkurl.com
 DOMAIN-SUFFIX,zml81.cn
 DOMAIN-SUFFIX,zvip.cn
+DOMAIN-KEYWORD,-tiktokcdn-com
 USER-AGENT,TikTok*
 IP-CIDR,114.246.10.65/32,no-resolve

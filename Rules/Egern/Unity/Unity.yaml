@@ -1,0 +1,20 @@
+# NAME: Unity
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/86/bd/a586bd24-1d5c-2049-707c-68e2f51b95cf/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc, fork
+domain_suffix_set:
+  - multiplay.cn
+  - unity.cn
+  - unity.com
+  - unity3d.com
+  - unity3dusercontent.com
+  - unitychina.cn
+  - unityedu.cn
+  - unityedu.com
+  - unityedu.com.cn
+  - vivox.com

@@ -1,0 +1,31 @@
+{
+  "version": 5,
+  "rules": [
+    {
+      "ip_cidr": [
+        "224.0.0.0/24"
+      ],
+      "process_name": [
+        "DistributedService.exe",
+        "MAFSvr.exe",
+        "MiDistributedCameraBroker.exe",
+        "MiDistributedCameraBroker32.exe",
+        "MiHygieneBroker.exe",
+        "MiPCAudio.exe",
+        "MiPlayCastService.exe",
+        "MiScreenShare.exe",
+        "MiSmartShareDevice.exe",
+        "MiSmartShareHandoff.exe",
+        "PcClipboard.exe",
+        "ScreenShareLauncher.exe",
+        "com.milink.service",
+        "com.xiaomi.mi_connect_service",
+        "com.xiaomi.mis",
+        "devcon.exe",
+        "dist_service.exe",
+        "distfile.exe",
+        "micont_service.exe"
+      ]
+    }
+  ]
+}

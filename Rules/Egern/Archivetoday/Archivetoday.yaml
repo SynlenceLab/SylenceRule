@@ -1,0 +1,16 @@
+# NAME: Archivetoday
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+domain_suffix_set:
+  - archive.fo
+  - archive.is
+  - archive.li
+  - archive.md
+  - archive.ph
+  - archive.today
+  - archive.vn

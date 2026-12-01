@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 6
 # TOTAL: 6
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 HOST-SUFFIX,baidiapp.com,KuaiDi100
 HOST-SUFFIX,baidinet.com,KuaiDi100
 HOST-SUFFIX,ckd.im,KuaiDi100

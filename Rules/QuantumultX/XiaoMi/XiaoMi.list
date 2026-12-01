@@ -4,10 +4,10 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/8b/a0/ce8ba0a5-06c9-9739-8151-db7f0d5f5cb9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# HOST-SUFFIX: 152
+# HOST-SUFFIX: 155
 # IP-CIDR: 9
-# TOTAL: 161
-# SOURCES: dlc, fork
+# TOTAL: 164
+# SOURCES: dlc, fork, lmfirefly
 HOST-SUFFIX,408399.com,XiaoMi
 HOST-SUFFIX,408399.net,XiaoMi
 HOST-SUFFIX,816798.net,XiaoMi
@@ -65,6 +65,7 @@ HOST-SUFFIX,mi-static.com,XiaoMi
 HOST-SUFFIX,mi.cn,XiaoMi
 HOST-SUFFIX,mi.com,XiaoMi
 HOST-SUFFIX,mi.com.cn,XiaoMi
+HOST-SUFFIX,mi.中国,XiaoMi
 HOST-SUFFIX,mi0.cc,XiaoMi
 HOST-SUFFIX,mi1.cc,XiaoMi
 HOST-SUFFIX,miaibox.com,XiaoMi
@@ -129,6 +130,7 @@ HOST-SUFFIX,xiaomi.com,XiaoMi
 HOST-SUFFIX,xiaomi.net,XiaoMi
 HOST-SUFFIX,xiaomi.open.qingting.fm,XiaoMi
 HOST-SUFFIX,xiaomi.org,XiaoMi
+HOST-SUFFIX,xiaomiauto.com,XiaoMi
 HOST-SUFFIX,xiaomicache.com,XiaoMi
 HOST-SUFFIX,xiaomicorp.cn,XiaoMi
 HOST-SUFFIX,xiaomicorp.com,XiaoMi
@@ -160,6 +162,7 @@ HOST-SUFFIX,youpin.cn,XiaoMi
 HOST-SUFFIX,youpin.com.cn,XiaoMi
 HOST-SUFFIX,zhutidasai.com,XiaoMi
 HOST-SUFFIX,zmifi.com,XiaoMi
+HOST-SUFFIX,小米科技有限责任公司.中国,XiaoMi
 IP-CIDR,47.241.176.221/32,XiaoMi
 IP-CIDR,58.220.58.152/31,XiaoMi
 IP-CIDR,58.220.59.2/32,XiaoMi

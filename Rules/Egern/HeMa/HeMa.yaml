@@ -1,0 +1,22 @@
+# NAME: HeMa
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/37/63/2137638a-0285-3b80-c191-ea96fe9d1ae2/AppIcon-0-1x_U007emarketing-0-8-0-sRGB-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: fork, lmfirefly
+domain_suffix_set:
+  - freshhema.com
+  - hemaapi.cn
+  - hemamax.com
+  - hemaopen.cn
+  - hemaos.com
+  - hemashare.cn
+  - marioall.com
+  - marioin.com
+  - mariowap.com
+  - rexpos.cn
+  - rextech.cn
+  - shyhhema.com

@@ -3,9 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 57
-# TOTAL: 57
-# SOURCES: dlc
+# DOMAIN-SUFFIX: 59
+# IP-CIDR: 6
+# TOTAL: 65
+# SOURCES: dlc, lmfirefly
 payload:
   - '+.1thek.com'
   - '+.antenna.co.kr'
@@ -15,6 +16,7 @@ payload:
   - '+.daumcdn.net'
   - '+.daumkakao.io'
   - '+.daumpcbang.com'
+  - '+.daumpotplayer.com'
   - '+.dolphiners.com'
   - '+.fashionbykakao.com'
   - '+.gleline.com'
@@ -57,6 +59,7 @@ payload:
   - '+.ootbstudio.co.kr'
   - '+.pastahealth.com'
   - '+.posty.kr'
+  - '+.potplayer.tv'
   - '+.sena.co.kr'
   - '+.shownote.com'
   - '+.starship-ent.com'

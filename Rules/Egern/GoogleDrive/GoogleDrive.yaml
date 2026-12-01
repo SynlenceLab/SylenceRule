@@ -1,0 +1,21 @@
+# NAME: GoogleDrive
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 4
+# USER-AGENT: 3
+# TOTAL: 8
+# SOURCES: fork
+domain_set:
+  - www.googleapis.com
+domain_suffix_set:
+  - docs.google.com
+  - drive.google.com
+  - googledrive.com
+  - googleusercontent.com
+user_agent_set:
+  - "%E4%BA%91%E7%AB%AF%E7%A1%AC%E7%9B%98*"
+  - "*com.google.Drive*"
+  - "Google.Drive*"

@@ -1,0 +1,20 @@
+# NAME: Mdn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 8
+# TOTAL: 9
+# SOURCES: dlc
+domain_set:
+  - mdn.mozillademos.org
+domain_suffix_set:
+  - developer.allizom.org
+  - developer.mozilla.org
+  - mdn.allizom.net
+  - mdn.dev
+  - mdn.mozilla.net
+  - mdn.mozit.cloud
+  - mdnplay.dev
+  - mdnyalp.dev

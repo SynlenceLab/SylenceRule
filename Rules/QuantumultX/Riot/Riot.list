@@ -5,7 +5,7 @@
 # UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 55
 # TOTAL: 55
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 HOST-SUFFIX,championshipseriesleague.com,Riot
 HOST-SUFFIX,convrgencegame.com,Riot
 HOST-SUFFIX,historyofdota.com,Riot

@@ -1,0 +1,27 @@
+# NAME: Bbciplayer
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 4
+# DOMAIN-KEYWORD: 2
+# DOMAIN-SUFFIX: 8
+# TOTAL: 14
+# SOURCES: acl4ssr
+domain_set:
+  - aod-dash-uk-live.akamaized.net
+  - aod-hls-uk-live.akamaized.net
+  - vod-dash-uk-live.akamaized.net
+  - vod-thumb-uk-live.akamaized.net
+domain_suffix_set:
+  - bbc.co
+  - bbc.co.uk
+  - bbc.com
+  - bbc.net.uk
+  - bbcfmt.hs.llnwd.net
+  - bbci.co
+  - bbci.co.uk
+  - bidi.net.uk
+domain_keyword_set:
+  - bbcfmt
+  - uk-live

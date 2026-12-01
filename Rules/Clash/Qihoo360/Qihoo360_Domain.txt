@@ -8,6 +8,7 @@
 360.net
 360chou.com
 360daikuan.com
+360doc.com
 360huzhubao.com
 360jie.com
 360jinrong.net
@@ -37,6 +38,7 @@ anquanke.com
 appjiagu.com
 baomitu.com
 beifangsl.cn
+dhrest.com
 dhsvc.cn
 fenxi.com
 gamepack.cn
@@ -82,6 +84,7 @@ sou.com
 starworldgames.com
 theworld.cn
 urlqh.cn
+useso.com
 warsaga.cn
 wggames.cn
 worldofship.cn

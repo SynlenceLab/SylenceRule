@@ -7,7 +7,7 @@
 # DOMAIN-SUFFIX: 9
 # USER-AGENT: 1
 # TOTAL: 10
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 payload:
   - '+.ac.fun'
   - '+.acfun.cn'

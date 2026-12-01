@@ -1,0 +1,26 @@
+# NAME: Oculus
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 17
+# TOTAL: 17
+# SOURCES: dlc
+domain_suffix_set:
+  - binoculus.com
+  - buyoculus.com
+  - ocul.us
+  - oculus-china.com
+  - oculus.com
+  - oculus2014.com
+  - oculus3d.com
+  - oculusblog.com
+  - oculusbrand.com
+  - oculuscasino.net
+  - oculuscdn.com
+  - oculusconnect.com
+  - oculusdiving.com
+  - oculusforbusiness.com
+  - oculusrift.com
+  - oculusvr.com
+  - powersunitedvr.com

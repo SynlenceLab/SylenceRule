@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# HOST-SUFFIX: 30
+# HOST-SUFFIX: 31
 # URL-REGEX: 3
-# TOTAL: 33
-# SOURCES: dlc
+# TOTAL: 34
+# SOURCES: dlc, lmfirefly
 HOST-SUFFIX,3lateral.com,Epicgames
 HOST-SUFFIX,artstation.com,Epicgames
 HOST-SUFFIX,artstationmedia.com,Epicgames
@@ -23,6 +23,7 @@ HOST-SUFFIX,epicgamescdn.com,Epicgames
 HOST-SUFFIX,fab.com,Epicgames
 HOST-SUFFIX,fortnite-vod.akamaized.net,Epicgames
 HOST-SUFFIX,fortnite.com,Epicgames
+HOST-SUFFIX,helpshift.com,Epicgames
 HOST-SUFFIX,hyprsense.com,Epicgames
 HOST-SUFFIX,paragon.com,Epicgames
 HOST-SUFFIX,playparagon.com,Epicgames

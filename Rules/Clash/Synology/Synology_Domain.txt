@@ -22,5 +22,10 @@ synodns.com
 synology.cn
 synology.com
 synology.me
+synologycare.cn
 synologydownload.com
+synologyssb.cn
+synologyssb.com
 synologyupdate.com
+synosh.cn
+synozh.cn

@@ -1,0 +1,39 @@
+{
+  "version": 5,
+  "rules": [
+    {
+      "domain_suffix": [
+        "12306.cn",
+        "12306.cn,12306",
+        "95306.cn",
+        "95306.cn,12306",
+        "95572.com",
+        "95572.com,12306",
+        "china-railway.com.cn",
+        "china-railway.com.cn,12306",
+        "china-ric.com",
+        "china-ric.com,12306",
+        "crct.com",
+        "crct.com,12306",
+        "cre.cn",
+        "cre.cn,12306",
+        "crecc.com.cn",
+        "crecc.com.cn,12306",
+        "creip.cn",
+        "creip.cn,12306",
+        "crscl.com.cn",
+        "crscl.com.cn,12306",
+        "gzrailway.com.cn",
+        "gzrailway.com.cn,12306",
+        "nntlj.com",
+        "nntlj.com,12306",
+        "peoplerail.com",
+        "peoplerail.com,12306",
+        "rails.cn",
+        "rails.cn,12306",
+        "tdpress.com",
+        "tdpress.com,12306"
+      ]
+    }
+  ]
+}

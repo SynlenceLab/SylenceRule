@@ -7,7 +7,7 @@
 # DOMAIN-SUFFIX: 2
 # USER-AGENT: 1
 # TOTAL: 3
-# SOURCES: acl4ssr, fork
+# SOURCES: acl4ssr, fork, lmfirefly
 payload:
   - '+.p-cdn.us'
   - '+.pandora.com'

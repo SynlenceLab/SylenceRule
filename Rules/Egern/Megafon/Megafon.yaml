@@ -1,0 +1,26 @@
+# NAME: Megafon
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 17
+# TOTAL: 17
+# SOURCES: dlc
+domain_suffix_set:
+  - inplat.ru
+  - megafon.cloud
+  - megafon.com
+  - megafon.ru
+  - megafonpro.ru
+  - megapbx.ru
+  - megatech-it.ru
+  - mgfn.ru
+  - mobileid.ru
+  - multifon.ru
+  - report-megafon.ru
+  - scartel.ru
+  - xn--80a9a4b.xn--p1ai
+  - xn--80aj3b.xn--p1ai
+  - xn--80arpq.xn--p1ai
+  - yota.ru
+  - yotagamer.ru

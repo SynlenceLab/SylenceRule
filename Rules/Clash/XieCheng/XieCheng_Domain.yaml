@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/a4/cc/24a4ccc5-3fad-9236-e301-272b4838e640/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
-# DOMAIN-SUFFIX: 29
-# TOTAL: 29
-# SOURCES: fork
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 39
+# TOTAL: 39
+# SOURCES: dlc
 payload:
   - '+.c-ctrip.com'
   - '+.colinker.com'
@@ -20,6 +20,10 @@ payload:
   - '+.ctrip.sg'
   - '+.ctripbiz.com'
   - '+.ctripbuy.hk'
+  - '+.ctripgslb.cn'
+  - '+.ctripgslb.com'
+  - '+.ctripgslb.com.cn'
+  - '+.ctripgslb.net'
   - '+.ctripteam.com'
   - '+.doticloud.com'
   - '+.easytrip.com'
@@ -27,6 +31,11 @@ payload:
   - '+.hhtravel.com.tw'
   - '+.izuchebao.com'
   - '+.lvtds.com'
+  - '+.opsai.cn'
+  - '+.qunaer.com'
+  - '+.qunar.com'
+  - '+.qunarcdn.com'
+  - '+.qunarzz.com'
   - '+.shuntu.cn'
   - '+.skysea.com'
   - '+.suanya.cn'
@@ -35,5 +44,6 @@ payload:
   - '+.toptown.cn'
   - '+.toursbms.com'
   - '+.trip.com'
+  - '+.tripcdn.cn'
   - '+.tripcdn.com'
   - '+.vipdlt.com'

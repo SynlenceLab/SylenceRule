@@ -55,6 +55,7 @@ mi-static.com
 mi.cn
 mi.com
 mi.com.cn
+mi.中国
 mi0.cc
 mi1.cc
 miaibox.com
@@ -119,6 +120,7 @@ xiaomi.com
 xiaomi.net
 xiaomi.open.qingting.fm
 xiaomi.org
+xiaomiauto.com
 xiaomicache.com
 xiaomicorp.cn
 xiaomicorp.com
@@ -150,3 +152,4 @@ youpin.cn
 youpin.com.cn
 zhutidasai.com
 zmifi.com
+小米科技有限责任公司.中国

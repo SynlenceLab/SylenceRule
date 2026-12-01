@@ -9,7 +9,7 @@
 # HOST-SUFFIX: 11
 # USER-AGENT: 2
 # TOTAL: 17
-# SOURCES: acl4ssr, dlc, fork
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 HOST,discovery-us.conax.cloud,DiscoveryPlus
 HOST,dplus-northamerica-cloudfront-gcs.prod-vod.h264.io,DiscoveryPlus
 HOST,dplus-northamerica.media-edge.prod-vod.h264.io,DiscoveryPlus

@@ -1,0 +1,25 @@
+# NAME: Grapheneos
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: dlc
+domain_suffix_set:
+  - attestation.app
+  - grapheneos.app
+  - grapheneos.ca
+  - grapheneos.com
+  - grapheneos.dev
+  - grapheneos.foundation
+  - grapheneos.info
+  - grapheneos.net
+  - grapheneos.network
+  - grapheneos.online
+  - grapheneos.org
+  - grapheneos.ovh
+  - grapheneos.page
+  - grapheneos.social
+  - seamlessupdate.app
+  - vanadium.app

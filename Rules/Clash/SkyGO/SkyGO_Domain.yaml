@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
+# UPSTREAM: 2026-12-01
 # DOMAIN: 3
 # DOMAIN-KEYWORD: 3
 # DOMAIN-SUFFIX: 10
 # TOTAL: 16
-# SOURCES: fork
+# SOURCES: fork, lmfirefly
 payload:
   - '7d1732c7c34624df5f1270e29cf8d1ea78695fd5.cws.conviva.com'
   - 'clientstream.launchdarkly.com'

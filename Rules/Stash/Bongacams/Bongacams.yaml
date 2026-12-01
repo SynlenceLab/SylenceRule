@@ -1,0 +1,14 @@
+# NAME: Bongacams
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+payload:
+  - DOMAIN-SUFFIX,bcicdn.com
+  - DOMAIN-SUFFIX,bcrncdn.com
+  - DOMAIN-SUFFIX,bcvcdn.com
+  - DOMAIN-SUFFIX,bgicdn.com
+  - DOMAIN-SUFFIX,bongacams.com

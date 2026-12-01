@@ -1,0 +1,26 @@
+# NAME: Insider
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/12/29/f01229cb-d5f5-74d9-996c-f53c8f54e70f/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: dlc
+domain_suffix_set:
+  - businessinsider.co.za
+  - businessinsider.com
+  - businessinsider.com.au
+  - businessinsider.com.pl
+  - businessinsider.de
+  - businessinsider.es
+  - businessinsider.fr
+  - businessinsider.in
+  - businessinsider.jp
+  - businessinsider.mx
+  - businessinsider.my
+  - businessinsider.nl
+  - businessinsider.sg
+  - insider-intelligence.com
+  - insider.com
+  - insiderintelligence.com

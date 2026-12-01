@@ -8,7 +8,7 @@
 # DOMAIN-KEYWORD: 1
 # DOMAIN-SUFFIX: 11
 # TOTAL: 15
-# SOURCES: acl4ssr, dlc, fork
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - DOMAIN,discovery-us.conax.cloud
   - DOMAIN,dplus-northamerica-cloudfront-gcs.prod-vod.h264.io

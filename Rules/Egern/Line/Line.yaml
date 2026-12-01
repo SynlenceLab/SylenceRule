@@ -1,0 +1,49 @@
+# NAME: Line
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/ba/8d/5fba8dcb-e10b-82d0-e23d-d3e82f19ccf3/AppIcon-Works-0-0-1x_U007epad-0-1-0-P3-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 20
+# IP-CIDR: 16
+# TOTAL: 36
+# SOURCES: acl4ssr, dlc, fork
+no_resolve: true
+domain_suffix_set:
+  - gcld-line.com
+  - lin.ee
+  - line-apps-beta.com
+  - line-apps-rc.com
+  - line-apps.com
+  - line-beta.me
+  - line-cdn.net
+  - line-scdn.net
+  - line.biz
+  - line.me
+  - linecorp.com
+  - linefriends.com
+  - linefriends.com.tw
+  - linegame.jp
+  - linemobile.com
+  - linemyshop.com
+  - lineshoppingseller.com
+  - linetv.tw
+  - naver.jp
+  - nhncorp.jp
+ip_cidr_set:
+  - 103.2.28.0/22
+  - 119.235.224.0/21
+  - 119.235.232.0/23
+  - 119.235.235.0/24
+  - 119.235.236.0/23
+  - 125.209.208.0/20
+  - 125.209.252.103/32
+  - 125.209.252.208/32
+  - 125.6.146.0/24
+  - 125.6.149.0/24
+  - 125.6.190.0/24
+  - 147.92.128.0/17
+  - 203.104.103.0/24
+  - 203.104.128.0/19
+  - 203.174.66.64/26
+  - 203.174.77.0/24

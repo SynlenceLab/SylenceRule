@@ -2,22 +2,28 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
-# HOST: 9
-# HOST-SUFFIX: 115
+# UPSTREAM: 2026-12-01
+# HOST: 14
+# HOST-SUFFIX: 118
 # IP-CIDR: 14
 # IP6-CIDR: 4
-# TOTAL: 142
-# SOURCES: fork
+# URL-REGEX: 1
+# TOTAL: 151
+# SOURCES: dlc, geoip
 HOST,asusrouter.com,Lan
 HOST,instant.arubanetworks.com,Lan
 HOST,local.adguard.org,Lan
 HOST,localhost.weixin.qq.com,Lan
 HOST,localhost.work.weixin.qq.com,Lan
+HOST,miwifi.com,Lan
 HOST,oasisauth.h3c.com,Lan
 HOST,router.asus.com,Lan
+HOST,routerlogin.com,Lan
 HOST,setmeup.arubanetworks.com,Lan
+HOST,tplogin.cn,Lan
 HOST,www.asusrouter.com,Lan
+HOST,www.miwifi.com,Lan
+HOST,www.routerlogin.com,Lan
 HOST-SUFFIX,1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa,Lan
 HOST-SUFFIX,10.in-addr.arpa,Lan
 HOST-SUFFIX,100.100.in-addr.arpa,Lan
@@ -111,28 +117,32 @@ HOST-SUFFIX,97.100.in-addr.arpa,Lan
 HOST-SUFFIX,98.100.in-addr.arpa,Lan
 HOST-SUFFIX,99.100.in-addr.arpa,Lan
 HOST-SUFFIX,a.e.f.ip6.arpa,Lan
-HOST-SUFFIX,acl4.ssr,Lan
 HOST-SUFFIX,b.e.f.ip6.arpa,Lan
 HOST-SUFFIX,d.f.ip6.arpa,Lan
+HOST-SUFFIX,example,Lan
 HOST-SUFFIX,hiwifi.com,Lan
 HOST-SUFFIX,home.arpa,Lan
+HOST-SUFFIX,internal,Lan
+HOST-SUFFIX,invalid,Lan
 HOST-SUFFIX,kis.v2.scr.kaspersky-labs.com,Lan
+HOST-SUFFIX,lan,Lan
 HOST-SUFFIX,leike.cc,Lan
+HOST-SUFFIX,local,Lan
+HOST-SUFFIX,localdomain,Lan
+HOST-SUFFIX,localhost,Lan
 HOST-SUFFIX,localhost.ptlogin2.qq.com,Lan
 HOST-SUFFIX,localhost.sec.qq.com,Lan
 HOST-SUFFIX,my.router,Lan
-HOST-SUFFIX,p.to,Lan
 HOST-SUFFIX,peiluyou.com,Lan
 HOST-SUFFIX,phicomm.me,Lan
 HOST-SUFFIX,plex.direct,Lan
 HOST-SUFFIX,router.ctc,Lan
-HOST-SUFFIX,routerlogin.com,Lan
 HOST-SUFFIX,tendawifi.com,Lan
+HOST-SUFFIX,test,Lan
 HOST-SUFFIX,tplinkwifi.net,Lan
-HOST-SUFFIX,tplogin.cn,Lan
 HOST-SUFFIX,ts.net,Lan
-HOST-SUFFIX,wifi.cmcc,Lan
 HOST-SUFFIX,zte.home,Lan
+URL-REGEX,^https?://[a-z]([a-z0-9-]{0,61}[a-z0-9])?(?::\d+)?(?:/|$),Lan
 IP-CIDR,0.0.0.0/8,Lan
 IP-CIDR,10.0.0.0/8,Lan
 IP-CIDR,100.64.0.0/10,Lan

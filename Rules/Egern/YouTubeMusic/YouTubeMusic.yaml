@@ -1,0 +1,16 @@
+# NAME: YouTubeMusic
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 1
+# USER-AGENT: 4
+# TOTAL: 5
+# SOURCES: acl4ssr, fork
+domain_set:
+  - music.youtube.com
+user_agent_set:
+  - "*YouTubeMusic*"
+  - "*com.google.ios.youtubemusic*"
+  - "YouTubeMusic*"
+  - "com.google.ios.youtubemusic*"

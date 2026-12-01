@@ -3,9 +3,9 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 23
-# TOTAL: 23
-# SOURCES: dlc
+# DOMAIN-SUFFIX: 26
+# TOTAL: 26
+# SOURCES: dlc, lmfirefly
 DOMAIN-SUFFIX,benghuai.com
 DOMAIN-SUFFIX,bh3.com
 DOMAIN-SUFFIX,bhsr.com
@@ -15,6 +15,7 @@ DOMAIN-SUFFIX,honkaistarrail.com
 DOMAIN-SUFFIX,hoyo.link
 DOMAIN-SUFFIX,hoyolab.com
 DOMAIN-SUFFIX,hoyoverse.com
+DOMAIN-SUFFIX,hygxbgd.com
 DOMAIN-SUFFIX,juequling.com
 DOMAIN-SUFFIX,mhystatic.com
 DOMAIN-SUFFIX,mhyurl.cn
@@ -22,10 +23,12 @@ DOMAIN-SUFFIX,mihayo.com
 DOMAIN-SUFFIX,mihayou.com
 DOMAIN-SUFFIX,mihoyo.com
 DOMAIN-SUFFIX,mihoyocg.com
+DOMAIN-SUFFIX,mihoyocloud.com
 DOMAIN-SUFFIX,mihoyogift.com
 DOMAIN-SUFFIX,mihoyomall.com
 DOMAIN-SUFFIX,miyoushe.com
 DOMAIN-SUFFIX,n0vadesktop.com
+DOMAIN-SUFFIX,starrails.com
 DOMAIN-SUFFIX,themisweeps.com
 DOMAIN-SUFFIX,yuanshen.com
 DOMAIN-SUFFIX,zenlesszonezero.com

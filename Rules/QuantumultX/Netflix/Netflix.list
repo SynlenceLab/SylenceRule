@@ -8,12 +8,12 @@
 # HOST-KEYWORD: 4
 # HOST-SUFFIX: 30
 # HOST-WILDCARD: 1
-# IP-CIDR: 1115
+# IP-CIDR: 1116
 # IP6-CIDR: 4
 # URL-REGEX: 4
 # USER-AGENT: 1
-# TOTAL: 1161
-# SOURCES: acl4ssr, dlc, fork
+# TOTAL: 1162
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 HOST,e13252.dscg.akamaiedge.net,Netflix
 HOST,h-netflix.online-metrix.net,Netflix
 HOST-SUFFIX,cookielaw.org,Netflix
@@ -1019,6 +1019,7 @@ IP-CIDR,52.59.127.0/24,Netflix
 IP-CIDR,52.61.40.104/29,Netflix
 IP-CIDR,52.61.193.0/24,Netflix
 IP-CIDR,52.66.194.128/26,Netflix
+IP-CIDR,52.71.0.0/16,Netflix
 IP-CIDR,52.72.0.0/16,Netflix
 IP-CIDR,52.76.127.0/24,Netflix
 IP-CIDR,52.78.247.128/26,Netflix

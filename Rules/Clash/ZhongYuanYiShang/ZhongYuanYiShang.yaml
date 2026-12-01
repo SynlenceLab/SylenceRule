@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
-# DOMAIN-SUFFIX: 9
-# TOTAL: 9
-# SOURCES: fork
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: fork, lmfirefly
 payload:
   - DOMAIN-SUFFIX,bjesound.com
   - DOMAIN-SUFFIX,earlymen.com.cn
@@ -16,3 +16,4 @@ payload:
   - DOMAIN-SUFFIX,flymodem.com.cn
   - DOMAIN-SUFFIX,flymodem.net
   - DOMAIN-SUFFIX,iotboss.cn
+  - DOMAIN-SUFFIX,早行客.com

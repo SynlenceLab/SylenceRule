@@ -1,0 +1,29 @@
+# NAME: 1337x
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 20
+# TOTAL: 20
+# SOURCES: dlc, fork
+domain_suffix_set:
+  - 1337x.gd
+  - 1337x.gd,1337x
+  - 1337x.is
+  - 1337x.is,1337x
+  - 1337x.st
+  - 1337x.st,1337x
+  - 1337x.to
+  - 1337x.to,1337x
+  - 1337x.tw
+  - 1337x.tw,1337x
+  - 1337xto.to
+  - 1337xto.to,1337x
+  - 1337xx.to
+  - 1337xx.to,1337x
+  - x1337x.eu
+  - x1337x.eu,1337x
+  - x1337x.se
+  - x1337x.se,1337x
+  - x1337x.ws
+  - x1337x.ws,1337x

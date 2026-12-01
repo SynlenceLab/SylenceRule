@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
-# DOMAIN-SUFFIX: 33
-# TOTAL: 33
-# SOURCES: fork
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 35
+# TOTAL: 35
+# SOURCES: dlc
 payload:
   - '+.16q.cn'
   - '+.5read.com'
@@ -13,9 +13,10 @@ payload:
   - '+.chaoxing.cc'
   - '+.chaoxing.com'
   - '+.chaoxingv.com'
+  - '+.cldisk.com'
   - '+.cxbiji.com'
+  - '+.dayainfo.com'
   - '+.hongbo100.com'
-  - '+.jikeiot.cloud'
   - '+.lnlib.net'
   - '+.mndqlib.net'
   - '+.mti100.com'
@@ -35,6 +36,7 @@ payload:
   - '+.xuexi365.com'
   - '+.xuexi365.com.cn'
   - '+.xuexi365.net'
+  - '+.xuexitong.com'
   - '+.xxtmail.com'
   - '+.ylike.net'
   - '+.zaifan.com'

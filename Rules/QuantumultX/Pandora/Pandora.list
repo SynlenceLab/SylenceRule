@@ -7,7 +7,7 @@
 # HOST-SUFFIX: 2
 # USER-AGENT: 1
 # TOTAL: 3
-# SOURCES: acl4ssr, fork
+# SOURCES: acl4ssr, fork, lmfirefly
 HOST-SUFFIX,p-cdn.us,Pandora
 HOST-SUFFIX,pandora.com,Pandora
 USER-AGENT,Pandora*,Pandora

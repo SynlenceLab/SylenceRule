@@ -3,16 +3,19 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 9
-# TOTAL: 9
-# SOURCES: acl4ssr, dlc
+# DOMAIN-SUFFIX: 11
+# PROCESS-NAME: 1
+# TOTAL: 12
+# SOURCES: acl4ssr, dlc, lmfirefly
 payload:
   - '+.gaytube.com'
   - '+.phncdn.com'
   - '+.phprcdn.com'
+  - '+.porhub.com'
   - '+.porngub.com'
   - '+.pornhub-deutsch.net'
   - '+.pornhub.com'
   - '+.pornhub.org'
   - '+.pornhubapparel.com'
   - '+.pornhubpremium.com'
+  - '+.pronstore.com'

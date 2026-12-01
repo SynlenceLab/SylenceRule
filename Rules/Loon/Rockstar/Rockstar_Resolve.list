@@ -5,7 +5,7 @@
 # UPSTREAM: 2026-12-01
 # DOMAIN-SUFFIX: 7
 # TOTAL: 7
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 DOMAIN-SUFFIX,gamedownloads-rockstargames-com.akamaized.net
 DOMAIN-SUFFIX,media-rockstargames-com.akamaized.net
 DOMAIN-SUFFIX,rockstargames.com

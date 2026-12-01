@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
+# UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 8
 # TOTAL: 8
-# SOURCES: fork
+# SOURCES: fork, lmfirefly
 HOST-SUFFIX,kalhlspd-a.akamaihd.net,Viki
 HOST-SUFFIX,m-content-viki.s.llnwi.net,Viki
 HOST-SUFFIX,twemoji.maxcdn.com,Viki

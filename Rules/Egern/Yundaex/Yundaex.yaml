@@ -1,0 +1,18 @@
+# NAME: Yundaex
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+domain_suffix_set:
+  - udalogistic.cn
+  - udalogistic.com
+  - ydsys.cn
+  - yunda56.com
+  - yundaex.cn
+  - yundaex.com
+  - yundalog.com
+  - yundaltl.com
+  - yundasys.com

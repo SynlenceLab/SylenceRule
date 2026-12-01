@@ -1,0 +1,24 @@
+{
+  "version": 5,
+  "rules": [
+    {
+      "domain": [
+        "auth.wosms.cn",
+        "enrichgw.10010.com",
+        "hmrz.wo.cn",
+        "id.mail.wo.cn",
+        "mdn.open.wo.cn",
+        "nishub1.10010.com",
+        "opencloud.wostore.cn",
+        "ye.dun.163yun.com"
+      ],
+      "domain_suffix": [
+        "auth.wo.cn",
+        "cmpassport.com",
+        "id6.me",
+        "mob.com",
+        "open.e.189.cn"
+      ]
+    }
+  ]
+}

@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
-# DOMAIN-SUFFIX: 17
-# TOTAL: 17
-# SOURCES: fork
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 23
+# TOTAL: 23
+# SOURCES: fork, lmfirefly
 payload:
   - '+.8moom.com'
   - '+.moomv.com'
@@ -24,3 +24,9 @@ payload:
   - '+.xiaogouds.com'
   - '+.xiaogouzhineng.com'
   - '+.zhongyangweixiu.com'
+  - '+.小狗电器.cn'
+  - '+.小狗电器.com'
+  - '+.小狗电器.net'
+  - '+.小狗电器.中国'
+  - '+.小狗电器.公司'
+  - '+.小狗电器.网络'

@@ -7,7 +7,7 @@
 # HOST-SUFFIX: 22
 # USER-AGENT: 1
 # TOTAL: 23
-# SOURCES: acl4ssr, fork
+# SOURCES: acl4ssr, fork, lmfirefly
 HOST-SUFFIX,abema-tv.com,AbemaTV
 HOST-SUFFIX,abema.io,AbemaTV
 HOST-SUFFIX,abema.tv,AbemaTV

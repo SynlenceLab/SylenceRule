@@ -3,9 +3,9 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# HOST-SUFFIX: 106
-# TOTAL: 106
-# SOURCES: dlc
+# HOST-SUFFIX: 109
+# TOTAL: 109
+# SOURCES: dlc, lmfirefly
 HOST-SUFFIX,360-api.cn,Qihoo360
 HOST-SUFFIX,360-g.cn,Qihoo360
 HOST-SUFFIX,360-g.net,Qihoo360
@@ -16,6 +16,7 @@ HOST-SUFFIX,360.com,Qihoo360
 HOST-SUFFIX,360.net,Qihoo360
 HOST-SUFFIX,360chou.com,Qihoo360
 HOST-SUFFIX,360daikuan.com,Qihoo360
+HOST-SUFFIX,360doc.com,Qihoo360
 HOST-SUFFIX,360huzhubao.com,Qihoo360
 HOST-SUFFIX,360jie.com,Qihoo360
 HOST-SUFFIX,360jinrong.net,Qihoo360
@@ -45,6 +46,7 @@ HOST-SUFFIX,anquanke.com,Qihoo360
 HOST-SUFFIX,appjiagu.com,Qihoo360
 HOST-SUFFIX,baomitu.com,Qihoo360
 HOST-SUFFIX,beifangsl.cn,Qihoo360
+HOST-SUFFIX,dhrest.com,Qihoo360
 HOST-SUFFIX,dhsvc.cn,Qihoo360
 HOST-SUFFIX,fenxi.com,Qihoo360
 HOST-SUFFIX,gamepack.cn,Qihoo360
@@ -90,6 +92,7 @@ HOST-SUFFIX,sou.com,Qihoo360
 HOST-SUFFIX,starworldgames.com,Qihoo360
 HOST-SUFFIX,theworld.cn,Qihoo360
 HOST-SUFFIX,urlqh.cn,Qihoo360
+HOST-SUFFIX,useso.com,Qihoo360
 HOST-SUFFIX,warsaga.cn,Qihoo360
 HOST-SUFFIX,wggames.cn,Qihoo360
 HOST-SUFFIX,worldofship.cn,Qihoo360

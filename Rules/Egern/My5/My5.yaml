@@ -1,0 +1,17 @@
+# NAME: My5
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 2
+# USER-AGENT: 1
+# TOTAL: 4
+# SOURCES: acl4ssr, fork, lmfirefly
+domain_set:
+  - d349g9zuie06uo.cloudfront.net
+domain_suffix_set:
+  - channel5.com
+  - my5.tv
+user_agent_set:
+  - "My5*"

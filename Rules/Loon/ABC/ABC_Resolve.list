@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-01
 # DOMAIN-SUFFIX: 11
 # TOTAL: 11
-# SOURCES: acl4ssr, dlc, fork
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 DOMAIN-SUFFIX,95599.cn
 DOMAIN-SUFFIX,abc-studios.com
 DOMAIN-SUFFIX,abc.com

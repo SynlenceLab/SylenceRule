@@ -1,0 +1,19 @@
+# NAME: Asahi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/46/a4/dd46a4c0-d300-0419-627f-d3d20f642f07/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 6
+# TOTAL: 7
+# SOURCES: dlc, fork
+domain_set:
+  - asahishimbun.sc.omtrdc.net
+domain_suffix_set:
+  - aiasahi.jp
+  - asagaku.com
+  - asahi.com
+  - asahicom.jp
+  - asakonet.co.jp
+  - nikkansports.com

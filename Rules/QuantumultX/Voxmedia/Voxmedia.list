@@ -5,7 +5,7 @@
 # UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 16
 # TOTAL: 16
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 HOST-SUFFIX,cstatic.net,Voxmedia
 HOST-SUFFIX,curbed.com,Voxmedia
 HOST-SUFFIX,eater.com,Voxmedia

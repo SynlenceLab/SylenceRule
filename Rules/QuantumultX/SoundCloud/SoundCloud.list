@@ -7,7 +7,7 @@
 # HOST-SUFFIX: 4
 # USER-AGENT: 1
 # TOTAL: 5
-# SOURCES: acl4ssr, dlc, fork
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 HOST-SUFFIX,p-cdn.us,SoundCloud
 HOST-SUFFIX,sndcdn.com,SoundCloud
 HOST-SUFFIX,soundcloud.cloud,SoundCloud

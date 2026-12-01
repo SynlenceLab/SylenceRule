@@ -1,0 +1,14 @@
+{
+  "version": 5,
+  "rules": [
+    {
+      "domain_suffix": [
+        "lapsn.com.cn",
+        "mobileservice.cn",
+        "zhdatasec.com",
+        "zjjh.org.cn",
+        "zxbigdata.cn"
+      ]
+    }
+  ]
+}

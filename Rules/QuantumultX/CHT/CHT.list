@@ -3,14 +3,16 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/4e/a0/c04ea0f6-2914-d548-e95f-ffc5e5cd2784/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
-# HOST-SUFFIX: 7
-# TOTAL: 7
-# SOURCES: fork
+# UPSTREAM: 2026-12-01
+# HOST-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 HOST-SUFFIX,cht.com.tw,CHT
 HOST-SUFFIX,chtf.org.tw,CHT
 HOST-SUFFIX,emome.net,CHT
 HOST-SUFFIX,gtlsca.nat.gov.tw,CHT
 HOST-SUFFIX,hinet.net,CHT
 HOST-SUFFIX,litv.tv,CHT
+HOST-SUFFIX,litvfreepc.akamaized.net,CHT
+HOST-SUFFIX,ofiii.com,CHT
 HOST-SUFFIX,xuite.net,CHT

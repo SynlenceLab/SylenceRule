@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/64/24/476424f2-2cfc-6401-8da9-5c14f2c0e4d5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
-# DOMAIN-SUFFIX: 20
-# TOTAL: 20
-# SOURCES: fork
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 23
+# TOTAL: 23
+# SOURCES: fork, lmfirefly
 payload:
   - DOMAIN-SUFFIX,91leju.cn
   - DOMAIN-SUFFIX,91leju.com.cn
@@ -28,3 +28,6 @@ payload:
   - DOMAIN-SUFFIX,xhwhouse.cn
   - DOMAIN-SUFFIX,xhwhouse.com
   - DOMAIN-SUFFIX,yiqisooimg.com
+  - DOMAIN-SUFFIX,房产电商.com
+  - DOMAIN-SUFFIX,游站.com
+  - DOMAIN-SUFFIX,游站.net

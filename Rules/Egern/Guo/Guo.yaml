@@ -1,0 +1,32 @@
+# NAME: Guo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 20
+# TOTAL: 21
+# SOURCES: dlc
+domain_set:
+  - himalaya-exchange.zendesk.com
+domain_suffix_set:
+  - g-tvapp.com
+  - gclubs.com
+  - gettr.com
+  - gfashion.com
+  - gnews.org
+  - gtv.org
+  - gtv1.org
+  - gtvmediagroupfairfund.com
+  - guo.media
+  - gwiki.net
+  - gwins.org
+  - himalaya.exchange
+  - hpayshop.com
+  - nfsc.global
+  - nfscdict.com
+  - nfscofficial.com
+  - rexcha.com
+  - rolfoundation.org
+  - rolsociety.org
+  - yiqiedoushiganggangkaishi.org

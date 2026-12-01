@@ -1,0 +1,30 @@
+# NAME: TeamViewer
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/60/27/9b602759-3f22-9224-a416-f28dc88501e2/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 3
+# IP-CIDR: 4
+# IP-CIDR6: 4
+# TOTAL: 13
+# SOURCES: acl4ssr, dlc, fork
+no_resolve: true
+domain_set:
+  - client-teamviewer-com.trafficmanager.net
+  - teamviewer.com.cdn.cloudflare.net
+domain_suffix_set:
+  - teamviewer.cn
+  - teamviewer.com
+  - teamviewer.us
+ip_cidr_set:
+  - 139.220.243.27/32
+  - 172.16.102.56/32
+  - 185.188.32.0/28
+  - 221.226.128.146/32
+ip_cidr6_set:
+  - "2a0b:b580::/48"
+  - "2a0b:b581::/48"
+  - "2a0b:b582::/48"
+  - "2a0b:b583::/48"

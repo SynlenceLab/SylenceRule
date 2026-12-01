@@ -7,7 +7,7 @@
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 127
 # TOTAL: 128
-# SOURCES: acl4ssr, dlc, fork
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - 'sonyliveevents-nonssai.akamaized.net'
   - '+.cn-playnow.com.cn'

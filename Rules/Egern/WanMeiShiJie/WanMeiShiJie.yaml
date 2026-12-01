@@ -1,0 +1,21 @@
+# NAME: WanMeiShiJie
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/07/d7/1607d72c-2c13-ada8-ed3a-559e6785f139/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: fork, lmfirefly
+domain_suffix_set:
+  - counter-strike.cn
+  - counter-strike.com.cn
+  - csgo.com.cn
+  - laohu.com
+  - pwrdoverseagame.com
+  - pwrdoverseas.com
+  - wanmei.com
+  - wanmei.net
+  - wmupd.com
+  - wmupd.com.cn
+  - wmwm.com

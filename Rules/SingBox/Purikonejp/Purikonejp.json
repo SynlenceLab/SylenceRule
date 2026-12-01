@@ -1,0 +1,13 @@
+{
+  "version": 5,
+  "rules": [
+    {
+      "domain_suffix": [
+        "api-priconne-redive.cygames.jp",
+        "omotenashi.cygames.jp",
+        "prd-priconne-redive.akamaized.net",
+        "priconne-redive.jp"
+      ]
+    }
+  ]
+}

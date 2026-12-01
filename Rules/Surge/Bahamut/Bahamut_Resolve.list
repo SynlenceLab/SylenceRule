@@ -7,7 +7,7 @@
 # DOMAIN-SUFFIX: 7
 # USER-AGENT: 1
 # TOTAL: 8
-# SOURCES: acl4ssr, dlc, fork
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 DOMAIN-SUFFIX,bahamut.akamaized.net
 DOMAIN-SUFFIX,bahamut.com.tw
 DOMAIN-SUFFIX,digicert.com

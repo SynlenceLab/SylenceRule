@@ -1,0 +1,17 @@
+# NAME: Headhunter
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+domain_suffix_set:
+  - hh.by
+  - hh.kz
+  - hh.ru
+  - hhcdn.ru
+  - rabota.by
+  - setka.ru
+  - talantix.ru
+  - zarplata.ru

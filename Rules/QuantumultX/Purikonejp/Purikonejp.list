@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 4
 # TOTAL: 4
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 HOST-SUFFIX,api-priconne-redive.cygames.jp,Purikonejp
 HOST-SUFFIX,omotenashi.cygames.jp,Purikonejp
 HOST-SUFFIX,prd-priconne-redive.akamaized.net,Purikonejp

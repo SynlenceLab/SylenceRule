@@ -3,8 +3,14 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# HOST-SUFFIX: 2
-# TOTAL: 2
-# SOURCES: dlc
+# HOST-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc, lmfirefly
 HOST-SUFFIX,jindidata.com,Tianyancha
+HOST-SUFFIX,tianyancha.cn,Tianyancha
 HOST-SUFFIX,tianyancha.com,Tianyancha
+HOST-SUFFIX,ty.ink,Tianyancha
+HOST-SUFFIX,tyc01.cn,Tianyancha
+HOST-SUFFIX,tyc8.cn,Tianyancha
+HOST-SUFFIX,tycn.cn,Tianyancha
+HOST-SUFFIX,tycq.cn,Tianyancha

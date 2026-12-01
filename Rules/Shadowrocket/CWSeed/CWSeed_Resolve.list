@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
+# UPSTREAM: 2026-12-01
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 3
 # TOTAL: 5
-# SOURCES: fork
+# SOURCES: fork, lmfirefly
 DOMAIN,cwtv-amd-akamai.akamaized.net
 DOMAIN,edge.cwtv-vod-ext.top.comcast.net
 DOMAIN-SUFFIX,cwseed.com

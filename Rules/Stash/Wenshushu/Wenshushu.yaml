@@ -1,0 +1,21 @@
+# NAME: Wenshushu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc
+payload:
+  - DOMAIN-SUFFIX,wenshushu.cn
+  - DOMAIN-SUFFIX,wenshushu.com
+  - DOMAIN-SUFFIX,wenxiaozhan.cn
+  - DOMAIN-SUFFIX,wenxiaozhan.com
+  - DOMAIN-SUFFIX,wenxiaozhan.net
+  - DOMAIN-SUFFIX,wss.cc
+  - DOMAIN-SUFFIX,wss.email
+  - DOMAIN-SUFFIX,wss.ink
+  - DOMAIN-SUFFIX,wss.pet
+  - DOMAIN-SUFFIX,wss.show
+  - DOMAIN-SUFFIX,wss.zone
+  - DOMAIN-SUFFIX,wss1.cn

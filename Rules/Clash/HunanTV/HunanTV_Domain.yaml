@@ -7,7 +7,7 @@
 # DOMAIN-SUFFIX: 8
 # USER-AGENT: 1
 # TOTAL: 9
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 payload:
   - '+.hifuntv.com'
   - '+.hitv.com'

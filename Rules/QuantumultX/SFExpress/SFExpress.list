@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 22
 # TOTAL: 22
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 HOST-SUFFIX,feng1.com,SFExpress
 HOST-SUFFIX,fslinker.com,SFExpress
 HOST-SUFFIX,hbjia.net,SFExpress

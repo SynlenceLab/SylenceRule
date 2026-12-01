@@ -4,10 +4,10 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/3b/1b/293b1b5b-5299-b13f-da7e-bfd31420c1ac/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 1356
+# DOMAIN-SUFFIX: 1360
 # IP-CIDR: 54
-# TOTAL: 1410
-# SOURCES: acl4ssr, dlc, fork
+# TOTAL: 1414
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 DOMAIN-SUFFIX,10029.com
 DOMAIN-SUFFIX,11222.cn
 DOMAIN-SUFFIX,1688.com
@@ -1364,6 +1364,10 @@ DOMAIN-SUFFIX,ztna-dingtalk.com
 DOMAIN-SUFFIX,zuodao.com
 DOMAIN-SUFFIX,zwmrxd.com
 DOMAIN-SUFFIX,zwtianshangm.com
+DOMAIN-SUFFIX,万网.cn
+DOMAIN-SUFFIX,万网.中国
+DOMAIN-SUFFIX,中国万网.cn
+DOMAIN-SUFFIX,中国万网.中国
 IP-CIDR,8.128.0.0/10
 IP-CIDR,8.208.0.0/12
 IP-CIDR,14.1.112.0/22

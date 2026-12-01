@@ -4,9 +4,9 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/a1/36/34a136e3-8db4-f13d-8e66-befc31a77f4f/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# HOST-SUFFIX: 17
-# TOTAL: 17
-# SOURCES: dlc, fork
+# HOST-SUFFIX: 53
+# TOTAL: 53
+# SOURCES: dlc, fork, lmfirefly
 HOST-SUFFIX,95516.com,UnionPay
 HOST-SUFFIX,95516.net,UnionPay
 HOST-SUFFIX,airepay.net,UnionPay
@@ -24,3 +24,39 @@ HOST-SUFFIX,unionpay.net,UnionPay
 HOST-SUFFIX,unionpayintl.cn,UnionPay
 HOST-SUFFIX,unionpayintl.com,UnionPay
 HOST-SUFFIX,unionpaysecure.com,UnionPay
+HOST-SUFFIX,銀聯電子.cn,UnionPay
+HOST-SUFFIX,銀聯電子.中国,UnionPay
+HOST-SUFFIX,銀聯電子.中國,UnionPay
+HOST-SUFFIX,銀聯電子.公司,UnionPay
+HOST-SUFFIX,銀聯電子.公司.cn,UnionPay
+HOST-SUFFIX,銀聯電子.網絡.cn,UnionPay
+HOST-SUFFIX,銀聯電子.网络,UnionPay
+HOST-SUFFIX,銀聯電子.网络.cn,UnionPay
+HOST-SUFFIX,銀聯電子支付.cn,UnionPay
+HOST-SUFFIX,銀聯電子支付.中国,UnionPay
+HOST-SUFFIX,銀聯電子支付.中國,UnionPay
+HOST-SUFFIX,銀聯電子支付.公司,UnionPay
+HOST-SUFFIX,銀聯電子支付.公司.cn,UnionPay
+HOST-SUFFIX,銀聯電子支付.網絡.cn,UnionPay
+HOST-SUFFIX,銀聯電子支付.网络,UnionPay
+HOST-SUFFIX,銀聯電子支付.网络.cn,UnionPay
+HOST-SUFFIX,银联电子.biz,UnionPay
+HOST-SUFFIX,银联电子.com,UnionPay
+HOST-SUFFIX,银联电子.net,UnionPay
+HOST-SUFFIX,银联电子.中國,UnionPay
+HOST-SUFFIX,银联电子.公司,UnionPay
+HOST-SUFFIX,银联电子.公司.cn,UnionPay
+HOST-SUFFIX,银联电子.網絡.cn,UnionPay
+HOST-SUFFIX,银联电子.网络,UnionPay
+HOST-SUFFIX,银联电子.网络.cn,UnionPay
+HOST-SUFFIX,银联电子支付.biz,UnionPay
+HOST-SUFFIX,银联电子支付.cn,UnionPay
+HOST-SUFFIX,银联电子支付.com,UnionPay
+HOST-SUFFIX,银联电子支付.net,UnionPay
+HOST-SUFFIX,银联电子支付.中国,UnionPay
+HOST-SUFFIX,银联电子支付.中國,UnionPay
+HOST-SUFFIX,银联电子支付.公司,UnionPay
+HOST-SUFFIX,银联电子支付.公司.cn,UnionPay
+HOST-SUFFIX,银联电子支付.網絡.cn,UnionPay
+HOST-SUFFIX,银联电子支付.网络,UnionPay
+HOST-SUFFIX,银联电子支付.网络.cn,UnionPay

@@ -1,0 +1,11 @@
+{
+  "version": 5,
+  "rules": [
+    {
+      "domain_suffix": [
+        "appsec-mobile.meituan.com",
+        "file.myqcloud.com"
+      ]
+    }
+  ]
+}

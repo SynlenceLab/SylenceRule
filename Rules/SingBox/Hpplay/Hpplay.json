@@ -1,0 +1,15 @@
+{
+  "version": 5,
+  "rules": [
+    {
+      "domain_suffix": [
+        "hpplay.cn",
+        "hpplay.com.cn",
+        "mirrorcast.cn",
+        "mirrorcast.com.cn",
+        "mirrorcast.tv",
+        "乐播.com"
+      ]
+    }
+  ]
+}

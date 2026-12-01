@@ -1,0 +1,18 @@
+# NAME: Shopify
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/02/a0/5902a072-597e-a097-75ce-a1481400ed62/AppIcon-com.jadedpixel.shopify-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc, fork
+domain_suffix_set:
+  - myshopify.com
+  - shop.app
+  - shopify.com
+  - shopify.dev
+  - shopifycdn.com
+  - shopifycloud.com
+  - shopifystatus.com
+  - shopifysvc.com

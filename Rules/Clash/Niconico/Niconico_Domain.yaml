@@ -6,7 +6,7 @@
 # DOMAIN-SUFFIX: 11
 # USER-AGENT: 1
 # TOTAL: 12
-# SOURCES: acl4ssr, dlc, fork
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - '+.nico'
   - '+.nico.ms'

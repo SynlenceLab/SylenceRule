@@ -1,0 +1,16 @@
+# NAME: Wholefoodsmarket
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+domain_suffix_set:
+  - wfm.com
+  - wholecitiesfoundation.org
+  - wholefoods.com
+  - wholefoodsmarket.co.uk
+  - wholefoodsmarket.com
+  - wholekidsfoundation.org
+  - wholeplanetfoundation.org

@@ -4,11 +4,11 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/8b/a0/ce8ba0a5-06c9-9739-8151-db7f0d5f5cb9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 152
+# DOMAIN-SUFFIX: 155
 # IP-CIDR: 9
 # PROCESS-NAME: 2
-# TOTAL: 163
-# SOURCES: dlc, fork
+# TOTAL: 166
+# SOURCES: dlc, fork, lmfirefly
 DOMAIN-SUFFIX,408399.com
 DOMAIN-SUFFIX,408399.net
 DOMAIN-SUFFIX,816798.net
@@ -66,6 +66,7 @@ DOMAIN-SUFFIX,mi-static.com
 DOMAIN-SUFFIX,mi.cn
 DOMAIN-SUFFIX,mi.com
 DOMAIN-SUFFIX,mi.com.cn
+DOMAIN-SUFFIX,mi.中国
 DOMAIN-SUFFIX,mi0.cc
 DOMAIN-SUFFIX,mi1.cc
 DOMAIN-SUFFIX,miaibox.com
@@ -130,6 +131,7 @@ DOMAIN-SUFFIX,xiaomi.com
 DOMAIN-SUFFIX,xiaomi.net
 DOMAIN-SUFFIX,xiaomi.open.qingting.fm
 DOMAIN-SUFFIX,xiaomi.org
+DOMAIN-SUFFIX,xiaomiauto.com
 DOMAIN-SUFFIX,xiaomicache.com
 DOMAIN-SUFFIX,xiaomicorp.cn
 DOMAIN-SUFFIX,xiaomicorp.com
@@ -161,6 +163,7 @@ DOMAIN-SUFFIX,youpin.cn
 DOMAIN-SUFFIX,youpin.com.cn
 DOMAIN-SUFFIX,zhutidasai.com
 DOMAIN-SUFFIX,zmifi.com
+DOMAIN-SUFFIX,小米科技有限责任公司.中国
 IP-CIDR,47.241.176.221/32,no-resolve
 IP-CIDR,58.220.58.152/31,no-resolve
 IP-CIDR,58.220.59.2/32,no-resolve

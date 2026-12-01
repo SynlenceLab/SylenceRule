@@ -1005,6 +1005,7 @@ qcloudapps.com
 qcloudcdn.cn
 qcloudcdn.com
 qcloudcdn.com.cn
+qcloudcdn.中国
 qcloudcdnsrc.com
 qcloudcdntest.cn
 qcloudcjgj.cn
@@ -1095,6 +1096,7 @@ qq.travel
 qq.wang
 qq.xn--fiqs8s
 qq.zone
+qq.中国
 qqbrowser.mobi
 qqcfw.net
 qqclass.com
@@ -1134,6 +1136,7 @@ qqurl.com
 qqwebapp.com
 qqwiki.com
 qqwinner.com
+qq邮箱.中国
 qrobot.com
 qstatic.com
 qtslog.com
@@ -2195,6 +2198,7 @@ trimg.cn
 trpc.center
 trpc.group
 trpc.tech
+trpc.中国
 trtccloud.com
 trtccloud.net
 trtcrecover.com
@@ -2593,3 +2597,5 @@ zw-tencentclb.net
 zw-tencentclb.work
 zxgcloud.com
 zxgstock.com
+云游明长城.cn
+腾讯.中国

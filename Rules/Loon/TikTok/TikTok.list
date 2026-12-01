@@ -4,11 +4,11 @@
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
 # DOMAIN: 8
-# DOMAIN-KEYWORD: 2
-# DOMAIN-SUFFIX: 50
+# DOMAIN-KEYWORD: 3
+# DOMAIN-SUFFIX: 51
 # USER-AGENT: 1
-# TOTAL: 61
-# SOURCES: acl4ssr, dlc, fork
+# TOTAL: 63
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 DOMAIN,lf16-effectcdn.byteeffecttos-g.com
 DOMAIN,lf16-pkgcdn.pitaya-clientai.com
 DOMAIN,p16-tiktokcdn-com.akamaized.net
@@ -24,6 +24,7 @@ DOMAIN-SUFFIX,byteoversea.com
 DOMAIN-SUFFIX,capcut.com
 DOMAIN-SUFFIX,capcutapi.com
 DOMAIN-SUFFIX,capcutapi.us
+DOMAIN-SUFFIX,capcutcdn-us.com
 DOMAIN-SUFFIX,capcutstatic.com
 DOMAIN-SUFFIX,ibytedtos.com
 DOMAIN-SUFFIX,ibyteimg.com
@@ -67,6 +68,7 @@ DOMAIN-SUFFIX,ttlivecdn.com
 DOMAIN-SUFFIX,ttoverseaus.net
 DOMAIN-SUFFIX,ttwebview.com
 DOMAIN-SUFFIX,ttwstatic.com
+DOMAIN-KEYWORD,-tiktokcdn-com
 DOMAIN-KEYWORD,tiktok
 DOMAIN-KEYWORD,tiktokcdn
 USER-AGENT,TikTok*

@@ -1,0 +1,21 @@
+# NAME: TeamviewerCidr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# IP-CIDR: 5
+# IP-CIDR6: 4
+# TOTAL: 9
+# SOURCES: lmfirefly
+no_resolve: true
+ip_cidr_set:
+  - 109.239.140.0/24
+  - 139.220.243.27/32
+  - 172.16.102.56/32
+  - 185.188.32.0/22
+  - 221.226.128.146/32
+ip_cidr6_set:
+  - "2a0b:b580::/48"
+  - "2a0b:b581::/48"
+  - "2a0b:b582::/48"
+  - "2a0b:b583::/48"

@@ -1,0 +1,45 @@
+# NAME: Epicgames
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 31
+# URL-REGEX: 3
+# TOTAL: 34
+# SOURCES: dlc, lmfirefly
+domain_suffix_set:
+  - 3lateral.com
+  - artstation.com
+  - artstationmedia.com
+  - battlebreakers.com
+  - capturingreality.com
+  - cubicmotion.com
+  - eac-cdn.com
+  - easy.ac
+  - easyanticheat.net
+  - egdownload.fastly-edge.com
+  - epicgames.com
+  - epicgames.dev
+  - epicgamescdn.com
+  - fab.com
+  - fortnite-vod.akamaized.net
+  - fortnite.com
+  - helpshift.com
+  - hyprsense.com
+  - paragon.com
+  - playparagon.com
+  - quixel.com
+  - quixel.se
+  - radgametools.com
+  - realityscan.com
+  - roborecall.com
+  - shadowcomplex.com
+  - sketchfab.com
+  - spyjinx.com
+  - twinmotion.com
+  - unrealengine.com
+  - unrealtournament.com
+url_regex_set:
+  - "^https?://cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com(?::\\d+)?(?:/|$)"
+  - "^https?://epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com(?::\\d+)?(?:/|$)"
+  - "^https?://epicgames-download\\d\\.akamaized\\.net(?::\\d+)?(?:/|$)"

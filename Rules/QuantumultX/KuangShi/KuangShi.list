@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
+# UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 23
 # IP-CIDR: 2
 # TOTAL: 25
-# SOURCES: fork
+# SOURCES: fork, lmfirefly
 HOST-SUFFIX,brainplusplus.com.cn,KuangShi
 HOST-SUFFIX,brainpp.cn,KuangShi
 HOST-SUFFIX,datafun.vip,KuangShi

@@ -1,0 +1,15 @@
+{
+  "version": 5,
+  "rules": [
+    {
+      "domain": [
+        "kktv-theater.kk.stream"
+      ],
+      "domain_suffix": [
+        "kktv.com.tw",
+        "kktv.me",
+        "theater-kktv.cdn.hinet.net"
+      ]
+    }
+  ]
+}

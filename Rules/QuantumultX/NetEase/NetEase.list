@@ -5,10 +5,10 @@
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
 # HOST: 1
-# HOST-SUFFIX: 125
+# HOST-SUFFIX: 137
 # IP-CIDR: 28
-# TOTAL: 154
-# SOURCES: acl4ssr, dlc, fork
+# TOTAL: 166
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 HOST,netease.ugcvideoss.ourdvs.com,NetEase
 HOST-SUFFIX,126.am,NetEase
 HOST-SUFFIX,126.com,NetEase
@@ -135,6 +135,18 @@ HOST-SUFFIX,yunxinvcloud.com,NetEase
 HOST-SUFFIX,yunxinvideo.com,NetEase
 HOST-SUFFIX,yysls.cn,NetEase
 HOST-SUFFIX,zhuanzfx.com,NetEase
+HOST-SUFFIX,大话西游.cn,NetEase
+HOST-SUFFIX,大话西游.com,NetEase
+HOST-SUFFIX,大话西游.net,NetEase
+HOST-SUFFIX,大话西游.中国,NetEase
+HOST-SUFFIX,梦幻西游.cn,NetEase
+HOST-SUFFIX,梦幻西游.com,NetEase
+HOST-SUFFIX,梦幻西游.net,NetEase
+HOST-SUFFIX,梦幻西游.中国,NetEase
+HOST-SUFFIX,飞飞.cn,NetEase
+HOST-SUFFIX,飞飞.com,NetEase
+HOST-SUFFIX,飞飞.net,NetEase
+HOST-SUFFIX,飞飞.中国,NetEase
 IP-CIDR,39.105.63.80/32,NetEase
 IP-CIDR,39.105.175.128/32,NetEase
 IP-CIDR,45.254.48.1/32,NetEase

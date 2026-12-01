@@ -4,18 +4,27 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/5d/c0/f45dc0a5-a39c-a8a7-9ec2-6d295446d323/AppIcon-1x_U007emarketing-0-4-0-0-sRGB-85-220-0.png/512x512bb.jpg
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# HOST-SUFFIX: 17
-# TOTAL: 17
-# SOURCES: dlc
+# HOST-SUFFIX: 28
+# TOTAL: 28
+# SOURCES: dlc, lmfirefly
 HOST-SUFFIX,cfc108.com,Citic
 HOST-SUFFIX,chinaamc.com,Citic
 HOST-SUFFIX,citic,Citic
 HOST-SUFFIX,citic-prudential.com.cn,Citic
+HOST-SUFFIX,citic.com,Citic
+HOST-SUFFIX,citicbank.cn,Citic
 HOST-SUFFIX,citicbank.com,Citic
+HOST-SUFFIX,citicbank.com.cn,Citic
+HOST-SUFFIX,citicbank.net,Citic
+HOST-SUFFIX,citicbank.net.cn,Citic
+HOST-SUFFIX,citicbank.org,Citic
+HOST-SUFFIX,citicbank.org.cn,Citic
 HOST-SUFFIX,citiccapital.com,Citic
+HOST-SUFFIX,citicgroup.com.cn,Citic
 HOST-SUFFIX,citiciam.com,Citic
 HOST-SUFFIX,citicifh.com,Citic
 HOST-SUFFIX,citicprufunds.com.cn,Citic
+HOST-SUFFIX,citics.com,Citic
 HOST-SUFFIX,citics.com.hk,Citic
 HOST-SUFFIX,citicsf.com,Citic
 HOST-SUFFIX,clsa.com,Citic
@@ -23,4 +32,6 @@ HOST-SUFFIX,cncbinternational.com,Citic
 HOST-SUFFIX,csc108.com,Citic
 HOST-SUFFIX,csci.hk,Citic
 HOST-SUFFIX,ecitic.com,Citic
+HOST-SUFFIX,ecitic.net,Citic
 HOST-SUFFIX,xn--fiq64b,Citic
+HOST-SUFFIX,集团.中信,Citic

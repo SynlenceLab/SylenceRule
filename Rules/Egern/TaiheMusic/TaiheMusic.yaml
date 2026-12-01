@@ -1,0 +1,20 @@
+# NAME: TaiheMusic
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 8
+# USER-AGENT: 1
+# TOTAL: 9
+# SOURCES: fork, lmfirefly
+domain_suffix_set:
+  - 91q.com
+  - dmhmusic.com
+  - qianqian.com
+  - submusic.cn
+  - taihe.com
+  - ttplayer.com
+  - youyou.com
+  - youyou001.com
+user_agent_set:
+  - baiduyinyue

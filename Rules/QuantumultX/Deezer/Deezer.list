@@ -7,7 +7,7 @@
 # HOST-SUFFIX: 2
 # USER-AGENT: 1
 # TOTAL: 3
-# SOURCES: acl4ssr, dlc, fork
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 HOST-SUFFIX,deezer.com,Deezer
 HOST-SUFFIX,dzcdn.net,Deezer
 USER-AGENT,Deezer*,Deezer

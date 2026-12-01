@@ -1,0 +1,20 @@
+# NAME: HanYi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 8
+# TOTAL: 10
+# SOURCES: dlc, fork, lmfirefly
+payload:
+  - DOMAIN,hellofontpreview.oss-cn-beijing.aliyuncs.com
+  - DOMAIN,hellowebfonts.oss-cn-beijing.aliyuncs.com
+  - DOMAIN-SUFFIX,fontstar.com.cn
+  - DOMAIN-SUFFIX,fontstudio.cn
+  - DOMAIN-SUFFIX,hanyi.com
+  - DOMAIN-SUFFIX,hanyi.com.cn
+  - DOMAIN-SUFFIX,hellofont.cn
+  - DOMAIN-SUFFIX,hellowebfont.com
+  - DOMAIN-SUFFIX,ifont.cn
+  - DOMAIN-SUFFIX,joytype.com

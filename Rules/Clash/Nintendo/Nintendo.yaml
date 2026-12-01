@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 127
+# DOMAIN-SUFFIX: 129
 # IP-CIDR: 1
-# TOTAL: 128
-# SOURCES: acl4ssr, dlc, fork
+# TOTAL: 130
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - DOMAIN-SUFFIX,100classicbooks.com
   - DOMAIN-SUFFIX,ac-pocketcamp.com
@@ -135,4 +135,6 @@ payload:
   - DOMAIN-SUFFIX,xn--mts47c3w9b1qr.cn
   - DOMAIN-SUFFIX,xn--mts47c3w9b1qr.net
   - DOMAIN-SUFFIX,yoshisnewisland.com
+  - DOMAIN-SUFFIX,神奇宝贝.cn
+  - DOMAIN-SUFFIX,神奇宝贝.net
   - IP-CIDR,35.192.0.0/12

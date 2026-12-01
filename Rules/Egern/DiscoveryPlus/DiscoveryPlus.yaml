@@ -1,0 +1,33 @@
+# NAME: DiscoveryPlus
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5a/c3/84/5ac3849e-5842-3426-bcec-4bac32107b7d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 3
+# DOMAIN-KEYWORD: 1
+# DOMAIN-SUFFIX: 11
+# USER-AGENT: 2
+# TOTAL: 17
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
+domain_set:
+  - discovery-us.conax.cloud
+  - dplus-northamerica-cloudfront-gcs.prod-vod.h264.io
+  - dplus-northamerica.media-edge.prod-vod.h264.io
+domain_suffix_set:
+  - disco-api.com
+  - discovery.com
+  - discoveryplus.co.uk
+  - discoveryplus.com
+  - discoveryplus.in
+  - dnitv.com
+  - fwmrm.net
+  - getblueshift.com
+  - litix.io
+  - mobile-collector.newrelic.com
+  - uplynk.com
+domain_keyword_set:
+  - discovery.uplynk.com
+user_agent_set:
+  - "DPlus*"
+  - "discovery+*"

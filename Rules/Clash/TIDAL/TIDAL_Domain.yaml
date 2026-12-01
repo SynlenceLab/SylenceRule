@@ -7,7 +7,7 @@
 # DOMAIN-SUFFIX: 4
 # USER-AGENT: 2
 # TOTAL: 6
-# SOURCES: acl4ssr, dlc, fork
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - '+.tidal-cms.s3.amazonaws.com'
   - '+.tidal.com'

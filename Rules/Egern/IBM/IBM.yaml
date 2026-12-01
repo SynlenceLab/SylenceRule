@@ -1,0 +1,31 @@
+# NAME: IBM
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/d4/0e/91d40e20-7b55-9596-83df-ac1932cca64c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 21
+# TOTAL: 21
+# SOURCES: dlc, fork
+domain_suffix_set:
+  - appdomain.cloud
+  - bluemix.com
+  - bluemix.net
+  - consul.io
+  - hashicorp.com
+  - ibm
+  - ibm.com
+  - ibm.eu
+  - ibm.net
+  - ibm.us
+  - nomadproject.io
+  - packer.io
+  - s-bluemix.net
+  - s81c.com
+  - terraform.io
+  - vagrantcloud.com
+  - vagrantup.com
+  - vaultproject.io
+  - weather
+  - weather.com
+  - weatherchannel

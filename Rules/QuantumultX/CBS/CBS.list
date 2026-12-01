@@ -5,12 +5,13 @@
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
 # HOST: 1
-# HOST-SUFFIX: 34
+# HOST-SUFFIX: 35
 # USER-AGENT: 1
-# TOTAL: 36
-# SOURCES: dlc, fork
+# TOTAL: 37
+# SOURCES: dlc, fork, lmfirefly
 HOST,link.theplatform.com,CBS
 HOST-SUFFIX,amlg.io,CBS
+HOST-SUFFIX,cbs,CBS
 HOST-SUFFIX,cbs.com,CBS
 HOST-SUFFIX,cbsaavideo.com,CBS
 HOST-SUFFIX,cbscorporation.com,CBS

@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 15
 # TOTAL: 15
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 HOST-SUFFIX,doservice.com,Eleme
 HOST-SUFFIX,ele.me,Eleme
 HOST-SUFFIX,ele.to,Eleme

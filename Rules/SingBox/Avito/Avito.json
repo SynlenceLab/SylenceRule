@@ -1,0 +1,13 @@
+{
+  "version": 5,
+  "rules": [
+    {
+      "domain_suffix": [
+        "avito.com",
+        "avito.ru",
+        "avito.st",
+        "avito.tech"
+      ]
+    }
+  ]
+}

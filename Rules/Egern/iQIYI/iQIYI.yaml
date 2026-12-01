@@ -1,0 +1,83 @@
+# NAME: iQIYI
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/78/91/dd789127-ae72-f44a-e8dd-d96795fbe1b0/AppIcon-0-1x_U007ephone-0-0-0-1-0-0-sRGB-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-KEYWORD: 1
+# DOMAIN-SUFFIX: 34
+# IP-CIDR: 22
+# URL-REGEX: 1
+# USER-AGENT: 6
+# TOTAL: 64
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
+no_resolve: true
+domain_suffix_set:
+  - 71.am
+  - 71.am.com
+  - 71edge.com
+  - 71edge.net
+  - aianno.cn
+  - aianno.com
+  - aiqiyicloud-mgmt.com
+  - aiqiyicloud.com
+  - aiqiyicloud.net
+  - baiying.com
+  - gitv.cn
+  - gitv.tv
+  - ibkstore.com
+  - iq.com
+  - iqiyi.com
+  - iqiyi.demo.uwp
+  - iqiyiedge.com
+  - iqiyiedge.net
+  - iqiyipic.com
+  - jiangbing.cn
+  - pps.tv
+  - ppsimg.com
+  - ppstream.cn
+  - ppstream.com
+  - ppstream.com.cn
+  - ppstream.net
+  - ppstream.net.cn
+  - ppsurl.com
+  - qiyi.cn
+  - qiyi.com
+  - qiyipic.com
+  - qy.com
+  - qy.net
+  - suike.cn
+domain_keyword_set:
+  - qiyi
+ip_cidr_set:
+  - 101.224.0.0/13
+  - 103.44.56.0/22
+  - 103.5.34.153/32
+  - 104.109.129.153/32
+  - 110.238.107.47/32
+  - 118.26.120.0/24
+  - 118.26.32.0/23
+  - 119.176.0.0/12
+  - 203.211.4.169/32
+  - 203.211.4.193/32
+  - 203.74.95.131/32
+  - 203.74.95.139/32
+  - 203.74.95.153/32
+  - 210.201.32.11/32
+  - 210.201.32.8/32
+  - 210.71.227.200/32
+  - 210.71.227.202/32
+  - 223.119.62.224/28
+  - 23.211.15.99/32
+  - 23.40.241.251/32
+  - 23.40.242.10/32
+  - 23.53.32.88/32
+url_regex_set:
+  - "^https?:\\/\\/int[\\w-\\.]+iqiyi\\.com"
+user_agent_set:
+  - "PPStream*"
+  - "QIYI*"
+  - "QYPlayer*"
+  - "iQIYI*"
+  - "iQiYi*"
+  - "iQiyi*"

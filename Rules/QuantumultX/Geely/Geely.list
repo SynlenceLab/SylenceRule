@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/a6/17/3ba617d6-e5e0-5dba-62bc-49c5a389bd18/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
+# UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 50
 # TOTAL: 50
-# SOURCES: fork
+# SOURCES: fork, lmfirefly
 HOST-SUFFIX,51caocao.cn,Geely
 HOST-SUFFIX,51caocao.net,Geely
 HOST-SUFFIX,caocaobusiness.cc,Geely

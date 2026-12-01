@@ -1,0 +1,19 @@
+# NAME: Ishumei
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc
+domain_suffix_set:
+  - fengkongbao.com
+  - fengkongcloud.cn
+  - fengkongcloud.com
+  - ishumei.com
+  - portal101.cn
+  - portal102.cn
+  - portal201.cn
+  - portal301.cn
+  - tebiefuza.cloud
+  - tebiefuza.cn

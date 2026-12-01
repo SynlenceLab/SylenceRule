@@ -1,0 +1,33 @@
+# NAME: AppleMusic
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/6c/c3/316cc33a-5e7d-8902-58eb-f4e16c5d9440/music-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 6
+# DOMAIN-SUFFIX: 12
+# USER-AGENT: 1
+# TOTAL: 19
+# SOURCES: dlc, fork
+domain_set:
+  - aod-ssl.itunes.apple.com
+  - aod.itunes.apple.com
+  - audio-ssl.itunes.apple.com
+  - audio.itunes.apple.com
+  - mvod.itunes.apple.com
+  - streamingaudio.itunes.apple.com
+domain_suffix_set:
+  - applemusic.berlin
+  - applemusic.co
+  - applemusic.com
+  - applemusic.com.au
+  - applemusic.hamburg
+  - applemusic.wang
+  - applemusicconnect.com
+  - applemusicfestival.com
+  - blobstore.apple.com
+  - music.apple.com
+  - musickit.net
+  - wwwapplemusic.com
+user_agent_set:
+  - "Music*"

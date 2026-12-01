@@ -1,0 +1,44 @@
+# NAME: LastFM
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/cc/be/0eccbedb-8b20-bb90-92d6-055cce747b73/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 29
+# TOTAL: 32
+# SOURCES: dlc, fork
+domain_set:
+  - last.us11.list-manage.com
+  - lastfm-img.freetls.fastly.net
+  - lastfm-img2.akamaized.net
+domain_suffix_set:
+  - audioscrobbler.com
+  - bbfc1.tk
+  - bc9oa.tk
+  - bvuno.tk
+  - cqyos.tk
+  - fuckyeahtfx.com
+  - halkz.tk
+  - itnnl.tk
+  - jdw1v.tk
+  - kn5ak.tk
+  - kwcnn.tk
+  - last.fm
+  - lastfm.cn
+  - lastfm.de
+  - lastfm.es
+  - lastfm.eu
+  - lastfm.freetls.fastly.net
+  - lastfm.ph
+  - lastfm.pl
+  - lastfm.ru
+  - lastfmpresents.com
+  - mwrel.tk
+  - oilofhaemony.com
+  - ouchmonkey.com
+  - pqqx2.tk
+  - rfnva.tk
+  - rmohl.tk
+  - tnjqk.tk
+  - wznka.tk

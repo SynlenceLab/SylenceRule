@@ -1,0 +1,21 @@
+# NAME: Xtom
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc
+domain_suffix_set:
+  - v.ps
+  - vps.hosting
+  - xtom.au
+  - xtom.com
+  - xtom.de
+  - xtom.ee
+  - xtom.hk
+  - xtom.jp
+  - xtom.nl
+  - xtom.sg
+  - xtom.social
+  - xtom.us

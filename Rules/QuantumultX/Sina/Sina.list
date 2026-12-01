@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 112
 # TOTAL: 112
-# SOURCES: acl4ssr, dlc, fork
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 HOST-SUFFIX,001wifi.com,Sina
 HOST-SUFFIX,1kapp.com,Sina
 HOST-SUFFIX,4sender.com,Sina

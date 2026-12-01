@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/e8/9a/bfe89a64-43f4-32ba-0019-d6329d2ac27a/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
+# UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 20
 # TOTAL: 20
-# SOURCES: fork
+# SOURCES: fork, lmfirefly
 HOST-SUFFIX,56.com,56
 HOST-SUFFIX,56.com,56,56
 HOST-SUFFIX,56img.com,56

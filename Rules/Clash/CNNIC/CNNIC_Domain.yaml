@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
-# DOMAIN-SUFFIX: 33
-# TOTAL: 33
-# SOURCES: fork
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 50
+# TOTAL: 50
+# SOURCES: fork, lmfirefly
 payload:
   - '+.6pilot.cn'
   - '+.apac.cn'
@@ -40,3 +40,20 @@ payload:
   - '+.snsroot.cn'
   - '+.surdata.cn'
   - '+.v6pilot.cn'
+  - '+.中国互联网络信息中心.cn'
+  - '+.中国互联网络信息中心.中国'
+  - '+.中国反钓鱼网站联盟.cn'
+  - '+.中国反钓鱼网站联盟.中国'
+  - '+.互联网.中国'
+  - '+.互联网.公司'
+  - '+.互联网.网络'
+  - '+.互联网大讲堂.cn'
+  - '+.互联网大调查.中国'
+  - '+.互联网数据.中国'
+  - '+.互联网数据平台.中国'
+  - '+.互联网数据开放平台.中国'
+  - '+.互联网监测.中国'
+  - '+.互联网统计.中国'
+  - '+.互联网调查.中国'
+  - '+.导航.中国'
+  - '+.应用示范.cn'

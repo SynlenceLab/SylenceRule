@@ -2,13 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
-# DOMAIN: 16
+# UPSTREAM: 2026-12-01
+# DOMAIN: 15
 # DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 2
-# USER-AGENT: 1
-# TOTAL: 20
-# SOURCES: fork
+# DOMAIN-SUFFIX: 3
+# TOTAL: 19
+# SOURCES: acl4ssr
 payload:
   - '44wilhpljf.execute-api.ap-southeast-1.amazonaws.com'
   - 'bcbolthboa-a.akamaihd.net'
@@ -25,6 +24,6 @@ payload:
   - 'hbounify-prod.evergent.com'
   - 'players.brightcove.net'
   - 's3-ap-southeast-1.amazonaws.com'
-  - 'wmff.warnermediacdn.com'
+  - '+.hboasia.com'
   - '+.hbogoasia.com'
   - '+.hbogoasia.hk'

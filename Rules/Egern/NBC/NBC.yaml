@@ -1,0 +1,34 @@
+# NAME: NBC
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/7b/ac/b87bac70-bef5-d977-b990-7b8ec08e3c85/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 21
+# TOTAL: 22
+# SOURCES: fork, lmfirefly
+domain_set:
+  - nbcstreaming.sc.omtrdc.net
+domain_suffix_set:
+  - bravotv.com
+  - cnbc.com
+  - cnbcfm.com
+  - eluniverso.com
+  - eonline.com
+  - msnbc.com
+  - nbc-sports.go-vip.net
+  - nbc.co
+  - nbc.com
+  - nbcnews.com
+  - nbcsports.com
+  - nbcsports.h-cdn.com
+  - nbcudigitaladops.com
+  - nbcuni.com
+  - oxygen.com
+  - peacocktv.com
+  - s-nbcnews.com
+  - syfy.com
+  - telemundo.com
+  - universalkids.com
+  - usanetwork.com

@@ -1,0 +1,24 @@
+# NAME: BrightCove
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/d0/8e/9b/d08e9bea-5560-cf9f-9add-171e0a98d606/PlayTVAppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc, fork
+domain_suffix_set:
+  - bcove.video
+  - bcovlive-a.akamaihd.net
+  - bcovlive.io
+  - bcsecure01-a.akamaihd.net
+  - bcvp0rtal.com
+  - boltdns.net
+  - brightcove.com
+  - brightcove.imgix.net
+  - brightcove.net
+  - brightcove.services
+  - brightcovecdn.com
+  - videojs.com
+  - zencdn.net
+  - zencoder.com

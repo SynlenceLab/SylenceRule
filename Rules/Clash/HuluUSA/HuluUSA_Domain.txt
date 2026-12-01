@@ -4,6 +4,8 @@ callhulu.com
 cws-hulu.conviva.com
 findyourlimits.com
 freehulu.com
+happyon.jp
+hjholdings.jp
 hooloo.tv
 hoolu.com
 hoolu.tv
@@ -12,6 +14,7 @@ huloo.cc
 huloo.tv
 hulu.com
 hulu.hb.omtrdc.net
+hulu.jp
 hulu.playback.edge.bamgrid.com
 hulu.sc.omtrdc.net
 hulu.tv
@@ -42,11 +45,14 @@ huluteam.com
 hulutv.com
 huluusa.com
 joinmaidez.com
+live-mediashield-ava-hulustream-com.akamaized.net
 mushymush.tv
 myhulu.com
 originalhulu.com
 payhulu.com
 prod.hjholdings.tv
 registerhulu.com
+streaks.jp
 thehulubraintrust.com
 wwwhuluplus.com
+yb.uncn.jp

@@ -1,0 +1,26 @@
+# NAME: Deepin
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/deepin.svg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: dlc, fork, lmfirefly
+domain_suffix_set:
+  - 51changxie.com
+  - 51jianxie.cn
+  - 91changxie.com
+  - changxie.com
+  - chinauos.com
+  - deepin.cn
+  - deepin.com
+  - deepin.io
+  - deepin.org
+  - deepin.org.cn
+  - linglong.dev
+  - linglong.space
+  - linyaps.org.cn
+  - sndu.cn
+  - uniontech.cn
+  - uniontech.com

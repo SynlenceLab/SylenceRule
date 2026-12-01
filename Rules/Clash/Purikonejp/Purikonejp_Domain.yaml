@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-01
 # DOMAIN-SUFFIX: 4
 # TOTAL: 4
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 payload:
   - '+.api-priconne-redive.cygames.jp'
   - '+.omotenashi.cygames.jp'

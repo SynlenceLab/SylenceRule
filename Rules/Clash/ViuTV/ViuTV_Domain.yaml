@@ -7,7 +7,7 @@
 # PROCESS-NAME: 3
 # USER-AGENT: 1
 # TOTAL: 12
-# SOURCES: acl4ssr, fork
+# SOURCES: acl4ssr, fork, lmfirefly
 payload:
   - '+.cognito-identity.us-east-1.amazonaws.com'
   - '+.d1k2us671qcoau.cloudfront.net'

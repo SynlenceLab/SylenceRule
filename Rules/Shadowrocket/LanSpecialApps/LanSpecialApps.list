@@ -1,0 +1,9 @@
+# NAME: LanSpecialApps
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# IP-CIDR: 1
+# TOTAL: 1
+# SOURCES: lmfirefly
+IP-CIDR,224.0.0.0/24,no-resolve

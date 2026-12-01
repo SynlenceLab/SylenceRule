@@ -1,0 +1,15 @@
+# NAME: Nikkei
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc, fork, lmfirefly
+domain_suffix_set:
+  - nikkei-cnbc.co.jp
+  - nikkei.co.jp
+  - nikkei.com
+  - nikkei.jp
+  - nikkei4946.com
+  - nikkeibp.co.jp

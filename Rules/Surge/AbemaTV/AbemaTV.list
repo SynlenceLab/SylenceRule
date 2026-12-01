@@ -7,7 +7,7 @@
 # DOMAIN-SUFFIX: 22
 # USER-AGENT: 1
 # TOTAL: 23
-# SOURCES: acl4ssr, fork
+# SOURCES: acl4ssr, fork, lmfirefly
 DOMAIN-SUFFIX,abema-tv.com
 DOMAIN-SUFFIX,abema.io
 DOMAIN-SUFFIX,abema.tv

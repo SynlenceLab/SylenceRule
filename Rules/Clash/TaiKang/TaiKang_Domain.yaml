@@ -4,9 +4,9 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/cc/1c/67cc1cda-75e0-d389-623d-a685e09ba416/AppIcon-0-0-1x_U007ephone-0-11-0-sRGB-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 38
-# TOTAL: 38
-# SOURCES: dlc, fork
+# DOMAIN-SUFFIX: 59
+# TOTAL: 59
+# SOURCES: dlc, fork, lmfirefly
 payload:
   - '+.12333tc.com'
   - '+.95522.cn'
@@ -26,6 +26,7 @@ payload:
   - '+.taihealthcare.com'
   - '+.taikang.com'
   - '+.taikang.net.cn'
+  - '+.taikang.网址'
   - '+.taikangfoundation.org.cn'
   - '+.taikanginv.com'
   - '+.taikanglife.cn'
@@ -46,3 +47,23 @@ payload:
   - '+.tk.cn'
   - '+.tkhealthcare.com'
   - '+.tkmedicare.com'
+  - '+.交通工具险.网址'
+  - '+.养老保险.网址'
+  - '+.养老社区.网址'
+  - '+.少儿教育金.网址'
+  - '+.投资理财.网址'
+  - '+.新生活广场.网址'
+  - '+.旅游险.网址'
+  - '+.泰康不动产.网址'
+  - '+.泰康不动产投资管理公司.网址'
+  - '+.泰康之家.网址'
+  - '+.泰康人寿保险.网址'
+  - '+.泰康人寿保险股份有限公司.网址'
+  - '+.泰康保险集团.网址'
+  - '+.泰康养老社区.网址'
+  - '+.泰康在线.网址'
+  - '+.泰康新生活.网址'
+  - '+.泰康新生活广场.网址'
+  - '+.泰康资产.网址'
+  - '+.签证险.网址'
+  - '+.航意险.网址'

@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-01
 # DOMAIN-SUFFIX: 14
 # TOTAL: 14
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 DOMAIN-SUFFIX,ddurl.to
 DOMAIN-SUFFIX,dg-work.cn
 DOMAIN-SUFFIX,dingding.xin

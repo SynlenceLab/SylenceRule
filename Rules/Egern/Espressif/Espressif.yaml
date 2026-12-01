@@ -1,0 +1,16 @@
+# NAME: Espressif
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+domain_suffix_set:
+  - esp32.com
+  - esp8266.cn
+  - esp8266.com
+  - esp8266.com.cn
+  - espressif.cn
+  - espressif.com
+  - espressif.com.cn

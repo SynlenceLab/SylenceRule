@@ -1,0 +1,31 @@
+# NAME: KouDaiShiShang
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 22
+# TOTAL: 22
+# SOURCES: fork, lmfirefly
+domain_suffix_set:
+  - 91ruyu.com
+  - bibikan.cn
+  - fang.xin
+  - fangxin.com
+  - geili.cn
+  - geilicdn.com
+  - kou6ai.cn
+  - koudai.cn
+  - koudai.com
+  - v5.cc
+  - vdian.com
+  - wdfangyi.com
+  - weidian-inc.com
+  - weidian.cc
+  - weidian.cn
+  - weidian.com
+  - weidianfans.com
+  - xihuan.com.cn
+  - youshop01.com
+  - youshop02.com
+  - youshop03.com
+  - youshop04.com

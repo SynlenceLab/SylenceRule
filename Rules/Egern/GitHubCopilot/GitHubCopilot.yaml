@@ -1,0 +1,18 @@
+# NAME: GitHubCopilot
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 6
+# DOMAIN-SUFFIX: 1
+# TOTAL: 7
+# SOURCES: dlc
+domain_set:
+  - copilot-proxy.githubusercontent.com
+  - copilot-telemetry-service.githubusercontent.com
+  - copilot-telemetry.githubusercontent.com
+  - copilot-workspace.githubnext.com
+  - copilotprodattachments.blob.core.windows.net
+  - production-copilot-host-westus.webpubsub.azure.com
+domain_suffix_set:
+  - githubcopilot.com

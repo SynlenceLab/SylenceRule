@@ -1,0 +1,32 @@
+# NAME: BiliBiliIntl
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 8
+# IP-CIDR: 12
+# TOTAL: 20
+# SOURCES: acl4ssr, lmfirefly
+no_resolve: true
+domain_suffix_set:
+  - acgvideo.com
+  - bilibili.com
+  - bilibili.tv
+  - p-bstarstatic.akamaized.net
+  - p.bstarstatic.com
+  - upos-bstar-mirrorakam.akamaized.net
+  - upos-bstar1-mirrorakam.akamaized.net
+  - upos-hz-mirrorakam.akamaized.net
+ip_cidr_set:
+  - 103.151.150.0/23
+  - 119.29.29.29/32
+  - 128.1.62.200/31
+  - 150.116.92.250/32
+  - 164.52.33.178/32
+  - 164.52.33.182/32
+  - 164.52.76.18/32
+  - 203.107.1.33/32
+  - 203.107.1.34/32
+  - 203.107.1.65/32
+  - 203.107.1.66/32
+  - 45.43.32.234/32

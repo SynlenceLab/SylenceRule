@@ -1,0 +1,49 @@
+# NAME: Twitter
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/f3/63/6ef36335-2b31-75ae-bc96-e4b7d193ffc0/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-KEYWORD: 1
+# DOMAIN-SUFFIX: 27
+# IP-CIDR: 6
+# TOTAL: 34
+# SOURCES: acl4ssr, dlc, fork
+no_resolve: true
+domain_suffix_set:
+  - ads-twitter.com
+  - cms-twdigitalassets.com
+  - grok.com
+  - periscope.tv
+  - pscp.tv
+  - t.co
+  - tellapart.com
+  - tweetdeck.com
+  - twimg.co
+  - twimg.com
+  - twimg.org
+  - twitpic.com
+  - twitter.biz
+  - twitter.com
+  - twitter.jp
+  - twitter.map.fastly.net
+  - twittercommunity.com
+  - twitterflightschool.com
+  - twitterinc.com
+  - twitteroauth.com
+  - twitterstat.us
+  - twtrdns.net
+  - twttr.com
+  - twttr.net
+  - twvid.com
+  - vine.co
+  - x.com
+domain_keyword_set:
+  - twitter
+ip_cidr_set:
+  - 192.133.76.0/22
+  - 199.59.148.0/22
+  - 199.96.56.0/21
+  - 202.160.128.0/22
+  - 209.237.192.0/19
+  - 69.195.160.0/19

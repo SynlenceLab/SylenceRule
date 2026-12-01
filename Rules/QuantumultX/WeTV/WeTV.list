@@ -2,13 +2,13 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
+# UPSTREAM: 2026-12-01
 # HOST: 1
 # HOST-SUFFIX: 5
 # IP-CIDR: 1
 # USER-AGENT: 1
 # TOTAL: 8
-# SOURCES: fork
+# SOURCES: fork, lmfirefly
 HOST,wetv.qq.com,WeTV
 HOST-SUFFIX,iflix-images.akamaized.net,WeTV
 HOST-SUFFIX,iflix.com,WeTV

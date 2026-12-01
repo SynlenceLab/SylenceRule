@@ -1,0 +1,14 @@
+# NAME: Zhonghuzhian
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: lmfirefly
+payload:
+  - '+.lapsn.com.cn'
+  - '+.mobileservice.cn'
+  - '+.zhdatasec.com'
+  - '+.zjjh.org.cn'
+  - '+.zxbigdata.cn'

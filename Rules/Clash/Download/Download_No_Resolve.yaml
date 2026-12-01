@@ -5,9 +5,9 @@
 # UPSTREAM: 2026-12-01
 # DOMAIN-KEYWORD: 5
 # DOMAIN-SUFFIX: 1965
-# PROCESS-NAME: 29
-# TOTAL: 1999
-# SOURCES: acl4ssr, fork, sukkaw
+# PROCESS-NAME: 30
+# TOTAL: 2000
+# SOURCES: acl4ssr, fork, lmfirefly, sukkaw
 payload:
   - DOMAIN-SUFFIX,1fichier.com
   - DOMAIN-SUFFIX,1fichier.info
@@ -1993,6 +1993,7 @@ payload:
   - PROCESS-NAME,Transmission
   - PROCESS-NAME,Transmission.exe
   - PROCESS-NAME,WebTorrent
+  - PROCESS-NAME,WebTorrent Helper
   - PROCESS-NAME,WebTorrent Helper.exe
   - PROCESS-NAME,WebTorrent.exe
   - PROCESS-NAME,WebTorrentHelper

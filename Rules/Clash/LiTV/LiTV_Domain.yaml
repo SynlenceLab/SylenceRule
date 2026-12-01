@@ -6,7 +6,7 @@
 # DOMAIN: 9
 # DOMAIN-SUFFIX: 3
 # TOTAL: 12
-# SOURCES: acl4ssr, dlc, fork
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - 'litvfreemobile-hichannel.cdn.hinet.net'
   - 'ntdfreemobile-tgc.cdn.hinet.net'

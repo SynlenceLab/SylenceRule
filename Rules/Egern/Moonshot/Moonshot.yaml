@@ -1,0 +1,20 @@
+# NAME: Moonshot
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: lmfirefly
+domain_suffix_set:
+  - kimi-bot.com
+  - kimi-chat.com
+  - kimi.cn
+  - kimi.com
+  - kimi.com.cn
+  - kimistatus.cn
+  - moonshot.cn
+  - moonshotstatus.cn
+  - moonshotstatus.com
+  - msdev.cc
+  - msh.team

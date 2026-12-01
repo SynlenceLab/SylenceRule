@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/69/dd/df69dd6d-e0d6-c08f-5c0e-2ca2500a614f/AppIcon-0-0-1x_U007emarketing-0-9-0-0-sRGB-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
+# UPSTREAM: 2026-12-01
 # DOMAIN-SUFFIX: 10
 # TOTAL: 10
-# SOURCES: fork
+# SOURCES: fork, lmfirefly
 payload:
   - '+.baifendian.com'
   - '+.bfdcdn.com'

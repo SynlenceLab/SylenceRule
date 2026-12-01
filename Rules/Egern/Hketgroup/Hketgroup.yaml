@@ -1,0 +1,22 @@
+# NAME: Hketgroup
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+domain_suffix_set:
+  - apexprint.com.hk
+  - eprc.com.hk
+  - etbc.com.hk
+  - etnet.com.cn
+  - etnet.com.hk
+  - etnetchina.com.cn
+  - etpress.com.hk
+  - ettrade.com.hk
+  - etwealth.com
+  - hket.com
+  - hketgroup.com
+  - ulifestyle.com.hk
+  - umagazine.com.hk

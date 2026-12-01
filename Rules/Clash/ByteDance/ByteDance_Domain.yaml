@@ -4,15 +4,18 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/bd/08/78bd08fc-8f6c-be2b-7ea4-59483f77d373/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# DOMAIN: 6
-# DOMAIN-SUFFIX: 1035
+# DOMAIN: 8
+# DOMAIN-KEYWORD: 1
+# DOMAIN-SUFFIX: 1061
 # IP-CIDR: 1
 # PROCESS-NAME: 1
 # USER-AGENT: 1
-# TOTAL: 1044
-# SOURCES: acl4ssr, dlc, fork
+# TOTAL: 1073
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - 'bytedance.map.fastly.net'
+  - 'lf16-effectcdn.byteeffecttos-g.com'
+  - 'lf16-pkgcdn.pitaya-clientai.com'
   - 'p16-tiktokcdn-com.akamaized.net'
   - 'roovza-launches.appsflyersdk.com'
   - 'roovza.inapps.appsflyersdk.com'
@@ -97,6 +100,8 @@ payload:
   - '+.bfcdnsc.com'
   - '+.bhgslb.com'
   - '+.bhgtm.com'
+  - '+.blkcan.cn'
+  - '+.blkcan.com'
   - '+.blmpb.com'
   - '+.boxdouyin.com'
   - '+.bpgslbcn.com'
@@ -202,6 +207,7 @@ payload:
   - '+.byteinspire.cn'
   - '+.byteinspire.com'
   - '+.byteintl.net'
+  - '+.byteintlapi.com'
   - '+.bytelb.com'
   - '+.bytelb.net'
   - '+.bytelb000.net'
@@ -255,7 +261,10 @@ payload:
   - '+.cache666.com'
   - '+.capcut.cn'
   - '+.capcut.com'
+  - '+.capcutapi.com'
+  - '+.capcutapi.us'
   - '+.capcutcdn-us.com'
+  - '+.capcutstatic.com'
   - '+.capturetheflag.fun'
   - '+.cdn-build.com'
   - '+.cdn-build.net'
@@ -334,6 +343,7 @@ payload:
   - '+.douyinvideo.net'
   - '+.douyinvod.com'
   - '+.draftstatic.com'
+  - '+.dreamina.cn'
   - '+.druid.vip'
   - '+.duoshan.com'
   - '+.dycloud.run'
@@ -349,6 +359,8 @@ payload:
   - '+.ecombdvod.com'
   - '+.edge-byted.com'
   - '+.edgeceler.com'
+  - '+.editorjianying.com'
+  - '+.editorjianyingk.com'
   - '+.emr-volces.com'
   - '+.faceu.com'
   - '+.faceu.com.cn'
@@ -428,6 +440,11 @@ payload:
   - '+.hapipixia.com'
   - '+.hapiyixia.com'
   - '+.healthybaike.com'
+  - '+.heiguantou.cn'
+  - '+.hey-can.cn'
+  - '+.hey-can.com'
+  - '+.hey-creator.cn'
+  - '+.hey-creator.com'
   - '+.heycan.com'
   - '+.hi-butterfly.cn'
   - '+.hijackorg.net'
@@ -500,6 +517,7 @@ payload:
   - '+.inspirecloud.cn'
   - '+.inspirecloud.com'
   - '+.instreet.com'
+  - '+.ipstatp.com'
   - '+.isealsuite.com'
   - '+.itmanager.club'
   - '+.itoutiaoliving.com'
@@ -510,7 +528,11 @@ payload:
   - '+.ixigua.com'
   - '+.ixiguavideo.com'
   - '+.jianying.com'
+  - '+.jianyingmicro.com'
+  - '+.jimeng.cn'
   - '+.jimeng.com'
+  - '+.jimeng.com.cn'
+  - '+.jimengai.com.cn'
   - '+.jinritemai-inc.com'
   - '+.jinritemai.com'
   - '+.jinritoutiao.com'
@@ -673,6 +695,7 @@ payload:
   - '+.qznovelpic.com'
   - '+.qznovelstatic.com'
   - '+.qznovelvod.com'
+  - '+.retouchpics.com'
   - '+.ribaoapi.com'
   - '+.ribaocdn.com'
   - '+.rsproxy.cn'
@@ -685,6 +708,7 @@ payload:
   - '+.securityfeishu.cn'
   - '+.securityfs.cn'
   - '+.semi.design'
+  - '+.sgpstatp.com'
   - '+.shidianguji.com'
   - '+.shoppingads.cn'
   - '+.sinf-test.net'
@@ -739,6 +763,7 @@ payload:
   - '+.tiktokw.us'
   - '+.tiquality.cn'
   - '+.tiquality.com.cn'
+  - '+.tiquality.中国'
   - '+.tlbapm.com'
   - '+.toscdn.com'
   - '+.toutiao.com'
@@ -802,10 +827,13 @@ payload:
   - '+.ugshare-img.com'
   - '+.ugurl.cc'
   - '+.ugurl.cn'
+  - '+.ulikeapi.com'
   - '+.ulikecam.cn'
   - '+.ulikecam.com'
   - '+.ulikecam.mobi'
   - '+.ulikecam.net'
+  - '+.ulikepic.com'
+  - '+.ulikestatic.com'
   - '+.ulpay.com'
   - '+.ultracachenode.com'
   - '+.v2ig.cn'
@@ -1011,6 +1039,7 @@ payload:
   - '+.xiguavideo.cn'
   - '+.xiguavideo.net'
   - '+.xingtu.cn'
+  - '+.xingtupics.com'
   - '+.xitu.io'
   - '+.xsgtvacct.com'
   - '+.xyf61.cn'

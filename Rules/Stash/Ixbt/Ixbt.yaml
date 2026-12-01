@@ -1,0 +1,18 @@
+# NAME: Ixbt
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+payload:
+  - DOMAIN-SUFFIX,ixbt.com
+  - DOMAIN-SUFFIX,ixbt.games
+  - DOMAIN-SUFFIX,ixbt.market
+  - DOMAIN-SUFFIX,ixbt.media
+  - DOMAIN-SUFFIX,ixbt.pro
+  - DOMAIN-SUFFIX,ixbt.ru
+  - DOMAIN-SUFFIX,ixbt.shop
+  - DOMAIN-SUFFIX,ixbt.site
+  - DOMAIN-SUFFIX,ixbt.video

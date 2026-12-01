@@ -1,0 +1,28 @@
+# NAME: Garena
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple20/v4/cf/88/3c/cf883cda-0134-b255-ca60-b314f2c6f02b/pr_source.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 15
+# TOTAL: 16
+# SOURCES: dlc, fork, lmfirefly
+domain_set:
+  - dlgarenanow-a.akamaihd.net
+domain_suffix_set:
+  - avatargarenanow-a.akamaihd.net
+  - cdngarenanow-a.akamaihd.net
+  - dlmobilegarena-a.akamaihd.net
+  - garena.co.id
+  - garena.co.th
+  - garena.com
+  - garena.live
+  - garena.my
+  - garena.ph
+  - garena.sg
+  - garena.tv
+  - garena.tw
+  - garena.vn
+  - garenanow.com
+  - seagroup.com

@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 18
 # TOTAL: 18
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 HOST-SUFFIX,ccb-life.com.cn,CCB
 HOST-SUFFIX,ccb.cn,CCB
 HOST-SUFFIX,ccb.com,CCB

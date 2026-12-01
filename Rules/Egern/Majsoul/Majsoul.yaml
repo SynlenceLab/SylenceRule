@@ -1,0 +1,20 @@
+# NAME: Majsoul
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: fork
+domain_suffix_set:
+  - game.maj-soul.com
+  - gateway-cdn.maj-soul.com
+  - gateway-hw.maj-soul.com
+  - gateway-sy.catmjstudio.com
+  - gateway-sy.maj-soul.com
+  - gateway-v2.maj-soul.com
+  - lb-cdn.maj-soul.com
+  - lb-hw.maj-soul.com
+  - lb-sy.maj-soul.com
+  - lb-v2.maj-soul.com
+  - majsoul-hk-client.cn-hongkong.log.aliyuncs.com

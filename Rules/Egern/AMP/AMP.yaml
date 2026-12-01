@@ -1,0 +1,16 @@
+# NAME: AMP
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 4
+# TOTAL: 5
+# SOURCES: dlc, fork
+domain_set:
+  - amp.akamaized.net
+domain_suffix_set:
+  - amp.dev
+  - ampproject.com
+  - ampproject.net
+  - ampproject.org

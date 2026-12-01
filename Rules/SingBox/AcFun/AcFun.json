@@ -1,0 +1,18 @@
+{
+  "version": 5,
+  "rules": [
+    {
+      "domain_suffix": [
+        "ac.fun",
+        "acfun.cn",
+        "acfun.com",
+        "acfun.net",
+        "acfun.tv",
+        "acfunchina.cn",
+        "acfunchina.com",
+        "acfunchina.net",
+        "aixifan.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# NAME: Iwara
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: acl4ssr
+payload:
+  - DOMAIN-SUFFIX,iwara.tv

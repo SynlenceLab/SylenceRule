@@ -1,0 +1,31 @@
+# NAME: YYeTs
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/dd/ad/4dddad60-7ef1-a262-7619-dcea57cf743c/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 21
+# TOTAL: 21
+# SOURCES: acl4ssr, fork, lmfirefly
+domain_suffix_set:
+  - got001.com
+  - got002.com
+  - jstucdn.com
+  - p4pfile.com
+  - playcvn.com
+  - rrys.tv
+  - rrys2019.com
+  - rrys2020.com
+  - rrysapp.com
+  - yyets.com
+  - zimuzu.com
+  - zimuzu.io
+  - zimuzu.tv
+  - zmz001.com
+  - zmz002.com
+  - zmz003.com
+  - zmz004.com
+  - zmz2019.com
+  - zmzapi.com
+  - zmzapi.net
+  - zmzfile.com

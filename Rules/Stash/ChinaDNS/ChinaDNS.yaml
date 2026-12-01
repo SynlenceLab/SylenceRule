@@ -1,0 +1,14 @@
+# NAME: ChinaDNS
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 3
+# IP-CIDR: 1
+# TOTAL: 4
+# SOURCES: acl4ssr, fork
+payload:
+  - DOMAIN-SUFFIX,dns.alidns.com
+  - DOMAIN-SUFFIX,doh.360.cn
+  - DOMAIN-SUFFIX,doh.pub
+  - IP-CIDR,1.12.12.12/32

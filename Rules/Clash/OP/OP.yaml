@@ -5,7 +5,7 @@
 # UPSTREAM: 2026-12-01
 # DOMAIN-SUFFIX: 2
 # TOTAL: 2
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 payload:
   - DOMAIN-SUFFIX,op.gg
   - DOMAIN-SUFFIX,opgg-static.akamaized.net

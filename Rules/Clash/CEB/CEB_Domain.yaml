@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/27/29/81272992-6e15-256a-a15e-aefebd9304e9/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
+# UPSTREAM: 2026-12-01
 # DOMAIN-SUFFIX: 15
 # TOTAL: 15
-# SOURCES: fork
+# SOURCES: dlc
 payload:
   - '+.cebbank.com'
   - '+.ceblease.com'

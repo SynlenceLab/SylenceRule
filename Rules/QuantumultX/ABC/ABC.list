@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 11
 # TOTAL: 11
-# SOURCES: acl4ssr, dlc, fork
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 HOST-SUFFIX,95599.cn,ABC
 HOST-SUFFIX,abc-studios.com,ABC
 HOST-SUFFIX,abc.com,ABC

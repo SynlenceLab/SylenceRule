@@ -4,11 +4,11 @@
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
 # HOST: 8
-# HOST-KEYWORD: 2
-# HOST-SUFFIX: 50
+# HOST-KEYWORD: 3
+# HOST-SUFFIX: 51
 # USER-AGENT: 1
-# TOTAL: 61
-# SOURCES: acl4ssr, dlc, fork
+# TOTAL: 63
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 HOST,lf16-effectcdn.byteeffecttos-g.com,TikTok
 HOST,lf16-pkgcdn.pitaya-clientai.com,TikTok
 HOST,p16-tiktokcdn-com.akamaized.net,TikTok
@@ -24,6 +24,7 @@ HOST-SUFFIX,byteoversea.com,TikTok
 HOST-SUFFIX,capcut.com,TikTok
 HOST-SUFFIX,capcutapi.com,TikTok
 HOST-SUFFIX,capcutapi.us,TikTok
+HOST-SUFFIX,capcutcdn-us.com,TikTok
 HOST-SUFFIX,capcutstatic.com,TikTok
 HOST-SUFFIX,ibytedtos.com,TikTok
 HOST-SUFFIX,ibyteimg.com,TikTok
@@ -67,6 +68,7 @@ HOST-SUFFIX,ttlivecdn.com,TikTok
 HOST-SUFFIX,ttoverseaus.net,TikTok
 HOST-SUFFIX,ttwebview.com,TikTok
 HOST-SUFFIX,ttwstatic.com,TikTok
+HOST-KEYWORD,-tiktokcdn-com,TikTok
 HOST-KEYWORD,tiktok,TikTok
 HOST-KEYWORD,tiktokcdn,TikTok
 USER-AGENT,TikTok*,TikTok

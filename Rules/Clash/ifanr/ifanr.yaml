@@ -4,9 +4,9 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/23/2a/78/232a78b9-b9fc-daf8-ee9d-94b4ffbc1934/AppIcon-0-0-1x_U007emarketing-0-5-0-0-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 35
-# TOTAL: 35
-# SOURCES: dlc, fork
+# DOMAIN-SUFFIX: 36
+# TOTAL: 36
+# SOURCES: dlc, fork, lmfirefly
 payload:
   - DOMAIN-SUFFIX,01hub.com
   - DOMAIN-SUFFIX,app.so
@@ -43,3 +43,4 @@ payload:
   - DOMAIN-SUFFIX,xiaoapp.io
   - DOMAIN-SUFFIX,xiaoma.io
   - DOMAIN-SUFFIX,zhixiaochengxu.com
+  - DOMAIN-SUFFIX,爱范儿.com

@@ -1,0 +1,20 @@
+{
+  "version": 5,
+  "rules": [
+    {
+      "domain_suffix": [
+        "cnzz.com",
+        "mobmore.com",
+        "new-aaid.umeng.com.gds.alibabadns.com",
+        "puata.info",
+        "shujupie.com",
+        "umeng.com",
+        "umengcloud.com",
+        "umsns.com",
+        "umtrack.com",
+        "uyunad.com",
+        "whalecloud.com"
+      ]
+    }
+  ]
+}

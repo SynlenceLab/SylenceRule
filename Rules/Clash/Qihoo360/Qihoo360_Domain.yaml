@@ -3,9 +3,9 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 106
-# TOTAL: 106
-# SOURCES: dlc
+# DOMAIN-SUFFIX: 109
+# TOTAL: 109
+# SOURCES: dlc, lmfirefly
 payload:
   - '+.360-api.cn'
   - '+.360-g.cn'
@@ -17,6 +17,7 @@ payload:
   - '+.360.net'
   - '+.360chou.com'
   - '+.360daikuan.com'
+  - '+.360doc.com'
   - '+.360huzhubao.com'
   - '+.360jie.com'
   - '+.360jinrong.net'
@@ -46,6 +47,7 @@ payload:
   - '+.appjiagu.com'
   - '+.baomitu.com'
   - '+.beifangsl.cn'
+  - '+.dhrest.com'
   - '+.dhsvc.cn'
   - '+.fenxi.com'
   - '+.gamepack.cn'
@@ -91,6 +93,7 @@ payload:
   - '+.starworldgames.com'
   - '+.theworld.cn'
   - '+.urlqh.cn'
+  - '+.useso.com'
   - '+.warsaga.cn'
   - '+.wggames.cn'
   - '+.worldofship.cn'

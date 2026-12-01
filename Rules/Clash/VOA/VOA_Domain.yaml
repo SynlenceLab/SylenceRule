@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
-# DOMAIN-SUFFIX: 51
-# TOTAL: 51
-# SOURCES: fork
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 48
+# TOTAL: 48
+# SOURCES: dlc
 payload:
   - '+.amerikaninsesi.com'
   - '+.amerikaninsesi.org'
@@ -25,9 +25,7 @@ payload:
   - '+.persagg.com'
   - '+.radiyoyacuvoa.com'
   - '+.urduvoa.com'
-  - '+.voa-11.akacast.akamaistream.net'
   - '+.voa.gov'
-  - '+.voa.mobi'
   - '+.voaafaanoromoo.com'
   - '+.voaafrique.com'
   - '+.voabambara.com'
@@ -35,7 +33,6 @@ payload:
   - '+.voacambodia.com'
   - '+.voacantonese.com'
   - '+.voachinese.com'
-  - '+.voachineseblog.com'
   - '+.voadeewanews.com'
   - '+.voadeewaradio.com'
   - '+.voahausa.com'

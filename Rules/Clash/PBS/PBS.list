@@ -6,5 +6,5 @@
 # UPSTREAM: 2026-12-01
 # DOMAIN-SUFFIX: 1
 # TOTAL: 1
-# SOURCES: acl4ssr, dlc, fork
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 DOMAIN-SUFFIX,pbs.org

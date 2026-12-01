@@ -3,9 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 57
-# TOTAL: 57
-# SOURCES: dlc
+# DOMAIN-SUFFIX: 59
+# IP-CIDR: 6
+# TOTAL: 65
+# SOURCES: dlc, lmfirefly
 DOMAIN-SUFFIX,1thek.com
 DOMAIN-SUFFIX,antenna.co.kr
 DOMAIN-SUFFIX,awesomeent.co.kr
@@ -14,6 +15,7 @@ DOMAIN-SUFFIX,daum.net
 DOMAIN-SUFFIX,daumcdn.net
 DOMAIN-SUFFIX,daumkakao.io
 DOMAIN-SUFFIX,daumpcbang.com
+DOMAIN-SUFFIX,daumpotplayer.com
 DOMAIN-SUFFIX,dolphiners.com
 DOMAIN-SUFFIX,fashionbykakao.com
 DOMAIN-SUFFIX,gleline.com
@@ -56,6 +58,7 @@ DOMAIN-SUFFIX,onkakao.net
 DOMAIN-SUFFIX,ootbstudio.co.kr
 DOMAIN-SUFFIX,pastahealth.com
 DOMAIN-SUFFIX,posty.kr
+DOMAIN-SUFFIX,potplayer.tv
 DOMAIN-SUFFIX,sena.co.kr
 DOMAIN-SUFFIX,shownote.com
 DOMAIN-SUFFIX,starship-ent.com
@@ -63,3 +66,9 @@ DOMAIN-SUFFIX,stuidok110.com
 DOMAIN-SUFFIX,vastenm.com
 DOMAIN-SUFFIX,zigzag.kr
 DOMAIN-SUFFIX,zipcine.com
+IP-CIDR,1.201.0.0/24,no-resolve
+IP-CIDR,27.0.236.0/22,no-resolve
+IP-CIDR,103.27.148.0/22,no-resolve
+IP-CIDR,103.246.56.0/22,no-resolve
+IP-CIDR,110.76.140.0/22,no-resolve
+IP-CIDR,113.61.104.0/22,no-resolve

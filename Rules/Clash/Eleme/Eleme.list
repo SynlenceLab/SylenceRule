@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-01
 # DOMAIN-SUFFIX: 15
 # TOTAL: 15
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 DOMAIN-SUFFIX,doservice.com
 DOMAIN-SUFFIX,ele.me
 DOMAIN-SUFFIX,ele.to

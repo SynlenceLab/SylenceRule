@@ -1,0 +1,23 @@
+# NAME: Wanmei
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc
+domain_suffix_set:
+  - 111.com
+  - 88.com
+  - 88y.cn
+  - allhistory.com
+  - chengjiaxiangqin.cn
+  - email.cn
+  - laohu.com
+  - perfectlingo.com
+  - pwcinema.com
+  - pwesports.cn
+  - pwrd.com
+  - wanmei.com
+  - wmsj.cn
+  - wmupd.com

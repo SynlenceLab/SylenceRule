@@ -2,19 +2,20 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
-# HOST-SUFFIX: 33
-# TOTAL: 33
-# SOURCES: fork
+# UPSTREAM: 2026-12-01
+# HOST-SUFFIX: 35
+# TOTAL: 35
+# SOURCES: dlc
 HOST-SUFFIX,16q.cn,ShiJiChaoXing
 HOST-SUFFIX,5read.com,ShiJiChaoXing
 HOST-SUFFIX,aichaoxing.com,ShiJiChaoXing
 HOST-SUFFIX,chaoxing.cc,ShiJiChaoXing
 HOST-SUFFIX,chaoxing.com,ShiJiChaoXing
 HOST-SUFFIX,chaoxingv.com,ShiJiChaoXing
+HOST-SUFFIX,cldisk.com,ShiJiChaoXing
 HOST-SUFFIX,cxbiji.com,ShiJiChaoXing
+HOST-SUFFIX,dayainfo.com,ShiJiChaoXing
 HOST-SUFFIX,hongbo100.com,ShiJiChaoXing
-HOST-SUFFIX,jikeiot.cloud,ShiJiChaoXing
 HOST-SUFFIX,lnlib.net,ShiJiChaoXing
 HOST-SUFFIX,mndqlib.net,ShiJiChaoXing
 HOST-SUFFIX,mti100.com,ShiJiChaoXing
@@ -34,6 +35,7 @@ HOST-SUFFIX,uonline-sh.net,ShiJiChaoXing
 HOST-SUFFIX,xuexi365.com,ShiJiChaoXing
 HOST-SUFFIX,xuexi365.com.cn,ShiJiChaoXing
 HOST-SUFFIX,xuexi365.net,ShiJiChaoXing
+HOST-SUFFIX,xuexitong.com,ShiJiChaoXing
 HOST-SUFFIX,xxtmail.com,ShiJiChaoXing
 HOST-SUFFIX,ylike.net,ShiJiChaoXing
 HOST-SUFFIX,zaifan.com,ShiJiChaoXing

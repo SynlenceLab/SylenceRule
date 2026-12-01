@@ -7,7 +7,7 @@
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 23
 # TOTAL: 25
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 DOMAIN,fhnfile.oss-cn-shenzhen.aliyuncs.com
 DOMAIN,fhnfile.oss-cn-shenzhen.aliyuncs.com,115
 DOMAIN-SUFFIX,115.com

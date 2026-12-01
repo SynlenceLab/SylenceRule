@@ -3,9 +3,9 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 106
-# TOTAL: 106
-# SOURCES: dlc
+# DOMAIN-SUFFIX: 109
+# TOTAL: 109
+# SOURCES: dlc, lmfirefly
 payload:
   - DOMAIN-SUFFIX,360-api.cn
   - DOMAIN-SUFFIX,360-g.cn
@@ -17,6 +17,7 @@ payload:
   - DOMAIN-SUFFIX,360.net
   - DOMAIN-SUFFIX,360chou.com
   - DOMAIN-SUFFIX,360daikuan.com
+  - DOMAIN-SUFFIX,360doc.com
   - DOMAIN-SUFFIX,360huzhubao.com
   - DOMAIN-SUFFIX,360jie.com
   - DOMAIN-SUFFIX,360jinrong.net
@@ -46,6 +47,7 @@ payload:
   - DOMAIN-SUFFIX,appjiagu.com
   - DOMAIN-SUFFIX,baomitu.com
   - DOMAIN-SUFFIX,beifangsl.cn
+  - DOMAIN-SUFFIX,dhrest.com
   - DOMAIN-SUFFIX,dhsvc.cn
   - DOMAIN-SUFFIX,fenxi.com
   - DOMAIN-SUFFIX,gamepack.cn
@@ -91,6 +93,7 @@ payload:
   - DOMAIN-SUFFIX,starworldgames.com
   - DOMAIN-SUFFIX,theworld.cn
   - DOMAIN-SUFFIX,urlqh.cn
+  - DOMAIN-SUFFIX,useso.com
   - DOMAIN-SUFFIX,warsaga.cn
   - DOMAIN-SUFFIX,wggames.cn
   - DOMAIN-SUFFIX,worldofship.cn

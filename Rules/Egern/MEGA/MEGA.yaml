@@ -1,0 +1,32 @@
+# NAME: MEGA
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/95/83/45958335-f0c3-6ec2-9c0c-cdcd17661d11/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 7
+# IP-CIDR: 3
+# IP-CIDR6: 7
+# TOTAL: 17
+# SOURCES: dlc, fork
+no_resolve: true
+domain_suffix_set:
+  - mega.co.nz
+  - mega.io
+  - mega.nz
+  - megaad.nz
+  - megapay.nz
+  - megas4.com
+  - transfer.it
+ip_cidr_set:
+  - 185.206.24.0/22
+  - 66.203.126.0/23
+  - 94.24.36.0/23
+ip_cidr6_set:
+  - "2a0b:e40:1::/48"
+  - "2a0b:e40:2::/47"
+  - "2a0b:e41:1::/48"
+  - "2a0b:e42:1::/48"
+  - "2a0b:e43:1::/48"
+  - "2a0b:e44:1::/48"
+  - "2a0b:e45:1::/48"

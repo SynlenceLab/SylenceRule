@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
-# HOST-SUFFIX: 9
-# TOTAL: 9
-# SOURCES: fork
+# UPSTREAM: 2026-12-01
+# HOST-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: fork, lmfirefly
 HOST-SUFFIX,bjesound.com,ZhongYuanYiShang
 HOST-SUFFIX,earlymen.com.cn,ZhongYuanYiShang
 HOST-SUFFIX,esound.cn,ZhongYuanYiShang
@@ -15,3 +15,4 @@ HOST-SUFFIX,flymodem.cn,ZhongYuanYiShang
 HOST-SUFFIX,flymodem.com.cn,ZhongYuanYiShang
 HOST-SUFFIX,flymodem.net,ZhongYuanYiShang
 HOST-SUFFIX,iotboss.cn,ZhongYuanYiShang
+HOST-SUFFIX,早行客.com,ZhongYuanYiShang

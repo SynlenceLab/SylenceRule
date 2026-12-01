@@ -1,0 +1,17 @@
+# NAME: ALJazeera
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://www.google.com/s2/favicons?domain_url=ajplus.net&sz=256
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc, fork
+domain_suffix_set:
+  - ajplus.net
+  - aljazeera.com
+  - aljazeera.net
+  - palestineremix.com
+  - sarajevopodopsadom.com
+  - srebrenica360.com
+  - syhacked.com

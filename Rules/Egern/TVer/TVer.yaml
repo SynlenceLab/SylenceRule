@@ -1,0 +1,18 @@
+# NAME: TVer
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# USER-AGENT: 1
+# TOTAL: 7
+# SOURCES: dlc, fork, lmfirefly
+domain_suffix_set:
+  - dogatch.jp
+  - edge.api.brightcove.com
+  - gorin.jp
+  - screens-lab.jp
+  - tver.co.jp
+  - tver.jp
+user_agent_set:
+  - "TVer-Release*"

@@ -77,6 +77,8 @@ bfcdnrd.com
 bfcdnsc.com
 bhgslb.com
 bhgtm.com
+blkcan.cn
+blkcan.com
 blmpb.com
 boxdouyin.com
 bpgslbcn.com
@@ -183,6 +185,7 @@ byteimgc.com
 byteinspire.cn
 byteinspire.com
 byteintl.net
+byteintlapi.com
 bytelb.com
 bytelb.net
 bytelb000.net
@@ -236,7 +239,10 @@ cache4ever.com
 cache666.com
 capcut.cn
 capcut.com
+capcutapi.com
+capcutapi.us
 capcutcdn-us.com
+capcutstatic.com
 capturetheflag.fun
 cdn-build.com
 cdn-build.net
@@ -315,6 +321,7 @@ douyinstatic.com
 douyinvideo.net
 douyinvod.com
 draftstatic.com
+dreamina.cn
 druid.vip
 duoshan.com
 dycloud.run
@@ -330,6 +337,8 @@ ecombdstatic.com
 ecombdvod.com
 edge-byted.com
 edgeceler.com
+editorjianying.com
+editorjianyingk.com
 emr-volces.com
 faceu.com
 faceu.com.cn
@@ -409,6 +418,11 @@ hapierxia.com
 hapipixia.com
 hapiyixia.com
 healthybaike.com
+heiguantou.cn
+hey-can.cn
+hey-can.com
+hey-creator.cn
+hey-creator.com
 heycan.com
 hi-butterfly.cn
 hijackorg.net
@@ -481,6 +495,7 @@ inluckcalendar.com
 inspirecloud.cn
 inspirecloud.com
 instreet.com
+ipstatp.com
 isealsuite.com
 itmanager.club
 itoutiaoliving.com
@@ -491,7 +506,11 @@ ixgvideo.com
 ixigua.com
 ixiguavideo.com
 jianying.com
+jianyingmicro.com
+jimeng.cn
 jimeng.com
+jimeng.com.cn
+jimengai.com.cn
 jinritemai-inc.com
 jinritemai.com
 jinritoutiao.com
@@ -547,6 +566,8 @@ larksuiteimg-pre.com
 larksuiteimg.com
 larkvc.com
 letsign.com
+lf16-effectcdn.byteeffecttos-g.com
+lf16-pkgcdn.pitaya-clientai.com
 lifexue.com
 lingovalley-cdn.cn
 livecdnstatic.com
@@ -655,6 +676,7 @@ qznovel.com
 qznovelpic.com
 qznovelstatic.com
 qznovelvod.com
+retouchpics.com
 ribaoapi.com
 ribaocdn.com
 roovza-launches.appsflyersdk.com
@@ -671,6 +693,7 @@ searchtoutiaolive.com
 securityfeishu.cn
 securityfs.cn
 semi.design
+sgpstatp.com
 shidianguji.com
 shoppingads.cn
 sinf-test.net
@@ -725,6 +748,7 @@ tiktokw.eu
 tiktokw.us
 tiquality.cn
 tiquality.com.cn
+tiquality.中国
 tlbapm.com
 toscdn.com
 toutiao.com
@@ -788,10 +812,13 @@ ugsdk.cn
 ugshare-img.com
 ugurl.cc
 ugurl.cn
+ulikeapi.com
 ulikecam.cn
 ulikecam.com
 ulikecam.mobi
 ulikecam.net
+ulikepic.com
+ulikestatic.com
 ulpay.com
 ultracachenode.com
 v2ig.cn
@@ -997,6 +1024,7 @@ xiguashipin.net
 xiguavideo.cn
 xiguavideo.net
 xingtu.cn
+xingtupics.com
 xitu.io
 xsgtvacct.com
 xyf61.cn

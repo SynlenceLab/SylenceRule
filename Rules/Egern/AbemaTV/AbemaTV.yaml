@@ -1,0 +1,35 @@
+# NAME: AbemaTV
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/71/2a/3a712a80-6fc4-a8d1-59a4-3881f6825c7d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 22
+# USER-AGENT: 1
+# TOTAL: 23
+# SOURCES: acl4ssr, fork, lmfirefly
+domain_suffix_set:
+  - abema-tv.com
+  - abema.io
+  - abema.tv
+  - abematv.akamaized.net
+  - adx.promo
+  - ameba.jp
+  - amebame.com
+  - amebaownd.com
+  - amebaowndme.com
+  - ameblo.jp
+  - bucketeer.jp
+  - d1otoma47x30pg.cloudfront.net
+  - d2wy8f7a9ursnm.cloudfront.net
+  - dokusho-ojikan.jp
+  - ds-linear-abematv.akamaized.net
+  - ds-vod-abematv.akamaized.net
+  - hayabusa.dev
+  - hayabusa.io
+  - hayabusa.media
+  - linear-abematv.akamaized.net
+  - vod-abematv.akamaized.net
+  - winticket.jp
+user_agent_set:
+  - "AbemaTV*"

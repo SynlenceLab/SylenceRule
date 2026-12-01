@@ -1,0 +1,25 @@
+# NAME: Epic
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/62/c3/7b62c305-b417-aa9f-459c-93ce47a39e65/AppIcon-Companion-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 15
+# TOTAL: 15
+# SOURCES: acl4ssr, fork
+domain_suffix_set:
+  - battlebreakers.com
+  - eac-cdn.com
+  - easy.ac
+  - easyanticheat.net
+  - epicgames.com
+  - epicgames.dev
+  - fortnite.com
+  - helpshift.com
+  - paragon.com
+  - playparagon.com
+  - roborecall.com
+  - shadowcomplex.com
+  - spyjinx.com
+  - unrealengine.com
+  - unrealtournament.com

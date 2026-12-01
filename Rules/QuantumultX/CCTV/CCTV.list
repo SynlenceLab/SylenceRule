@@ -4,9 +4,9 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4f/2c/d8/4f2cd8b1-3bfc-1804-2720-9d315da7e587/AppIcon-1x_U007emarketing-0-8-0-0-sRGB-85-220-0.png/512x512bb.jpg
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# HOST-SUFFIX: 43
-# TOTAL: 43
-# SOURCES: acl4ssr, dlc, fork
+# HOST-SUFFIX: 48
+# TOTAL: 48
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 HOST-SUFFIX,cctv.cn,CCTV
 HOST-SUFFIX,cctv.com,CCTV
 HOST-SUFFIX,cctv4g.com,CCTV
@@ -50,3 +50,8 @@ HOST-SUFFIX,zggbdszt.cn,CCTV
 HOST-SUFFIX,zggbdszt.com.cn,CCTV
 HOST-SUFFIX,zggbdszt.net.cn,CCTV
 HOST-SUFFIX,zygbdszt.net.cn,CCTV
+HOST-SUFFIX,中国广播电视总台.cn,CCTV
+HOST-SUFFIX,中国广播电视总台.中国,CCTV
+HOST-SUFFIX,中央广播电视总台.cn,CCTV
+HOST-SUFFIX,国家广播电视总台.cn,CCTV
+HOST-SUFFIX,国家广播电视总台.中国,CCTV

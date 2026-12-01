@@ -4,9 +4,9 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/e7/ad/75e7ad09-3335-11a5-3587-56bca5792d64/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# HOST-SUFFIX: 273
-# TOTAL: 273
-# SOURCES: acl4ssr, dlc, fork
+# HOST-SUFFIX: 287
+# TOTAL: 287
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 HOST-SUFFIX,17swan.com,Baidu
 HOST-SUFFIX,37swan.com,Baidu
 HOST-SUFFIX,91.com,Baidu
@@ -280,3 +280,17 @@ HOST-SUFFIX,yunjiasussl.com,Baidu
 HOST-SUFFIX,zuoyebang.cc,Baidu
 HOST-SUFFIX,zuoyebang.com,Baidu
 HOST-SUFFIX,zybang.com,Baidu
+HOST-SUFFIX,好123.cn,Baidu
+HOST-SUFFIX,好123.公司.cn,Baidu
+HOST-SUFFIX,好123.网络.cn,Baidu
+HOST-SUFFIX,小度.中国,Baidu
+HOST-SUFFIX,百度公司.公司.cn,Baidu
+HOST-SUFFIX,百度公司.网络,Baidu
+HOST-SUFFIX,百度公司.网络.cn,Baidu
+HOST-SUFFIX,百度网站.cn,Baidu
+HOST-SUFFIX,百度网站.中国,Baidu
+HOST-SUFFIX,百度网站.公司.cn,Baidu
+HOST-SUFFIX,网址之家.cn,Baidu
+HOST-SUFFIX,网址之家.中国,Baidu
+HOST-SUFFIX,网址之家.公司.cn,Baidu
+HOST-SUFFIX,网址之家.网络.cn,Baidu

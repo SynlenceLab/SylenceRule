@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
+# UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 82
 # TOTAL: 82
-# SOURCES: fork
+# SOURCES: fork, lmfirefly
 HOST-SUFFIX,cn.ntp.org.cn,NTPService
 HOST-SUFFIX,de.ntp.org.cn,NTPService
 HOST-SUFFIX,edu.ntp.org.cn,NTPService

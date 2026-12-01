@@ -1,0 +1,15 @@
+# NAME: Acer
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/a7/59/a7a7599d-8289-a6a2-a0a1-ba3218276c13/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc, fork
+payload:
+  - DOMAIN-SUFFIX,acer-group.com
+  - DOMAIN-SUFFIX,acer.com
+  - DOMAIN-SUFFIX,acer.com.cn
+  - DOMAIN-SUFFIX,founderpc.cn
+  - DOMAIN-SUFFIX,founderpc.com

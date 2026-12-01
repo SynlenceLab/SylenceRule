@@ -8,7 +8,7 @@
 # HOST-SUFFIX: 1
 # USER-AGENT: 1
 # TOTAL: 3
-# SOURCES: acl4ssr, fork
+# SOURCES: acl4ssr, fork, lmfirefly
 HOST,hamifans.emome.net,TaiWanGood
 HOST-SUFFIX,skyking.com.tw,TaiWanGood
 USER-AGENT,TaiwanGood*,TaiWanGood

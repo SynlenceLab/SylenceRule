@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 23
+# DOMAIN-SUFFIX: 26
 # URL-REGEX: 1
-# TOTAL: 24
-# SOURCES: dlc
+# TOTAL: 27
+# SOURCES: dlc, lmfirefly
 payload:
   - '+.benghuai.com'
   - '+.bh3.com'
@@ -17,6 +17,7 @@ payload:
   - '+.hoyo.link'
   - '+.hoyolab.com'
   - '+.hoyoverse.com'
+  - '+.hygxbgd.com'
   - '+.juequling.com'
   - '+.mhystatic.com'
   - '+.mhyurl.cn'
@@ -24,10 +25,12 @@ payload:
   - '+.mihayou.com'
   - '+.mihoyo.com'
   - '+.mihoyocg.com'
+  - '+.mihoyocloud.com'
   - '+.mihoyogift.com'
   - '+.mihoyomall.com'
   - '+.miyoushe.com'
   - '+.n0vadesktop.com'
+  - '+.starrails.com'
   - '+.themisweeps.com'
   - '+.yuanshen.com'
   - '+.zenlesszonezero.com'

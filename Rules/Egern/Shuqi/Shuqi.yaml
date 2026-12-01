@@ -1,0 +1,20 @@
+# NAME: Shuqi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc
+domain_suffix_set:
+  - 11222.cn
+  - aliwx.com.cn
+  - aliwx.net
+  - ishuqi.com
+  - newstjk.com
+  - shuqi.com
+  - shuqiapi.com
+  - shuqiread.com
+  - shuqireader.com
+  - shuqistat.com
+  - sqreader.com

@@ -6,7 +6,7 @@
 # HOST: 9
 # HOST-SUFFIX: 3
 # TOTAL: 12
-# SOURCES: acl4ssr, dlc, fork
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 HOST,litvfreemobile-hichannel.cdn.hinet.net,LiTV
 HOST,ntdfreemobile-tgc.cdn.hinet.net,LiTV
 HOST,ntdfreepc-tgc.cdn.hinet.net,LiTV

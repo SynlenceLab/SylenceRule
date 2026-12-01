@@ -1,0 +1,25 @@
+# NAME: Raiffeisenbank
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: dlc
+domain_suffix_set:
+  - aval.ua
+  - priorbank.by
+  - raiffeisen-kosovo.com
+  - raiffeisen-media.ru
+  - raiffeisen.al
+  - raiffeisen.hu
+  - raiffeisen.ro
+  - raiffeisen.ru
+  - raiffeisen.ua
+  - raiffeisenbank.ba
+  - raiffeisenbank.rs
+  - rb.cz
+  - rba.hr
+  - rbinternational.com
+  - rzb.at
+  - tatrabanka.sk

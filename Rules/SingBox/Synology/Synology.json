@@ -1,0 +1,45 @@
+{
+  "version": 5,
+  "rules": [
+    {
+      "domain": [
+        "d2f0395ykn6hxb.cloudfront.net"
+      ],
+      "domain_suffix": [
+        "diskstation.me",
+        "dscloud.biz",
+        "dscloud.me",
+        "dscloud.mobi",
+        "dsmunas.com",
+        "dsmunas.net",
+        "dsmunas.org",
+        "dsmynas.com",
+        "dsmynas.net",
+        "dsmynas.org",
+        "familyds.com",
+        "familyds.net",
+        "familyds.org",
+        "gofile.me",
+        "i234.me",
+        "myds.com",
+        "myds.me",
+        "quickconnect.cn",
+        "quickconnect.to",
+        "synodns.com",
+        "synology.cn",
+        "synology.com",
+        "synology.me",
+        "synologycare.cn",
+        "synologydownload.com",
+        "synologyssb.cn",
+        "synologyssb.com",
+        "synologyupdate.com",
+        "synosh.cn",
+        "synozh.cn"
+      ],
+      "domain_keyword": [
+        "synology"
+      ]
+    }
+  ]
+}

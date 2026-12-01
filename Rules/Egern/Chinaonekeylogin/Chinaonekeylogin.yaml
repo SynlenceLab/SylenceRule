@@ -1,0 +1,24 @@
+# NAME: Chinaonekeylogin
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 8
+# DOMAIN-SUFFIX: 5
+# TOTAL: 13
+# SOURCES: acl4ssr
+domain_set:
+  - auth.wosms.cn
+  - enrichgw.10010.com
+  - hmrz.wo.cn
+  - id.mail.wo.cn
+  - mdn.open.wo.cn
+  - nishub1.10010.com
+  - opencloud.wostore.cn
+  - ye.dun.163yun.com
+domain_suffix_set:
+  - auth.wo.cn
+  - cmpassport.com
+  - id6.me
+  - mob.com
+  - open.e.189.cn

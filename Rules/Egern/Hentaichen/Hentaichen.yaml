@@ -1,0 +1,15 @@
+# NAME: Hentaichen
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+domain_suffix_set:
+  - h-chan.me
+  - hentai-chan.com
+  - hentai-chan.live
+  - hentaichan.live
+  - hentaichan.me
+  - imgschan.xyz

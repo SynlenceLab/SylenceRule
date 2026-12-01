@@ -1,0 +1,17 @@
+# NAME: Hikvision
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+domain_suffix_set:
+  - eziot.com
+  - ezviz.com
+  - hik-cloud.com
+  - hik-express.com
+  - hikiot.com
+  - hikmall.com
+  - hikvision.com
+  - ys7.com

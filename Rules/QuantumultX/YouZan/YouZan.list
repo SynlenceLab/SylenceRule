@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 7
 # TOTAL: 7
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 HOST-SUFFIX,daogou.ai,YouZan
 HOST-SUFFIX,koudaitong.com,YouZan
 HOST-SUFFIX,quntuantuan.cn,YouZan

@@ -1,0 +1,45 @@
+# NAME: Youku&tudou
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# HOST-SUFFIX: 34
+# USER-AGENT: 2
+# TOTAL: 36
+# SOURCES: lmfirefly
+HOST-SUFFIX,0co3geye.cn,Youku&tudou
+HOST-SUFFIX,2isbbess.cn,Youku&tudou
+HOST-SUFFIX,33lwhaoinc.cn,Youku&tudou
+HOST-SUFFIX,52mtkvideo.cn,Youku&tudou
+HOST-SUFFIX,9xsecndns.cn,Youku&tudou
+HOST-SUFFIX,b82yxres.cn,Youku&tudou
+HOST-SUFFIX,e8h2ty.tdum.alibaba.com,Youku&tudou
+HOST-SUFFIX,gamenow.club,Youku&tudou
+HOST-SUFFIX,kumiao.com,Youku&tudou
+HOST-SUFFIX,kumiao.tv,Youku&tudou
+HOST-SUFFIX,kuxiaomiao.cn,Youku&tudou
+HOST-SUFFIX,kuxiaomiao.com,Youku&tudou
+HOST-SUFFIX,kuxiaomiao.com.cn,Youku&tudou
+HOST-SUFFIX,kuxiaomiao.net,Youku&tudou
+HOST-SUFFIX,ns6mitkxo.cn,Youku&tudou
+HOST-SUFFIX,sk2cdsnw.cn,Youku&tudou
+HOST-SUFFIX,sogoodtech1.cn,Youku&tudou
+HOST-SUFFIX,soku.com,Youku&tudou
+HOST-SUFFIX,tudou.com,Youku&tudou
+HOST-SUFFIX,ukoo.com.cn,Youku&tudou
+HOST-SUFFIX,wenyupages.com,Youku&tudou
+HOST-SUFFIX,wingsmobiletek.cn,Youku&tudou
+HOST-SUFFIX,wwc.alicdn.com,Youku&tudou
+HOST-SUFFIX,ykimg.com,Youku&tudou
+HOST-SUFFIX,yodou.com,Youku&tudou
+HOST-SUFFIX,yoku.net.cn,Youku&tudou
+HOST-SUFFIX,yoqoo.com,Youku&tudou
+HOST-SUFFIX,yoqoo.net,Youku&tudou
+HOST-SUFFIX,yoqoo.net.cn,Youku&tudou
+HOST-SUFFIX,yoqoo.tv,Youku&tudou
+HOST-SUFFIX,youku.com,Youku&tudou
+HOST-SUFFIX,youku.com.cn,Youku&tudou
+HOST-SUFFIX,youku.org,Youku&tudou
+HOST-SUFFIX,youqoo.net,Youku&tudou
+USER-AGENT,%E4%BC%98%E9%85%B7*,Youku&tudou
+USER-AGENT,Youku*,Youku&tudou

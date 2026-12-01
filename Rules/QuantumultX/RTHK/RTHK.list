@@ -7,7 +7,7 @@
 # HOST: 11
 # HOST-SUFFIX: 3
 # TOTAL: 14
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 HOST,rthklive2-lh.akamaihd.net,RTHK
 HOST,rthkradio1-live.akamaized.net,RTHK
 HOST,rthkradio2-live.akamaized.net,RTHK

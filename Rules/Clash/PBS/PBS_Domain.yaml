@@ -7,6 +7,6 @@
 # DOMAIN-SUFFIX: 1
 # USER-AGENT: 1
 # TOTAL: 2
-# SOURCES: acl4ssr, dlc, fork
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - '+.pbs.org'

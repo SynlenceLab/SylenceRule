@@ -1,0 +1,50 @@
+{
+  "version": 5,
+  "rules": [
+    {
+      "domain": [
+        "d2n9h2wits23hf.cloudfront.net",
+        "f1prodlive.akamaized.net"
+      ],
+      "domain_suffix": [
+        "autodromoimola.it",
+        "bahraingp.com",
+        "bakucitycircuit.com",
+        "bitmovin.com",
+        "circuitcat.com",
+        "circuitoftheamericas.com",
+        "dutchgp.com",
+        "f1.com",
+        "f1austria.com",
+        "f1authentics.com",
+        "f1esports.com",
+        "f1experiences.com",
+        "f1lasvegasgrandprix.com",
+        "f1manager.com",
+        "f1miamigp.com",
+        "f1play.com",
+        "f1saopaulo.com.br",
+        "fiaformula1.com",
+        "fiaformula2.com",
+        "fiaformula3.com",
+        "formula1.com",
+        "formula1monaco.com",
+        "gpcanada.ca",
+        "gpfrance.com",
+        "grandprix.com.au",
+        "hungaroring.hu",
+        "mexicogp.mx",
+        "monacograndprixticket.com",
+        "montrealgrandprix.com",
+        "monzanet.it",
+        "rosgonki.ru",
+        "saudiarabiangp.com",
+        "silverstone.co.uk",
+        "singaporegp.sg",
+        "spagrandprix.com",
+        "suzukacircuit.jp",
+        "yasmarinacircuit.com"
+      ]
+    }
+  ]
+}

@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # ICON: https://www.google.com/s2/favicons?domain_url=178.com&sz=128
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
+# UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 44
 # TOTAL: 44
-# SOURCES: fork
+# SOURCES: fork, lmfirefly
 HOST-SUFFIX,178.com,178
 HOST-SUFFIX,178.com,178,178
 HOST-SUFFIX,178.net,178

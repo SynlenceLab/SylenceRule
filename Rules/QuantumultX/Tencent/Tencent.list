@@ -4,11 +4,11 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/2a/b1/a32ab1e5-cd01-25e3-723a-d8fd05d35089/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# HOST-SUFFIX: 2595
+# HOST-SUFFIX: 2601
 # IP-CIDR: 20
 # USER-AGENT: 5
-# TOTAL: 2620
-# SOURCES: acl4ssr, dlc, fork
+# TOTAL: 2626
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 HOST-SUFFIX,001dl.cn,Tencent
 HOST-SUFFIX,002dl.cn,Tencent
 HOST-SUFFIX,003dl.cn,Tencent
@@ -1016,6 +1016,7 @@ HOST-SUFFIX,qcloudapps.com,Tencent
 HOST-SUFFIX,qcloudcdn.cn,Tencent
 HOST-SUFFIX,qcloudcdn.com,Tencent
 HOST-SUFFIX,qcloudcdn.com.cn,Tencent
+HOST-SUFFIX,qcloudcdn.中国,Tencent
 HOST-SUFFIX,qcloudcdnsrc.com,Tencent
 HOST-SUFFIX,qcloudcdntest.cn,Tencent
 HOST-SUFFIX,qcloudcjgj.cn,Tencent
@@ -1106,6 +1107,7 @@ HOST-SUFFIX,qq.travel,Tencent
 HOST-SUFFIX,qq.wang,Tencent
 HOST-SUFFIX,qq.xn--fiqs8s,Tencent
 HOST-SUFFIX,qq.zone,Tencent
+HOST-SUFFIX,qq.中国,Tencent
 HOST-SUFFIX,qqbrowser.mobi,Tencent
 HOST-SUFFIX,qqcfw.net,Tencent
 HOST-SUFFIX,qqclass.com,Tencent
@@ -1145,6 +1147,7 @@ HOST-SUFFIX,qqurl.com,Tencent
 HOST-SUFFIX,qqwebapp.com,Tencent
 HOST-SUFFIX,qqwiki.com,Tencent
 HOST-SUFFIX,qqwinner.com,Tencent
+HOST-SUFFIX,qq邮箱.中国,Tencent
 HOST-SUFFIX,qrobot.com,Tencent
 HOST-SUFFIX,qstatic.com,Tencent
 HOST-SUFFIX,qtslog.com,Tencent
@@ -2206,6 +2209,7 @@ HOST-SUFFIX,trimg.cn,Tencent
 HOST-SUFFIX,trpc.center,Tencent
 HOST-SUFFIX,trpc.group,Tencent
 HOST-SUFFIX,trpc.tech,Tencent
+HOST-SUFFIX,trpc.中国,Tencent
 HOST-SUFFIX,trtccloud.com,Tencent
 HOST-SUFFIX,trtccloud.net,Tencent
 HOST-SUFFIX,trtcrecover.com,Tencent
@@ -2604,6 +2608,8 @@ HOST-SUFFIX,zw-tencentclb.net,Tencent
 HOST-SUFFIX,zw-tencentclb.work,Tencent
 HOST-SUFFIX,zxgcloud.com,Tencent
 HOST-SUFFIX,zxgstock.com,Tencent
+HOST-SUFFIX,云游明长城.cn,Tencent
+HOST-SUFFIX,腾讯.中国,Tencent
 IP-CIDR,27.159.95.0/32,Tencent
 IP-CIDR,58.58.81.129/32,Tencent
 IP-CIDR,101.32.104.4/32,Tencent

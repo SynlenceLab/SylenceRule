@@ -1,0 +1,21 @@
+# NAME: Rostelecom
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc
+domain_suffix_set:
+  - azbukainterneta.ru
+  - more.tv
+  - o7.com
+  - onlime.ru
+  - restream-media.net
+  - restream.ru
+  - rostelecom-rb.ru
+  - rostelecom.ru
+  - rt.ru
+  - wink.am
+  - wink.ru
+  - xn--e1aapchhekkk.xn--p1ai

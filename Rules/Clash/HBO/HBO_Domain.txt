@@ -85,5 +85,6 @@ nowe.com
 nowe.hk
 players.brightcove.net
 redbyhbo.com
+s3-ap-southeast-1.amazonaws.com
 warnermediacdn.com
 youboranqs01.com

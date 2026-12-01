@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 17
 # TOTAL: 17
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 HOST-SUFFIX,bbk.com,Vivo
 HOST-SUFFIX,bbktel.com.cn,Vivo
 HOST-SUFFIX,blueos.com.cn,Vivo

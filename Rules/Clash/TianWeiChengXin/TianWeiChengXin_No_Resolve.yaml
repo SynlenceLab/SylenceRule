@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/fe/09/7c/fe097c15-daf4-0d5a-a3cc-d4d406c2a8b9/AppIcon-1x_U007emarketing-0-5-0-0-sRGB-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
+# UPSTREAM: 2026-12-01
 # DOMAIN-SUFFIX: 23
 # TOTAL: 23
-# SOURCES: fork
+# SOURCES: fork, lmfirefly
 payload:
   - DOMAIN-SUFFIX,4006663999.cn
   - DOMAIN-SUFFIX,6rencn.com

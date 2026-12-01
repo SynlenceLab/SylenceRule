@@ -4,9 +4,9 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4f/2c/d8/4f2cd8b1-3bfc-1804-2720-9d315da7e587/AppIcon-1x_U007emarketing-0-8-0-0-sRGB-85-220-0.png/512x512bb.jpg
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 43
-# TOTAL: 43
-# SOURCES: acl4ssr, dlc, fork
+# DOMAIN-SUFFIX: 48
+# TOTAL: 48
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - DOMAIN-SUFFIX,cctv.cn
   - DOMAIN-SUFFIX,cctv.com
@@ -51,3 +51,8 @@ payload:
   - DOMAIN-SUFFIX,zggbdszt.com.cn
   - DOMAIN-SUFFIX,zggbdszt.net.cn
   - DOMAIN-SUFFIX,zygbdszt.net.cn
+  - DOMAIN-SUFFIX,中国广播电视总台.cn
+  - DOMAIN-SUFFIX,中国广播电视总台.中国
+  - DOMAIN-SUFFIX,中央广播电视总台.cn
+  - DOMAIN-SUFFIX,国家广播电视总台.cn
+  - DOMAIN-SUFFIX,国家广播电视总台.中国

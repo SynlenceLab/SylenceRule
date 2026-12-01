@@ -4,11 +4,11 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/2a/b1/a32ab1e5-cd01-25e3-723a-d8fd05d35089/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 2595
+# DOMAIN-SUFFIX: 2601
 # IP-CIDR: 20
 # USER-AGENT: 5
-# TOTAL: 2620
-# SOURCES: acl4ssr, dlc, fork
+# TOTAL: 2626
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - '+.001dl.cn'
   - '+.002dl.cn'
@@ -1017,6 +1017,7 @@ payload:
   - '+.qcloudcdn.cn'
   - '+.qcloudcdn.com'
   - '+.qcloudcdn.com.cn'
+  - '+.qcloudcdn.中国'
   - '+.qcloudcdnsrc.com'
   - '+.qcloudcdntest.cn'
   - '+.qcloudcjgj.cn'
@@ -1107,6 +1108,7 @@ payload:
   - '+.qq.wang'
   - '+.qq.xn--fiqs8s'
   - '+.qq.zone'
+  - '+.qq.中国'
   - '+.qqbrowser.mobi'
   - '+.qqcfw.net'
   - '+.qqclass.com'
@@ -1146,6 +1148,7 @@ payload:
   - '+.qqwebapp.com'
   - '+.qqwiki.com'
   - '+.qqwinner.com'
+  - '+.qq邮箱.中国'
   - '+.qrobot.com'
   - '+.qstatic.com'
   - '+.qtslog.com'
@@ -2207,6 +2210,7 @@ payload:
   - '+.trpc.center'
   - '+.trpc.group'
   - '+.trpc.tech'
+  - '+.trpc.中国'
   - '+.trtccloud.com'
   - '+.trtccloud.net'
   - '+.trtcrecover.com'
@@ -2605,3 +2609,5 @@ payload:
   - '+.zw-tencentclb.work'
   - '+.zxgcloud.com'
   - '+.zxgstock.com'
+  - '+.云游明长城.cn'
+  - '+.腾讯.中国'

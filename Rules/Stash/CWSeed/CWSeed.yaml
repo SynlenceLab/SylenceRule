@@ -1,0 +1,18 @@
+# NAME: CWSeed
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 3
+# PROCESS-NAME: 2
+# TOTAL: 7
+# SOURCES: fork, lmfirefly
+payload:
+  - DOMAIN,cwtv-amd-akamai.akamaized.net
+  - DOMAIN,edge.cwtv-vod-ext.top.comcast.net
+  - DOMAIN-SUFFIX,cwseed.com
+  - DOMAIN-SUFFIX,cwtv.com
+  - DOMAIN-SUFFIX,thecwvideo.com
+  - PROCESS-NAME,com.cw.fullepisodes.android
+  - PROCESS-NAME,com.cw.seed.android

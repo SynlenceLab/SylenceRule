@@ -1,0 +1,22 @@
+# NAME: LianMeng
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: fork
+domain_suffix_set:
+  - 2333333333333.com
+  - bqtalk.com
+  - faceu.com
+  - faceu.com.cn
+  - faceu.mobi
+  - faceu.net
+  - heycan.com
+  - qmoji.mobi
+  - qmoji.net
+  - ulikecam.cn
+  - ulikecam.com
+  - ulikecam.mobi
+  - ulikecam.net

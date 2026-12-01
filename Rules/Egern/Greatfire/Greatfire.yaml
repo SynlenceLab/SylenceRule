@@ -1,0 +1,21 @@
+# NAME: Greatfire
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc
+domain_suffix_set:
+  - applecensorship.com
+  - freebrowser.org
+  - freewechat.com
+  - freeweibo.com
+  - freezhihu.org
+  - googlecensorship.org
+  - googleplaycensorship.com
+  - greatfire.org
+  - greatfirevpn.com
+  - manyvoices.news
+  - pao-pao.net
+  - wikiunblocked.org

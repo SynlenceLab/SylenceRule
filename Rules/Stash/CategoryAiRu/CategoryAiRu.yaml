@@ -1,0 +1,22 @@
+# NAME: CategoryAiRu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+payload:
+  - DOMAIN-SUFFIX,aiesa.ru
+  - DOMAIN-SUFFIX,alice.yandex.net
+  - DOMAIN-SUFFIX,alice.yandex.ru
+  - DOMAIN-SUFFIX,alicepro.yandex.ru
+  - DOMAIN-SUFFIX,copymonkey.app
+  - DOMAIN-SUFFIX,devmachine.ai
+  - DOMAIN-SUFFIX,gerwin.io
+  - DOMAIN-SUFFIX,giga.chat
+  - DOMAIN-SUFFIX,gptunnel.ru
+  - DOMAIN-SUFFIX,polza.ai
+  - DOMAIN-SUFFIX,robotext.io
+  - DOMAIN-SUFFIX,rugpt.io
+  - DOMAIN-SUFFIX,tokenator.top

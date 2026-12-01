@@ -1,0 +1,34 @@
+# NAME: CaiXinChuanMei
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/b4/1e/0db41e08-4c24-4b13-5e7d-54b94a2cc930/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 24
+# TOTAL: 24
+# SOURCES: fork, lmfirefly
+domain_suffix_set:
+  - caing.cn
+  - caing.com
+  - caixin.com
+  - caixinmedia.cn
+  - caixinmedia.com
+  - caixinmedia.com.cn
+  - caixinonline.com
+  - healthpoint.cn
+  - healthpoint.com.cn
+  - icaing.cn
+  - jianhangcaifu.com
+  - lifetmt.cn
+  - lifetmt.com
+  - lifetmt.com.cn
+  - lifetmt.net
+  - lifetmt.org
+  - weinews.cn
+  - weinews.com.cn
+  - whyenjoy.com
+  - whyenjoy.com.cn
+  - wusuobuneng.cn
+  - wusuobuneng.com
+  - wusuobuneng.com.cn
+  - wusuobuneng.org

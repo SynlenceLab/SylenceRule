@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 264
 # TOTAL: 264
-# SOURCES: acl4ssr, dlc, fork
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 HOST-SUFFIX,35go.cn,Kingsoft
 HOST-SUFFIX,35go.net,Kingsoft
 HOST-SUFFIX,3ny8.com,Kingsoft

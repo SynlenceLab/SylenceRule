@@ -1,0 +1,15 @@
+# NAME: Bilibili2
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 3
+# URL-REGEX: 1
+# TOTAL: 4
+# SOURCES: dlc
+domain_suffix_set:
+  - bili2.cc
+  - bili888.com
+  - bili999.com
+url_regex_set:
+  - "^https?://[^/:]*(^|\\.)bilibili3(0[1-9]|1[0-2])\\.xyz(?::\\d+)?(?:/|$)"

@@ -1,0 +1,32 @@
+# NAME: Firebase
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 14
+# DOMAIN-SUFFIX: 7
+# TOTAL: 21
+# SOURCES: dlc
+domain_set:
+  - crashlyticsreports-pa.googleapis.com
+  - firebase.googleapis.com
+  - firebaseappcheck.googleapis.com
+  - firebaseappdistribution.googleapis.com
+  - firebaseapptesters.googleapis.com
+  - firebasedynamiclinks-ipv4.googleapis.com
+  - firebasedynamiclinks-ipv6.googleapis.com
+  - firebasedynamiclinks.googleapis.com
+  - firebaseinappmessaging.googleapis.com
+  - firebaseinstallations.googleapis.com
+  - firebaselogging-pa.googleapis.com
+  - firebaselogging.googleapis.com
+  - firebaseperusertopics-pa.googleapis.com
+  - firebaseremoteconfig.googleapis.com
+domain_suffix_set:
+  - crashlytics.com
+  - firebase.com
+  - firebase.dev
+  - firebase.google.com
+  - firebase.io
+  - firebaseapp.com
+  - firebaseio.com

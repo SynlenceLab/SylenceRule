@@ -1,0 +1,26 @@
+# NAME: ZhongWeiShiJi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 17
+# TOTAL: 17
+# SOURCES: fork, lmfirefly
+domain_suffix_set:
+  - afdvr.cc
+  - aiwei365.com.cn
+  - aiwei365.net.cn
+  - cloudsee.com
+  - cloudsee.net
+  - cloudseetech.com
+  - jovcloud.com
+  - jovetech.cn
+  - jovetech.com
+  - jovision.cn
+  - jovision.com
+  - jovisionai.com
+  - jovmall.com
+  - nvsip.com
+  - soovvi.com
+  - sunywo.com
+  - xunvision.com

@@ -1,0 +1,46 @@
+# NAME: Qobuz
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/f1/80/f3f18035-496e-7a91-5c1d-a339eff46e7a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 31
+# IP-CIDR: 2
+# TOTAL: 33
+# SOURCES: acl4ssr, fork, lmfirefly
+no_resolve: true
+domain_suffix_set:
+  - cobeuz.fr
+  - cobuz.fr
+  - cobuzz.fr
+  - kobuz.fr
+  - qobuz.at
+  - qobuz.be
+  - qobuz.biz
+  - qobuz.ca
+  - qobuz.ch
+  - qobuz.co.uk
+  - qobuz.com
+  - qobuz.de
+  - qobuz.eu
+  - qobuz.fi
+  - qobuz.fr
+  - qobuz.gr
+  - qobuz.hk
+  - qobuz.info
+  - qobuz.it
+  - qobuz.lt
+  - qobuz.lu
+  - qobuz.net
+  - qobuz.org
+  - qobuz.pl
+  - qobuz.ro
+  - qobuz.se
+  - qobuz.tv
+  - qobuz.us
+  - quobuz.com
+  - quobuz.fr
+  - static-qobuz.com
+ip_cidr_set:
+  - 52.211.1.180/32
+  - 99.81.97.56/32

@@ -5,12 +5,13 @@
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 34
+# DOMAIN-SUFFIX: 35
 # PROCESS-NAME: 2
-# TOTAL: 37
-# SOURCES: dlc, fork
+# TOTAL: 38
+# SOURCES: dlc, fork, lmfirefly
 DOMAIN,link.theplatform.com
 DOMAIN-SUFFIX,amlg.io
+DOMAIN-SUFFIX,cbs
 DOMAIN-SUFFIX,cbs.com
 DOMAIN-SUFFIX,cbsaavideo.com
 DOMAIN-SUFFIX,cbscorporation.com

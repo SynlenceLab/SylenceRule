@@ -1,0 +1,34 @@
+{
+  "version": 5,
+  "rules": [
+    {
+      "domain": [
+        "chatscc-hamivideo2.cdn.hinet.net",
+        "efe8f8a4-abd5-44c9-bf5c-cd217442c52f.t.ssp.hinet.net",
+        "favoritescc-hamivideo2.cdn.hinet.net",
+        "hls-hamivideo.cdn.hinet.net",
+        "hls-hichannel.cdn.hinet.net",
+        "lgcscc-hamivideo2.cdn.hinet.net",
+        "pvr-hamivideo.cdn.hinet.net",
+        "scc-hamivideo.cdn.hinet.net",
+        "t.ssp.hinet.net",
+        "thumbnail-hamivideo.cdn.hinet.net",
+        "tlmr-hamivideo2.cdn.hinet.net",
+        "tvcastlive-hamivideo.cdn.hinet.net",
+        "weblivea-hamivideo.cdn.hinet.net",
+        "webvodad-hamivideo.cdn.hinet.net"
+      ],
+      "domain_suffix": [
+        "apl-hamivideo.cdn.hinet.net",
+        "hamivideo.hinet.net",
+        "mobilelive-hamivideo.cdn.hinet.net",
+        "ott.hinet.net",
+        "static-hamivideo.cdn.hinet.net",
+        "weblive-hamivideo.cdn.hinet.net"
+      ],
+      "domain_keyword": [
+        "hamivideo.cdn.hinet.net"
+      ]
+    }
+  ]
+}

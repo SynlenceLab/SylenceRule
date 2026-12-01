@@ -1,0 +1,15 @@
+# NAME: FOXNOW
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 3
+# USER-AGENT: 1
+# TOTAL: 4
+# SOURCES: acl4ssr, fork
+domain_suffix_set:
+  - fox.com
+  - foxdcg.com
+  - uplynk.com
+user_agent_set:
+  - "FOX%20NOW*"

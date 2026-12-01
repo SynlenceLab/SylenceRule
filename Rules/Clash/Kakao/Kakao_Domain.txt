@@ -6,6 +6,7 @@ daum.net
 daumcdn.net
 daumkakao.io
 daumpcbang.com
+daumpotplayer.com
 dolphiners.com
 fashionbykakao.com
 gleline.com
@@ -48,6 +49,7 @@ onkakao.net
 ootbstudio.co.kr
 pastahealth.com
 posty.kr
+potplayer.tv
 sena.co.kr
 shownote.com
 starship-ent.com

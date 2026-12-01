@@ -7,7 +7,7 @@
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 15
 # TOTAL: 16
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 payload:
   - 'dlgarenanow-a.akamaihd.net'
   - '+.avatargarenanow-a.akamaihd.net'

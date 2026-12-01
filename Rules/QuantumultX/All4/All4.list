@@ -7,7 +7,7 @@
 # HOST-SUFFIX: 2
 # USER-AGENT: 1
 # TOTAL: 3
-# SOURCES: acl4ssr, fork
+# SOURCES: acl4ssr, fork, lmfirefly
 HOST-SUFFIX,c4assets.com,All4
 HOST-SUFFIX,channel4.com,All4
 USER-AGENT,All4*,All4

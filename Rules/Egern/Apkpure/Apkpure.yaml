@@ -1,0 +1,16 @@
+# NAME: Apkpure
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://www.google.com/s2/favicons?domain_url=apkpure.com&sz=256
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc, fork
+domain_suffix_set:
+  - apkpure.com
+  - apkpure.net
+  - apkpures.xyz
+  - cdnpure.com
+  - pureapk.com
+  - winudf.com

@@ -9,7 +9,7 @@
 # DOMAIN-SUFFIX: 17
 # USER-AGENT: 1
 # TOTAL: 37
-# SOURCES: acl4ssr, dlc, fork
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 DOMAIN,aod-dash-uk-live.akamaized.net
 DOMAIN,aod-hls-uk-live.akamaized.net
 DOMAIN,aod-pod-uk-live.akamaized.net

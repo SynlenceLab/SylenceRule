@@ -1,0 +1,15 @@
+# NAME: HuYa
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/9c/c6/589cc672-1a9f-027e-c276-b736ceef6efe/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc, fork, lmfirefly
+domain_suffix_set:
+  - huya.com
+  - huyagame.cn
+  - msstatic.com
+  - peiwanlu.com
+  - snapplay.com

@@ -1,0 +1,25 @@
+# NAME: Monotype
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 13
+# TOTAL: 14
+# SOURCES: dlc
+domain_set:
+  - fontshop-prod-responsive-images.s3.amazonaws.com
+domain_suffix_set:
+  - bitstream.com
+  - fontbook.com
+  - fontexplorerx.com
+  - fonts.com
+  - fonts.net
+  - fontshop.com
+  - fstopimages.com
+  - itcfonts.com
+  - linotype.com
+  - monotype.com
+  - monotypeimaging.com
+  - myfonts.com
+  - myfonts.net

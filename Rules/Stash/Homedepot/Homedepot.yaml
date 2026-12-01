@@ -1,0 +1,12 @@
+# NAME: Homedepot
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/72/dd/3372ddf1-45f1-1e4d-cf0e-f0b53a216652/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+payload:
+  - DOMAIN-SUFFIX,homedepot-static.com
+  - DOMAIN-SUFFIX,homedepot.com

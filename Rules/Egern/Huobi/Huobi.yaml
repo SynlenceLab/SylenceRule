@@ -1,0 +1,19 @@
+# NAME: Huobi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc
+domain_suffix_set:
+  - hbabit.com
+  - hbfile.net
+  - htx.com
+  - huobi.com
+  - huobi.me
+  - huobi.pro
+  - huobi.sc
+  - huobiasia.vip
+  - huobigroup.com
+  - huobitoken.com

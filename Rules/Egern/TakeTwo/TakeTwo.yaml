@@ -1,0 +1,28 @@
+# NAME: TakeTwo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 14
+# TOTAL: 17
+# SOURCES: dlc
+domain_set:
+  - gamedownloads-rockstargames-com.akamaized.net
+  - media-rockstargames-com.akamaized.net
+  - videos-rockstargames-com.akamaized.net
+domain_suffix_set:
+  - 2k.com
+  - 2kcoretech.online
+  - 2kct.onl
+  - 2kgames.com
+  - 2ksports.com
+  - 2kweb.online
+  - rockstargames.com
+  - rockstarnorth.com
+  - rsg.ms
+  - rsg.sc
+  - take2games.com
+  - zynga.com
+  - zyngaplayersupport.com
+  - zyngapoker.com

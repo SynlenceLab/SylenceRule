@@ -1,0 +1,10 @@
+# NAME: GoogleSearch
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN-KEYWORD: 1
+# TOTAL: 1
+# SOURCES: fork
+payload:
+  - DOMAIN-KEYWORD,www.google

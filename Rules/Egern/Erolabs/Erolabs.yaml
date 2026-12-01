@@ -1,0 +1,22 @@
+# NAME: Erolabs
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+domain_suffix_set:
+  - ero-labs.cloud
+  - ero-labs.com
+  - ero-labs.fun
+  - ero-labs.io
+  - ero-labs.net
+  - ero-labs.one
+  - ero-labs.online
+  - ero-labs.site
+  - erolabs.cloud
+  - erolabs.com
+  - erolabs.net
+  - erolabs.online
+  - erolabsshare.xyz

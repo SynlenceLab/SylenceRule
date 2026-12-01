@@ -1,0 +1,16 @@
+# NAME: Woolite
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+domain_suffix_set:
+  - woolite.ca
+  - woolite.cn
+  - woolite.com
+  - woolite.com.cn
+  - woolite.pl
+  - woolite.us
+  - woolitecarpet.com

@@ -1,0 +1,13 @@
+# NAME: Csis
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 1
+# TOTAL: 2
+# SOURCES: dlc
+domain_set:
+  - csis-prod.s3.amazonaws.com
+domain_suffix_set:
+  - csis.org

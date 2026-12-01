@@ -7,7 +7,7 @@
 # DOMAIN-SUFFIX: 41
 # IP-CIDR: 23
 # TOTAL: 64
-# SOURCES: acl4ssr, dlc, fork
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - '+.battle.net'
   - '+.battlenet.com'

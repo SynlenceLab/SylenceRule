@@ -5,10 +5,10 @@
 # UPSTREAM: 2026-12-01
 # DOMAIN-KEYWORD: 5
 # DOMAIN-SUFFIX: 1965
-# PROCESS-NAME: 29
+# PROCESS-NAME: 30
 # URL-REGEX: 7
-# TOTAL: 2006
-# SOURCES: acl4ssr, fork, sukkaw
+# TOTAL: 2007
+# SOURCES: acl4ssr, fork, lmfirefly, sukkaw
 DOMAIN-SUFFIX,1fichier.com
 DOMAIN-SUFFIX,1fichier.info
 DOMAIN-SUFFIX,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
@@ -2000,6 +2000,7 @@ PROCESS-NAME,Thunder.exe
 PROCESS-NAME,Transmission
 PROCESS-NAME,Transmission.exe
 PROCESS-NAME,WebTorrent
+PROCESS-NAME,WebTorrent Helper
 PROCESS-NAME,WebTorrent Helper.exe
 PROCESS-NAME,WebTorrent.exe
 PROCESS-NAME,WebTorrentHelper

@@ -1,0 +1,18 @@
+# NAME: Vilavpn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+domain_suffix_set:
+  - vilavpn.com
+  - vilavpn.xyz
+  - vilavpn1.xyz
+  - vilavpn2.xyz
+  - vilavpn3.xyz
+  - vilavpn4.xyz
+  - vilavpn5.xyz
+  - vilavpn6.xyz
+  - vilavpn7.xyz

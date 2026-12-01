@@ -1,0 +1,16 @@
+# NAME: Javdb
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 4
+# URL-REGEX: 1
+# TOTAL: 5
+# SOURCES: dlc
+domain_suffix_set:
+  - jav.app
+  - javdb.com
+  - jdbimgs.com
+  - jdbstatic.com
+url_regex_set:
+  - "^https?://[^/:]*(^|\\.)javdb\\d+\\.com(?::\\d+)?(?:/|$)"

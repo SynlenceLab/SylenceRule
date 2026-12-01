@@ -1,0 +1,16 @@
+# NAME: BytedanceAi!cn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+domain_suffix_set:
+  - cici.com
+  - ciciai.com
+  - ciciaicdn.com
+  - coze.com
+  - dola.com
+  - marscode.com
+  - trae.ai

@@ -1,0 +1,18 @@
+# NAME: Protonmail
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc, fork
+payload:
+  - DOMAIN-SUFFIX,pm.me
+  - DOMAIN-SUFFIX,proton.me
+  - DOMAIN-SUFFIX,protonmail.ch
+  - DOMAIN-SUFFIX,protonmail.com
+  - DOMAIN-SUFFIX,protonstatus.com
+  - DOMAIN-SUFFIX,protontech.ch
+  - DOMAIN-SUFFIX,protonvpn.ch
+  - DOMAIN-SUFFIX,protonvpn.com
+  - DOMAIN-SUFFIX,protonweb.com

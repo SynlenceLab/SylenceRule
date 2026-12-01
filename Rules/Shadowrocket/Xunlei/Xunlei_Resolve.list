@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-01
 # DOMAIN-SUFFIX: 35
 # TOTAL: 35
-# SOURCES: acl4ssr, dlc, fork
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 DOMAIN-SUFFIX,00cdn.com
 DOMAIN-SUFFIX,155.com
 DOMAIN-SUFFIX,2sonar.com

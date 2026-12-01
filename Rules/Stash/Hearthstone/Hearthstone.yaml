@@ -1,0 +1,13 @@
+# NAME: Hearthstone
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# IP-CIDR: 4
+# TOTAL: 4
+# SOURCES: fork
+payload:
+  - IP-CIDR,24.105.30.129/32
+  - IP-CIDR,182.162.132.1/32
+  - IP-CIDR,185.60.112.157/32
+  - IP-CIDR,185.60.112.158/32

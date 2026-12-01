@@ -1,0 +1,18 @@
+# NAME: Fastly
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+payload:
+  - DOMAIN-SUFFIX,fastly-edge.com
+  - DOMAIN-SUFFIX,fastly-insights.com
+  - DOMAIN-SUFFIX,fastly-terrarium.com
+  - DOMAIN-SUFFIX,fastly.com
+  - DOMAIN-SUFFIX,fastly.io
+  - DOMAIN-SUFFIX,fastly.net
+  - DOMAIN-SUFFIX,fastlydns.net
+  - DOMAIN-SUFFIX,fastlylabs.com
+  - DOMAIN-SUFFIX,fastlylb.net

@@ -1,0 +1,18 @@
+# NAME: CategoryMobileRepair
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+domain_suffix_set:
+  - androidfilehost.com
+  - borneo.world
+  - borneoasia.com
+  - borneoschematic.com
+  - bosharso.net
+  - easy-jtag.com
+  - hostborneo.org
+  - unlocktool.net
+  - z3x-team.com

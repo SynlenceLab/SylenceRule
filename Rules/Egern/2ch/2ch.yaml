@@ -1,0 +1,13 @@
+# NAME: 2ch
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+domain_suffix_set:
+  - 2ch.hk
+  - 2ch.life
+  - 2ch.org
+  - 2ch.su

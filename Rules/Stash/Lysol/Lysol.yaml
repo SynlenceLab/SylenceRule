@@ -1,0 +1,18 @@
+# NAME: Lysol
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+payload:
+  - DOMAIN-SUFFIX,lizol.co.in
+  - DOMAIN-SUFFIX,lysol.ca
+  - DOMAIN-SUFFIX,lysol.cl
+  - DOMAIN-SUFFIX,lysol.cn
+  - DOMAIN-SUFFIX,lysol.co.cr
+  - DOMAIN-SUFFIX,lysol.com
+  - DOMAIN-SUFFIX,lysol.com.cn
+  - DOMAIN-SUFFIX,lysol.com.mx
+  - DOMAIN-SUFFIX,lysol.net

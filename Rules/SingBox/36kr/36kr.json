@@ -1,0 +1,18 @@
+{
+  "version": 5,
+  "rules": [
+    {
+      "domain_suffix": [
+        "36dianping.com",
+        "36dianping.com,36kr",
+        "36kr.com",
+        "36kr.com,36kr",
+        "36krcdn.com",
+        "36krcdn.com,36kr",
+        "36krcnd.com",
+        "36krcnd.com,36kr",
+        "36linkr.com"
+      ]
+    }
+  ]
+}

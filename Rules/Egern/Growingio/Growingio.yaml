@@ -1,0 +1,15 @@
+# NAME: Growingio
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+domain_suffix_set:
+  - datayi.cn
+  - gio.ren
+  - giocdn.com
+  - growin.cn
+  - growingio.cn
+  - growingio.com

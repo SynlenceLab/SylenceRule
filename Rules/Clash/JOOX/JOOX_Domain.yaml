@@ -9,7 +9,7 @@
 # PROCESS-NAME: 1
 # USER-AGENT: 2
 # TOTAL: 9
-# SOURCES: acl4ssr, fork
+# SOURCES: acl4ssr, fork, lmfirefly
 payload:
   - '+.i-joox.com'
   - '+.joox.com'

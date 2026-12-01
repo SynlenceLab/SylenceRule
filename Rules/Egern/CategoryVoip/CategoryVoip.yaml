@@ -1,0 +1,18 @@
+# NAME: CategoryVoip
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+domain_suffix_set:
+  - agkn.com
+  - cohere.com
+  - inmobi.com
+  - ip-api.com
+  - kochava.com
+  - mobilefuse.com
+  - talkatone.com
+  - tktn.at
+  - tktn.be

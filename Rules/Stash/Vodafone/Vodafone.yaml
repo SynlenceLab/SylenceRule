@@ -1,0 +1,20 @@
+# NAME: Vodafone
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc
+payload:
+  - DOMAIN-SUFFIX,myvodafone.com.au
+  - DOMAIN-SUFFIX,myvodafone.com.ws
+  - DOMAIN-SUFFIX,vodafone.co.uk
+  - DOMAIN-SUFFIX,vodafone.com
+  - DOMAIN-SUFFIX,vodafone.com.au
+  - DOMAIN-SUFFIX,vodafone.com.tr
+  - DOMAIN-SUFFIX,vodafone.de
+  - DOMAIN-SUFFIX,vodafone.it
+  - DOMAIN-SUFFIX,vodafone.nl
+  - DOMAIN-SUFFIX,vodafoneziggo.nl
+  - DOMAIN-SUFFIX,ziggo.nl

@@ -4,11 +4,11 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/3b/1b/293b1b5b-5299-b13f-da7e-bfd31420c1ac/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# HOST-SUFFIX: 1356
+# HOST-SUFFIX: 1360
 # IP-CIDR: 53
 # IP6-CIDR: 1
-# TOTAL: 1410
-# SOURCES: acl4ssr, dlc, fork
+# TOTAL: 1414
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 HOST-SUFFIX,10029.com,Alibaba
 HOST-SUFFIX,11222.cn,Alibaba
 HOST-SUFFIX,1688.com,Alibaba
@@ -1365,6 +1365,10 @@ HOST-SUFFIX,ztna-dingtalk.com,Alibaba
 HOST-SUFFIX,zuodao.com,Alibaba
 HOST-SUFFIX,zwmrxd.com,Alibaba
 HOST-SUFFIX,zwtianshangm.com,Alibaba
+HOST-SUFFIX,万网.cn,Alibaba
+HOST-SUFFIX,万网.中国,Alibaba
+HOST-SUFFIX,中国万网.cn,Alibaba
+HOST-SUFFIX,中国万网.中国,Alibaba
 IP-CIDR,8.128.0.0/10,Alibaba
 IP-CIDR,8.208.0.0/12,Alibaba
 IP-CIDR,14.1.112.0/22,Alibaba

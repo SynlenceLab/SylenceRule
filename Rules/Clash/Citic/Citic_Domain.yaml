@@ -4,19 +4,28 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/5d/c0/f45dc0a5-a39c-a8a7-9ec2-6d295446d323/AppIcon-1x_U007emarketing-0-4-0-0-sRGB-85-220-0.png/512x512bb.jpg
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 17
-# TOTAL: 17
-# SOURCES: dlc
+# DOMAIN-SUFFIX: 28
+# TOTAL: 28
+# SOURCES: dlc, lmfirefly
 payload:
   - '+.cfc108.com'
   - '+.chinaamc.com'
   - '+.citic'
   - '+.citic-prudential.com.cn'
+  - '+.citic.com'
+  - '+.citicbank.cn'
   - '+.citicbank.com'
+  - '+.citicbank.com.cn'
+  - '+.citicbank.net'
+  - '+.citicbank.net.cn'
+  - '+.citicbank.org'
+  - '+.citicbank.org.cn'
   - '+.citiccapital.com'
+  - '+.citicgroup.com.cn'
   - '+.citiciam.com'
   - '+.citicifh.com'
   - '+.citicprufunds.com.cn'
+  - '+.citics.com'
   - '+.citics.com.hk'
   - '+.citicsf.com'
   - '+.clsa.com'
@@ -24,4 +33,6 @@ payload:
   - '+.csc108.com'
   - '+.csci.hk'
   - '+.ecitic.com'
+  - '+.ecitic.net'
   - '+.xn--fiq64b'
+  - '+.集团.中信'

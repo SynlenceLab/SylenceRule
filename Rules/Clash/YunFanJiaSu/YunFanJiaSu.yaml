@@ -5,7 +5,7 @@
 # UPSTREAM: 2026-12-01
 # DOMAIN-SUFFIX: 32
 # TOTAL: 32
-# SOURCES: dlc, fork
+# SOURCES: dlc, fork, lmfirefly
 payload:
   - DOMAIN-SUFFIX,cdndns2.cn
   - DOMAIN-SUFFIX,cdndns2.net

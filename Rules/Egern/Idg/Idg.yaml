@@ -1,0 +1,17 @@
+# NAME: Idg
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+domain_suffix_set:
+  - idg.com
+  - idgcommunications.net
+  - idgconnect-direct.com
+  - idgconnect-resources.com
+  - idgconnect.com
+  - idgesg.net
+  - idginc.com
+  - idginsiderpro.com

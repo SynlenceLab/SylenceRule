@@ -1,0 +1,17 @@
+# NAME: Qianxin
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/a6/ff/de/a6ffdec2-12f9-3d11-9969-48bc82ad79a9/AppIcon-1x_U007emarketing-0-6-0-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+domain_suffix_set:
+  - 95015.com
+  - ceati.org.cn
+  - datacon.org.cn
+  - qianxin.com
+  - qianxincdn.com
+  - seclab.online
+  - tianshucup.com

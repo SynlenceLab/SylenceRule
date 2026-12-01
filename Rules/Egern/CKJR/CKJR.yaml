@@ -1,0 +1,23 @@
+# NAME: CKJR
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/10/e6/bf10e6f9-4e8f-7c61-ba38-01f34f78136a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: fork, lmfirefly
+domain_suffix_set:
+  - 51ckjr.com
+  - ckjr001.cn
+  - ckjr001.com
+  - ckjryy.com
+  - meituo.shop
+  - myckjr.cn
+  - myckjr.com
+  - qxckjr.com
+  - sxyckjr.com
+  - tengkackjr.com
+  - tengkaxx.com
+  - tjckjr.com
+  - tkckjr.com

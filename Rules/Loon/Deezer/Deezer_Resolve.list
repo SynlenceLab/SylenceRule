@@ -7,7 +7,7 @@
 # DOMAIN-SUFFIX: 2
 # USER-AGENT: 1
 # TOTAL: 3
-# SOURCES: acl4ssr, dlc, fork
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 DOMAIN-SUFFIX,deezer.com
 DOMAIN-SUFFIX,dzcdn.net
 USER-AGENT,Deezer*

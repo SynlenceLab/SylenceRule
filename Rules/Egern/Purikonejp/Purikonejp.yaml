@@ -1,0 +1,14 @@
+# NAME: Purikonejp
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/34/d6/3f34d6ae-5c14-cf2f-2d23-aee87e2e90ca/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc, fork, lmfirefly
+domain_suffix_set:
+  - api-priconne-redive.cygames.jp
+  - omotenashi.cygames.jp
+  - prd-priconne-redive.akamaized.net
+  - priconne-redive.jp

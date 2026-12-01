@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
+# UPSTREAM: 2026-12-01
 # HOST-SUFFIX: 71
 # TOTAL: 71
-# SOURCES: fork
+# SOURCES: fork, lmfirefly
 HOST-SUFFIX,apecn.com,CIBN
 HOST-SUFFIX,china-ceec-cooperation.com,CIBN
 HOST-SUFFIX,china.com,CIBN

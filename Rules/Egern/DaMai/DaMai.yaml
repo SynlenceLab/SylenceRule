@@ -1,0 +1,20 @@
+# NAME: DaMai
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: fork, lmfirefly
+domain_suffix_set:
+  - baotoo.com
+  - damai.cn
+  - damaicdn.cn
+  - dmcdn.cn
+  - jtwsm.cn
+  - maikr.com
+  - maitix.com
+  - maitix.net
+  - piao.com.cn
+  - piaogroup.com
+  - yanchupiaojia.com

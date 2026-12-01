@@ -10,6 +10,10 @@ ctrip.my
 ctrip.sg
 ctripbiz.com
 ctripbuy.hk
+ctripgslb.cn
+ctripgslb.com
+ctripgslb.com.cn
+ctripgslb.net
 ctripteam.com
 doticloud.com
 easytrip.com
@@ -17,6 +21,11 @@ hhtravel.com
 hhtravel.com.tw
 izuchebao.com
 lvtds.com
+opsai.cn
+qunaer.com
+qunar.com
+qunarcdn.com
+qunarzz.com
 shuntu.cn
 skysea.com
 suanya.cn
@@ -25,5 +34,6 @@ tieyou.com
 toptown.cn
 toursbms.com
 trip.com
+tripcdn.cn
 tripcdn.com
 vipdlt.com

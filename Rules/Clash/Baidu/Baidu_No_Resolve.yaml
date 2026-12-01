@@ -4,9 +4,9 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/e7/ad/75e7ad09-3335-11a5-3587-56bca5792d64/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-01
 # UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 273
-# TOTAL: 273
-# SOURCES: acl4ssr, dlc, fork
+# DOMAIN-SUFFIX: 287
+# TOTAL: 287
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - DOMAIN-SUFFIX,17swan.com
   - DOMAIN-SUFFIX,37swan.com
@@ -281,3 +281,17 @@ payload:
   - DOMAIN-SUFFIX,zuoyebang.cc
   - DOMAIN-SUFFIX,zuoyebang.com
   - DOMAIN-SUFFIX,zybang.com
+  - DOMAIN-SUFFIX,好123.cn
+  - DOMAIN-SUFFIX,好123.公司.cn
+  - DOMAIN-SUFFIX,好123.网络.cn
+  - DOMAIN-SUFFIX,小度.中国
+  - DOMAIN-SUFFIX,百度公司.公司.cn
+  - DOMAIN-SUFFIX,百度公司.网络
+  - DOMAIN-SUFFIX,百度公司.网络.cn
+  - DOMAIN-SUFFIX,百度网站.cn
+  - DOMAIN-SUFFIX,百度网站.中国
+  - DOMAIN-SUFFIX,百度网站.公司.cn
+  - DOMAIN-SUFFIX,网址之家.cn
+  - DOMAIN-SUFFIX,网址之家.中国
+  - DOMAIN-SUFFIX,网址之家.公司.cn
+  - DOMAIN-SUFFIX,网址之家.网络.cn

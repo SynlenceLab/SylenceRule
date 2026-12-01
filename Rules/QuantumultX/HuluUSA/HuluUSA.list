@@ -2,16 +2,20 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
-# HOST-SUFFIX: 52
-# TOTAL: 52
-# SOURCES: fork
+# UPSTREAM: 2026-12-01
+# HOST: 1
+# HOST-SUFFIX: 57
+# TOTAL: 58
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
+HOST,live-mediashield-ava-hulustream-com.akamaized.net,HuluUSA
 HOST-SUFFIX,112263.com,HuluUSA
 HOST-SUFFIX,assetshuluimcom-a.akamaihd.net,HuluUSA
 HOST-SUFFIX,callhulu.com,HuluUSA
 HOST-SUFFIX,cws-hulu.conviva.com,HuluUSA
 HOST-SUFFIX,findyourlimits.com,HuluUSA
 HOST-SUFFIX,freehulu.com,HuluUSA
+HOST-SUFFIX,happyon.jp,HuluUSA
+HOST-SUFFIX,hjholdings.jp,HuluUSA
 HOST-SUFFIX,hooloo.tv,HuluUSA
 HOST-SUFFIX,hoolu.com,HuluUSA
 HOST-SUFFIX,hoolu.tv,HuluUSA
@@ -20,6 +24,7 @@ HOST-SUFFIX,huloo.cc,HuluUSA
 HOST-SUFFIX,huloo.tv,HuluUSA
 HOST-SUFFIX,hulu.com,HuluUSA
 HOST-SUFFIX,hulu.hb.omtrdc.net,HuluUSA
+HOST-SUFFIX,hulu.jp,HuluUSA
 HOST-SUFFIX,hulu.playback.edge.bamgrid.com,HuluUSA
 HOST-SUFFIX,hulu.sc.omtrdc.net,HuluUSA
 HOST-SUFFIX,hulu.tv,HuluUSA
@@ -56,5 +61,7 @@ HOST-SUFFIX,originalhulu.com,HuluUSA
 HOST-SUFFIX,payhulu.com,HuluUSA
 HOST-SUFFIX,prod.hjholdings.tv,HuluUSA
 HOST-SUFFIX,registerhulu.com,HuluUSA
+HOST-SUFFIX,streaks.jp,HuluUSA
 HOST-SUFFIX,thehulubraintrust.com,HuluUSA
 HOST-SUFFIX,wwwhuluplus.com,HuluUSA
+HOST-SUFFIX,yb.uncn.jp,HuluUSA

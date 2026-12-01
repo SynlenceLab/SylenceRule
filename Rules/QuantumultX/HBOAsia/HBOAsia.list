@@ -2,13 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
-# HOST: 16
+# UPSTREAM: 2026-12-01
+# HOST: 15
 # HOST-KEYWORD: 1
-# HOST-SUFFIX: 2
-# USER-AGENT: 1
-# TOTAL: 20
-# SOURCES: fork
+# HOST-SUFFIX: 3
+# TOTAL: 19
+# SOURCES: acl4ssr
 HOST,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com,HBOAsia
 HOST,bcbolthboa-a.akamaihd.net,HBOAsia
 HOST,cf-images.ap-southeast-1.prod.boltdns.net,HBOAsia
@@ -24,8 +23,7 @@ HOST,hbolb.onwardsmg.com,HBOAsia
 HOST,hbounify-prod.evergent.com,HBOAsia
 HOST,players.brightcove.net,HBOAsia
 HOST,s3-ap-southeast-1.amazonaws.com,HBOAsia
-HOST,wmff.warnermediacdn.com,HBOAsia
+HOST-SUFFIX,hboasia.com,HBOAsia
 HOST-SUFFIX,hbogoasia.com,HBOAsia
 HOST-SUFFIX,hbogoasia.hk,HBOAsia
 HOST-KEYWORD,hbogoasia,HBOAsia
-USER-AGENT,HBO%20GO%20PROD*,HBOAsia
