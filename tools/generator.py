@@ -1309,7 +1309,7 @@ def _emit_rules_index(out_dir, platforms, entries, date, meta=None):
         hub.append(f"- [{label}](index-{letter}.md)（{count} 个服务）")
     hub.append("")
     _write(os.path.join(out_dir, "README.md"), hub)
-    for letter in letters:
+    for idx, letter in enumerate(letters):
         names = grouped[letter]
         label = "0-9" if letter == "0" else letter
         lines = [
@@ -1322,6 +1322,13 @@ def _emit_rules_index(out_dir, platforms, entries, date, meta=None):
             "| :---: | --- | --- | --- |",
         ]
         lines.extend(table_rows(names))
+        lines.append("")
+        if idx + 1 < len(letters):
+            next_letter = letters[idx + 1]
+            next_label = "0-9" if next_letter == "0" else next_letter
+            lines.append(f"下一页：[{next_label}](index-{next_letter}.md)")
+        else:
+            lines.append("下一页：[总索引](README.md)")
         lines.append("")
         _write(os.path.join(out_dir, f"index-{letter}.md"), lines)
 
