@@ -1245,18 +1245,18 @@ def _write(path, lines):
 
 
 def _emit_rules_index(out_dir, platforms, entries, date, meta=None):
-    """Write Rules/README.md: every service with a link to each
-    platform's primary file. This is the single index for the whole
-    ruleset. It is a README.md (not index.md) so GitHub renders it
-    automatically at the bottom of the Rules/ directory page; an
-    index.md would only be reachable by clicking it, and a per-platform
-    index.md is hidden by GitHub's 1,000-entry directory truncation.
-    The table has four columns only (icon, service, Chinese name,
-    rule files): the five platform links share one cell, so the table
-    fits the display width without a horizontal scrollbar. A separate
-    column per platform made the table wider than the viewport, and
-    GitHub puts the horizontal scrollbar at the very bottom of the
-    table, hiding the right-hand columns. Links are full Raw URLs
+    """Write the service index. GitHub truncates the rendered view of a
+    single very large Markdown file (the 2,137-service table is about
+    600 KB with relative links, and far larger with Raw URLs), so the
+    index is split by first letter: Rules/README.md is a hub that
+    links to one Rules/index-<letter>.md file per letter, each small
+    enough to render completely. Each letter file is the same
+    four-column table (icon, service, Chinese name, rule files): the
+    five platform links share one cell, so the table fits the display
+    width without a horizontal scrollbar. A separate column per
+    platform made the table wider than the viewport, and GitHub puts
+    the horizontal scrollbar at the very bottom of the table, hiding
+    the right-hand columns. Links are full Raw URLs
     (raw.githubusercontent.com), not relative paths, so a link can be
     copied straight into a proxy client as a rule-set subscription.
     `meta` maps lowercase service name -> {"chinese_name", "icon_url"}
@@ -1270,30 +1270,60 @@ def _emit_rules_index(out_dir, platforms, entries, date, meta=None):
         "Clash": ("Clash", lambda n: f"Clash/{n}/{n}.yaml"),
     }
     meta = meta or {}
-    lines = [
+
+    def letter_of(name):
+        first = name[0].upper() if name else "#"
+        return first if first.isalpha() else "0"
+
+    def table_rows(names):
+        rows = []
+        for name in names:
+            m = meta.get(name.lower(), {})
+            icon = m.get("icon_url", "")
+            icon_cell = (f'<img src="{icon}" width="20" height="20" alt="">'
+                         if icon else "")
+            cn = m.get("chinese_name", "")
+            links = []
+            for platform in platforms:
+                label, path_fn = primary[platform]
+                links.append(f"[{label}]({RAW_BASE}{path_fn(name)})")
+            rows.append("| " + " | ".join([icon_cell, name, cn,
+                                           " ".join(links)]) + " |")
+        return rows
+
+    grouped = {}
+    for name in entries:
+        grouped.setdefault(letter_of(name), []).append(name)
+    letters = sorted(grouped)
+    hub = [
         "# 规则集索引",
         "",
         f"共 {len(entries)} 个服务，更新于 {date}。各平台目录在 GitHub 网页上"
-        "只显示前 1,000 条，本页列出全部服务；链接为 Raw 地址，复制后可直接"
+        "只显示前 1,000 条，索引按首字母分表，链接为 Raw 地址，复制后可直接"
         "粘贴到代理软件中订阅对应平台的规则文件。",
         "",
-        "| 图标 | 服务 | 中文名 | 规则文件 |",
-        "| :---: | --- | --- | --- |",
     ]
-    for name in entries:
-        m = meta.get(name.lower(), {})
-        icon = m.get("icon_url", "")
-        icon_cell = (f'<img src="{icon}" width="20" height="20" alt="">'
-                     if icon else "")
-        cn = m.get("chinese_name", "")
-        links = []
-        for platform in platforms:
-            label, path_fn = primary[platform]
-            links.append(f"[{label}]({RAW_BASE}{path_fn(name)})")
-        lines.append("| " + " | ".join([icon_cell, name, cn,
-                                        " ".join(links)]) + " |")
-    lines.append("")
-    _write(os.path.join(out_dir, "README.md"), lines)
+    for letter in letters:
+        count = len(grouped[letter])
+        label = "0-9" if letter == "0" else letter
+        hub.append(f"- [{label}](index-{letter}.md)（{count} 个服务）")
+    hub.append("")
+    _write(os.path.join(out_dir, "README.md"), hub)
+    for letter in letters:
+        names = grouped[letter]
+        label = "0-9" if letter == "0" else letter
+        lines = [
+            f"# 规则集索引 · {label}",
+            "",
+            f"共 {len(names)} 个服务，更新于 {date}。链接为 Raw 地址，复制后"
+            "可直接粘贴到代理软件中订阅对应平台的规则文件。",
+            "",
+            "| 图标 | 服务 | 中文名 | 规则文件 |",
+            "| :---: | --- | --- | --- |",
+        ]
+        lines.extend(table_rows(names))
+        lines.append("")
+        _write(os.path.join(out_dir, f"index-{letter}.md"), lines)
 
 
 def load_meta(path):
