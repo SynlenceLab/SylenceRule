@@ -212,9 +212,21 @@ def load_live_sources(skeleton_dir, refine_dir, source_dir):
     live = {}
     stats = collections.Counter()
 
+    def _drop_excluded(svc):
+        # A source file that maps to an intentionally excluded service
+        # (e.g. loyalsoldier reject.txt -> Advertising, or the handmade
+        # source/Advertising.list) must not be coverage-checked: its
+        # rules are dropped by the generator, so requiring them would
+        # fail the build for doing exactly what was asked.
+        for name in list(svc):
+            if name in gen.EXCLUDED_SERVICES:
+                del svc[name]
+        return svc
+
     if skeleton_dir and os.path.isdir(skeleton_dir):
         svc = {}
         gen.load_skeleton(svc, skeleton_dir, stats)
+        svc = _drop_excluded(svc)
         if svc:
             live["skeleton(dlc+geoip)"] = svc
     if refine_dir and os.path.isdir(refine_dir):
@@ -224,11 +236,13 @@ def load_live_sources(skeleton_dir, refine_dir, source_dir):
                 continue
             svc = {}
             load_one_refine(sdir, svc, stats)
+            svc = _drop_excluded(svc)
             if svc:
                 live[f"refine/{sub}"] = svc
     if source_dir and os.path.isdir(source_dir):
         svc = {}
         gen.load_source(svc, source_dir, stats)
+        svc = _drop_excluded(svc)
         if svc:
             live["handmade"] = svc
     return live
@@ -397,12 +411,16 @@ def check_canaries(new_dir):
     failures = []
     report = []
     output_cache = {}
-    for service, domain in CANARIES:
+    # Canaries for intentionally excluded services (e.g. Advertising,
+    # removed with all ad-blocking rules) are skipped: the service
+    # no longer exists, so its domain cannot be present.
+    active = [(s, d) for s, d in CANARIES if s not in gen.EXCLUDED_SERVICES]
+    for service, domain in active:
         if service not in output_cache:
             output_cache[service] = read_output_rules(new_dir, service)
         if not domain_covered(output_cache[service], domain):
             failures.append(f"canary missing: {service} lacks {domain}")
-    report.append(f"  {len(CANARIES) - len(failures)}/{len(CANARIES)} "
+    report.append(f"  {len(active) - len(failures)}/{len(active)} "
                   f"canaries present")
     return failures, report
 
