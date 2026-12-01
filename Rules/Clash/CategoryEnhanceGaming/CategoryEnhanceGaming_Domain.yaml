@@ -1,0 +1,26 @@
+# NAME: CategoryEnhanceGaming
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 18
+# TOTAL: 18
+# SOURCES: dlc
+payload:
+  - '+.battleye.com'
+  - '+.bluestacks.com'
+  - '+.fflogs.com'
+  - '+.heavenlywind.cc'
+  - '+.ldmnq.com'
+  - '+.lsplayer.com'
+  - '+.maa.plus'
+  - '+.playcover.io'
+  - '+.playcover.workers.dev'
+  - '+.poi.moe'
+  - '+.prts.plus'
+  - '+.rpglogs.cn'
+  - '+.rpglogs.com'
+  - '+.steampp.net'
+  - '+.thetrackernetwork.com'
+  - '+.tracker.gg'
+  - '+.tracker.network'
+  - '+.yeshen.com'

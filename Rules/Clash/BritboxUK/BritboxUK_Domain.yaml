@@ -1,0 +1,17 @@
+# NAME: BritboxUK
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 6
+# TOTAL: 8
+# SOURCES: fork
+payload:
+  - 'itvpnp.live.ott.irdeto.com'
+  - 'itvpnp.stage.ott.irdeto.com'
+  - '+.bb-static.com'
+  - '+.bbc.co.uk'
+  - '+.britbox.co.uk'
+  - '+.britbox.com'
+  - '+.itv.com'
+  - '+.massive-itv.com'

@@ -1,0 +1,88 @@
+# NAME: Aws
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 77
+# URL-REGEX: 3
+# TOTAL: 80
+# SOURCES: dlc
+HOST-SUFFIX,a2z.org.cn,Aws
+HOST-SUFFIX,acmvalidations.com,Aws
+HOST-SUFFIX,acmvalidationsaws.com,Aws
+HOST-SUFFIX,aesworkshops.com,Aws
+HOST-SUFFIX,amazonaws-china.com,Aws
+HOST-SUFFIX,amazonaws.biz,Aws
+HOST-SUFFIX,amazonaws.cn,Aws
+HOST-SUFFIX,amazonaws.co.uk,Aws
+HOST-SUFFIX,amazonaws.com,Aws
+HOST-SUFFIX,amazonaws.com.cn,Aws
+HOST-SUFFIX,amazonaws.info,Aws
+HOST-SUFFIX,amazonaws.net,Aws
+HOST-SUFFIX,amazonaws.org,Aws
+HOST-SUFFIX,amazonaws.tv,Aws
+HOST-SUFFIX,amazoncognito.com,Aws
+HOST-SUFFIX,amazonses.com,Aws
+HOST-SUFFIX,amazonwebservices.cn,Aws
+HOST-SUFFIX,amazonwebservices.com,Aws
+HOST-SUFFIX,amazonwebservices.com.cn,Aws
+HOST-SUFFIX,amazonworkdocs.cn,Aws
+HOST-SUFFIX,amazonworkdocs.com,Aws
+HOST-SUFFIX,amazonworkdocs.com.cn,Aws
+HOST-SUFFIX,amplifyapp.com,Aws
+HOST-SUFFIX,amplifyframework.com,Aws
+HOST-SUFFIX,amzndns-cn.biz,Aws
+HOST-SUFFIX,amzndns-cn.cn,Aws
+HOST-SUFFIX,amzndns-cn.com,Aws
+HOST-SUFFIX,amzndns-cn.net,Aws
+HOST-SUFFIX,amzndns.co.uk,Aws
+HOST-SUFFIX,amzndns.com,Aws
+HOST-SUFFIX,amzndns.net,Aws
+HOST-SUFFIX,amzndns.org,Aws
+HOST-SUFFIX,asfiovnxocqpcry.com.cn,Aws
+HOST-SUFFIX,aws,Aws
+HOST-SUFFIX,aws-border.cn,Aws
+HOST-SUFFIX,aws-icp-domain-manager.cn,Aws
+HOST-SUFFIX,aws-iot-hackathon.com,Aws
+HOST-SUFFIX,aws.a2z.com,Aws
+HOST-SUFFIX,aws.amazon.com,Aws
+HOST-SUFFIX,aws.com,Aws
+HOST-SUFFIX,aws.dev,Aws
+HOST-SUFFIX,awsapprunner.com,Aws
+HOST-SUFFIX,awsapps.cn,Aws
+HOST-SUFFIX,awsapps.com,Aws
+HOST-SUFFIX,awsapps.com.cn,Aws
+HOST-SUFFIX,awsautopilot.com,Aws
+HOST-SUFFIX,awsautoscaling.com,Aws
+HOST-SUFFIX,awsbraket.com,Aws
+HOST-SUFFIX,awscommandlineinterface.com,Aws
+HOST-SUFFIX,awsedstart.com,Aws
+HOST-SUFFIX,awseducate.com,Aws
+HOST-SUFFIX,awseducate.net,Aws
+HOST-SUFFIX,awseducate.org,Aws
+HOST-SUFFIX,awsglobalaccelerator.com,Aws
+HOST-SUFFIX,awsloft-johannesburg.com,Aws
+HOST-SUFFIX,awsloft-stockholm.com,Aws
+HOST-SUFFIX,awssecworkshops.com,Aws
+HOST-SUFFIX,awsstatic.cn,Aws
+HOST-SUFFIX,awsstatic.com,Aws
+HOST-SUFFIX,awsthinkbox.com,Aws
+HOST-SUFFIX,awstrack.me,Aws
+HOST-SUFFIX,awswaf.com,Aws
+HOST-SUFFIX,cdkworkshop.com,Aws
+HOST-SUFFIX,cloudfront-cn.net,Aws
+HOST-SUFFIX,cloudfront-test.cn,Aws
+HOST-SUFFIX,cloudfront.cn,Aws
+HOST-SUFFIX,cloudfront.com,Aws
+HOST-SUFFIX,cloudfront.net,Aws
+HOST-SUFFIX,containersonaws.com,Aws
+HOST-SUFFIX,elasticbeanstalk.com,Aws
+HOST-SUFFIX,nwcdcloud.cn,Aws
+HOST-SUFFIX,nwcdcloud.com.cn,Aws
+HOST-SUFFIX,nwcddns.cn,Aws
+HOST-SUFFIX,nwcdinfosec.cn,Aws
+HOST-SUFFIX,route53.cn,Aws
+HOST-SUFFIX,sagemaker.com.cn,Aws
+HOST-SUFFIX,thinkboxsoftware.com,Aws
+URL-REGEX,^https?://[^/:]*.+\.awsdns-[0-9][0-9]\.(co\.uk|com|net|org)(?::\d+)?(?:/|$),Aws
+URL-REGEX,^https?://[^/:]*.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)(?::\d+)?(?:/|$),Aws
+URL-REGEX,^https?://[^/:]*.+\.awsdns-cn-[0-9][a-e0-9]\.cn(?::\d+)?(?:/|$),Aws

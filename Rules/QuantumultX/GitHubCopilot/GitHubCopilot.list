@@ -1,0 +1,15 @@
+# NAME: GitHubCopilot
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 6
+# HOST-SUFFIX: 1
+# TOTAL: 7
+# SOURCES: dlc
+HOST,copilot-proxy.githubusercontent.com,GitHubCopilot
+HOST,copilot-telemetry-service.githubusercontent.com,GitHubCopilot
+HOST,copilot-telemetry.githubusercontent.com,GitHubCopilot
+HOST,copilot-workspace.githubnext.com,GitHubCopilot
+HOST,copilotprodattachments.blob.core.windows.net,GitHubCopilot
+HOST,production-copilot-host-westus.webpubsub.azure.com,GitHubCopilot
+HOST-SUFFIX,githubcopilot.com,GitHubCopilot

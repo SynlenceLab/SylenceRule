@@ -1,0 +1,15 @@
+# NAME: Signal
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+HOST-SUFFIX,signal.art,Signal
+HOST-SUFFIX,signal.group,Signal
+HOST-SUFFIX,signal.link,Signal
+HOST-SUFFIX,signal.me,Signal
+HOST-SUFFIX,signal.org,Signal
+HOST-SUFFIX,signal.tube,Signal
+HOST-SUFFIX,signalusers.org,Signal
+HOST-SUFFIX,whispersystems.org,Signal

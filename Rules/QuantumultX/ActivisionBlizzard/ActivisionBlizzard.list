@@ -1,0 +1,60 @@
+# NAME: ActivisionBlizzard
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 9
+# HOST-SUFFIX: 43
+# TOTAL: 52
+# SOURCES: dlc
+HOST,blizzard.nefficient.co.kr,ActivisionBlizzard
+HOST,blizzcon-a.akamaihd.net,ActivisionBlizzard
+HOST,blzddist1-a.akamaihd.net,ActivisionBlizzard
+HOST,blzddistkr1-a.akamaihd.net,ActivisionBlizzard
+HOST,blzmedia-a.akamaihd.net,ActivisionBlizzard
+HOST,blznav.akamaized.net,ActivisionBlizzard
+HOST,bnetcmsus-a.akamaihd.net,ActivisionBlizzard
+HOST,bnetproduct-a.akamaihd.net,ActivisionBlizzard
+HOST,bnetshopus.akamaized.net,ActivisionBlizzard
+HOST-SUFFIX,activision.com,ActivisionBlizzard
+HOST-SUFFIX,activisionblizzard.com,ActivisionBlizzard
+HOST-SUFFIX,activisionblizzardmedia.com,ActivisionBlizzard
+HOST-SUFFIX,battle.net,ActivisionBlizzard
+HOST-SUFFIX,benefitsforeveryworld.com,ActivisionBlizzard
+HOST-SUFFIX,blizzard.com,ActivisionBlizzard
+HOST-SUFFIX,blizzardgearstore.com,ActivisionBlizzard
+HOST-SUFFIX,blz-contentstack.com,ActivisionBlizzard
+HOST-SUFFIX,callofduty.com,ActivisionBlizzard
+HOST-SUFFIX,callofdutyendowment.com,ActivisionBlizzard
+HOST-SUFFIX,callofdutyendowment.org,ActivisionBlizzard
+HOST-SUFFIX,callofdutyleague.com,ActivisionBlizzard
+HOST-SUFFIX,callofdutymobile.com,ActivisionBlizzard
+HOST-SUFFIX,candycrush.com,ActivisionBlizzard
+HOST-SUFFIX,crashbandicoot.com,ActivisionBlizzard
+HOST-SUFFIX,demonware.net,ActivisionBlizzard
+HOST-SUFFIX,diablo.com,ActivisionBlizzard
+HOST-SUFFIX,diablo3.com,ActivisionBlizzard
+HOST-SUFFIX,diablo4.com,ActivisionBlizzard
+HOST-SUFFIX,diabloimmortal.com,ActivisionBlizzard
+HOST-SUFFIX,europeanwarzoneseries.com,ActivisionBlizzard
+HOST-SUFFIX,firesidegatherings.com,ActivisionBlizzard
+HOST-SUFFIX,heroesofthestorm.com,ActivisionBlizzard
+HOST-SUFFIX,highmoonstudios.com,ActivisionBlizzard
+HOST-SUFFIX,infinityward.com,ActivisionBlizzard
+HOST-SUFFIX,king.com,ActivisionBlizzard
+HOST-SUFFIX,playhearthstone.com,ActivisionBlizzard
+HOST-SUFFIX,playoverwatch.com,ActivisionBlizzard
+HOST-SUFFIX,playwarcraft3.com,ActivisionBlizzard
+HOST-SUFFIX,ravensoftware.com,ActivisionBlizzard
+HOST-SUFFIX,sekirothegame.com,ActivisionBlizzard
+HOST-SUFFIX,sierragames.com,ActivisionBlizzard
+HOST-SUFFIX,skylanders.com,ActivisionBlizzard
+HOST-SUFFIX,sledgehammergames.com,ActivisionBlizzard
+HOST-SUFFIX,solidstate.com,ActivisionBlizzard
+HOST-SUFFIX,spyrothedragon.com,ActivisionBlizzard
+HOST-SUFFIX,starcraft.com,ActivisionBlizzard
+HOST-SUFFIX,starcraft2.com,ActivisionBlizzard
+HOST-SUFFIX,tonyhawk.com,ActivisionBlizzard
+HOST-SUFFIX,tonyhawkthegame.com,ActivisionBlizzard
+HOST-SUFFIX,treyarch.com,ActivisionBlizzard
+HOST-SUFFIX,worldofwarcraft.com,ActivisionBlizzard
+HOST-SUFFIX,worldseriesofwarzone.com,ActivisionBlizzard

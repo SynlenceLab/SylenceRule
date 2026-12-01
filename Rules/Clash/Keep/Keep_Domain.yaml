@@ -1,0 +1,13 @@
+# NAME: Keep
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc, fork
+payload:
+  - '+.calorietech.com'
+  - '+.gotokeep.com'
+  - '+.keep.com'
+  - '+.keep.com.cn'
+  - '+.keepcdn.com'

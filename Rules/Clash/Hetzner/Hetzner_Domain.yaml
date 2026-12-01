@@ -1,0 +1,22 @@
+# NAME: Hetzner
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc
+payload:
+  - '+.first-ns.de'
+  - '+.hetzner-cloud.de'
+  - '+.hetzner.cloud'
+  - '+.hetzner.com'
+  - '+.hetzner.company'
+  - '+.hetzner.de'
+  - '+.hetzner.social'
+  - '+.htznr.li'
+  - '+.second-ns.com'
+  - '+.second-ns.de'
+  - '+.your-objectstorage.com'
+  - '+.your-server.de'
+  - '+.your-storagebox.de'
+  - '+.your-storageshare.de'

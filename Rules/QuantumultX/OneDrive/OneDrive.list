@@ -1,18 +1,23 @@
 # NAME: OneDrive
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-01-26 02:06:39
-# HOST: 1
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST-KEYWORD: 3
-# HOST-SUFFIX: 13
-# TOTAL: 17
-HOST,oneclient.sfx.ms,OneDrive
+# HOST-SUFFIX: 19
+# TOTAL: 22
+# SOURCES: acl4ssr, dlc, fork
 HOST-SUFFIX,1drv.com,OneDrive
+HOST-SUFFIX,1drv.ms,OneDrive
 HOST-SUFFIX,livefilestore.com,OneDrive
 HOST-SUFFIX,microsoftpersonalcontent.com,OneDrive
 HOST-SUFFIX,oneclient.sfx.ms,OneDrive
+HOST-SUFFIX,onedrive.co,OneDrive
+HOST-SUFFIX,onedrive.co.uk,OneDrive
 HOST-SUFFIX,onedrive.com,OneDrive
+HOST-SUFFIX,onedrive.eu,OneDrive
 HOST-SUFFIX,onedrive.live.com,OneDrive
+HOST-SUFFIX,onedrive.net,OneDrive
+HOST-SUFFIX,onedrive.org,OneDrive
 HOST-SUFFIX,photos.live.com,OneDrive
 HOST-SUFFIX,sharepoint.com,OneDrive
 HOST-SUFFIX,sharepointonline.com,OneDrive

@@ -1,0 +1,18 @@
+# NAME: Sumkoo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc
+payload:
+  - '+.gongqingyun.cn'
+  - '+.jzfz.net'
+  - '+.sumkoo.cn'
+  - '+.sumkoo.com'
+  - '+.sumkoo.net'
+  - '+.veeqi.net'
+  - '+.wenmingban.com'
+  - '+.zhiyuanhe.cn'
+  - '+.zhiyuanyun.com.cn'
+  - '+.zyhe.com.cn'

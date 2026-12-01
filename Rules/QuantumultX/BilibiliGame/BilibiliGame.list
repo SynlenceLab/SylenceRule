@@ -1,0 +1,13 @@
+# NAME: BilibiliGame
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+HOST-SUFFIX,bilibiligame.cn,BilibiliGame
+HOST-SUFFIX,bilibiligame.co,BilibiliGame
+HOST-SUFFIX,bilibiligame.net,BilibiliGame
+HOST-SUFFIX,biligame.co,BilibiliGame
+HOST-SUFFIX,biligame.com,BilibiliGame
+HOST-SUFFIX,biligame.net,BilibiliGame

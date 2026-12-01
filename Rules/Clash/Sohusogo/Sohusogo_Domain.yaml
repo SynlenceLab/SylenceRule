@@ -1,0 +1,18 @@
+# NAME: Sohusogo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: acl4ssr
+payload:
+  - '+.go2map.com'
+  - '+.sogo.com'
+  - '+.sogou.com'
+  - '+.sogoucdn.com'
+  - '+.sohu-inc.com'
+  - '+.sohu.com'
+  - '+.sohucs.com'
+  - '+.sohuno.com'
+  - '+.sohurdc.com'
+  - '+.v-56.com'

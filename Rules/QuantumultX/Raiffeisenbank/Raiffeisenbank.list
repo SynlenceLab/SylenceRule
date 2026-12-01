@@ -1,0 +1,23 @@
+# NAME: Raiffeisenbank
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: dlc
+HOST-SUFFIX,aval.ua,Raiffeisenbank
+HOST-SUFFIX,priorbank.by,Raiffeisenbank
+HOST-SUFFIX,raiffeisen-kosovo.com,Raiffeisenbank
+HOST-SUFFIX,raiffeisen-media.ru,Raiffeisenbank
+HOST-SUFFIX,raiffeisen.al,Raiffeisenbank
+HOST-SUFFIX,raiffeisen.hu,Raiffeisenbank
+HOST-SUFFIX,raiffeisen.ro,Raiffeisenbank
+HOST-SUFFIX,raiffeisen.ru,Raiffeisenbank
+HOST-SUFFIX,raiffeisen.ua,Raiffeisenbank
+HOST-SUFFIX,raiffeisenbank.ba,Raiffeisenbank
+HOST-SUFFIX,raiffeisenbank.rs,Raiffeisenbank
+HOST-SUFFIX,rb.cz,Raiffeisenbank
+HOST-SUFFIX,rba.hr,Raiffeisenbank
+HOST-SUFFIX,rbinternational.com,Raiffeisenbank
+HOST-SUFFIX,rzb.at,Raiffeisenbank
+HOST-SUFFIX,tatrabanka.sk,Raiffeisenbank

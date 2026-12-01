@@ -1,22 +1,26 @@
 # NAME: Telegram
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-09-10 02:08:26
-# HOST: 2
-# HOST-KEYWORD: 1
-# HOST-SUFFIX: 22
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 3
+# HOST-KEYWORD: 2
+# HOST-SUFFIX: 27
 # IP-ASN: 5
-# IP-CIDR: 6
+# IP-CIDR: 9
 # IP6-CIDR: 4
-# TOTAL: 40
+# TOTAL: 50
+# SOURCES: acl4ssr, dlc, fork, quixoticheart
 HOST,api.imem.app,Telegram
+HOST,api.iturrit.com,Telegram
 HOST,api.swiftgram.app,Telegram
 HOST-SUFFIX,cdn-telegram.org,Telegram
 HOST-SUFFIX,comments.app,Telegram
 HOST-SUFFIX,contest.com,Telegram
+HOST-SUFFIX,fragment.com,Telegram
 HOST-SUFFIX,graph.org,Telegram
 HOST-SUFFIX,legra.ph,Telegram
 HOST-SUFFIX,mbrx.app,Telegram
+HOST-SUFFIX,nicegram.app,Telegram
 HOST-SUFFIX,quiz.directory,Telegram
 HOST-SUFFIX,stel.com,Telegram
 HOST-SUFFIX,t.me,Telegram
@@ -31,21 +35,28 @@ HOST-SUFFIX,telegram.space,Telegram
 HOST-SUFFIX,telegramdownload.com,Telegram
 HOST-SUFFIX,telesco.pe,Telegram
 HOST-SUFFIX,tg.dev,Telegram
+HOST-SUFFIX,tgstat.com,Telegram
+HOST-SUFFIX,ton.org,Telegram
+HOST-SUFFIX,toncenter.com,Telegram
 HOST-SUFFIX,tx.me,Telegram
 HOST-SUFFIX,usercontent.dev,Telegram
 HOST-KEYWORD,nicegram,Telegram
+HOST-KEYWORD,telegram,Telegram
+IP-CIDR,5.28.192.0/18,Telegram
+IP-CIDR,91.105.192.0/23,Telegram
+IP-CIDR,91.108.0.0/16,Telegram
+IP-CIDR,95.161.64.0/20,Telegram
 IP-CIDR,109.239.140.0/24,Telegram
 IP-CIDR,139.59.210.98/32,Telegram
 IP-CIDR,149.154.160.0/20,Telegram
+IP-CIDR,185.76.151.0/24,Telegram
 IP-CIDR,196.55.216.167/32,Telegram
-IP-CIDR,5.28.192.0/18,Telegram
-IP-CIDR,91.108.0.0/16,Telegram
 IP6-CIDR,2001:67c:4e8::/48,Telegram
 IP6-CIDR,2001:b28:f23c::/47,Telegram
 IP6-CIDR,2001:b28:f23f::/48,Telegram
 IP6-CIDR,2a0a:f280::/29,Telegram
-IP-ASN,211157,Telegram
 IP-ASN,44907,Telegram
 IP-ASN,59930,Telegram
 IP-ASN,62014,Telegram
 IP-ASN,62041,Telegram
+IP-ASN,211157,Telegram

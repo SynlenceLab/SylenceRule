@@ -1,0 +1,11 @@
+# NAME: Hku
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+HOST-SUFFIX,hku.edu.hk,Hku
+HOST-SUFFIX,hku.hk,Hku
+HOST-SUFFIX,xn--pssu7cv61af44b.hk,Hku
+HOST-SUFFIX,xn--pssu7cv61af44b.xn--j6w193g,Hku

@@ -1,18 +1,10 @@
 # NAME: EasyPrivacy
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:45
-# DOMAIN: 8
-# DOMAIN-SUFFIX: 39939
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 39947
 # TOTAL: 39947
-DOMAIN,109.123.233.251
-DOMAIN,185.193.38.148
-DOMAIN,34.215.155.61
-DOMAIN,35.194.26.233
-DOMAIN,35.239.57.233
-DOMAIN,44.228.85.26
-DOMAIN,45.32.105.134
-DOMAIN,77.162.125.199
+# SOURCES: fork
 DOMAIN-SUFFIX,0.myikas.com
 DOMAIN-SUFFIX,0.net.easyjet.com
 DOMAIN-SUFFIX,00px.net
@@ -28,6 +20,7 @@ DOMAIN-SUFFIX,10298198.info.sofi.org
 DOMAIN-SUFFIX,10298198.m.sofi.org
 DOMAIN-SUFFIX,10298198.o.sofi.org
 DOMAIN-SUFFIX,102d.pandasuite.io
+DOMAIN-SUFFIX,109.123.233.251
 DOMAIN-SUFFIX,10stepswp.advancedtech.com
 DOMAIN-SUFFIX,11959579.fun.joyrun.com
 DOMAIN-SUFFIX,11b6n4ty2x3.taxliencode.com
@@ -44,6 +37,7 @@ DOMAIN-SUFFIX,16ao.mathon.fr
 DOMAIN-SUFFIX,16i6nuuc2ej.koelewijn.nl
 DOMAIN-SUFFIX,176.net.jumia.ma
 DOMAIN-SUFFIX,18052925.im.intermiles.com
+DOMAIN-SUFFIX,185.193.38.148
 DOMAIN-SUFFIX,19035924.automated.almosafer.com
 DOMAIN-SUFFIX,19035924.email.almosafer.com
 DOMAIN-SUFFIX,19035924.loyalty.almosafer.com
@@ -98,6 +92,9 @@ DOMAIN-SUFFIX,2tty.overstappen.nl
 DOMAIN-SUFFIX,2yqcaqbfnv.nextgen.shareablee.com
 DOMAIN-SUFFIX,3347.wolf-gordon.com
 DOMAIN-SUFFIX,3347.wolfgordon.com
+DOMAIN-SUFFIX,34.215.155.61
+DOMAIN-SUFFIX,35.194.26.233
+DOMAIN-SUFFIX,35.239.57.233
 DOMAIN-SUFFIX,3565433061881492849.academyofconsciousleadership.com
 DOMAIN-SUFFIX,3587285621425460184.academyofconsciousleadership.net
 DOMAIN-SUFFIX,360direct.qualfon.com
@@ -119,6 +116,8 @@ DOMAIN-SUFFIX,3wn3w3skxpym.round.t3.gg
 DOMAIN-SUFFIX,40caidaylimpia.catzolab.net
 DOMAIN-SUFFIX,4251.tech
 DOMAIN-SUFFIX,4399stat.5054399.com
+DOMAIN-SUFFIX,44.228.85.26
+DOMAIN-SUFFIX,45.32.105.134
 DOMAIN-SUFFIX,46rtpw.ru
 DOMAIN-SUFFIX,48z7wyjdsywu.www.revistaferramental.com.br
 DOMAIN-SUFFIX,492733704185584515.academyforconsciousculture.com
@@ -158,6 +157,7 @@ DOMAIN-SUFFIX,71-177.net.jumia.ma
 DOMAIN-SUFFIX,71efe2183b8663ad5bf9d7a9320aeb48.leboncoin.fr
 DOMAIN-SUFFIX,757d.pandasuite.io
 DOMAIN-SUFFIX,76ef.pandasuite.io
+DOMAIN-SUFFIX,77.162.125.199
 DOMAIN-SUFFIX,7701534.emails.tntdrama.com
 DOMAIN-SUFFIX,771fnypadw0j.pt.themoneytizer.com
 DOMAIN-SUFFIX,78rkcgj4i8c6.www.cefirates.com

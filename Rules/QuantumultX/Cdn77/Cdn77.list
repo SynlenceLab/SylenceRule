@@ -1,0 +1,9 @@
+# NAME: Cdn77
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+HOST-SUFFIX,cdn77.com,Cdn77
+HOST-SUFFIX,cdn77.org,Cdn77

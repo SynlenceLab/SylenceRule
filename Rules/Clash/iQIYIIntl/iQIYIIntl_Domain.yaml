@@ -1,0 +1,17 @@
+# NAME: iQIYIIntl
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 5
+# IP-CIDR: 13
+# PROCESS-NAME: 2
+# TOTAL: 21
+# SOURCES: fork
+payload:
+  - 'cache.video.iqiyi.com'
+  - '+.inter.iqiyi.com'
+  - '+.intl-rcd.iqiyi.com'
+  - '+.intl-subscription.iqiyi.com'
+  - '+.intl.iqiyi.com'
+  - '+.iq.com'

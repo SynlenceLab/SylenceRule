@@ -1,0 +1,12 @@
+# NAME: Petrochina
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+payload:
+  - '+.95504.net'
+  - '+.95504test.com'
+  - '+.cnpc.com.cn'
+  - '+.petrochina.com.cn'

@@ -1,0 +1,21 @@
+# NAME: Elsevier
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc
+HOST-SUFFIX,cell.com,Elsevier
+HOST-SUFFIX,clinicalkey.com,Elsevier
+HOST-SUFFIX,els-cdn.com,Elsevier
+HOST-SUFFIX,elsevier-ae.com,Elsevier
+HOST-SUFFIX,elsevier.com,Elsevier
+HOST-SUFFIX,elsevier.io,Elsevier
+HOST-SUFFIX,engineeringvillage.com,Elsevier
+HOST-SUFFIX,evise.com,Elsevier
+HOST-SUFFIX,fundinginstitutional.com,Elsevier
+HOST-SUFFIX,knovel.com,Elsevier
+HOST-SUFFIX,mendeley.com,Elsevier
+HOST-SUFFIX,reaxys.com,Elsevier
+HOST-SUFFIX,scival.com,Elsevier
+HOST-SUFFIX,scopus.com,Elsevier

@@ -1,0 +1,19 @@
+# NAME: BardAI
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 4
+# DOMAIN-SUFFIX: 6
+# TOTAL: 10
+# SOURCES: fork
+payload:
+  - 'ai.google.dev'
+  - 'alkalimakersuite-pa.clients6.google.com'
+  - 'generativelanguage.googleapis.com'
+  - 'makersuite.google.com'
+  - '+.bard.google.com'
+  - '+.deepmind.com'
+  - '+.deepmind.google'
+  - '+.gemini.google.com'
+  - '+.generativeai.google'
+  - '+.proactivebackend-pa.googleapis.com'

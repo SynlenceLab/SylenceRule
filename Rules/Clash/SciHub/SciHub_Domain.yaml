@@ -1,0 +1,14 @@
+# NAME: SciHub
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+payload:
+  - '+.sci-hub.ee'
+  - '+.sci-hub.it.nf'
+  - '+.sci-hub.mksa.top'
+  - '+.sci-hub.se'
+  - '+.sci-hub.st'
+  - '+.sci.hubg.org'

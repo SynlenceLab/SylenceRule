@@ -1,0 +1,22 @@
+# NAME: Sonypictures
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc
+payload:
+  - '+.imageworks.com'
+  - '+.motionpictureser.com'
+  - '+.playshow.io'
+  - '+.playshowtv.com'
+  - '+.sonyclassics.com'
+  - '+.sonypictures.com'
+  - '+.sonypicturesanimation.com'
+  - '+.sonypicturesmuseum.com'
+  - '+.sonypicturesstudios.com'
+  - '+.sonypicturestelevision.com'
+  - '+.sonypicturestelevisiongames.com'
+  - '+.wheelpop.com'
+  - '+.wwtbam.com'
+  - '+.yourfantasybeginsnow.com'

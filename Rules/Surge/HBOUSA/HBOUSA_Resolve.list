@@ -1,0 +1,22 @@
+# NAME: HBOUSA
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 9
+# PROCESS-NAME: 1
+# USER-AGENT: 1
+# TOTAL: 12
+# SOURCES: fork
+DOMAIN,wmff.warnermediacdn.com
+DOMAIN-SUFFIX,cinemax.com
+DOMAIN-SUFFIX,discomax.com
+DOMAIN-SUFFIX,h264.io
+DOMAIN-SUFFIX,hbomax.com
+DOMAIN-SUFFIX,hbomaxcdn.com
+DOMAIN-SUFFIX,hbomaxdash.s.llnwi.net
+DOMAIN-SUFFIX,hbonow.com
+DOMAIN-SUFFIX,max.com
+DOMAIN-SUFFIX,maxgo.com
+USER-AGENT,HBOMAX*
+PROCESS-NAME,com.hbo.hbonow

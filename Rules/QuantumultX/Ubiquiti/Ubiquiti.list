@@ -1,0 +1,20 @@
+# NAME: Ubiquiti
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+HOST-SUFFIX,amplifi.com,Ubiquiti
+HOST-SUFFIX,amplifi.com.cn,Ubiquiti
+HOST-SUFFIX,frontrow.com,Ubiquiti
+HOST-SUFFIX,frontrow.com.cn,Ubiquiti
+HOST-SUFFIX,ubncloud.com,Ubiquiti
+HOST-SUFFIX,ubnt.com,Ubiquiti
+HOST-SUFFIX,ubnt.com.cn,Ubiquiti
+HOST-SUFFIX,ui.com,Ubiquiti
+HOST-SUFFIX,ui.com.cn,Ubiquiti
+HOST-SUFFIX,uisp.com,Ubiquiti
+HOST-SUFFIX,uum.com.cn,Ubiquiti
+HOST-SUFFIX,uwn.com,Ubiquiti
+HOST-SUFFIX,wifiman.com,Ubiquiti

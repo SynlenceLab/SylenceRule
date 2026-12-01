@@ -1,0 +1,23 @@
+# NAME: Kanzhongguo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: dlc
+HOST-SUFFIX,es-visiontimes.com,Kanzhongguo
+HOST-SUFFIX,kannewyork.com,Kanzhongguo
+HOST-SUFFIX,kanzhongguo.com,Kanzhongguo
+HOST-SUFFIX,kanzhongguo.eu,Kanzhongguo
+HOST-SUFFIX,secretchina.com,Kanzhongguo
+HOST-SUFFIX,trithucvn.net,Kanzhongguo
+HOST-SUFFIX,trithucvn.org,Kanzhongguo
+HOST-SUFFIX,vct.news,Kanzhongguo
+HOST-SUFFIX,visiontimes.com,Kanzhongguo
+HOST-SUFFIX,visiontimes.de,Kanzhongguo
+HOST-SUFFIX,visiontimes.fr,Kanzhongguo
+HOST-SUFFIX,visiontimes.it,Kanzhongguo
+HOST-SUFFIX,visiontimes.net,Kanzhongguo
+HOST-SUFFIX,visiontimesjp.com,Kanzhongguo
+HOST-SUFFIX,vtvan.com,Kanzhongguo
+HOST-SUFFIX,watchinese.com,Kanzhongguo

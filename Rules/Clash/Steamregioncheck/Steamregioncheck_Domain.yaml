@@ -1,0 +1,25 @@
+# NAME: Steamregioncheck
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 17
+# TOTAL: 17
+# SOURCES: acl4ssr
+payload:
+  - 'ext1-hkg1.steamserver.net'
+  - 'ext1-lax1.steamserver.net'
+  - 'ext1-sgp1.steamserver.net'
+  - 'ext1-tyo3.steamserver.net'
+  - 'ext2-hkg1.steamserver.net'
+  - 'ext2-lax1.steamserver.net'
+  - 'ext2-sgp1.steamserver.net'
+  - 'ext2-tyo3.steamserver.net'
+  - 'ext3-hkg1.steamserver.net'
+  - 'ext3-sgp1.steamserver.net'
+  - 'ext3-tyo3.steamserver.net'
+  - 'ext4-hkg1.steamserver.net'
+  - 'ext4-sgp1.steamserver.net'
+  - 'ext4-tyo3.steamserver.net'
+  - 'ext5-hkg1.steamserver.net'
+  - 'ext6-hkg1.steamserver.net'
+  - 'ext7-hkg1.steamserver.net'

@@ -1,11 +1,14 @@
 # NAME: Vivo
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:39
-# HOST-SUFFIX: 14
-# TOTAL: 14
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 17
+# TOTAL: 17
+# SOURCES: dlc, fork
 HOST-SUFFIX,bbk.com,Vivo
 HOST-SUFFIX,bbktel.com.cn,Vivo
+HOST-SUFFIX,blueos.com.cn,Vivo
+HOST-SUFFIX,budingscan.com,Vivo
 HOST-SUFFIX,funtouchos.com,Vivo
 HOST-SUFFIX,gdbbk.com,Vivo
 HOST-SUFFIX,iqoo.com,Vivo
@@ -18,3 +21,4 @@ HOST-SUFFIX,vivosjpt.com,Vivo
 HOST-SUFFIX,vivotc.com,Vivo
 HOST-SUFFIX,vmic.xyz,Vivo
 HOST-SUFFIX,vsearch.club,Vivo
+HOST-SUFFIX,vvstc.com,Vivo

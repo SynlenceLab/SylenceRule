@@ -1,0 +1,14 @@
+# NAME: BOCOM
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: fork
+payload:
+  - '+.95559.com.cn'
+  - '+.95559.sh.cn'
+  - '+.bankcomm.com'
+  - '+.bankcomm.com.au'
+  - '+.bankcomm.com.mo'
+  - '+.bankcomm.com.tw'

@@ -1,0 +1,14 @@
+# NAME: Oreilly
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc, fork
+payload:
+  - '+.oreil.ly'
+  - '+.oreilly.com'
+  - '+.oreilly.com.cn'
+  - '+.oreilly.review'
+  - '+.oreillystatic.com'
+  - '+.orl.ly'

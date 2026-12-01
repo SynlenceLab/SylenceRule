@@ -1,9 +1,10 @@
 # NAME: Cisco
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:43
-# DOMAIN-SUFFIX: 118
-# TOTAL: 118
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 121
+# TOTAL: 121
+# SOURCES: dlc, fork
 DOMAIN-SUFFIX,academynetriders.com
 DOMAIN-SUFFIX,app-dynamics.com
 DOMAIN-SUFFIX,appdynamics.co.uk
@@ -90,15 +91,18 @@ DOMAIN-SUFFIX,netacad.net
 DOMAIN-SUFFIX,network-auth.cn
 DOMAIN-SUFFIX,observable.net
 DOMAIN-SUFFIX,obsrvbl.com
+DOMAIN-SUFFIX,opendns.com
 DOMAIN-SUFFIX,parstream.com
 DOMAIN-SUFFIX,parstream.net
 DOMAIN-SUFFIX,parstream.org
 DOMAIN-SUFFIX,services-exchange.com
+DOMAIN-SUFFIX,splunk.com
 DOMAIN-SUFFIX,static-cisco.com
 DOMAIN-SUFFIX,tail-f.com
 DOMAIN-SUFFIX,tailf.com
 DOMAIN-SUFFIX,tandberg-china.com
 DOMAIN-SUFFIX,tandberg.com
+DOMAIN-SUFFIX,umbrella.com
 DOMAIN-SUFFIX,versly.com
 DOMAIN-SUFFIX,videochampion.com
 DOMAIN-SUFFIX,virtuata.com

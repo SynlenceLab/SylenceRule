@@ -1,9 +1,10 @@
 # NAME: BOC
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:31
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST-SUFFIX: 22
 # TOTAL: 22
+# SOURCES: dlc, fork
 HOST-SUFFIX,bank-of-china.com,BOC
 HOST-SUFFIX,bankofchina.com,BOC
 HOST-SUFFIX,boc.cn,BOC

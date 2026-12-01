@@ -1,0 +1,17 @@
+# NAME: OuPeng
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: fork
+payload:
+  - '+.adbxb.cn'
+  - '+.adbxb.com'
+  - '+.opfed.com'
+  - '+.opthink.cn'
+  - '+.oupeng.com'
+  - '+.oupeng.net.cn'
+  - '+.oupeng9.com'
+  - '+.oupengcloud.cn'
+  - '+.oupengcloud.net'

@@ -1,0 +1,10 @@
+# NAME: Steaminventoryhelper
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 3
+# TOTAL: 3
+# SOURCES: dlc
+HOST-SUFFIX,sih-db.com,Steaminventoryhelper
+HOST-SUFFIX,sih.app,Steaminventoryhelper
+HOST-SUFFIX,steaminventoryhelper.com,Steaminventoryhelper

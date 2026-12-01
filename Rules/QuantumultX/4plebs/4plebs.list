@@ -1,0 +1,9 @@
+# NAME: 4plebs
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+HOST-SUFFIX,4pcdn.org,4plebs
+HOST-SUFFIX,4plebs.org,4plebs

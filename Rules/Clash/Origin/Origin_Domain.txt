@@ -1,0 +1,11 @@
+cloudsync-prod.s3.amazonaws.com
+dawngate.com
+ea.com
+eaasserts-a.akamaihd.net
+eastore.com
+lordofultima.com
+origin-a.akamaihd.net
+origin.com
+origin.tv
+originasserts.akamaized.net
+rtm.tnt-ea.com

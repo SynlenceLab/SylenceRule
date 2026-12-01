@@ -1,0 +1,23 @@
+# NAME: PikPak
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-KEYWORD: 1
+# DOMAIN-SUFFIX: 12
+# TOTAL: 14
+# SOURCES: dlc, fork
+payload:
+  - 'o4504926511693824.ingest.sentry.io'
+  - '+.dlandroid.rcv.sandai.net'
+  - '+.hub5idx.v6.shub.sandai.net'
+  - '+.hub5pn.wap.sandai.net'
+  - '+.hub5pnc.sandai.net'
+  - '+.hub5pr.v6.phub.sandai.net'
+  - '+.hubciddata.sandai.net'
+  - '+.mypikpak.com'
+  - '+.mypikpak.net'
+  - '+.pickpackapp.com'
+  - '+.pikpak.io'
+  - '+.pikpak.me'
+  - '+.pikpakdrive.com'

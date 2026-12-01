@@ -1,0 +1,22 @@
+# NAME: BilibiliCdn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 1
+# HOST-SUFFIX: 13
+# TOTAL: 14
+# SOURCES: dlc
+HOST,upos-hz-mirrorakam.akamaized.net,BilibiliCdn
+HOST-SUFFIX,bilicdn1.com,BilibiliCdn
+HOST-SUFFIX,bilicdn2.com,BilibiliCdn
+HOST-SUFFIX,bilicdn3.com,BilibiliCdn
+HOST-SUFFIX,bilicdn4.com,BilibiliCdn
+HOST-SUFFIX,bilicdn5.com,BilibiliCdn
+HOST-SUFFIX,biliimg.com,BilibiliCdn
+HOST-SUFFIX,bilivideo.cn,BilibiliCdn
+HOST-SUFFIX,bilivideo.com,BilibiliCdn
+HOST-SUFFIX,bilivideo.net,BilibiliCdn
+HOST-SUFFIX,hdslb.com,BilibiliCdn
+HOST-SUFFIX,hdslb.org,BilibiliCdn
+HOST-SUFFIX,maoercdn.com,BilibiliCdn
+HOST-SUFFIX,mincdn.com,BilibiliCdn

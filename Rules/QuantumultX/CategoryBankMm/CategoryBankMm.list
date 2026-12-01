@@ -1,0 +1,37 @@
+# NAME: CategoryBankMm
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 30
+# TOTAL: 30
+# SOURCES: dlc
+HOST-SUFFIX,abank.com.mm,CategoryBankMm
+HOST-SUFFIX,ablmm.com,CategoryBankMm
+HOST-SUFFIX,agdbank.com,CategoryBankMm
+HOST-SUFFIX,ayabank.com,CategoryBankMm
+HOST-SUFFIX,cbbank.com.mm,CategoryBankMm
+HOST-SUFFIX,cbm.com.mm,CategoryBankMm
+HOST-SUFFIX,chid.com.mm,CategoryBankMm
+HOST-SUFFIX,firstprivatebank.com.mm,CategoryBankMm
+HOST-SUFFIX,gbank.com.mm,CategoryBankMm
+HOST-SUFFIX,kbzbank.com,CategoryBankMm
+HOST-SUFFIX,kbzpay.com,CategoryBankMm
+HOST-SUFFIX,mabbank.com,CategoryBankMm
+HOST-SUFFIX,mcb.com.mm,CategoryBankMm
+HOST-SUFFIX,mdbankpublic.com,CategoryBankMm
+HOST-SUFFIX,meb.gov.mm,CategoryBankMm
+HOST-SUFFIX,micb.gov.mm,CategoryBankMm
+HOST-SUFFIX,mmbbank.com.mm,CategoryBankMm
+HOST-SUFFIX,mmftb.gov.mm,CategoryBankMm
+HOST-SUFFIX,mminsurance.gov.mm,CategoryBankMm
+HOST-SUFFIX,mmtourismbank.com,CategoryBankMm
+HOST-SUFFIX,mobmyanmar.com,CategoryBankMm
+HOST-SUFFIX,mwdbank.com,CategoryBankMm
+HOST-SUFFIX,nptsibinbank.com,CategoryBankMm
+HOST-SUFFIX,shwebank.com,CategoryBankMm
+HOST-SUFFIX,smedevelopmentbank.com.mm,CategoryBankMm
+HOST-SUFFIX,tuncommercialbank.com,CategoryBankMm
+HOST-SUFFIX,uab.com.mm,CategoryBankMm
+HOST-SUFFIX,waveomoney.com.mm,CategoryBankMm
+HOST-SUFFIX,yomabank.com,CategoryBankMm
+HOST-SUFFIX,ysx-mm.com,CategoryBankMm

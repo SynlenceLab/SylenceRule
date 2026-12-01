@@ -1,9 +1,10 @@
 # NAME: HoYoverse
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:25
-# HOST-SUFFIX: 11
-# TOTAL: 11
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc, fork
 HOST-SUFFIX,genshinimpact.com,HoYoverse
 HOST-SUFFIX,honkaiimpact3.com,HoYoverse
 HOST-SUFFIX,honkaistarrail.com,HoYoverse
@@ -15,3 +16,4 @@ HOST-SUFFIX,n0vadesktop.com,HoYoverse
 HOST-SUFFIX,starrails.com,HoYoverse
 HOST-SUFFIX,themisweeps.com,HoYoverse
 HOST-SUFFIX,yuanshen.com,HoYoverse
+HOST-SUFFIX,zenlesszonezero.com,HoYoverse

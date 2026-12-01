@@ -1,0 +1,9 @@
+# NAME: TelegramSG
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 2
+# IP-CIDR6: 1
+# TOTAL: 3
+# SOURCES: fork
+payload:

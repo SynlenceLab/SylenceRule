@@ -1,0 +1,16 @@
+# NAME: TapTap
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: acl4ssr, dlc, fork
+DOMAIN-SUFFIX,tap.io
+DOMAIN-SUFFIX,tapapks.com
+DOMAIN-SUFFIX,tapimg.com
+DOMAIN-SUFFIX,tapimg.net
+DOMAIN-SUFFIX,taptap.cn
+DOMAIN-SUFFIX,taptap.com
+DOMAIN-SUFFIX,taptap.io
+DOMAIN-SUFFIX,taptap.tw
+DOMAIN-SUFFIX,taptapdada.com

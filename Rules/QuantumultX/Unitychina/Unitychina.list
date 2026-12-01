@@ -1,0 +1,11 @@
+# NAME: Unitychina
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+HOST-SUFFIX,u3d.cn,Unitychina
+HOST-SUFFIX,unity.cn,Unitychina
+HOST-SUFFIX,unity3dcloud.cn,Unitychina
+HOST-SUFFIX,unitychina.cn,Unitychina

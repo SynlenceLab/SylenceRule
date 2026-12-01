@@ -1,0 +1,25 @@
+# NAME: Archive
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 18
+# TOTAL: 18
+# SOURCES: dlc
+HOST-SUFFIX,4pcdn.org,Archive
+HOST-SUFFIX,4plebs.org,Archive
+HOST-SUFFIX,archive-it.org,Archive
+HOST-SUFFIX,archive.fo,Archive
+HOST-SUFFIX,archive.is,Archive
+HOST-SUFFIX,archive.li,Archive
+HOST-SUFFIX,archive.md,Archive
+HOST-SUFFIX,archive.org,Archive
+HOST-SUFFIX,archive.ph,Archive
+HOST-SUFFIX,archive.today,Archive
+HOST-SUFFIX,archive.vn,Archive
+HOST-SUFFIX,eotarchive.org,Archive
+HOST-SUFFIX,ghostarchive.org,Archive
+HOST-SUFFIX,megalodon.jp,Archive
+HOST-SUFFIX,mementoweb.org,Archive
+HOST-SUFFIX,openlibrary.org,Archive
+HOST-SUFFIX,perma.cc,Archive
+HOST-SUFFIX,webcitation.org,Archive

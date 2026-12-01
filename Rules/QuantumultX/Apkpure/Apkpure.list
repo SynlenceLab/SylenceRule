@@ -1,10 +1,13 @@
 # NAME: Apkpure
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:42
-# HOST-SUFFIX: 4
-# TOTAL: 4
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc, fork
 HOST-SUFFIX,apkpure.com,Apkpure
+HOST-SUFFIX,apkpure.net,Apkpure
+HOST-SUFFIX,apkpures.xyz,Apkpure
 HOST-SUFFIX,cdnpure.com,Apkpure
 HOST-SUFFIX,pureapk.com,Apkpure
 HOST-SUFFIX,winudf.com,Apkpure

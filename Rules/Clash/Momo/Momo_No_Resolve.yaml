@@ -1,0 +1,12 @@
+# NAME: Momo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+payload:
+  - DOMAIN-SUFFIX,momo.dm
+  - DOMAIN-SUFFIX,momo5188.com
+  - DOMAIN-SUFFIX,momomall.com.tw
+  - DOMAIN-SUFFIX,momoshop.com.tw

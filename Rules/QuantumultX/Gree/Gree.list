@@ -1,0 +1,14 @@
+# NAME: Gree
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+HOST-SUFFIX,gree.cn,Gree
+HOST-SUFFIX,gree.com,Gree
+HOST-SUFFIX,gree.com.cn,Gree
+HOST-SUFFIX,greeyun.com,Gree
+HOST-SUFFIX,kinghomechina.com,Gree
+HOST-SUFFIX,tosot.com.cn,Gree
+HOST-SUFFIX,zhlyen.com,Gree

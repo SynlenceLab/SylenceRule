@@ -1,0 +1,15 @@
+# NAME: Gismeteo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+payload:
+  - '+.gismeteo.by'
+  - '+.gismeteo.com'
+  - '+.gismeteo.net'
+  - '+.gismeteo.ru'
+  - '+.gismeteo.st'
+  - '+.meteofor.com'
+  - '+.meteofor.st'

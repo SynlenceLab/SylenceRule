@@ -1,0 +1,13 @@
+# NAME: Weathercn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+payload:
+  - '+.hf-aw.cn'
+  - '+.hf-aw.com'
+  - '+.huafeng-accuweather.cn'
+  - '+.huafengaw.com'
+  - '+.weathercn.com'

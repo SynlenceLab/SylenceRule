@@ -1,0 +1,13 @@
+# NAME: Hinet
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+HOST-SUFFIX,cht.com.tw,Hinet
+HOST-SUFFIX,chtf.org.tw,Hinet
+HOST-SUFFIX,emome.net,Hinet
+HOST-SUFFIX,gtlsca.nat.gov.tw,Hinet
+HOST-SUFFIX,hinet.net,Hinet
+HOST-SUFFIX,xuite.net,Hinet

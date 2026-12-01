@@ -1,9 +1,10 @@
 # NAME: Douyu
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:30
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST-SUFFIX: 13
 # TOTAL: 13
+# SOURCES: acl4ssr, dlc, fork
 HOST-SUFFIX,bytefcdnrd.com,Douyu
 HOST-SUFFIX,douyu.com,Douyu
 HOST-SUFFIX,douyu.tv,Douyu

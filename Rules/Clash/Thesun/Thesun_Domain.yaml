@@ -1,0 +1,15 @@
+# NAME: Thesun
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+payload:
+  - '+.dreamteamfc.com'
+  - '+.page3.com'
+  - '+.sunbingo.co.uk'
+  - '+.talksport.com'
+  - '+.thescottishsun.co.uk'
+  - '+.thesun.co.uk'
+  - '+.thesun.ie'

@@ -1,0 +1,15 @@
+# NAME: Gree
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+payload:
+  - DOMAIN-SUFFIX,gree.cn
+  - DOMAIN-SUFFIX,gree.com
+  - DOMAIN-SUFFIX,gree.com.cn
+  - DOMAIN-SUFFIX,greeyun.com
+  - DOMAIN-SUFFIX,kinghomechina.com
+  - DOMAIN-SUFFIX,tosot.com.cn
+  - DOMAIN-SUFFIX,zhlyen.com

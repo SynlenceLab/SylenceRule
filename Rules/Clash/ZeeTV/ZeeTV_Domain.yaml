@@ -1,0 +1,17 @@
+# NAME: ZeeTV
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc, fork
+payload:
+  - '+.z5.app'
+  - '+.z5.com'
+  - '+.zee5.com'
+  - '+.zee5.in'
+  - '+.zee5.tv'
+  - '+.zeebioskop.com'
+  - '+.zeetv.co.uk'
+  - '+.zeetv.com'
+  - '+.zeeuk.com'

@@ -1,0 +1,13 @@
+# NAME: SciHub
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+HOST-SUFFIX,sci-hub.ee,SciHub
+HOST-SUFFIX,sci-hub.it.nf,SciHub
+HOST-SUFFIX,sci-hub.mksa.top,SciHub
+HOST-SUFFIX,sci-hub.se,SciHub
+HOST-SUFFIX,sci-hub.st,SciHub
+HOST-SUFFIX,sci.hubg.org,SciHub

@@ -1,0 +1,22 @@
+# NAME: BrightCove
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc, fork
+payload:
+  - '+.bcove.video'
+  - '+.bcovlive-a.akamaihd.net'
+  - '+.bcovlive.io'
+  - '+.bcsecure01-a.akamaihd.net'
+  - '+.bcvp0rtal.com'
+  - '+.boltdns.net'
+  - '+.brightcove.com'
+  - '+.brightcove.imgix.net'
+  - '+.brightcove.net'
+  - '+.brightcove.services'
+  - '+.brightcovecdn.com'
+  - '+.videojs.com'
+  - '+.zencdn.net'
+  - '+.zencoder.com'

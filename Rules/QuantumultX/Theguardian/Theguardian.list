@@ -1,0 +1,16 @@
+# NAME: Theguardian
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+HOST-SUFFIX,dev-guardianapis.com,Theguardian
+HOST-SUFFIX,dev-theguardian.com,Theguardian
+HOST-SUFFIX,gu-web.net,Theguardian
+HOST-SUFFIX,guardianapis.com,Theguardian
+HOST-SUFFIX,guardianapps.co.uk,Theguardian
+HOST-SUFFIX,guim.co.uk,Theguardian
+HOST-SUFFIX,guimcode.co.uk,Theguardian
+HOST-SUFFIX,theguardian.com,Theguardian
+HOST-SUFFIX,theguardiandns.com,Theguardian

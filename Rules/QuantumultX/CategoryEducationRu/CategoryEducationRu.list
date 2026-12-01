@@ -1,0 +1,27 @@
+# NAME: CategoryEducationRu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 20
+# TOTAL: 20
+# SOURCES: dlc
+HOST-SUFFIX,altaiobr04.ru,CategoryEducationRu
+HOST-SUFFIX,chelyabinsk-sgo-edu-74.ru,CategoryEducationRu
+HOST-SUFFIX,gramotei.online,CategoryEducationRu
+HOST-SUFFIX,hse.ru,CategoryEducationRu
+HOST-SUFFIX,kakpishem.ru,CategoryEducationRu
+HOST-SUFFIX,kartaslov.ru,CategoryEducationRu
+HOST-SUFFIX,mel.fm,CategoryEducationRu
+HOST-SUFFIX,melfm.ru,CategoryEducationRu
+HOST-SUFFIX,obr03.ru,CategoryEducationRu
+HOST-SUFFIX,pishi-pravilno.ru,CategoryEducationRu
+HOST-SUFFIX,pravilno-pishem.ru,CategoryEducationRu
+HOST-SUFFIX,setevoygorodkrasnodar.ru,CategoryEducationRu
+HOST-SUFFIX,sgo-egov66.ru,CategoryEducationRu
+HOST-SUFFIX,sgo.tvobr.ru,CategoryEducationRu
+HOST-SUFFIX,sgo12.ru,CategoryEducationRu
+HOST-SUFFIX,sgo171.ru,CategoryEducationRu
+HOST-SUFFIX,sgo41.ru,CategoryEducationRu
+HOST-SUFFIX,sgoedu74.ru,CategoryEducationRu
+HOST-SUFFIX,tak-pravilno.com,CategoryEducationRu
+HOST-SUFFIX,ulyanovsk-sgo-cit73.ru,CategoryEducationRu

@@ -1,10 +1,11 @@
 # NAME: Japonx
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:16:58
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # DOMAIN-KEYWORD: 2
-# DOMAIN-SUFFIX: 8
-# TOTAL: 10
+# DOMAIN-SUFFIX: 12
+# TOTAL: 14
+# SOURCES: acl4ssr, dlc, fork
 payload:
   - DOMAIN-SUFFIX,japonx.com
   - DOMAIN-SUFFIX,japonx.net
@@ -14,5 +15,9 @@ payload:
   - DOMAIN-SUFFIX,japronx.net
   - DOMAIN-SUFFIX,japronx.tv
   - DOMAIN-SUFFIX,japronx.vip
+  - DOMAIN-SUFFIX,x18r.co
+  - DOMAIN-SUFFIX,x18r.com
+  - DOMAIN-SUFFIX,z18r.co
+  - DOMAIN-SUFFIX,z18r.com
   - DOMAIN-KEYWORD,japonx
   - DOMAIN-KEYWORD,japronx

@@ -1,0 +1,27 @@
+# NAME: Chinapost
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 19
+# TOTAL: 19
+# SOURCES: dlc
+payload:
+  - '+.11183.com.cn'
+  - '+.11185.cn'
+  - '+.chinapost-life.com'
+  - '+.chinapost.cn'
+  - '+.chinapost.com.cn'
+  - '+.chinapostdaily.com.cn'
+  - '+.chinapostnews.cn'
+  - '+.chinapostnews.com.cn'
+  - '+.chnppmuseum.com'
+  - '+.cnpsec.com'
+  - '+.cptu.cn'
+  - '+.cptu.org.cn'
+  - '+.ctvpost.com'
+  - '+.ems.com.cn'
+  - '+.postmail.cn'
+  - '+.postoa.com.cn'
+  - '+.psbc.com'
+  - '+.ule.com'
+  - '+.ulecdn.com'

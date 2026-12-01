@@ -1,0 +1,16 @@
+# NAME: Alibabacloud
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+HOST-SUFFIX,alibabacloud.co.in,Alibabacloud
+HOST-SUFFIX,alibabacloud.com,Alibabacloud
+HOST-SUFFIX,alibabacloud.com.au,Alibabacloud
+HOST-SUFFIX,alibabacloud.com.hk,Alibabacloud
+HOST-SUFFIX,alibabacloud.com.my,Alibabacloud
+HOST-SUFFIX,alibabacloud.com.sg,Alibabacloud
+HOST-SUFFIX,alibabacloud.com.tw,Alibabacloud
+HOST-SUFFIX,alibabacloudsso.com,Alibabacloud
+HOST-SUFFIX,alicloud.com,Alibabacloud

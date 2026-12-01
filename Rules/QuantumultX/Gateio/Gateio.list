@@ -1,0 +1,15 @@
+# NAME: Gateio
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+HOST-SUFFIX,gate.com,Gateio
+HOST-SUFFIX,gate.io,Gateio
+HOST-SUFFIX,gate.tv,Gateio
+HOST-SUFFIX,gateapi.io,Gateio
+HOST-SUFFIX,gatedata.org,Gateio
+HOST-SUFFIX,gateimg.com,Gateio
+HOST-SUFFIX,gateio.live,Gateio
+HOST-SUFFIX,gateio.services,Gateio

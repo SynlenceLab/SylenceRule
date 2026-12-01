@@ -1,0 +1,55 @@
+# NAME: Voanews
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 48
+# TOTAL: 48
+# SOURCES: dlc
+HOST-SUFFIX,amerikaninsesi.com,Voanews
+HOST-SUFFIX,amerikaninsesi.org,Voanews
+HOST-SUFFIX,amerikaovozi.com,Voanews
+HOST-SUFFIX,amerikayidzayn.com,Voanews
+HOST-SUFFIX,amerikiskhma.com,Voanews
+HOST-SUFFIX,bbg.gov,Voanews
+HOST-SUFFIX,dandalinvoa.com,Voanews
+HOST-SUFFIX,darivoa.com,Voanews
+HOST-SUFFIX,dengeamerika.com,Voanews
+HOST-SUFFIX,dengiamerika.com,Voanews
+HOST-SUFFIX,glasamerike.net,Voanews
+HOST-SUFFIX,golos-ameriki.ru,Voanews
+HOST-SUFFIX,golosameriki.com,Voanews
+HOST-SUFFIX,insidevoa.com,Voanews
+HOST-SUFFIX,pashtovoa.com,Voanews
+HOST-SUFFIX,persagg.com,Voanews
+HOST-SUFFIX,radiyoyacuvoa.com,Voanews
+HOST-SUFFIX,urduvoa.com,Voanews
+HOST-SUFFIX,voa.gov,Voanews
+HOST-SUFFIX,voaafaanoromoo.com,Voanews
+HOST-SUFFIX,voaafrique.com,Voanews
+HOST-SUFFIX,voabambara.com,Voanews
+HOST-SUFFIX,voabangla.com,Voanews
+HOST-SUFFIX,voacambodia.com,Voanews
+HOST-SUFFIX,voacantonese.com,Voanews
+HOST-SUFFIX,voachinese.com,Voanews
+HOST-SUFFIX,voadeewanews.com,Voanews
+HOST-SUFFIX,voadeewaradio.com,Voanews
+HOST-SUFFIX,voahausa.com,Voanews
+HOST-SUFFIX,voaindonesia.com,Voanews
+HOST-SUFFIX,voakorea.com,Voanews
+HOST-SUFFIX,voalingala.com,Voanews
+HOST-SUFFIX,voandebele.com,Voanews
+HOST-SUFFIX,voanews.com,Voanews
+HOST-SUFFIX,voanews.eu,Voanews
+HOST-SUFFIX,voanoticias.com,Voanews
+HOST-SUFFIX,voanouvel.com,Voanews
+HOST-SUFFIX,voaportugues.com,Voanews
+HOST-SUFFIX,voashona.com,Voanews
+HOST-SUFFIX,voasomali.com,Voanews
+HOST-SUFFIX,voaswahili.com,Voanews
+HOST-SUFFIX,voathai.com,Voanews
+HOST-SUFFIX,voatibetan.com,Voanews
+HOST-SUFFIX,voatibetanenglish.com,Voanews
+HOST-SUFFIX,voatiengviet.com,Voanews
+HOST-SUFFIX,voatour.com,Voanews
+HOST-SUFFIX,voazimbabwe.com,Voanews
+HOST-SUFFIX,zeriamerikes.com,Voanews

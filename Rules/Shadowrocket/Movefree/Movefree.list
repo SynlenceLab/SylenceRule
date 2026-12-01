@@ -1,9 +1,10 @@
 # NAME: Movefree
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2024-01-08 16:02:54
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # DOMAIN-SUFFIX: 7
 # TOTAL: 7
+# SOURCES: dlc, fork
 DOMAIN-SUFFIX,keepmovingwithmovefree.com
 DOMAIN-SUFFIX,move-free.net
 DOMAIN-SUFFIX,movefree.cn

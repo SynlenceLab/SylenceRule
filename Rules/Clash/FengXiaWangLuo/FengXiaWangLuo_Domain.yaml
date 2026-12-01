@@ -1,0 +1,16 @@
+# NAME: FengXiaWangLuo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: fork
+payload:
+  - '+.158c.com'
+  - '+.ali213.net'
+  - '+.fengyx.com'
+  - '+.fhyx.com'
+  - '+.iyouxia.com'
+  - '+.qu2345.com'
+  - '+.wy213.com'
+  - '+.wy213.net'

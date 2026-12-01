@@ -1,9 +1,10 @@
 # NAME: NGA
-# AUTHOR: ameyukisora
-# REPO: https://github.com/ameyukisora/Clash-Rule
-# UPDATED: 2024-01-08 16:02:03
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # DOMAIN-SUFFIX: 4
 # TOTAL: 4
+# SOURCES: dlc, fork
 payload:
   - DOMAIN-SUFFIX,178.com
   - DOMAIN-SUFFIX,nga.cn

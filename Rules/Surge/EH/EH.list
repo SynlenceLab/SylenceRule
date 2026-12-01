@@ -1,0 +1,29 @@
+# NAME: EH
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR6: 22
+# TOTAL: 22
+# SOURCES: geoip
+IP-CIDR6,2401:b60:1fd0::/44,no-resolve
+IP-CIDR6,2a04:1d41:bd00::/40,no-resolve
+IP-CIDR6,2a04:1d42:bd00::/40,no-resolve
+IP-CIDR6,2a04:1d43:bd00::/40,no-resolve
+IP-CIDR6,2a04:1d44:bd00::/40,no-resolve
+IP-CIDR6,2a04:1d45:bd00::/40,no-resolve
+IP-CIDR6,2a04:1d46:bd00::/40,no-resolve
+IP-CIDR6,2a04:1d47:bd00::/40,no-resolve
+IP-CIDR6,2a05:dfc1:8c0c::/48,no-resolve
+IP-CIDR6,2a0a:6040:f6c::/48,no-resolve
+IP-CIDR6,2a0a:6044:7742::/48,no-resolve
+IP-CIDR6,2a0c:9a46:342::/48,no-resolve
+IP-CIDR6,2a0d:2684:41::/48,no-resolve
+IP-CIDR6,2a0e:b107:23e8::/45,no-resolve
+IP-CIDR6,2a0f:1cc1:d170::/44,no-resolve
+IP-CIDR6,2a0f:1cc5:1f6c::/48,no-resolve
+IP-CIDR6,2a10:24c0:8858::/47,no-resolve
+IP-CIDR6,2a10:24c0:885a::/48,no-resolve
+IP-CIDR6,2a10:24c0:a920::/47,no-resolve
+IP-CIDR6,2a10:24c0:a922::/48,no-resolve
+IP-CIDR6,2a12:f381:bd00::/40,no-resolve
+IP-CIDR6,2a12:f382:bd00::/40,no-resolve

@@ -1,0 +1,13 @@
+# NAME: Gemfury
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+HOST-SUFFIX,fury.blog,Gemfury
+HOST-SUFFIX,fury.co,Gemfury
+HOST-SUFFIX,fury.dev,Gemfury
+HOST-SUFFIX,fury.help,Gemfury
+HOST-SUFFIX,fury.io,Gemfury
+HOST-SUFFIX,gemfury.com,Gemfury

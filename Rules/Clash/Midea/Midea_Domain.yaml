@@ -1,0 +1,18 @@
+# NAME: Midea
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc
+payload:
+  - '+.irsnp.com'
+  - '+.mdcdn.cn'
+  - '+.midea.cn'
+  - '+.midea.com'
+  - '+.midea.com.cn'
+  - '+.mideaepayuat.com'
+  - '+.msmartlife.cn'
+  - '+.msmartlife.com'
+  - '+.smartmidea.net'
+  - '+.xiaomaigui.com'

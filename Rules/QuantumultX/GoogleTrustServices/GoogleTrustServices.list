@@ -1,0 +1,14 @@
+# NAME: GoogleTrustServices
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 5
+# HOST-SUFFIX: 1
+# TOTAL: 6
+# SOURCES: dlc
+HOST,clients1.google.com,GoogleTrustServices
+HOST,pki-goog.l.google.com,GoogleTrustServices
+HOST,pki.google.com,GoogleTrustServices
+HOST,preprod-publicca.googleapis.com,GoogleTrustServices
+HOST,publicca.googleapis.com,GoogleTrustServices
+HOST-SUFFIX,pki.goog,GoogleTrustServices

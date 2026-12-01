@@ -1,0 +1,9 @@
+# NAME: CA
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 42093
+# IP-CIDR6: 22455
+# TOTAL: 64548
+# SOURCES: geoip
+payload:

@@ -1,0 +1,11 @@
+# NAME: Cavporn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 2
+# URL-REGEX: 1
+# TOTAL: 3
+# SOURCES: dlc
+payload:
+  - '+.cavporn.com'
+  - '+.cavporn.github.io'

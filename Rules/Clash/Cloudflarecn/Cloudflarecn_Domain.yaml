@@ -1,0 +1,27 @@
+# NAME: Cloudflarecn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 19
+# TOTAL: 19
+# SOURCES: dlc, fork
+payload:
+  - '+.cf-china.info'
+  - '+.cf-ns.com'
+  - '+.cf-ns.net'
+  - '+.cf-ns.site'
+  - '+.cf-ns.tech'
+  - '+.cftest5.cn'
+  - '+.cftest6.cn'
+  - '+.cftest7.com'
+  - '+.cftest8.com'
+  - '+.cloudflare-cn.com'
+  - '+.cloudflareanycast.net'
+  - '+.cloudflarechina.cn'
+  - '+.cloudflarecn.net'
+  - '+.cloudflareglobal.net'
+  - '+.cloudflareinsights-cn.com'
+  - '+.cloudflareperf.com'
+  - '+.cloudflareprod.com'
+  - '+.cloudflarestaging.com'
+  - '+.cloudflarestoragegw.com'

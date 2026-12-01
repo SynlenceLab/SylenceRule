@@ -1,14 +1,19 @@
 # NAME: Pixiv
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:46
-# HOST-SUFFIX: 8
-# TOTAL: 8
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: acl4ssr, dlc, fork
+HOST-SUFFIX,ads-pixiv.net,Pixiv
 HOST-SUFFIX,booth.pm,Pixiv
 HOST-SUFFIX,fanbox.cc,Pixiv
+HOST-SUFFIX,pixiv-recommend.net,Pixiv
 HOST-SUFFIX,pixiv.cat,Pixiv
 HOST-SUFFIX,pixiv.co.jp,Pixiv
+HOST-SUFFIX,pixiv.help,Pixiv
 HOST-SUFFIX,pixiv.me,Pixiv
 HOST-SUFFIX,pixiv.net,Pixiv
 HOST-SUFFIX,pixiv.org,Pixiv
+HOST-SUFFIX,pixivision.net,Pixiv
 HOST-SUFFIX,pximg.net,Pixiv

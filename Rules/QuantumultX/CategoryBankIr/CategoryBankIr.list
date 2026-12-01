@@ -1,0 +1,39 @@
+# NAME: CategoryBankIr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 32
+# TOTAL: 32
+# SOURCES: dlc
+HOST-SUFFIX,agri-bank.com,CategoryBankIr
+HOST-SUFFIX,ansarbank.com,CategoryBankIr
+HOST-SUFFIX,bank-maskan.ir,CategoryBankIr
+HOST-SUFFIX,bankmellat.ir,CategoryBankIr
+HOST-SUFFIX,banksepah.ir,CategoryBankIr
+HOST-SUFFIX,bim.ir,CategoryBankIr
+HOST-SUFFIX,blubank.com,CategoryBankIr
+HOST-SUFFIX,bmi.ir,CategoryBankIr
+HOST-SUFFIX,bpi.ir,CategoryBankIr
+HOST-SUFFIX,bsi.ir,CategoryBankIr
+HOST-SUFFIX,cbi.ir,CategoryBankIr
+HOST-SUFFIX,day24.ir,CategoryBankIr
+HOST-SUFFIX,edbi.ir,CategoryBankIr
+HOST-SUFFIX,enbank.ir,CategoryBankIr
+HOST-SUFFIX,ghbi.ir,CategoryBankIr
+HOST-SUFFIX,hibank24.com,CategoryBankIr
+HOST-SUFFIX,izbank.ir,CategoryBankIr
+HOST-SUFFIX,karafarinbank.ir,CategoryBankIr
+HOST-SUFFIX,mebank.ir,CategoryBankIr
+HOST-SUFFIX,mresalat.ir,CategoryBankIr
+HOST-SUFFIX,parsian-bank.com,CategoryBankIr
+HOST-SUFFIX,postbank.ir,CategoryBankIr
+HOST-SUFFIX,qmb.ir,CategoryBankIr
+HOST-SUFFIX,rb24.ir,CategoryBankIr
+HOST-SUFFIX,refah-bank.ir,CategoryBankIr
+HOST-SUFFIX,rqbank.ir,CategoryBankIr
+HOST-SUFFIX,sb24.com,CategoryBankIr
+HOST-SUFFIX,sbank.ir,CategoryBankIr
+HOST-SUFFIX,shahr-bank.ir,CategoryBankIr
+HOST-SUFFIX,shaparak.ir,CategoryBankIr
+HOST-SUFFIX,sinabank.ir,CategoryBankIr
+HOST-SUFFIX,tejaratbank.ir,CategoryBankIr

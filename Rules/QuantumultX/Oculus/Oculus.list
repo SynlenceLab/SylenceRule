@@ -1,0 +1,24 @@
+# NAME: Oculus
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 17
+# TOTAL: 17
+# SOURCES: dlc
+HOST-SUFFIX,binoculus.com,Oculus
+HOST-SUFFIX,buyoculus.com,Oculus
+HOST-SUFFIX,ocul.us,Oculus
+HOST-SUFFIX,oculus-china.com,Oculus
+HOST-SUFFIX,oculus.com,Oculus
+HOST-SUFFIX,oculus2014.com,Oculus
+HOST-SUFFIX,oculus3d.com,Oculus
+HOST-SUFFIX,oculusblog.com,Oculus
+HOST-SUFFIX,oculusbrand.com,Oculus
+HOST-SUFFIX,oculuscasino.net,Oculus
+HOST-SUFFIX,oculuscdn.com,Oculus
+HOST-SUFFIX,oculusconnect.com,Oculus
+HOST-SUFFIX,oculusdiving.com,Oculus
+HOST-SUFFIX,oculusforbusiness.com,Oculus
+HOST-SUFFIX,oculusrift.com,Oculus
+HOST-SUFFIX,oculusvr.com,Oculus
+HOST-SUFFIX,powersunitedvr.com,Oculus

@@ -1,0 +1,22 @@
+# NAME: DingTalk
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc, fork
+payload:
+  - '+.ddurl.to'
+  - '+.dg-work.cn'
+  - '+.dingding.xin'
+  - '+.dingstore.cn'
+  - '+.dingtalk.cn'
+  - '+.dingtalk.com'
+  - '+.dingtalk.com.cn'
+  - '+.dingtalk.net'
+  - '+.dingtalkapps.com'
+  - '+.dingtalkcloud.com'
+  - '+.laiwang.com'
+  - '+.lwurl.to'
+  - '+.realapp.xin'
+  - '+.ztna-dingtalk.com'

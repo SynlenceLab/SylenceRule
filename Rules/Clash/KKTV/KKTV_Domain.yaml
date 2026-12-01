@@ -1,0 +1,14 @@
+# NAME: KKTV
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 3
+# USER-AGENT: 2
+# TOTAL: 6
+# SOURCES: acl4ssr, dlc, fork
+payload:
+  - 'kktv-theater.kk.stream'
+  - '+.kktv.com.tw'
+  - '+.kktv.me'
+  - '+.theater-kktv.cdn.hinet.net'

@@ -1,0 +1,14 @@
+# NAME: Pingcap
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+HOST-SUFFIX,asktug.com,Pingcap
+HOST-SUFFIX,pingcap.cn,Pingcap
+HOST-SUFFIX,pingcap.com,Pingcap
+HOST-SUFFIX,tidb.ai,Pingcap
+HOST-SUFFIX,tidb.net,Pingcap
+HOST-SUFFIX,tidbcloud.com,Pingcap
+HOST-SUFFIX,tikv.org,Pingcap

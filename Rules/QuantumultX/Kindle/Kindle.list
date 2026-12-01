@@ -1,0 +1,27 @@
+# NAME: Kindle
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 20
+# TOTAL: 20
+# SOURCES: dlc
+HOST-SUFFIX,kindle,Kindle
+HOST-SUFFIX,kindle.cn,Kindle
+HOST-SUFFIX,kindle.co.jp,Kindle
+HOST-SUFFIX,kindle.co.uk,Kindle
+HOST-SUFFIX,kindle.com,Kindle
+HOST-SUFFIX,kindle.de,Kindle
+HOST-SUFFIX,kindle.es,Kindle
+HOST-SUFFIX,kindle.fr,Kindle
+HOST-SUFFIX,kindle.in,Kindle
+HOST-SUFFIX,kindle.it,Kindle
+HOST-SUFFIX,kindle.jp,Kindle
+HOST-SUFFIX,kindleoasis.cn,Kindle
+HOST-SUFFIX,kindleoasis.com,Kindle
+HOST-SUFFIX,kindleoasis.com.cn,Kindle
+HOST-SUFFIX,kindleoasis.info,Kindle
+HOST-SUFFIX,kindleoasis.jp,Kindle
+HOST-SUFFIX,kindleoasis.org,Kindle
+HOST-SUFFIX,kindleoasis.us,Kindle
+HOST-SUFFIX,kindleoasisnews.com,Kindle
+HOST-SUFFIX,kindleproject.com,Kindle

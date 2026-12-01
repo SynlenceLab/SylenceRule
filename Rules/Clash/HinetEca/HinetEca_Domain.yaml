@@ -1,0 +1,13 @@
+# NAME: HinetEca
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+payload:
+  - '+.eca.hinet.net'
+  - '+.gtlsca.nat.gov.tw'
+  - '+.pki.hinet.net'
+  - '+.publicca.hinet.net'
+  - '+.tls.hinet.net'

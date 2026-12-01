@@ -1,0 +1,21 @@
+# NAME: CategoryEnterpriseQueryPlatformCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+payload:
+  - '+.aiqicha.baidu.com'
+  - '+.aiqicha.cn'
+  - '+.aiqicha.com'
+  - '+.jindidata.com'
+  - '+.qcc.com'
+  - '+.qichacha.com'
+  - '+.qichamao.com'
+  - '+.qixin.com'
+  - '+.qyyjt.cn'
+  - '+.tianyancha.com'
+  - '+.x315.com'
+  - '+.xcc.cn'
+  - '+.xinchacha.com'

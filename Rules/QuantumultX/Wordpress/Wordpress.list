@@ -1,12 +1,15 @@
 # NAME: Wordpress
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:48
-# HOST-SUFFIX: 8
-# TOTAL: 8
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc, fork
 HOST-SUFFIX,videopress.com,Wordpress
 HOST-SUFFIX,w.org,Wordpress
+HOST-SUFFIX,wordcamp.org,Wordpress
 HOST-SUFFIX,wordpress.com,Wordpress
+HOST-SUFFIX,wordpress.net,Wordpress
 HOST-SUFFIX,wordpress.org,Wordpress
 HOST-SUFFIX,wordpress.tv,Wordpress
 HOST-SUFFIX,wp-themes.com,Wordpress

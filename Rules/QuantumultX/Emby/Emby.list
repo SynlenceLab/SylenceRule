@@ -1,11 +1,12 @@
 # NAME: Emby
-# AUTHOR: justdoiting
-# REPO: https://github.com/justdoiting/emby-rules
-# UPDATED: 2025-06-06 09:18:49
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST: 3
-# HOST-KEYWORD: 3
+# HOST-KEYWORD: 2
 # HOST-SUFFIX: 45
-# TOTAL: 51
+# TOTAL: 50
+# SOURCES: fork
 HOST,emby.enjoyit.eu.org,Emby
 HOST,emby.lcloud.wiki,Emby
 HOST,notnetflix.cos.cat,Emby
@@ -54,6 +55,5 @@ HOST-SUFFIX,poloemby.xyz,Emby
 HOST-SUFFIX,pornemby.club,Emby
 HOST-SUFFIX,servers.xeton.dev,Emby
 HOST-SUFFIX,xmsl.org,Emby
-HOST-KEYWORD,emby.wtf,Emby
 HOST-KEYWORD,jmsooo,Emby
 HOST-KEYWORD,odysseyplus,Emby

@@ -1,0 +1,16 @@
+# NAME: Qnap
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+payload:
+  - '+.mycloudnas.com'
+  - '+.myqnapcloud.cn'
+  - '+.myqnapcloud.com'
+  - '+.qlink.to'
+  - '+.qlinkto.cn'
+  - '+.qnap.com'
+  - '+.qnap.com.cn'
+  - '+.qnapsupport.net'

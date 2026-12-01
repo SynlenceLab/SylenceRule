@@ -1,0 +1,21 @@
+# NAME: LinkedIn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 9
+# TOTAL: 12
+# SOURCES: dlc, fork
+payload:
+  - 'e122475.dscg.akamaiedge.net'
+  - 'licdn.cn.cdn20.com'
+  - 'linkedin.sc.omtrdc.net'
+  - '+.bizographics.com'
+  - '+.l-0005.dc-msedge.net'
+  - '+.l-0005.l-msedge.net'
+  - '+.licdn.cn'
+  - '+.licdn.com'
+  - '+.linkedin.at'
+  - '+.linkedin.cn'
+  - '+.linkedin.com'
+  - '+.lnkd.in'

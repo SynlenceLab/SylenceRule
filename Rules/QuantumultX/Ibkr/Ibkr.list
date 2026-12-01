@@ -1,0 +1,28 @@
+# NAME: Ibkr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 21
+# TOTAL: 21
+# SOURCES: dlc
+HOST-SUFFIX,ibkr.ca,Ibkr
+HOST-SUFFIX,ibkr.co.in,Ibkr
+HOST-SUFFIX,ibkr.co.uk,Ibkr
+HOST-SUFFIX,ibkr.com,Ibkr
+HOST-SUFFIX,ibkr.com.au,Ibkr
+HOST-SUFFIX,ibkr.com.hk,Ibkr
+HOST-SUFFIX,ibkr.com.sg,Ibkr
+HOST-SUFFIX,ibkr.eu,Ibkr
+HOST-SUFFIX,ibkr.ie,Ibkr
+HOST-SUFFIX,ibkrguides.com,Ibkr
+HOST-SUFFIX,ibllc.com,Ibkr
+HOST-SUFFIX,interactivebrokers.ca,Ibkr
+HOST-SUFFIX,interactivebrokers.co.in,Ibkr
+HOST-SUFFIX,interactivebrokers.co.jp,Ibkr
+HOST-SUFFIX,interactivebrokers.co.uk,Ibkr
+HOST-SUFFIX,interactivebrokers.com,Ibkr
+HOST-SUFFIX,interactivebrokers.com.au,Ibkr
+HOST-SUFFIX,interactivebrokers.com.hk,Ibkr
+HOST-SUFFIX,interactivebrokers.com.sg,Ibkr
+HOST-SUFFIX,interactivebrokers.eu,Ibkr
+HOST-SUFFIX,interactivebrokers.ie,Ibkr

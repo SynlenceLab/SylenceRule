@@ -1,0 +1,18 @@
+# NAME: WeTV
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 5
+# IP-CIDR: 1
+# PROCESS-NAME: 2
+# USER-AGENT: 1
+# TOTAL: 10
+# SOURCES: fork
+payload:
+  - 'wetv.qq.com'
+  - '+.iflix-images.akamaized.net'
+  - '+.iflix.com'
+  - '+.vv.video.qq.com'
+  - '+.wetv.vip'
+  - '+.wetvinfo.com'

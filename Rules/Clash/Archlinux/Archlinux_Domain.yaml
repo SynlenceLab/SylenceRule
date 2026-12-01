@@ -1,0 +1,14 @@
+# NAME: Archlinux
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+payload:
+  - '+.archlinux.de'
+  - '+.archlinux.org'
+  - '+.archlinux.page'
+  - '+.archlinuxarm.org'
+  - '+.archlinuxcn.org'
+  - '+.pkgbuild.com'

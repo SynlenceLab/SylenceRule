@@ -1,0 +1,28 @@
+# NAME: CategoryIpfs
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 21
+# TOTAL: 21
+# SOURCES: dlc
+HOST-SUFFIX,4everland.io,CategoryIpfs
+HOST-SUFFIX,c4rex.co,CategoryIpfs
+HOST-SUFFIX,cf-ipfs.com,CategoryIpfs
+HOST-SUFFIX,cloudflare-ipfs.com,CategoryIpfs
+HOST-SUFFIX,crustwebsites.net,CategoryIpfs
+HOST-SUFFIX,dweb.link,CategoryIpfs
+HOST-SUFFIX,gateway.pinata.cloud,CategoryIpfs
+HOST-SUFFIX,ipfs-gateway.cloud,CategoryIpfs
+HOST-SUFFIX,ipfs.anonymize.com,CategoryIpfs
+HOST-SUFFIX,ipfs.best-practice.se,CategoryIpfs
+HOST-SUFFIX,ipfs.eternum.io,CategoryIpfs
+HOST-SUFFIX,ipfs.eth.aragon.network,CategoryIpfs
+HOST-SUFFIX,ipfs.fleek.co,CategoryIpfs
+HOST-SUFFIX,ipfs.io,CategoryIpfs
+HOST-SUFFIX,ipfs.lain.la,CategoryIpfs
+HOST-SUFFIX,ipfs.runfission.com,CategoryIpfs
+HOST-SUFFIX,ipfs.tech,CategoryIpfs
+HOST-SUFFIX,ipns.co,CategoryIpfs
+HOST-SUFFIX,jorropo.net,CategoryIpfs
+HOST-SUFFIX,nftstorage.link,CategoryIpfs
+HOST-SUFFIX,via0.com,CategoryIpfs

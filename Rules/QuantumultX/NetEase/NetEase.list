@@ -1,11 +1,12 @@
 # NAME: NetEase
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-12-10 02:08:50
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST: 1
-# HOST-SUFFIX: 117
+# HOST-SUFFIX: 125
 # IP-CIDR: 28
-# TOTAL: 146
+# TOTAL: 154
+# SOURCES: acl4ssr, dlc, fork
 HOST,netease.ugcvideoss.ourdvs.com,NetEase
 HOST-SUFFIX,126.am,NetEase
 HOST-SUFFIX,126.com,NetEase
@@ -21,6 +22,7 @@ HOST-SUFFIX,163.link,NetEase
 HOST-SUFFIX,163adl.com,NetEase
 HOST-SUFFIX,163cms.cn,NetEase
 HOST-SUFFIX,163cms.com,NetEase
+HOST-SUFFIX,163cn.tv,NetEase
 HOST-SUFFIX,163fen.com,NetEase
 HOST-SUFFIX,163img.cn,NetEase
 HOST-SUFFIX,163img.com,NetEase
@@ -31,6 +33,7 @@ HOST-SUFFIX,163mail.com,NetEase
 HOST-SUFFIX,163mail.net,NetEase
 HOST-SUFFIX,163nasa.com,NetEase
 HOST-SUFFIX,163nos.com,NetEase
+HOST-SUFFIX,163qiyukf.com,NetEase
 HOST-SUFFIX,163yun.com,NetEase
 HOST-SUFFIX,166.com,NetEase
 HOST-SUFFIX,166.net,NetEase
@@ -94,12 +97,16 @@ HOST-SUFFIX,playdisorder.com,NetEase
 HOST-SUFFIX,playfab.cn,NetEase
 HOST-SUFFIX,qiyukf.com,NetEase
 HOST-SUFFIX,qiyukf.net,NetEase
+HOST-SUFFIX,qiyukf.net.cn,NetEase
 HOST-SUFFIX,static163.net,NetEase
 HOST-SUFFIX,tx163.com,NetEase
+HOST-SUFFIX,weiyang.cn,NetEase
 HOST-SUFFIX,yaoluu.com,NetEase
+HOST-SUFFIX,ydshengxue.com,NetEase
 HOST-SUFFIX,ydstatic.cn,NetEase
 HOST-SUFFIX,ydstatic.com,NetEase
 HOST-SUFFIX,yeah.net,NetEase
+HOST-SUFFIX,yjwujian.cn,NetEase
 HOST-SUFFIX,yodao.cn,NetEase
 HOST-SUFFIX,yodao.com,NetEase
 HOST-SUFFIX,yodao.com.cn,NetEase
@@ -107,6 +114,7 @@ HOST-SUFFIX,yodao.info,NetEase
 HOST-SUFFIX,yodao.net,NetEase
 HOST-SUFFIX,yodao.org,NetEase
 HOST-SUFFIX,youdao.com,NetEase
+HOST-SUFFIX,youdaoads.com,NetEase
 HOST-SUFFIX,yqkk.link,NetEase
 HOST-SUFFIX,ytiao.cn,NetEase
 HOST-SUFFIX,ytiny.cn,NetEase
@@ -123,7 +131,22 @@ HOST-SUFFIX,yunxinsvip.com,NetEase
 HOST-SUFFIX,yunxinsvr.com,NetEase
 HOST-SUFFIX,yunxinvcloud.com,NetEase
 HOST-SUFFIX,yunxinvideo.com,NetEase
+HOST-SUFFIX,yysls.cn,NetEase
 HOST-SUFFIX,zhuanzfx.com,NetEase
+IP-CIDR,39.105.63.80/32,NetEase
+IP-CIDR,39.105.175.128/32,NetEase
+IP-CIDR,45.254.48.1/32,NetEase
+IP-CIDR,47.100.127.239/32,NetEase
+IP-CIDR,59.111.19.33/32,NetEase
+IP-CIDR,59.111.21.14/31,NetEase
+IP-CIDR,59.111.160.195/32,NetEase
+IP-CIDR,59.111.160.197/32,NetEase
+IP-CIDR,59.111.179.214/32,NetEase
+IP-CIDR,59.111.181.35/32,NetEase
+IP-CIDR,59.111.181.38/32,NetEase
+IP-CIDR,59.111.181.60/32,NetEase
+IP-CIDR,59.111.181.155/32,NetEase
+IP-CIDR,59.111.238.29/32,NetEase
 IP-CIDR,101.71.154.241/32,NetEase
 IP-CIDR,103.126.92.132/31,NetEase
 IP-CIDR,112.13.119.17/32,NetEase
@@ -138,17 +161,3 @@ IP-CIDR,118.24.63.156/32,NetEase
 IP-CIDR,182.92.170.253/32,NetEase
 IP-CIDR,193.112.159.225/32,NetEase
 IP-CIDR,223.252.199.66/31,NetEase
-IP-CIDR,39.105.175.128/32,NetEase
-IP-CIDR,39.105.63.80/32,NetEase
-IP-CIDR,45.254.48.1/32,NetEase
-IP-CIDR,47.100.127.239/32,NetEase
-IP-CIDR,59.111.160.195/32,NetEase
-IP-CIDR,59.111.160.197/32,NetEase
-IP-CIDR,59.111.179.214/32,NetEase
-IP-CIDR,59.111.181.155/32,NetEase
-IP-CIDR,59.111.181.35/32,NetEase
-IP-CIDR,59.111.181.38/32,NetEase
-IP-CIDR,59.111.181.60/32,NetEase
-IP-CIDR,59.111.19.33/32,NetEase
-IP-CIDR,59.111.21.14/31,NetEase
-IP-CIDR,59.111.238.29/32,NetEase

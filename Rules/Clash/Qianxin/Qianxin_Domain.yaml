@@ -1,0 +1,15 @@
+# NAME: Qianxin
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+payload:
+  - '+.95015.com'
+  - '+.ceati.org.cn'
+  - '+.datacon.org.cn'
+  - '+.qianxin.com'
+  - '+.qianxincdn.com'
+  - '+.seclab.online'
+  - '+.tianshucup.com'

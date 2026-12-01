@@ -1,0 +1,26 @@
+# NAME: Msn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 19
+# TOTAL: 19
+# SOURCES: dlc
+HOST-SUFFIX,microsoftnews.cc,Msn
+HOST-SUFFIX,microsoftnews.cn,Msn
+HOST-SUFFIX,microsoftnews.com,Msn
+HOST-SUFFIX,microsoftnews.net,Msn
+HOST-SUFFIX,microsoftnews.org,Msn
+HOST-SUFFIX,microsoftnewsforkids.com,Msn
+HOST-SUFFIX,microsoftnewsforkids.net,Msn
+HOST-SUFFIX,microsoftnewsforkids.org,Msn
+HOST-SUFFIX,microsoftnewskids.com,Msn
+HOST-SUFFIX,microsoftnewskids.net,Msn
+HOST-SUFFIX,microsoftnewskids.org,Msn
+HOST-SUFFIX,microsoftstart.com,Msn
+HOST-SUFFIX,msn.cn,Msn
+HOST-SUFFIX,msn.com,Msn
+HOST-SUFFIX,msnewskids.com,Msn
+HOST-SUFFIX,msnewskids.net,Msn
+HOST-SUFFIX,msnewskids.org,Msn
+HOST-SUFFIX,msnkids.com,Msn
+HOST-SUFFIX,start.com,Msn

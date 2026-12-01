@@ -1,0 +1,17 @@
+# NAME: Entrust
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc, fork
+payload:
+  - '+.affirmtrust.com'
+  - '+.atos.net'
+  - '+.certificat2.com'
+  - '+.entrust.cn'
+  - '+.entrust.com'
+  - '+.entrust.net'
+  - '+.entrustdatacard.com'
+  - '+.myatos.net'
+  - '+.trendmicro.com'

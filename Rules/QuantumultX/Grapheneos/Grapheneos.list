@@ -1,0 +1,23 @@
+# NAME: Grapheneos
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: dlc
+HOST-SUFFIX,attestation.app,Grapheneos
+HOST-SUFFIX,grapheneos.app,Grapheneos
+HOST-SUFFIX,grapheneos.ca,Grapheneos
+HOST-SUFFIX,grapheneos.com,Grapheneos
+HOST-SUFFIX,grapheneos.dev,Grapheneos
+HOST-SUFFIX,grapheneos.foundation,Grapheneos
+HOST-SUFFIX,grapheneos.info,Grapheneos
+HOST-SUFFIX,grapheneos.net,Grapheneos
+HOST-SUFFIX,grapheneos.network,Grapheneos
+HOST-SUFFIX,grapheneos.online,Grapheneos
+HOST-SUFFIX,grapheneos.org,Grapheneos
+HOST-SUFFIX,grapheneos.ovh,Grapheneos
+HOST-SUFFIX,grapheneos.page,Grapheneos
+HOST-SUFFIX,grapheneos.social,Grapheneos
+HOST-SUFFIX,seamlessupdate.app,Grapheneos
+HOST-SUFFIX,vanadium.app,Grapheneos

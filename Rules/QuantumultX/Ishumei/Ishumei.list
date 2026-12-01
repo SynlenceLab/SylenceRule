@@ -1,0 +1,17 @@
+# NAME: Ishumei
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc
+HOST-SUFFIX,fengkongbao.com,Ishumei
+HOST-SUFFIX,fengkongcloud.cn,Ishumei
+HOST-SUFFIX,fengkongcloud.com,Ishumei
+HOST-SUFFIX,ishumei.com,Ishumei
+HOST-SUFFIX,portal101.cn,Ishumei
+HOST-SUFFIX,portal102.cn,Ishumei
+HOST-SUFFIX,portal201.cn,Ishumei
+HOST-SUFFIX,portal301.cn,Ishumei
+HOST-SUFFIX,tebiefuza.cloud,Ishumei
+HOST-SUFFIX,tebiefuza.cn,Ishumei

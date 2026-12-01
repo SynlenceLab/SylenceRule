@@ -1,0 +1,15 @@
+# NAME: Cian
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+payload:
+  - '+.cian.ru'
+  - '+.cian.site'
+  - '+.ciangroup.ru'
+  - '+.dmir.ru'
+  - '+.poudobnee.com'
+  - '+.xn--80aaafbpzn5blfby1p.xn--p1ai'
+  - '+.xn--80aaeib8abrryx4k.xn--p1ai'

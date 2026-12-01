@@ -1,19 +1,11 @@
 # NAME: EasyPrivacy
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:45
-# DOMAIN: 8
-# DOMAIN-SUFFIX: 39939
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 39947
 # TOTAL: 39947
+# SOURCES: fork
 payload:
-  - '109.123.233.251'
-  - '185.193.38.148'
-  - '34.215.155.61'
-  - '35.194.26.233'
-  - '35.239.57.233'
-  - '44.228.85.26'
-  - '45.32.105.134'
-  - '77.162.125.199'
   - '+.0.myikas.com'
   - '+.0.net.easyjet.com'
   - '+.00px.net'
@@ -29,6 +21,7 @@ payload:
   - '+.10298198.m.sofi.org'
   - '+.10298198.o.sofi.org'
   - '+.102d.pandasuite.io'
+  - '+.109.123.233.251'
   - '+.10stepswp.advancedtech.com'
   - '+.11959579.fun.joyrun.com'
   - '+.11b6n4ty2x3.taxliencode.com'
@@ -45,6 +38,7 @@ payload:
   - '+.16i6nuuc2ej.koelewijn.nl'
   - '+.176.net.jumia.ma'
   - '+.18052925.im.intermiles.com'
+  - '+.185.193.38.148'
   - '+.19035924.automated.almosafer.com'
   - '+.19035924.email.almosafer.com'
   - '+.19035924.loyalty.almosafer.com'
@@ -99,6 +93,9 @@ payload:
   - '+.2yqcaqbfnv.nextgen.shareablee.com'
   - '+.3347.wolf-gordon.com'
   - '+.3347.wolfgordon.com'
+  - '+.34.215.155.61'
+  - '+.35.194.26.233'
+  - '+.35.239.57.233'
   - '+.3565433061881492849.academyofconsciousleadership.com'
   - '+.3587285621425460184.academyofconsciousleadership.net'
   - '+.360direct.qualfon.com'
@@ -120,6 +117,8 @@ payload:
   - '+.40caidaylimpia.catzolab.net'
   - '+.4251.tech'
   - '+.4399stat.5054399.com'
+  - '+.44.228.85.26'
+  - '+.45.32.105.134'
   - '+.46rtpw.ru'
   - '+.48z7wyjdsywu.www.revistaferramental.com.br'
   - '+.492733704185584515.academyforconsciousculture.com'
@@ -159,6 +158,7 @@ payload:
   - '+.71efe2183b8663ad5bf9d7a9320aeb48.leboncoin.fr'
   - '+.757d.pandasuite.io'
   - '+.76ef.pandasuite.io'
+  - '+.77.162.125.199'
   - '+.7701534.emails.tntdrama.com'
   - '+.771fnypadw0j.pt.themoneytizer.com'
   - '+.78rkcgj4i8c6.www.cefirates.com'

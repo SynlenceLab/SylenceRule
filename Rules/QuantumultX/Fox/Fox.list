@@ -1,10 +1,11 @@
 # NAME: Fox
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:16:58
-# HOST-SUFFIX: 256
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 260
 # USER-AGENT: 1
-# TOTAL: 257
+# TOTAL: 261
+# SOURCES: dlc, fork
 HOST-SUFFIX,afewmomentswith.com,Fox
 HOST-SUFFIX,anidom.com,Fox
 HOST-SUFFIX,bentobox.tv,Fox
@@ -255,6 +256,10 @@ HOST-SUFFIX,theclasshroom.com,Fox
 HOST-SUFFIX,thefoxnation.com,Fox
 HOST-SUFFIX,thegeorgiascene.com,Fox
 HOST-SUFFIX,theplatform.com,Fox
+HOST-SUFFIX,tubi.io,Fox
+HOST-SUFFIX,tubi.tv,Fox
+HOST-SUFFIX,tubi.video,Fox
+HOST-SUFFIX,tubitv.com,Fox
 HOST-SUFFIX,uplynk.com,Fox
 HOST-SUFFIX,whatthefox.com,Fox
 HOST-SUFFIX,whosthehost.com,Fox

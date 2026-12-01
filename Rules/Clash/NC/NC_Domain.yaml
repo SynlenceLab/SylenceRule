@@ -1,0 +1,9 @@
+# NAME: NC
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 58
+# IP-CIDR6: 77
+# TOTAL: 135
+# SOURCES: geoip
+payload:

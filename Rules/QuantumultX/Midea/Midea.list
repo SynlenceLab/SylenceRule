@@ -1,0 +1,17 @@
+# NAME: Midea
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc
+HOST-SUFFIX,irsnp.com,Midea
+HOST-SUFFIX,mdcdn.cn,Midea
+HOST-SUFFIX,midea.cn,Midea
+HOST-SUFFIX,midea.com,Midea
+HOST-SUFFIX,midea.com.cn,Midea
+HOST-SUFFIX,mideaepayuat.com,Midea
+HOST-SUFFIX,msmartlife.cn,Midea
+HOST-SUFFIX,msmartlife.com,Midea
+HOST-SUFFIX,smartmidea.net,Midea
+HOST-SUFFIX,xiaomaigui.com,Midea

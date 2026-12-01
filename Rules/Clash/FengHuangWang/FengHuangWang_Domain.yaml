@@ -1,0 +1,17 @@
+# NAME: FengHuangWang
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: fork
+payload:
+  - '+.fengcx.com'
+  - '+.fengedu.com'
+  - '+.fengzhibo.com.cn'
+  - '+.ifeng.com'
+  - '+.ifengimg.com'
+  - '+.ifengweekly.com'
+  - '+.phoenixcenter.cn'
+  - '+.phoenixtv.com'
+  - '+.phoenixtv.com.cn'

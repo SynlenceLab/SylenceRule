@@ -1,9 +1,10 @@
 # NAME: Blued
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:42
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST-SUFFIX: 33
 # TOTAL: 33
+# SOURCES: fork
 HOST-SUFFIX,bf99.com,Blued
 HOST-SUFFIX,bldimg.com,Blued
 HOST-SUFFIX,bldlive.com,Blued

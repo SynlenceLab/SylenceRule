@@ -1,0 +1,17 @@
+# NAME: GooglePlay
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 7
+# URL-REGEX: 2
+# TOTAL: 9
+# SOURCES: dlc
+HOST-SUFFIX,googleplay.com,GooglePlay
+HOST-SUFFIX,play-fe.googleapis.com,GooglePlay
+HOST-SUFFIX,play-games.googleusercontent.com,GooglePlay
+HOST-SUFFIX,play-lh.googleusercontent.com,GooglePlay
+HOST-SUFFIX,play.google.com,GooglePlay
+HOST-SUFFIX,play.googleapis.com,GooglePlay
+HOST-SUFFIX,xn--ngstr-lra8j.com,GooglePlay
+URL-REGEX,^https?://r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com(?::\d+)?(?:/|$),GooglePlay
+URL-REGEX,^https?://r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com(?::\d+)?(?:/|$),GooglePlay

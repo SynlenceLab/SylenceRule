@@ -1,20 +1,27 @@
 # NAME: Sony
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:16:56
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST: 1
-# HOST-SUFFIX: 115
-# TOTAL: 116
+# HOST-SUFFIX: 127
+# TOTAL: 128
+# SOURCES: acl4ssr, dlc, fork
 HOST,sonyliveevents-nonssai.akamaized.net,Sony
 HOST-SUFFIX,cn-playnow.com.cn,Sony
 HOST-SUFFIX,ginzasonypark.jp,Sony
 HOST-SUFFIX,imageworks.com,Sony
 HOST-SUFFIX,motionpictureser.com,Sony
+HOST-SUFFIX,nuro.jp,Sony
 HOST-SUFFIX,playshow.io,Sony
 HOST-SUFFIX,playshowtv.com,Sony
+HOST-SUFFIX,playstation,Sony
 HOST-SUFFIX,playstation.com,Sony
 HOST-SUFFIX,playstation.net,Sony
 HOST-SUFFIX,playstationnetwork.com,Sony
+HOST-SUFFIX,scea.com,Sony
+HOST-SUFFIX,so-net.ne.jp,Sony
+HOST-SUFFIX,so-net.net.tw,Sony
+HOST-SUFFIX,sony,Sony
 HOST-SUFFIX,sony-africa.com,Sony
 HOST-SUFFIX,sony-asia.com,Sony
 HOST-SUFFIX,sony-europe.com,Sony
@@ -24,10 +31,12 @@ HOST-SUFFIX,sony-mea.com,Sony
 HOST-SUFFIX,sony-olympus-medical.com,Sony
 HOST-SUFFIX,sony-promotion.eu,Sony
 HOST-SUFFIX,sony-semicon.co.jp,Sony
+HOST-SUFFIX,sony-semicon.com,Sony
 HOST-SUFFIX,sony.at,Sony
 HOST-SUFFIX,sony.ba,Sony
 HOST-SUFFIX,sony.be,Sony
 HOST-SUFFIX,sony.bg,Sony
+HOST-SUFFIX,sony.biz,Sony
 HOST-SUFFIX,sony.ca,Sony
 HOST-SUFFIX,sony.ch,Sony
 HOST-SUFFIX,sony.cl,Sony
@@ -59,6 +68,7 @@ HOST-SUFFIX,sony.com.ni,Sony
 HOST-SUFFIX,sony.com.pa,Sony
 HOST-SUFFIX,sony.com.pe,Sony
 HOST-SUFFIX,sony.com.ph,Sony
+HOST-SUFFIX,sony.com.py,Sony
 HOST-SUFFIX,sony.com.sg,Sony
 HOST-SUFFIX,sony.com.sv,Sony
 HOST-SUFFIX,sony.com.tr,Sony
@@ -102,8 +112,11 @@ HOST-SUFFIX,sonydna.com,Sony
 HOST-SUFFIX,sonyentertainmentnetwork.com,Sony
 HOST-SUFFIX,sonyged.com.cn,Sony
 HOST-SUFFIX,sonyglobalsolutions.jp,Sony
+HOST-SUFFIX,sonyinteractive.com,Sony
 HOST-SUFFIX,sonykigyo.jp,Sony
 HOST-SUFFIX,sonylatvija.com,Sony
+HOST-SUFFIX,sonymusic.com.hk,Sony
+HOST-SUFFIX,sonynetwork.co.jp,Sony
 HOST-SUFFIX,sonypcl.jp,Sony
 HOST-SUFFIX,sonypictures.com,Sony
 HOST-SUFFIX,sonypicturesanimation.com,Sony

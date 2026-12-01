@@ -1,0 +1,12 @@
+# NAME: Polyu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+HOST-SUFFIX,cpce-polyu.edu.hk,Polyu
+HOST-SUFFIX,hkcc-polyu.edu.hk,Polyu
+HOST-SUFFIX,polyu.edu.hk,Polyu
+HOST-SUFFIX,polyu.hk,Polyu
+HOST-SUFFIX,speed-polyu.edu.hk,Polyu

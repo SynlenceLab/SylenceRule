@@ -1,0 +1,15 @@
+# NAME: Bandwagonhost
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+payload:
+  - '+.bandwagonhost.com'
+  - '+.bwh1.net'
+  - '+.bwh8.net'
+  - '+.bwh81.net'
+  - '+.bwh88.net'
+  - '+.bwh89.net'
+  - '+.bwhstatus.com'

@@ -1,8 +1,14 @@
 # NAME: TeraBox
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:54
-# HOST-SUFFIX: 2
-# TOTAL: 2
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: acl4ssr, dlc, fork
+HOST-SUFFIX,1024terabox.com,TeraBox
+HOST-SUFFIX,bestclouddrive.com,TeraBox
+HOST-SUFFIX,freeterabox.com,TeraBox
+HOST-SUFFIX,nephobox.com,TeraBox
 HOST-SUFFIX,terabox.com,TeraBox
+HOST-SUFFIX,terabox1024.com,TeraBox
 HOST-SUFFIX,teraboxcdn.com,TeraBox

@@ -1,12 +1,13 @@
 # NAME: PrivateTracker
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-06-04 03:21:05
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST: 118
-# HOST-KEYWORD: 4
-# HOST-SUFFIX: 123
+# HOST-KEYWORD: 5
+# HOST-SUFFIX: 124
 # IP-CIDR: 3
-# TOTAL: 248
+# TOTAL: 250
+# SOURCES: acl4ssr, fork
 HOST,004430.xyz,PrivateTracker
 HOST,021912.xyz,PrivateTracker
 HOST,1337.abcvg.info,PrivateTracker
@@ -143,6 +144,7 @@ HOST-SUFFIX,beyond-hd.me,PrivateTracker
 HOST-SUFFIX,bibliotik.me,PrivateTracker
 HOST-SUFFIX,bittorrent.com,PrivateTracker
 HOST-SUFFIX,blutopia.cc,PrivateTracker
+HOST-SUFFIX,blutopia.xyz,PrivateTracker
 HOST-SUFFIX,broadcasthe.net,PrivateTracker
 HOST-SUFFIX,bt.byr.cn,PrivateTracker
 HOST-SUFFIX,bt.neu6.edu.cn,PrivateTracker
@@ -252,6 +254,7 @@ HOST-KEYWORD,announce,PrivateTracker
 HOST-KEYWORD,chdbits,PrivateTracker
 HOST-KEYWORD,m-team,PrivateTracker
 HOST-KEYWORD,torrent,PrivateTracker
+HOST-KEYWORD,tracker,PrivateTracker
+IP-CIDR,52.58.128.163/32,PrivateTracker
 IP-CIDR,207.241.226.111/32,PrivateTracker
 IP-CIDR,207.241.231.226/32,PrivateTracker
-IP-CIDR,52.58.128.163/32,PrivateTracker

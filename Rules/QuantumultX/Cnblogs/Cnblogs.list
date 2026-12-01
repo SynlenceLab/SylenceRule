@@ -1,0 +1,15 @@
+# NAME: Cnblogs
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+HOST-SUFFIX,blogjava.net,Cnblogs
+HOST-SUFFIX,cnblogs.com,Cnblogs
+HOST-SUFFIX,cnblogs.vip,Cnblogs
+HOST-SUFFIX,cnitblog.com,Cnblogs
+HOST-SUFFIX,cnweblog.com,Cnblogs
+HOST-SUFFIX,cppblog.com,Cnblogs
+HOST-SUFFIX,phpweblog.net,Cnblogs
+HOST-SUFFIX,teachblog.net,Cnblogs

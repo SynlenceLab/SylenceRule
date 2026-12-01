@@ -1,0 +1,11 @@
+# NAME: PSBC
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 3
+# TOTAL: 3
+# SOURCES: fork
+payload:
+  - '+.95580.net'
+  - '+.psbc.com'
+  - '+.psbcoa.com.cn'

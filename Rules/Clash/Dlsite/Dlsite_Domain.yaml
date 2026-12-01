@@ -1,0 +1,18 @@
+# NAME: Dlsite
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc
+payload:
+  - '+.chobit.cc'
+  - '+.ci-en.jp'
+  - '+.ci-en.net'
+  - '+.dlaf.jp'
+  - '+.dlsite.com'
+  - '+.dlsite.com.tw'
+  - '+.dlsite.jp'
+  - '+.dlsitestudio.com'
+  - '+.nijiyome.jp'
+  - '+.triokini.com'

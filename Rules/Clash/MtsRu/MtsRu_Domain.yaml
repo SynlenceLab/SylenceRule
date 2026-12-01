@@ -1,0 +1,21 @@
+# NAME: MtsRu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+payload:
+  - '+.dbo-dengi.online'
+  - '+.kion.ru'
+  - '+.mgts.ru'
+  - '+.mts-link.ru'
+  - '+.mts-ws.net'
+  - '+.mts.ru'
+  - '+.mtsbank.ru'
+  - '+.mtsdengi.ru'
+  - '+.mtsmedia.ru'
+  - '+.mymts.ru'
+  - '+.on-media.ru'
+  - '+.spd-mgts.ru'
+  - '+.tvoyodbo.online'

@@ -1,0 +1,14 @@
+# NAME: Yunlaopo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+payload:
+  - '+.doure.net'
+  - '+.kuaipa.net'
+  - '+.miaopa.net'
+  - '+.yunlaopo.cc'
+  - '+.yunlaopo.com'
+  - '+.yunlaopo.net'

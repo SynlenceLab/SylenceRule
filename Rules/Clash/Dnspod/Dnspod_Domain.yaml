@@ -1,0 +1,22 @@
+# NAME: Dnspod
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc
+payload:
+  - '+.dns.pub'
+  - '+.dnsapi.cn'
+  - '+.dnspod.cn'
+  - '+.dnspod.com'
+  - '+.dnspod.com.cn'
+  - '+.dnspod.mobi'
+  - '+.dnspod.net'
+  - '+.dnspod.org'
+  - '+.dnsv2.com'
+  - '+.dnsv3.com'
+  - '+.dnsv4.com'
+  - '+.dnsv5.com'
+  - '+.doh.pub'
+  - '+.dot.pub'

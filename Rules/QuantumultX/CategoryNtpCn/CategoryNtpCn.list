@@ -1,0 +1,31 @@
+# NAME: CategoryNtpCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 19
+# HOST-SUFFIX: 4
+# TOTAL: 23
+# SOURCES: dlc
+HOST,izattime.qcomgeo2.com,CategoryNtpCn
+HOST,ntp.aliyun.com,CategoryNtpCn
+HOST,ntp.tencent.com,CategoryNtpCn
+HOST,ntp1.aliyun.com,CategoryNtpCn
+HOST,ntp1.tencent.com,CategoryNtpCn
+HOST,ntp2.aliyun.com,CategoryNtpCn
+HOST,ntp2.tencent.com,CategoryNtpCn
+HOST,ntp3.aliyun.com,CategoryNtpCn
+HOST,ntp3.tencent.com,CategoryNtpCn
+HOST,ntp4.aliyun.com,CategoryNtpCn
+HOST,ntp4.tencent.com,CategoryNtpCn
+HOST,ntp5.aliyun.com,CategoryNtpCn
+HOST,ntp5.tencent.com,CategoryNtpCn
+HOST,ntp6.aliyun.com,CategoryNtpCn
+HOST,ntp7.aliyun.com,CategoryNtpCn
+HOST,time.amazonaws.cn,CategoryNtpCn
+HOST,time.izatcloud.net,CategoryNtpCn
+HOST,time.xtracloud.net,CategoryNtpCn
+HOST,xtratime.qcomgeo2.com,CategoryNtpCn
+HOST-SUFFIX,cn.pool.ntp.org,CategoryNtpCn
+HOST-SUFFIX,ntp.neu.edu.cn,CategoryNtpCn
+HOST-SUFFIX,ntp.ntsc.ac.cn,CategoryNtpCn
+HOST-SUFFIX,ntp.org.cn,CategoryNtpCn

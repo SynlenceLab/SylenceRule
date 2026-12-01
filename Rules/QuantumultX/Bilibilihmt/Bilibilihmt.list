@@ -1,0 +1,29 @@
+# NAME: Bilibilihmt
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 5
+# HOST-SUFFIX: 3
+# IP-CIDR: 12
+# TOTAL: 20
+# SOURCES: acl4ssr
+HOST,p-bstarstatic.akamaized.net,Bilibilihmt
+HOST,p.bstarstatic.com,Bilibilihmt
+HOST,upos-bstar-mirrorakam.akamaized.net,Bilibilihmt
+HOST,upos-bstar1-mirrorakam.akamaized.net,Bilibilihmt
+HOST,upos-hz-mirrorakam.akamaized.net,Bilibilihmt
+HOST-SUFFIX,acgvideo.com,Bilibilihmt
+HOST-SUFFIX,bilibili.com,Bilibilihmt
+HOST-SUFFIX,bilibili.tv,Bilibilihmt
+IP-CIDR,45.43.32.234/32,Bilibilihmt
+IP-CIDR,103.151.150.0/23,Bilibilihmt
+IP-CIDR,119.29.29.29/32,Bilibilihmt
+IP-CIDR,128.1.62.200/31,Bilibilihmt
+IP-CIDR,150.116.92.250/32,Bilibilihmt
+IP-CIDR,164.52.33.178/32,Bilibilihmt
+IP-CIDR,164.52.33.182/32,Bilibilihmt
+IP-CIDR,164.52.76.18/32,Bilibilihmt
+IP-CIDR,203.107.1.33/32,Bilibilihmt
+IP-CIDR,203.107.1.34/32,Bilibilihmt
+IP-CIDR,203.107.1.65/32,Bilibilihmt
+IP-CIDR,203.107.1.66/32,Bilibilihmt

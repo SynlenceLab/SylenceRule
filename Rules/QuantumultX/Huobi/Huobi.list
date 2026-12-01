@@ -1,0 +1,17 @@
+# NAME: Huobi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc
+HOST-SUFFIX,hbabit.com,Huobi
+HOST-SUFFIX,hbfile.net,Huobi
+HOST-SUFFIX,htx.com,Huobi
+HOST-SUFFIX,huobi.com,Huobi
+HOST-SUFFIX,huobi.me,Huobi
+HOST-SUFFIX,huobi.pro,Huobi
+HOST-SUFFIX,huobi.sc,Huobi
+HOST-SUFFIX,huobiasia.vip,Huobi
+HOST-SUFFIX,huobigroup.com,Huobi
+HOST-SUFFIX,huobitoken.com,Huobi

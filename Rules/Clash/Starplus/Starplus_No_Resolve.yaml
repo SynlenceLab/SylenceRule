@@ -1,0 +1,14 @@
+# NAME: Starplus
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+payload:
+  - DOMAIN-SUFFIX,star.api.edge.bamgrid.com
+  - DOMAIN-SUFFIX,star.connections.edge.bamgrid.com
+  - DOMAIN-SUFFIX,star.content.edge.bamgrid.com
+  - DOMAIN-SUFFIX,star.playback.edge.bamgrid.com
+  - DOMAIN-SUFFIX,starott.com
+  - DOMAIN-SUFFIX,starplus.com

@@ -1,10 +1,16 @@
 # NAME: AcFun
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:32
-# DOMAIN-SUFFIX: 4
-# TOTAL: 4
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc, fork
+DOMAIN-SUFFIX,ac.fun
 DOMAIN-SUFFIX,acfun.cn
 DOMAIN-SUFFIX,acfun.com
+DOMAIN-SUFFIX,acfun.net
 DOMAIN-SUFFIX,acfun.tv
+DOMAIN-SUFFIX,acfunchina.cn
+DOMAIN-SUFFIX,acfunchina.com
+DOMAIN-SUFFIX,acfunchina.net
 DOMAIN-SUFFIX,aixifan.com

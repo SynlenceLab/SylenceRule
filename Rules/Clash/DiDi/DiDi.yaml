@@ -1,9 +1,10 @@
 # NAME: DiDi
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:01
-# DOMAIN-SUFFIX: 25
-# TOTAL: 25
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 26
+# TOTAL: 26
+# SOURCES: acl4ssr, dlc, fork
 payload:
   - DOMAIN-SUFFIX,apptaxi.com.cn
   - DOMAIN-SUFFIX,cxyule.com
@@ -26,6 +27,7 @@ payload:
   - DOMAIN-SUFFIX,didiyun.com
   - DOMAIN-SUFFIX,didiyun.org
   - DOMAIN-SUFFIX,didiyunapi.com
+  - DOMAIN-SUFFIX,hongyibo.com.cn
   - DOMAIN-SUFFIX,juyanwenjuan.com
   - DOMAIN-SUFFIX,udache.com
   - DOMAIN-SUFFIX,xiaojuchefu.cn

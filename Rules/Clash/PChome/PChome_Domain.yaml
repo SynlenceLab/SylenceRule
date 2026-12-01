@@ -1,0 +1,20 @@
+# NAME: PChome
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc, fork
+payload:
+  - '+.ecapi-pchome.cdn.hinet.net'
+  - '+.ecimg.tw'
+  - '+.pchome.com.tw'
+  - '+.pchomeec.tw'
+  - '+.pchomeonline.com.tw'
+  - '+.pchomepay.com.tw'
+  - '+.pcloud.tw'
+  - '+.pcstore.com.tw'
+  - '+.piapp.com.tw'
+  - '+.rakuya.com.tw'
+  - '+.tagapie.com.tw'
+  - '+.toget.com.tw'

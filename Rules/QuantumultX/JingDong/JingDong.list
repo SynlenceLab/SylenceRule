@@ -1,9 +1,10 @@
 # NAME: JingDong
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-02-14 02:16:19
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST-SUFFIX: 249
 # TOTAL: 249
+# SOURCES: fork
 HOST-SUFFIX,1huizhan.com,JingDong
 HOST-SUFFIX,3.cn,JingDong
 HOST-SUFFIX,300hu.com,JingDong

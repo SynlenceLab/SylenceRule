@@ -1,9 +1,10 @@
 # NAME: Duckduckgo
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:43
-# DOMAIN-SUFFIX: 43
-# TOTAL: 43
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 44
+# TOTAL: 44
+# SOURCES: dlc, fork
 payload:
   - DOMAIN-SUFFIX,cispaletter.com
   - DOMAIN-SUFFIX,cispaletter.org
@@ -14,6 +15,7 @@ payload:
   - DOMAIN-SUFFIX,dgg.gg
   - DOMAIN-SUFFIX,dontbubble.us
   - DOMAIN-SUFFIX,donttrack.us
+  - DOMAIN-SUFFIX,duck.ai
   - DOMAIN-SUFFIX,duck.co
   - DOMAIN-SUFFIX,duck.com
   - DOMAIN-SUFFIX,duckduckco.com

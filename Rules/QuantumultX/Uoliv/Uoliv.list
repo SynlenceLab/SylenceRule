@@ -1,0 +1,11 @@
+# NAME: Uoliv
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+HOST-SUFFIX,liv.ac.uk,Uoliv
+HOST-SUFFIX,liverpool.ac.uk,Uoliv
+HOST-SUFFIX,livinno.org,Uoliv
+HOST-SUFFIX,opac-project.eu,Uoliv

@@ -1,0 +1,14 @@
+# NAME: BilibiliGame
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+payload:
+  - '+.bilibiligame.cn'
+  - '+.bilibiligame.co'
+  - '+.bilibiligame.net'
+  - '+.biligame.co'
+  - '+.biligame.com'
+  - '+.biligame.net'

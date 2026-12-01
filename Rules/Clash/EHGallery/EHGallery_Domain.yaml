@@ -1,0 +1,15 @@
+# NAME: EHGallery
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# IP-CIDR: 1
+# TOTAL: 7
+# SOURCES: acl4ssr, fork
+payload:
+  - '+.e-hentai.org'
+  - '+.ehgt.org'
+  - '+.ehwiki.org'
+  - '+.exhentai.org'
+  - '+.hath.network'
+  - '+.hentaiverse.org'

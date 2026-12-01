@@ -1,0 +1,19 @@
+# NAME: Ngrok
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc
+payload:
+  - '+.equinox.io'
+  - '+.ngrok-agent.com'
+  - '+.ngrok-free.app'
+  - '+.ngrok-free.dev'
+  - '+.ngrok-free.pizza'
+  - '+.ngrok.app'
+  - '+.ngrok.com'
+  - '+.ngrok.dev'
+  - '+.ngrok.io'
+  - '+.ngrok.pizza'
+  - '+.ngrok.pro'

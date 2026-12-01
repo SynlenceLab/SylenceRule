@@ -1,0 +1,43 @@
+# NAME: TestIpv6
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 36
+# TOTAL: 36
+# SOURCES: dlc
+HOST-SUFFIX,ip6.ro,TestIpv6
+HOST-SUFFIX,ipv6.uz,TestIpv6
+HOST-SUFFIX,ipv6ready.me,TestIpv6
+HOST-SUFFIX,sixte.st,TestIpv6
+HOST-SUFFIX,test-ipv6.alpinedc.ch,TestIpv6
+HOST-SUFFIX,test-ipv6.amelek.net,TestIpv6
+HOST-SUFFIX,test-ipv6.ams.vr.org,TestIpv6
+HOST-SUFFIX,test-ipv6.arauc.br,TestIpv6
+HOST-SUFFIX,test-ipv6.cgates.lt,TestIpv6
+HOST-SUFFIX,test-ipv6.cl,TestIpv6
+HOST-SUFFIX,test-ipv6.coloradointerlink.net,TestIpv6
+HOST-SUFFIX,test-ipv6.com,TestIpv6
+HOST-SUFFIX,test-ipv6.cs.umd.edu,TestIpv6
+HOST-SUFFIX,test-ipv6.csclub.uwaterloo.ca,TestIpv6
+HOST-SUFFIX,test-ipv6.cz,TestIpv6
+HOST-SUFFIX,test-ipv6.datafiber.nl,TestIpv6
+HOST-SUFFIX,test-ipv6.epic.network,TestIpv6
+HOST-SUFFIX,test-ipv6.fratec.net,TestIpv6
+HOST-SUFFIX,test-ipv6.freerangecloud.com,TestIpv6
+HOST-SUFFIX,test-ipv6.hu,TestIpv6
+HOST-SUFFIX,test-ipv6.in,TestIpv6
+HOST-SUFFIX,test-ipv6.iu13.net,TestIpv6
+HOST-SUFFIX,test-ipv6.jp,TestIpv6
+HOST-SUFFIX,test-ipv6.karsolink.com,TestIpv6
+HOST-SUFFIX,test-ipv6.nl,TestIpv6
+HOST-SUFFIX,test-ipv6.noroutetohost.net,TestIpv6
+HOST-SUFFIX,test-ipv6.roedu.net,TestIpv6
+HOST-SUFFIX,test-ipv6.run,TestIpv6
+HOST-SUFFIX,test-ipv6.se,TestIpv6
+HOST-SUFFIX,test-ipv6.triplebit.us,TestIpv6
+HOST-SUFFIX,test.version6.ru,TestIpv6
+HOST-SUFFIX,testipv6.be,TestIpv6
+HOST-SUFFIX,testipv6.ca,TestIpv6
+HOST-SUFFIX,testipv6.cn,TestIpv6
+HOST-SUFFIX,testipv6.de,TestIpv6
+HOST-SUFFIX,testipv6.net,TestIpv6

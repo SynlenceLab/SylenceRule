@@ -1,0 +1,46 @@
+# NAME: CategoryScholarUk
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 1
+# HOST-SUFFIX: 37
+# TOTAL: 38
+# SOURCES: dlc
+HOST,imperial.insendi.com,CategoryScholarUk
+HOST-SUFFIX,ac.uk,CategoryScholarUk
+HOST-SUFFIX,amamanualofstyle.com,CategoryScholarUk
+HOST-SUFFIX,anb.org,CategoryScholarUk
+HOST-SUFFIX,blackstonespoliceservice.com,CategoryScholarUk
+HOST-SUFFIX,cambridge.org,CategoryScholarUk
+HOST-SUFFIX,cambridgedigital.net,CategoryScholarUk
+HOST-SUFFIX,cambridgemaths.org,CategoryScholarUk
+HOST-SUFFIX,cambridgeschoolshakespeare.com,CategoryScholarUk
+HOST-SUFFIX,dlib.eastview.com,CategoryScholarUk
+HOST-SUFFIX,epigeum.com,CategoryScholarUk
+HOST-SUFFIX,imperialbusiness.school,CategoryScholarUk
+HOST-SUFFIX,livinno.org,CategoryScholarUk
+HOST-SUFFIX,oed.com,CategoryScholarUk
+HOST-SUFFIX,omscr.com,CategoryScholarUk
+HOST-SUFFIX,opac-project.eu,CategoryScholarUk
+HOST-SUFFIX,oup.com,CategoryScholarUk
+HOST-SUFFIX,ouplaw.com,CategoryScholarUk
+HOST-SUFFIX,oxfordaasc.com,CategoryScholarUk
+HOST-SUFFIX,oxfordartonline.com,CategoryScholarUk
+HOST-SUFFIX,oxfordbibliographies.com,CategoryScholarUk
+HOST-SUFFIX,oxfordclinicalpsych.com,CategoryScholarUk
+HOST-SUFFIX,oxforddnb.com,CategoryScholarUk
+HOST-SUFFIX,oxfordfirstsource.com,CategoryScholarUk
+HOST-SUFFIX,oxfordhandbooks.com,CategoryScholarUk
+HOST-SUFFIX,oxfordlawtrove.com,CategoryScholarUk
+HOST-SUFFIX,oxfordmedicine.com,CategoryScholarUk
+HOST-SUFFIX,oxfordmusiconline.com,CategoryScholarUk
+HOST-SUFFIX,oxfordpoliticstrove.com,CategoryScholarUk
+HOST-SUFFIX,oxfordre.com,CategoryScholarUk
+HOST-SUFFIX,oxfordreference.com,CategoryScholarUk
+HOST-SUFFIX,oxfordscholarlyeditions.com,CategoryScholarUk
+HOST-SUFFIX,oxfordscholarship.com,CategoryScholarUk
+HOST-SUFFIX,oxfordwesternmusic.com,CategoryScholarUk
+HOST-SUFFIX,sipriyearbook.org,CategoryScholarUk
+HOST-SUFFIX,ukwhoswho.com,CategoryScholarUk
+HOST-SUFFIX,universitypressscholarship.com,CategoryScholarUk
+HOST-SUFFIX,veryshortintroductions.com,CategoryScholarUk

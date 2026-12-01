@@ -1,13 +1,15 @@
 # NAME: Copilot
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:20:02
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # DOMAIN: 20
 # DOMAIN-KEYWORD: 1
 # DOMAIN-SUFFIX: 26
 # IP-ASN: 2
 # IP-CIDR: 2
-# TOTAL: 51
+# OR: 1
+# TOTAL: 52
+# SOURCES: fork
 DOMAIN,api.msn.com
 DOMAIN,api.statsig.com
 DOMAIN,assets.msn.com
@@ -59,3 +61,4 @@ IP-CIDR,24.199.123.28/32
 IP-CIDR,64.23.132.171/32
 IP-ASN,14061
 IP-ASN,20473
+OR,((IP-ASN,14061),(IP-ASN,20473))

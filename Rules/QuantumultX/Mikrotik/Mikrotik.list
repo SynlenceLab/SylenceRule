@@ -1,0 +1,11 @@
+# NAME: Mikrotik
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+HOST-SUFFIX,mikrotik.com,Mikrotik
+HOST-SUFFIX,mt.lv,Mikrotik
+HOST-SUFFIX,mynetname.net,Mikrotik
+HOST-SUFFIX,routerboard.com,Mikrotik

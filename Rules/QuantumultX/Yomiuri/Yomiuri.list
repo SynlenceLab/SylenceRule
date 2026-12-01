@@ -1,0 +1,20 @@
+# NAME: Yomiuri
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+HOST-SUFFIX,chuokoron.jp,Yomiuri
+HOST-SUFFIX,fujinkoron.jp,Yomiuri
+HOST-SUFFIX,hochi.news,Yomiuri
+HOST-SUFFIX,ryokoyomiuri.co.jp,Yomiuri
+HOST-SUFFIX,the-japan-news.com,Yomiuri
+HOST-SUFFIX,ync.ne.jp,Yomiuri
+HOST-SUFFIX,yomikyo.or.jp,Yomiuri
+HOST-SUFFIX,yomilogi.com,Yomiuri
+HOST-SUFFIX,yomiuri-johkai.co.jp,Yomiuri
+HOST-SUFFIX,yomiuri-ryokou.co.jp,Yomiuri
+HOST-SUFFIX,yomiuri-shimbun.pressreader.com,Yomiuri
+HOST-SUFFIX,yomiuri-systec.co.jp,Yomiuri
+HOST-SUFFIX,yomiuri.co.jp,Yomiuri

@@ -1,0 +1,25 @@
+# NAME: CategoryWebArchive
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 18
+# TOTAL: 18
+# SOURCES: dlc
+HOST-SUFFIX,4pcdn.org,CategoryWebArchive
+HOST-SUFFIX,4plebs.org,CategoryWebArchive
+HOST-SUFFIX,archive-it.org,CategoryWebArchive
+HOST-SUFFIX,archive.fo,CategoryWebArchive
+HOST-SUFFIX,archive.is,CategoryWebArchive
+HOST-SUFFIX,archive.li,CategoryWebArchive
+HOST-SUFFIX,archive.md,CategoryWebArchive
+HOST-SUFFIX,archive.org,CategoryWebArchive
+HOST-SUFFIX,archive.ph,CategoryWebArchive
+HOST-SUFFIX,archive.today,CategoryWebArchive
+HOST-SUFFIX,archive.vn,CategoryWebArchive
+HOST-SUFFIX,eotarchive.org,CategoryWebArchive
+HOST-SUFFIX,ghostarchive.org,CategoryWebArchive
+HOST-SUFFIX,megalodon.jp,CategoryWebArchive
+HOST-SUFFIX,mementoweb.org,CategoryWebArchive
+HOST-SUFFIX,openlibrary.org,CategoryWebArchive
+HOST-SUFFIX,perma.cc,CategoryWebArchive
+HOST-SUFFIX,webcitation.org,CategoryWebArchive

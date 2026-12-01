@@ -1,19 +1,55 @@
 # NAME: Samsung
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:47
-# HOST-SUFFIX: 13
-# TOTAL: 13
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 48
+# TOTAL: 48
+# SOURCES: acl4ssr, dlc, fork
+HOST-SUFFIX,aibixby.com.cn,Samsung
 HOST-SUFFIX,anrdoezrs.net,Samsung
+HOST-SUFFIX,aspserver.cn,Samsung
+HOST-SUFFIX,bixbyai.cn,Samsung
+HOST-SUFFIX,bixbydevelopers.cn,Samsung
+HOST-SUFFIX,bixbyllm.com.cn,Samsung
+HOST-SUFFIX,cloudpifarms.cn,Samsung
+HOST-SUFFIX,coapciserver.cn,Samsung
+HOST-SUFFIX,cspserver.cn,Samsung
 HOST-SUFFIX,galaxyappstore.com,Samsung
+HOST-SUFFIX,galaxyclub.cn,Samsung
 HOST-SUFFIX,galaxymobile.jp,Samsung
 HOST-SUFFIX,game-platform.net,Samsung
 HOST-SUFFIX,knoxemm.com,Samsung
+HOST-SUFFIX,mdc-dev.cn,Samsung
+HOST-SUFFIX,mdc-prd.cn,Samsung
+HOST-SUFFIX,mdc-stg.cn,Samsung
+HOST-SUFFIX,ospserver.net,Samsung
+HOST-SUFFIX,samsung,Samsung
 HOST-SUFFIX,samsung.com,Samsung
+HOST-SUFFIX,samsung.com.cn,Samsung
+HOST-SUFFIX,samsungadhub.com,Samsung
+HOST-SUFFIX,samsungads.com,Samsung
 HOST-SUFFIX,samsungapps.com,Samsung
 HOST-SUFFIX,samsungcloud.com,Samsung
+HOST-SUFFIX,samsungcloudcn.com,Samsung
+HOST-SUFFIX,samsungconsent.com,Samsung
 HOST-SUFFIX,samsungdm.com,Samsung
 HOST-SUFFIX,samsungeshop.com.cn,Samsung
 HOST-SUFFIX,samsunggalaxyfriends.com,Samsung
+HOST-SUFFIX,samsunghealth.com,Samsung
+HOST-SUFFIX,samsunghealthcn.com,Samsung
+HOST-SUFFIX,samsungiotcloud.com,Samsung
+HOST-SUFFIX,samsungiots.com,Samsung
 HOST-SUFFIX,samsungknox.com,Samsung
+HOST-SUFFIX,samsungosp.com,Samsung
 HOST-SUFFIX,samsungqbe.com,Samsung
+HOST-SUFFIX,samsungrs.com,Samsung
+HOST-SUFFIX,secb2b.com.cn,Samsung
+HOST-SUFFIX,smartthings.com,Samsung
+HOST-SUFFIX,smartthingstlm.cn,Samsung
+HOST-SUFFIX,srcbeijing.com,Samsung
+HOST-SUFFIX,srcgsre.com,Samsung
+HOST-SUFFIX,sreminder.cn,Samsung
+HOST-SUFFIX,stadmin.cn,Samsung
+HOST-SUFFIX,streleng.cn,Samsung
+HOST-SUFFIX,xn--cg4bki,Samsung
+HOST-SUFFIX,yogiio.cn,Samsung

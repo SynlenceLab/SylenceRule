@@ -1,0 +1,13 @@
+# NAME: Nikke
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+HOST-SUFFIX,nikke-de.com,Nikke
+HOST-SUFFIX,nikke-en.com,Nikke
+HOST-SUFFIX,nikke-fr.com,Nikke
+HOST-SUFFIX,nikke-jp.com,Nikke
+HOST-SUFFIX,nikke-kr.com,Nikke
+HOST-SUFFIX,nikke-sea.com,Nikke

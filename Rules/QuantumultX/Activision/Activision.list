@@ -1,0 +1,28 @@
+# NAME: Activision
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 21
+# TOTAL: 21
+# SOURCES: dlc
+HOST-SUFFIX,activision.com,Activision
+HOST-SUFFIX,callofduty.com,Activision
+HOST-SUFFIX,callofdutyendowment.com,Activision
+HOST-SUFFIX,callofdutyendowment.org,Activision
+HOST-SUFFIX,callofdutyleague.com,Activision
+HOST-SUFFIX,callofdutymobile.com,Activision
+HOST-SUFFIX,crashbandicoot.com,Activision
+HOST-SUFFIX,demonware.net,Activision
+HOST-SUFFIX,highmoonstudios.com,Activision
+HOST-SUFFIX,infinityward.com,Activision
+HOST-SUFFIX,ravensoftware.com,Activision
+HOST-SUFFIX,sekirothegame.com,Activision
+HOST-SUFFIX,sierragames.com,Activision
+HOST-SUFFIX,skylanders.com,Activision
+HOST-SUFFIX,sledgehammergames.com,Activision
+HOST-SUFFIX,solidstate.com,Activision
+HOST-SUFFIX,spyrothedragon.com,Activision
+HOST-SUFFIX,tonyhawk.com,Activision
+HOST-SUFFIX,tonyhawkthegame.com,Activision
+HOST-SUFFIX,treyarch.com,Activision
+HOST-SUFFIX,worldseriesofwarzone.com,Activision

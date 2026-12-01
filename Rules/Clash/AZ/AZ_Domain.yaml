@@ -1,0 +1,9 @@
+# NAME: AZ
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 315
+# IP-CIDR6: 411
+# TOTAL: 726
+# SOURCES: geoip
+payload:

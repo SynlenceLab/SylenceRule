@@ -1,0 +1,18 @@
+# NAME: MEGA
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 7
+# IP-CIDR: 3
+# IP-CIDR6: 7
+# PROCESS-NAME: 1
+# TOTAL: 18
+# SOURCES: dlc, fork
+payload:
+  - '+.mega.co.nz'
+  - '+.mega.io'
+  - '+.mega.nz'
+  - '+.megaad.nz'
+  - '+.megapay.nz'
+  - '+.megas4.com'
+  - '+.transfer.it'

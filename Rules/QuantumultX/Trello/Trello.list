@@ -1,0 +1,9 @@
+# NAME: Trello
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+HOST-SUFFIX,trello.com,Trello
+HOST-SUFFIX,trellocdn.com,Trello

@@ -1,0 +1,15 @@
+# NAME: GitLab
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc, fork
+payload:
+  - '+.gitlab-assets.oss-cn-hongkong.aliyuncs.com'
+  - '+.gitlab-static.net'
+  - '+.gitlab.com'
+  - '+.gitlab.io'
+  - '+.gitlab.net'
+  - '+.gitter-static.net'
+  - '+.gitter.im'

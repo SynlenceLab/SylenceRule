@@ -1,0 +1,16 @@
+# NAME: Kyodonews
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+HOST-SUFFIX,47gyosei.jp,Kyodonews
+HOST-SUFFIX,47news.jp,Kyodonews
+HOST-SUFFIX,kyodo-d.info,Kyodonews
+HOST-SUFFIX,kyodo-d.jp,Kyodonews
+HOST-SUFFIX,kyodoimages.jp,Kyodonews
+HOST-SUFFIX,kyodonews.jp,Kyodonews
+HOST-SUFFIX,kyodonews.net,Kyodonews
+HOST-SUFFIX,newsmart.jp,Kyodonews
+HOST-SUFFIX,nna.jp,Kyodonews

@@ -1,0 +1,19 @@
+# NAME: Rostelecom
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc
+HOST-SUFFIX,azbukainterneta.ru,Rostelecom
+HOST-SUFFIX,more.tv,Rostelecom
+HOST-SUFFIX,o7.com,Rostelecom
+HOST-SUFFIX,onlime.ru,Rostelecom
+HOST-SUFFIX,restream-media.net,Rostelecom
+HOST-SUFFIX,restream.ru,Rostelecom
+HOST-SUFFIX,rostelecom-rb.ru,Rostelecom
+HOST-SUFFIX,rostelecom.ru,Rostelecom
+HOST-SUFFIX,rt.ru,Rostelecom
+HOST-SUFFIX,wink.am,Rostelecom
+HOST-SUFFIX,wink.ru,Rostelecom
+HOST-SUFFIX,xn--e1aapchhekkk.xn--p1ai,Rostelecom

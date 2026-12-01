@@ -1,9 +1,10 @@
 # NAME: Baidu
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:01
-# HOST-SUFFIX: 251
-# TOTAL: 251
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 273
+# TOTAL: 273
+# SOURCES: acl4ssr, dlc, fork
 HOST-SUFFIX,17swan.com,Baidu
 HOST-SUFFIX,37swan.com,Baidu
 HOST-SUFFIX,91.com,Baidu
@@ -13,11 +14,13 @@ HOST-SUFFIX,aicdn.work,Baidu
 HOST-SUFFIX,aipage.com,Baidu
 HOST-SUFFIX,aiqicha.cn,Baidu
 HOST-SUFFIX,aiqicha.com,Baidu
+HOST-SUFFIX,antpcdn.com,Baidu
 HOST-SUFFIX,apollo-platform.com,Baidu
 HOST-SUFFIX,apollo-share.com,Baidu
 HOST-SUFFIX,apollo.auto,Baidu
 HOST-SUFFIX,baeapps.com,Baidu
 HOST-SUFFIX,baetyl.tech,Baidu
+HOST-SUFFIX,baidu,Baidu
 HOST-SUFFIX,baidu-1img.cn,Baidu
 HOST-SUFFIX,baidu-2img.cn,Baidu
 HOST-SUFFIX,baidu-3img.cn,Baidu
@@ -117,6 +120,7 @@ HOST-SUFFIX,chuanke.com,Baidu
 HOST-SUFFIX,cloud-control.top,Baidu
 HOST-SUFFIX,clouda.com,Baidu
 HOST-SUFFIX,cloudajs.org,Baidu
+HOST-SUFFIX,combofin.com,Baidu
 HOST-SUFFIX,content4ads.com,Baidu
 HOST-SUFFIX,daoru.in,Baidu
 HOST-SUFFIX,data-schema.org.cn,Baidu
@@ -139,9 +143,23 @@ HOST-SUFFIX,dusdn.net,Baidu
 HOST-SUFFIX,dushifen.com,Baidu
 HOST-SUFFIX,duurl.cn,Baidu
 HOST-SUFFIX,duxiaomai.net,Baidu
+HOST-SUFFIX,duxiaoman-int.com,Baidu
+HOST-SUFFIX,duxiaoman.com,Baidu
+HOST-SUFFIX,duxiaomanfintech.com,Baidu
+HOST-SUFFIX,duxiaomanfund.com,Baidu
+HOST-SUFFIX,duxiaomantech.com,Baidu
 HOST-SUFFIX,duxuetang.cn,Baidu
 HOST-SUFFIX,duxuetang.com,Baidu
 HOST-SUFFIX,dwz.cn,Baidu
+HOST-SUFFIX,dxm-cdn.com,Baidu
+HOST-SUFFIX,dxm-int.com,Baidu
+HOST-SUFFIX,dxmbaoxian.com,Baidu
+HOST-SUFFIX,dxmjinr.com,Baidu
+HOST-SUFFIX,dxmlcf.com,Baidu
+HOST-SUFFIX,dxmlcfintech.com,Baidu
+HOST-SUFFIX,dxmpay.com,Baidu
+HOST-SUFFIX,dxmstatic.com,Baidu
+HOST-SUFFIX,dxmyqh.com,Baidu
 HOST-SUFFIX,estrongs.com,Baidu
 HOST-SUFFIX,eyoubaidu.com,Baidu
 HOST-SUFFIX,fhldns.cn,Baidu
@@ -169,6 +187,7 @@ HOST-SUFFIX,jomocdn.net,Baidu
 HOST-SUFFIX,jomodns.cn,Baidu
 HOST-SUFFIX,jomodns.com,Baidu
 HOST-SUFFIX,jomodns.net,Baidu
+HOST-SUFFIX,jomoxc.com,Baidu
 HOST-SUFFIX,jpaas.cn,Baidu
 HOST-SUFFIX,kanduoduo.com.cn,Baidu
 HOST-SUFFIX,lasmasas.com,Baidu
@@ -192,9 +211,11 @@ HOST-SUFFIX,openrasp.net.cn,Baidu
 HOST-SUFFIX,openrasp.org,Baidu
 HOST-SUFFIX,openrasp.org.cn,Baidu
 HOST-SUFFIX,paddlepaddle.org.cn,Baidu
+HOST-SUFFIX,paydxm.com,Baidu
 HOST-SUFFIX,popincdn.com,Baidu
 HOST-SUFFIX,pubbcsapp.com,Baidu
 HOST-SUFFIX,qianqian.com,Baidu
+HOST-SUFFIX,quyaoya.com,Baidu
 HOST-SUFFIX,qxllq.com,Baidu
 HOST-SUFFIX,sanguows.com,Baidu
 HOST-SUFFIX,searchcraft.cn,Baidu
@@ -218,6 +239,7 @@ HOST-SUFFIX,webgamehome.com,Baidu
 HOST-SUFFIX,wenku.in,Baidu
 HOST-SUFFIX,wshifen.com,Baidu
 HOST-SUFFIX,wssanguo.com,Baidu
+HOST-SUFFIX,xdrtc.com,Baidu
 HOST-SUFFIX,xianfae.com,Baidu
 HOST-SUFFIX,xiaodutv.cn,Baidu
 HOST-SUFFIX,xiaodutv.com,Baidu
@@ -237,6 +259,7 @@ HOST-SUFFIX,yjs-cdn7.com,Baidu
 HOST-SUFFIX,yjs-cdn8.com,Baidu
 HOST-SUFFIX,yjs-cdn9.com,Baidu
 HOST-SUFFIX,yjsops.com,Baidu
+HOST-SUFFIX,yoojia.com,Baidu
 HOST-SUFFIX,youyou.com,Baidu
 HOST-SUFFIX,youyou001.com,Baidu
 HOST-SUFFIX,yunjiasu-cdn-dnssec.net,Baidu

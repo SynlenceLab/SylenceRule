@@ -1,0 +1,12 @@
+# NAME: ZZ
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 5
+# TOTAL: 5
+# SOURCES: geoip
+IP-CIDR,192.0.0.8/29,no-resolve
+IP-CIDR,192.0.0.16/28,no-resolve
+IP-CIDR,192.0.0.32/27,no-resolve
+IP-CIDR,192.0.0.64/26,no-resolve
+IP-CIDR,192.0.0.128/25,no-resolve

@@ -1,0 +1,11 @@
+# NAME: Hentaivn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+HOST-SUFFIX,hentaivn.de,Hentaivn
+HOST-SUFFIX,hentaivn.la,Hentaivn
+HOST-SUFFIX,hentaivn.net,Hentaivn
+HOST-SUFFIX,htvncdn.net,Hentaivn

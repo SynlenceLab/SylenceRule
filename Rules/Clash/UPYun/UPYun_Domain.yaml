@@ -1,0 +1,24 @@
+# NAME: UPYun
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: fork
+payload:
+  - '+.aicdn.com'
+  - '+.aicdn2.com'
+  - '+.aicdn3.com'
+  - '+.aicdn4.com'
+  - '+.aicdn5.com'
+  - '+.authbus.com'
+  - '+.oncdp.com'
+  - '+.shangketang.com'
+  - '+.shangzhibo.tv'
+  - '+.sktcdn.com'
+  - '+.upai.com'
+  - '+.upaiyun.com'
+  - '+.upcdn.net'
+  - '+.upyun.com'
+  - '+.yupoo.com'
+  - '+.zhidian-inc.cn'

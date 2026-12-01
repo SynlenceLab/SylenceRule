@@ -1,9 +1,10 @@
 # NAME: CIBN
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:31
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST-SUFFIX: 71
 # TOTAL: 71
+# SOURCES: fork
 HOST-SUFFIX,apecn.com,CIBN
 HOST-SUFFIX,china-ceec-cooperation.com,CIBN
 HOST-SUFFIX,china.com,CIBN

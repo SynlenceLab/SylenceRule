@@ -1,0 +1,24 @@
+# NAME: Voxmedia
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: dlc, fork
+payload:
+  - '+.cstatic.net'
+  - '+.curbed.com'
+  - '+.eater.com'
+  - '+.funnyordie.com'
+  - '+.meridian.net'
+  - '+.polygon.com'
+  - '+.racked.com'
+  - '+.recode.net'
+  - '+.sbnation.com'
+  - '+.theverge.com'
+  - '+.vox-cdn.com'
+  - '+.vox.com'
+  - '+.voxcreative.com'
+  - '+.voxfieldguide.com'
+  - '+.voxmedia.com'
+  - '+.voxops.net'

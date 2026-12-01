@@ -1,0 +1,21 @@
+# NAME: Zoho
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc, fork
+payload:
+  - '+.zoho.com'
+  - '+.zoho.com.au'
+  - '+.zoho.eu'
+  - '+.zoho.in'
+  - '+.zohocdn.com'
+  - '+.zohomeetups.com'
+  - '+.zohomerchandise.com'
+  - '+.zohopublic.com'
+  - '+.zohoschools.com'
+  - '+.zohostatic.com'
+  - '+.zohostatic.in'
+  - '+.zohouniversity.com'
+  - '+.zohowebstatic.com'

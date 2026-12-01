@@ -1,0 +1,14 @@
+# NAME: DigitalOcean
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc, fork
+payload:
+  - '+.digitalocean-ui.com'
+  - '+.digitalocean.com'
+  - '+.digitaloceanspaces.com'
+  - '+.do.co'
+  - '+.nginxconfig.io'
+  - '+.ondigitalocean.com'

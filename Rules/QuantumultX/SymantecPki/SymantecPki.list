@@ -1,0 +1,12 @@
+# NAME: SymantecPki
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+HOST-SUFFIX,pki.symantec.com,SymantecPki
+HOST-SUFFIX,symauth.com,SymantecPki
+HOST-SUFFIX,symcb.com,SymantecPki
+HOST-SUFFIX,symcd.com,SymantecPki
+HOST-SUFFIX,ws.symantec.com,SymantecPki

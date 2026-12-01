@@ -1,0 +1,14 @@
+# NAME: Comodo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc, fork
+payload:
+  - '+.comodo.com'
+  - '+.comodo.net'
+  - '+.comodoca.com'
+  - '+.comodoca2.com'
+  - '+.comodoca3.com'
+  - '+.comodoca4.com'

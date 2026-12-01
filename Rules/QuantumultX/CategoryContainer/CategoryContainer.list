@@ -1,0 +1,18 @@
+# NAME: CategoryContainer
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 9
+# URL-REGEX: 1
+# TOTAL: 10
+# SOURCES: dlc
+HOST-SUFFIX,azurecr.io,CategoryContainer
+HOST-SUFFIX,docker.io,CategoryContainer
+HOST-SUFFIX,ecr.aws,CategoryContainer
+HOST-SUFFIX,gcr.io,CategoryContainer
+HOST-SUFFIX,ghcr.io,CategoryContainer
+HOST-SUFFIX,mcr.microsoft.com,CategoryContainer
+HOST-SUFFIX,quay.io,CategoryContainer
+HOST-SUFFIX,registry.gitlab.com,CategoryContainer
+HOST-SUFFIX,registry.k8s.io,CategoryContainer
+URL-REGEX,^https?://[^/:]*.+\.dkr\.ecr\.[^\.]+\.amazonaws\.com(?::\d+)?(?:/|$),CategoryContainer

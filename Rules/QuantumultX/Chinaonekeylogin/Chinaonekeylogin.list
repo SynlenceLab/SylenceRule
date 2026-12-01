@@ -1,0 +1,21 @@
+# NAME: Chinaonekeylogin
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 8
+# HOST-SUFFIX: 5
+# TOTAL: 13
+# SOURCES: acl4ssr
+HOST,auth.wosms.cn,Chinaonekeylogin
+HOST,enrichgw.10010.com,Chinaonekeylogin
+HOST,hmrz.wo.cn,Chinaonekeylogin
+HOST,id.mail.wo.cn,Chinaonekeylogin
+HOST,mdn.open.wo.cn,Chinaonekeylogin
+HOST,nishub1.10010.com,Chinaonekeylogin
+HOST,opencloud.wostore.cn,Chinaonekeylogin
+HOST,ye.dun.163yun.com,Chinaonekeylogin
+HOST-SUFFIX,auth.wo.cn,Chinaonekeylogin
+HOST-SUFFIX,cmpassport.com,Chinaonekeylogin
+HOST-SUFFIX,id6.me,Chinaonekeylogin
+HOST-SUFFIX,mob.com,Chinaonekeylogin
+HOST-SUFFIX,open.e.189.cn,Chinaonekeylogin

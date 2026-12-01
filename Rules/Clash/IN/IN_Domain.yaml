@@ -1,0 +1,9 @@
+# NAME: IN
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 12336
+# IP-CIDR6: 6921
+# TOTAL: 19257
+# SOURCES: geoip
+payload:

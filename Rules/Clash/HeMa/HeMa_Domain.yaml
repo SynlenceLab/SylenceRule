@@ -1,0 +1,20 @@
+# NAME: HeMa
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: fork
+payload:
+  - '+.freshhema.com'
+  - '+.hemaapi.cn'
+  - '+.hemamax.com'
+  - '+.hemaopen.cn'
+  - '+.hemaos.com'
+  - '+.hemashare.cn'
+  - '+.marioall.com'
+  - '+.marioin.com'
+  - '+.mariowap.com'
+  - '+.rexpos.cn'
+  - '+.rextech.cn'
+  - '+.shyhhema.com'

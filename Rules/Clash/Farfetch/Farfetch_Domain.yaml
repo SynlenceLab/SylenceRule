@@ -1,0 +1,16 @@
+# NAME: Farfetch
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+payload:
+  - '+.farfetch-apps.com'
+  - '+.farfetch-contents.com'
+  - '+.farfetch.cn'
+  - '+.farfetch.com'
+  - '+.farfetch.com.cn'
+  - '+.farfetch.net'
+  - '+.farfetch.net.cn'
+  - '+.fflnk.net'

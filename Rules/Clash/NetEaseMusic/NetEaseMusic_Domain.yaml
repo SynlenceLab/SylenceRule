@@ -1,0 +1,21 @@
+# NAME: NetEaseMusic
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 9
+# IP-CIDR: 18
+# USER-AGENT: 2
+# TOTAL: 30
+# SOURCES: acl4ssr, fork
+payload:
+  - 'netease.ugcvideoss.ourdvs.com'
+  - '+.163yun.com'
+  - '+.api.iplay.163.com'
+  - '+.hz.netease.com'
+  - '+.mam.netease.com'
+  - '+.music.126.com'
+  - '+.music.126.net'
+  - '+.music.163.com'
+  - '+.music.163.com.163jiasu.com'
+  - '+.yun-app.net'

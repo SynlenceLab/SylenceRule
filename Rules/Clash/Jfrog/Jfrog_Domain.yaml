@@ -1,0 +1,13 @@
+# NAME: Jfrog
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 3
+# TOTAL: 4
+# SOURCES: dlc, fork
+payload:
+  - 'd29vzk4ow07wi7.cloudfront.net'
+  - '+.bintray.com'
+  - '+.jfrog.com'
+  - '+.jfrog.org'

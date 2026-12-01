@@ -1,0 +1,22 @@
+# NAME: TencentDev
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 15
+# TOTAL: 15
+# SOURCES: dlc
+HOST-SUFFIX,cnb.cool,TencentDev
+HOST-SUFFIX,cnb.space,TencentDev
+HOST-SUFFIX,coding.me,TencentDev
+HOST-SUFFIX,coding.net,TencentDev
+HOST-SUFFIX,openmidas.com,TencentDev
+HOST-SUFFIX,qq.design,TencentDev
+HOST-SUFFIX,qqgamedesign.com,TencentDev
+HOST-SUFFIX,tencent-cloud.cn,TencentDev
+HOST-SUFFIX,tencent-cloud.com,TencentDev
+HOST-SUFFIX,tencent.design,TencentDev
+HOST-SUFFIX,tencentcloud.com,TencentDev
+HOST-SUFFIX,tjstats.com,TencentDev
+HOST-SUFFIX,wegamedeveloper.com,TencentDev
+HOST-SUFFIX,weixinbridge.com,TencentDev
+HOST-SUFFIX,weui.io,TencentDev

@@ -1,0 +1,12 @@
+# NAME: Aamgame
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+HOST-SUFFIX,aamgame.com,Aamgame
+HOST-SUFFIX,aamgame.mobi,Aamgame
+HOST-SUFFIX,aamgame.net,Aamgame
+HOST-SUFFIX,aamsmart.com,Aamgame
+HOST-SUFFIX,singworld.net,Aamgame

@@ -1,0 +1,29 @@
+# NAME: Line
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 20
+# IP-CIDR: 16
+# TOTAL: 36
+# SOURCES: acl4ssr, dlc, fork
+payload:
+  - '+.gcld-line.com'
+  - '+.lin.ee'
+  - '+.line-apps-beta.com'
+  - '+.line-apps-rc.com'
+  - '+.line-apps.com'
+  - '+.line-beta.me'
+  - '+.line-cdn.net'
+  - '+.line-scdn.net'
+  - '+.line.biz'
+  - '+.line.me'
+  - '+.linecorp.com'
+  - '+.linefriends.com'
+  - '+.linefriends.com.tw'
+  - '+.linegame.jp'
+  - '+.linemobile.com'
+  - '+.linemyshop.com'
+  - '+.lineshoppingseller.com'
+  - '+.linetv.tw'
+  - '+.naver.jp'
+  - '+.nhncorp.jp'

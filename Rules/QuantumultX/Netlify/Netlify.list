@@ -1,0 +1,18 @@
+# NAME: Netlify
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 3
+# HOST-SUFFIX: 7
+# TOTAL: 10
+# SOURCES: dlc
+HOST,acd89244c803f7181.awsglobalaccelerator.com,Netlify
+HOST,afa7f374f51cc8991.awsglobalaccelerator.com,Netlify
+HOST,d33wubrfki0l68.cloudfront.net,Netlify
+HOST-SUFFIX,bitballoon.com,Netlify
+HOST-SUFFIX,netlify.app,Netlify
+HOST-SUFFIX,netlify.com,Netlify
+HOST-SUFFIX,netlifydns.com,Netlify
+HOST-SUFFIX,netlifystatus.com,Netlify
+HOST-SUFFIX,netlifyusercontent.com,Netlify
+HOST-SUFFIX,ntl.fyi,Netlify

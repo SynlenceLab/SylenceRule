@@ -1,0 +1,9 @@
+# NAME: MQ
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 113
+# IP-CIDR6: 62
+# TOTAL: 175
+# SOURCES: geoip
+payload:

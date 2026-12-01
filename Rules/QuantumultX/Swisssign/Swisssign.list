@@ -1,0 +1,38 @@
+# NAME: Swisssign
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 31
+# TOTAL: 31
+# SOURCES: dlc
+HOST-SUFFIX,digital-id.ch,Swisssign
+HOST-SUFFIX,digitalid.ch,Swisssign
+HOST-SUFFIX,managed-pki.ch,Swisssign
+HOST-SUFFIX,managed-pki.de,Swisssign
+HOST-SUFFIX,pki-post.ch,Swisssign
+HOST-SUFFIX,pki-posta.ch,Swisssign
+HOST-SUFFIX,pki-poste.ch,Swisssign
+HOST-SUFFIX,root-signing.ch,Swisssign
+HOST-SUFFIX,rootsigning.com,Swisssign
+HOST-SUFFIX,ssl-certificate.ch,Swisssign
+HOST-SUFFIX,swissid.ch,Swisssign
+HOST-SUFFIX,swissign.com,Swisssign
+HOST-SUFFIX,swissign.li,Swisssign
+HOST-SUFFIX,swisssign-group.ch,Swisssign
+HOST-SUFFIX,swisssign-group.com,Swisssign
+HOST-SUFFIX,swisssign-group.li,Swisssign
+HOST-SUFFIX,swisssign.ch,Swisssign
+HOST-SUFFIX,swisssign.com,Swisssign
+HOST-SUFFIX,swisssign.li,Swisssign
+HOST-SUFFIX,swisssign.net,Swisssign
+HOST-SUFFIX,swisssign.org,Swisssign
+HOST-SUFFIX,swisssigner.ch,Swisssign
+HOST-SUFFIX,swisssigner.com,Swisssign
+HOST-SUFFIX,swisssigngroup.ch,Swisssign
+HOST-SUFFIX,swisssigngroup.com,Swisssign
+HOST-SUFFIX,swissstick.com,Swisssign
+HOST-SUFFIX,swisstsa.ch,Swisssign
+HOST-SUFFIX,swisstsa.li,Swisssign
+HOST-SUFFIX,trustdoc.ch,Swisssign
+HOST-SUFFIX,trustsign.ch,Swisssign
+HOST-SUFFIX,zert.ch,Swisssign

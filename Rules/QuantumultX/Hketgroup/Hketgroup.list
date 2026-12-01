@@ -1,0 +1,20 @@
+# NAME: Hketgroup
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+HOST-SUFFIX,apexprint.com.hk,Hketgroup
+HOST-SUFFIX,eprc.com.hk,Hketgroup
+HOST-SUFFIX,etbc.com.hk,Hketgroup
+HOST-SUFFIX,etnet.com.cn,Hketgroup
+HOST-SUFFIX,etnet.com.hk,Hketgroup
+HOST-SUFFIX,etnetchina.com.cn,Hketgroup
+HOST-SUFFIX,etpress.com.hk,Hketgroup
+HOST-SUFFIX,ettrade.com.hk,Hketgroup
+HOST-SUFFIX,etwealth.com,Hketgroup
+HOST-SUFFIX,hket.com,Hketgroup
+HOST-SUFFIX,hketgroup.com,Hketgroup
+HOST-SUFFIX,ulifestyle.com.hk,Hketgroup
+HOST-SUFFIX,umagazine.com.hk,Hketgroup

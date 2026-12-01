@@ -1,0 +1,16 @@
+# NAME: Chinabroadnet
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+HOST-SUFFIX,10099.com.cn,Chinabroadnet
+HOST-SUFFIX,ahitv.com,Chinabroadnet
+HOST-SUFFIX,cbn.cn,Chinabroadnet
+HOST-SUFFIX,cqccn.com,Chinabroadnet
+HOST-SUFFIX,gcable.com.cn,Chinabroadnet
+HOST-SUFFIX,isxtv.com,Chinabroadnet
+HOST-SUFFIX,mnc015.mcc460.pub.3gppnetwork.org,Chinabroadnet
+HOST-SUFFIX,sc96655.com,Chinabroadnet
+HOST-SUFFIX,sdgdwljt.com,Chinabroadnet

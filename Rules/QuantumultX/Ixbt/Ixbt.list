@@ -1,0 +1,16 @@
+# NAME: Ixbt
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+HOST-SUFFIX,ixbt.com,Ixbt
+HOST-SUFFIX,ixbt.games,Ixbt
+HOST-SUFFIX,ixbt.market,Ixbt
+HOST-SUFFIX,ixbt.media,Ixbt
+HOST-SUFFIX,ixbt.pro,Ixbt
+HOST-SUFFIX,ixbt.ru,Ixbt
+HOST-SUFFIX,ixbt.shop,Ixbt
+HOST-SUFFIX,ixbt.site,Ixbt
+HOST-SUFFIX,ixbt.video,Ixbt

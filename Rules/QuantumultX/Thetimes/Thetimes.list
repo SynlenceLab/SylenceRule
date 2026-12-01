@@ -1,0 +1,16 @@
+# NAME: Thetimes
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+HOST-SUFFIX,driving.co.uk,Thetimes
+HOST-SUFFIX,mytimesplus.co.uk,Thetimes
+HOST-SUFFIX,sportswomanoftheyear.co.uk,Thetimes
+HOST-SUFFIX,sportswomenoftheyear.co.uk,Thetimes
+HOST-SUFFIX,the-tls.co.uk,Thetimes
+HOST-SUFFIX,thesundaytimes.co.uk,Thetimes
+HOST-SUFFIX,thetimes.co.uk,Thetimes
+HOST-SUFFIX,thetimes.ie,Thetimes
+HOST-SUFFIX,timesmembership.com,Thetimes

@@ -1,9 +1,10 @@
 # NAME: Rarbg
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:47
-# DOMAIN-SUFFIX: 22
-# TOTAL: 22
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 23
+# TOTAL: 23
+# SOURCES: dlc, fork
 payload:
   - DOMAIN-SUFFIX,dyncdn.me
   - DOMAIN-SUFFIX,proxyrarbg.org
@@ -26,4 +27,5 @@ payload:
   - DOMAIN-SUFFIX,rarbgto.org
   - DOMAIN-SUFFIX,rarbgunblock.com
   - DOMAIN-SUFFIX,rarbgunblock.org
+  - DOMAIN-SUFFIX,rarbgunblocked.org
   - DOMAIN-SUFFIX,rarbgway.org

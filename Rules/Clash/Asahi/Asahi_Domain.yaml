@@ -1,0 +1,16 @@
+# NAME: Asahi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 6
+# TOTAL: 7
+# SOURCES: dlc, fork
+payload:
+  - 'asahishimbun.sc.omtrdc.net'
+  - '+.aiasahi.jp'
+  - '+.asagaku.com'
+  - '+.asahi.com'
+  - '+.asahicom.jp'
+  - '+.asakonet.co.jp'
+  - '+.nikkansports.com'

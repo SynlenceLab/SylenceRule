@@ -1,0 +1,19 @@
+# NAME: Fluxer
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc
+payload:
+  - '+.fluxer.app'
+  - '+.fluxer.com'
+  - '+.fluxer.dev'
+  - '+.fluxer.gg'
+  - '+.fluxer.gift'
+  - '+.fluxer.media'
+  - '+.fluxer.tools'
+  - '+.fluxerapp.com'
+  - '+.fluxerstatic.com'
+  - '+.fluxerstatus.com'
+  - '+.fluxerusercontent.com'

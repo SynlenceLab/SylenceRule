@@ -1,0 +1,9 @@
+# NAME: GU
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 123
+# IP-CIDR6: 222
+# TOTAL: 345
+# SOURCES: geoip
+payload:

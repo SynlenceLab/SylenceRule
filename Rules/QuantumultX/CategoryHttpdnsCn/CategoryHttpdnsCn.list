@@ -1,0 +1,56 @@
+# NAME: CategoryHttpdnsCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 49
+# TOTAL: 49
+# SOURCES: dlc
+HOST-SUFFIX,apidns.kwd.inkuai.com,CategoryHttpdnsCn
+HOST-SUFFIX,dns.iqiyi.com,CategoryHttpdnsCn
+HOST-SUFFIX,dns.jd.com,CategoryHttpdnsCn
+HOST-SUFFIX,dns.qiyipic.iqiyi.com,CategoryHttpdnsCn
+HOST-SUFFIX,dns.weibo.cn,CategoryHttpdnsCn
+HOST-SUFFIX,dns.weixin.qq.com,CategoryHttpdnsCn
+HOST-SUFFIX,dns.weixin.qq.com.cn,CategoryHttpdnsCn
+HOST-SUFFIX,doh.iqiyi.com,CategoryHttpdnsCn
+HOST-SUFFIX,doh.ptqy.gitv.tv,CategoryHttpdnsCn
+HOST-SUFFIX,dotserver.douyucdn.cn,CategoryHttpdnsCn
+HOST-SUFFIX,hdns.ksyun.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns-api.aliyuncs.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns-browser.platform.dbankcloud.cn,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns-sc.aliyuncs.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns-sdk.n.netease.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns.alicdn.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns.baidu.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns.baidubce.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns.bcelive.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns.bilivideo.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns.browser.miui.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns.c.cdnhwc2.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns.cctv.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns.danuoyi.tbcache.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns.gslb.yy.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns.huaweicloud.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns.kg.qq.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns.kwd.inkuai.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns.meituan.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns.music.163.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns.n.netease.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns.n.shifen.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns.ocloud.heytapmobi.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns.ocloud.oppomobile.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns.platform.dbankcloud.cn,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns.platform.dbankcloud.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns.pro,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns.push.heytapmobi.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns.push.oppomobile.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns.volcengineapi.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns.yunxindns.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns.zhihu.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns.zybang.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdns1.cc.cdnhwc5.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdnsmultiapivip.meituan.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpdnsvip.meituan.com,CategoryHttpdnsCn
+HOST-SUFFIX,httpsdns.baidu.com,CategoryHttpdnsCn
+HOST-SUFFIX,lofter.httpdns.c.163.com,CategoryHttpdnsCn
+HOST-SUFFIX,music.httpdns.c.163.com,CategoryHttpdnsCn

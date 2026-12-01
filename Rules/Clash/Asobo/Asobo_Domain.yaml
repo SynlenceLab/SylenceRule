@@ -1,0 +1,12 @@
+# NAME: Asobo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 2
+# TOTAL: 3
+# SOURCES: dlc
+payload:
+  - 'flightsimulator.azureedge.net'
+  - '+.asobostudio.com'
+  - '+.flightsimulator.com'

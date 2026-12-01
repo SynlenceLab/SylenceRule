@@ -1,0 +1,47 @@
+# NAME: Globo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 40
+# TOTAL: 40
+# SOURCES: dlc
+HOST-SUFFIX,autoesporte.com,Globo
+HOST-SUFFIX,autoesporte.com.br,Globo
+HOST-SUFFIX,bhfm.com.br,Globo
+HOST-SUFFIX,cartola.com.br,Globo
+HOST-SUFFIX,cbn.com.br,Globo
+HOST-SUFFIX,epoca.com.br,Globo
+HOST-SUFFIX,epocanegocios.com.br,Globo
+HOST-SUFFIX,g1.com.br,Globo
+HOST-SUFFIX,globo.com,Globo
+HOST-SUFFIX,globo.com.br,Globo
+HOST-SUFFIX,globoplay.com,Globo
+HOST-SUFFIX,globoplay.com.br,Globo
+HOST-SUFFIX,globoradio.com.br,Globo
+HOST-SUFFIX,globoreporter.com.br,Globo
+HOST-SUFFIX,globorural.com.br,Globo
+HOST-SUFFIX,gshow.com,Globo
+HOST-SUFFIX,gshow.com.br,Globo
+HOST-SUFFIX,infoglobo.com.br,Globo
+HOST-SUFFIX,oghost.com.br,Globo
+HOST-SUFFIX,oglobo.com.br,Globo
+HOST-SUFFIX,pegn.com,Globo
+HOST-SUFFIX,pegn.com.br,Globo
+HOST-SUFFIX,radioglobo.com.br,Globo
+HOST-SUFFIX,revistaepoca.com,Globo
+HOST-SUFFIX,revistaepoca.com.br,Globo
+HOST-SUFFIX,revistagalileu.com.br,Globo
+HOST-SUFFIX,revistapegn.com,Globo
+HOST-SUFFIX,revistapegn.com.br,Globo
+HOST-SUFFIX,revistaquem.com.br,Globo
+HOST-SUFFIX,revistavalor.com.br,Globo
+HOST-SUFFIX,sgr.com.br,Globo
+HOST-SUFFIX,techtudo.com,Globo
+HOST-SUFFIX,techtudo.com.br,Globo
+HOST-SUFFIX,umsoplaneta.com,Globo
+HOST-SUFFIX,umsoplaneta.com.br,Globo
+HOST-SUFFIX,valor.com.br,Globo
+HOST-SUFFIX,valoreconomico.com.br,Globo
+HOST-SUFFIX,valorinveste.com,Globo
+HOST-SUFFIX,valorinveste.com.br,Globo
+HOST-SUFFIX,xuxaverso.com.br,Globo

@@ -1,9 +1,10 @@
 # NAME: Cisco
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:43
-# HOST-SUFFIX: 118
-# TOTAL: 118
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 121
+# TOTAL: 121
+# SOURCES: dlc, fork
 HOST-SUFFIX,academynetriders.com,Cisco
 HOST-SUFFIX,app-dynamics.com,Cisco
 HOST-SUFFIX,appdynamics.co.uk,Cisco
@@ -90,15 +91,18 @@ HOST-SUFFIX,netacad.net,Cisco
 HOST-SUFFIX,network-auth.cn,Cisco
 HOST-SUFFIX,observable.net,Cisco
 HOST-SUFFIX,obsrvbl.com,Cisco
+HOST-SUFFIX,opendns.com,Cisco
 HOST-SUFFIX,parstream.com,Cisco
 HOST-SUFFIX,parstream.net,Cisco
 HOST-SUFFIX,parstream.org,Cisco
 HOST-SUFFIX,services-exchange.com,Cisco
+HOST-SUFFIX,splunk.com,Cisco
 HOST-SUFFIX,static-cisco.com,Cisco
 HOST-SUFFIX,tail-f.com,Cisco
 HOST-SUFFIX,tailf.com,Cisco
 HOST-SUFFIX,tandberg-china.com,Cisco
 HOST-SUFFIX,tandberg.com,Cisco
+HOST-SUFFIX,umbrella.com,Cisco
 HOST-SUFFIX,versly.com,Cisco
 HOST-SUFFIX,videochampion.com,Cisco
 HOST-SUFFIX,virtuata.com,Cisco

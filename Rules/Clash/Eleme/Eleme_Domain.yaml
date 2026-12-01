@@ -1,0 +1,23 @@
+# NAME: Eleme
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 15
+# TOTAL: 15
+# SOURCES: dlc, fork
+payload:
+  - '+.doservice.com'
+  - '+.ele.me'
+  - '+.ele.to'
+  - '+.eleme.cn'
+  - '+.eleme.com.cn'
+  - '+.eleme.io'
+  - '+.elemecdn.cn'
+  - '+.elemecdn.com'
+  - '+.elenet.me'
+  - '+.fengniaojipei.net'
+  - '+.fengniaopaotui.cn'
+  - '+.fengniaozhongbao.cn'
+  - '+.xingxuanwaimai.com'
+  - '+.xyzele.com'
+  - '+.youcaishop.cn'

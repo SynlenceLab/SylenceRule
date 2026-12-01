@@ -1,0 +1,20 @@
+# NAME: HoYoverse
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc, fork
+payload:
+  - '+.genshinimpact.com'
+  - '+.honkaiimpact3.com'
+  - '+.honkaistarrail.com'
+  - '+.hoyo.link'
+  - '+.hoyolab.com'
+  - '+.hoyoverse.com'
+  - '+.juequling.com'
+  - '+.n0vadesktop.com'
+  - '+.starrails.com'
+  - '+.themisweeps.com'
+  - '+.yuanshen.com'
+  - '+.zenlesszonezero.com'

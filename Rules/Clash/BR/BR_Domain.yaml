@@ -1,0 +1,9 @@
+# NAME: BR
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 11320
+# IP-CIDR6: 11128
+# TOTAL: 22448
+# SOURCES: geoip
+payload:

@@ -1,0 +1,22 @@
+# NAME: Ifast
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc
+payload:
+  - '+.fsmone.com'
+  - '+.fsmone.com.hk'
+  - '+.fsmone.com.my'
+  - '+.fundsupermart.com'
+  - '+.ifastcapital.com.my'
+  - '+.ifastcorp.com'
+  - '+.ifastfinancial.co.in'
+  - '+.ifastfinancial.com.hk'
+  - '+.ifastgb.com'
+  - '+.ifastgp.com'
+  - '+.ifastgp.com.hk'
+  - '+.ifastnetwork.com'
+  - '+.ifastps.com.cn'
+  - '+.ifasttv.com'

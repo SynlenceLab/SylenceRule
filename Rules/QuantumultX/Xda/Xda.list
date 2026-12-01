@@ -1,0 +1,11 @@
+# NAME: Xda
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+HOST-SUFFIX,xda-cdn.com,Xda
+HOST-SUFFIX,xda-developers.com,Xda
+HOST-SUFFIX,xdaforums.com,Xda
+HOST-SUFFIX,xdaimages.com,Xda

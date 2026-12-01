@@ -1,0 +1,9 @@
+# NAME: DJ
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 48
+# IP-CIDR6: 179
+# TOTAL: 227
+# SOURCES: geoip
+payload:

@@ -1,0 +1,18 @@
+# NAME: 6park
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc, fork
+DOMAIN-SUFFIX,6park.com
+DOMAIN-SUFFIX,6park.com,6park
+DOMAIN-SUFFIX,6parkbbs.com
+DOMAIN-SUFFIX,6parkbbs.com,6park
+DOMAIN-SUFFIX,6parknews.com
+DOMAIN-SUFFIX,6parknews.com,6park
+DOMAIN-SUFFIX,cool18.com
+DOMAIN-SUFFIX,cool18.com,6park
+DOMAIN-SUFFIX,parkvv.com
+DOMAIN-SUFFIX,popo8.com
+DOMAIN-SUFFIX,xwbo.com

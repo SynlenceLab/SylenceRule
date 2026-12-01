@@ -1,0 +1,21 @@
+# NAME: Dnspod
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc
+HOST-SUFFIX,dns.pub,Dnspod
+HOST-SUFFIX,dnsapi.cn,Dnspod
+HOST-SUFFIX,dnspod.cn,Dnspod
+HOST-SUFFIX,dnspod.com,Dnspod
+HOST-SUFFIX,dnspod.com.cn,Dnspod
+HOST-SUFFIX,dnspod.mobi,Dnspod
+HOST-SUFFIX,dnspod.net,Dnspod
+HOST-SUFFIX,dnspod.org,Dnspod
+HOST-SUFFIX,dnsv2.com,Dnspod
+HOST-SUFFIX,dnsv3.com,Dnspod
+HOST-SUFFIX,dnsv4.com,Dnspod
+HOST-SUFFIX,dnsv5.com,Dnspod
+HOST-SUFFIX,doh.pub,Dnspod
+HOST-SUFFIX,dot.pub,Dnspod

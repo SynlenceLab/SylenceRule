@@ -1,0 +1,29 @@
+# NAME: Shopee
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 21
+# TOTAL: 21
+# SOURCES: dlc, fork
+payload:
+  - '+.shopee.cl'
+  - '+.shopee.cn'
+  - '+.shopee.co.id'
+  - '+.shopee.co.th'
+  - '+.shopee.com'
+  - '+.shopee.com.br'
+  - '+.shopee.com.co'
+  - '+.shopee.com.mx'
+  - '+.shopee.com.my'
+  - '+.shopee.es'
+  - '+.shopee.fr'
+  - '+.shopee.id'
+  - '+.shopee.in'
+  - '+.shopee.io'
+  - '+.shopee.ph'
+  - '+.shopee.sg'
+  - '+.shopee.tw'
+  - '+.shopee.vn'
+  - '+.shopeemobile.com'
+  - '+.shopeesz.com'
+  - '+.shp.ee'

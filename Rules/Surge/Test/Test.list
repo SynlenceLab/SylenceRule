@@ -1,0 +1,10 @@
+# NAME: Test
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 1
+# IP-CIDR: 1
+# TOTAL: 2
+# SOURCES: dlc, geoip
+DOMAIN,test.example.com
+IP-CIDR,127.0.0.0/8,no-resolve

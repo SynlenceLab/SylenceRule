@@ -1,0 +1,12 @@
+# NAME: Redtube
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+HOST-SUFFIX,livehdcams.com,Redtube
+HOST-SUFFIX,rdtcdn.com,Redtube
+HOST-SUFFIX,redtube.com,Redtube
+HOST-SUFFIX,redtube.com.br,Redtube
+HOST-SUFFIX,redtubepremium.com,Redtube

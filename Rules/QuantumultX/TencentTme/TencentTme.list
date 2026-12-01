@@ -1,0 +1,39 @@
+# NAME: TencentTme
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 32
+# TOTAL: 32
+# SOURCES: dlc
+HOST-SUFFIX,97ting.com,TencentTme
+HOST-SUFFIX,fanxingliveshow.com,TencentTme
+HOST-SUFFIX,kg.qq.com,TencentTme
+HOST-SUFFIX,kgimg.com,TencentTme
+HOST-SUFFIX,kglink.cn,TencentTme
+HOST-SUFFIX,koowo.cn,TencentTme
+HOST-SUFFIX,koowo.com,TencentTme
+HOST-SUFFIX,ktv.com,TencentTme
+HOST-SUFFIX,kugoo.com,TencentTme
+HOST-SUFFIX,kugou.com,TencentTme
+HOST-SUFFIX,kugou.net,TencentTme
+HOST-SUFFIX,kugouaudio.com,TencentTme
+HOST-SUFFIX,kugouipv6.com,TencentTme
+HOST-SUFFIX,kugoukid.com,TencentTme
+HOST-SUFFIX,kugouliveshow.com,TencentTme
+HOST-SUFFIX,kugouringtone.com,TencentTme
+HOST-SUFFIX,kugousenior.com,TencentTme
+HOST-SUFFIX,kugoustore.com,TencentTme
+HOST-SUFFIX,kugouvoice.com,TencentTme
+HOST-SUFFIX,kugouyouth.com,TencentTme
+HOST-SUFFIX,kuwo.cn,TencentTme
+HOST-SUFFIX,lrts.me,TencentTme
+HOST-SUFFIX,mting.info,TencentTme
+HOST-SUFFIX,music.qq.com,TencentTme
+HOST-SUFFIX,qqmusic.com,TencentTme
+HOST-SUFFIX,tencentmusic.com,TencentTme
+HOST-SUFFIX,tingmall.com,TencentTme
+HOST-SUFFIX,ultimatemusic.cn,TencentTme
+HOST-SUFFIX,wting.info,TencentTme
+HOST-SUFFIX,ximalaya.com,TencentTme
+HOST-SUFFIX,xmcdn.com,TencentTme
+HOST-SUFFIX,y.qq.com,TencentTme

@@ -1,0 +1,9 @@
+# NAME: MX
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 4563
+# IP-CIDR6: 973
+# TOTAL: 5536
+# SOURCES: geoip
+payload:

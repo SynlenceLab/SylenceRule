@@ -1,0 +1,9 @@
+# NAME: SH
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 5
+# IP-CIDR6: 50
+# TOTAL: 55
+# SOURCES: geoip
+payload:

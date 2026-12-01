@@ -1,0 +1,13 @@
+# NAME: Jkf
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+payload:
+  - '+.jkf.net'
+  - '+.jkface.net'
+  - '+.jkforum.net'
+  - '+.jr24h.com'
+  - '+.jvid.com'

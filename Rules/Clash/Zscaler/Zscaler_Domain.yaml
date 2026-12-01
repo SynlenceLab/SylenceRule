@@ -1,0 +1,25 @@
+# NAME: Zscaler
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 17
+# TOTAL: 17
+# SOURCES: dlc
+payload:
+  - '+.securecloudtransformation.com'
+  - '+.securitypreview.com'
+  - '+.threatlabz.com'
+  - '+.zdxbeta.net'
+  - '+.zdxcloud.net'
+  - '+.zpagov.net'
+  - '+.zpath.com'
+  - '+.zscaler.com'
+  - '+.zscaler.jp'
+  - '+.zscaler.net'
+  - '+.zscalerbeta.net'
+  - '+.zscalergov.net'
+  - '+.zscalerone.net'
+  - '+.zscalershift.com'
+  - '+.zscalerthree.net'
+  - '+.zscalertwo.net'
+  - '+.zscloud.net'

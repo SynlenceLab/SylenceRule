@@ -1,0 +1,31 @@
+# NAME: Netcup
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 24
+# TOTAL: 24
+# SOURCES: dlc
+HOST-SUFFIX,bestsrv.de,Netcup
+HOST-SUFFIX,customercontrolpanel.de,Netcup
+HOST-SUFFIX,dnsserver1.de,Netcup
+HOST-SUFFIX,dnsserver2.de,Netcup
+HOST-SUFFIX,goodsrv.de,Netcup
+HOST-SUFFIX,happysrv.de,Netcup
+HOST-SUFFIX,hotsrv.de,Netcup
+HOST-SUFFIX,luckysrv.de,Netcup
+HOST-SUFFIX,megasrv.de,Netcup
+HOST-SUFFIX,netcup-news.de,Netcup
+HOST-SUFFIX,netcup-sonderangebote.de,Netcup
+HOST-SUFFIX,netcup-wiki.de,Netcup
+HOST-SUFFIX,netcup.cafe,Netcup
+HOST-SUFFIX,netcup.com,Netcup
+HOST-SUFFIX,netcup.de,Netcup
+HOST-SUFFIX,netcup.eu,Netcup
+HOST-SUFFIX,netcup.net,Netcup
+HOST-SUFFIX,nicesrv.de,Netcup
+HOST-SUFFIX,powersrv.de,Netcup
+HOST-SUFFIX,quicksrv.de,Netcup
+HOST-SUFFIX,servercontrolpanel.de,Netcup
+HOST-SUFFIX,supersrv.de,Netcup
+HOST-SUFFIX,ultrasrv.de,Netcup
+HOST-SUFFIX,yourvserver.net,Netcup

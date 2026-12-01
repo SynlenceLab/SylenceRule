@@ -1,0 +1,14 @@
+# NAME: Gismeteo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+HOST-SUFFIX,gismeteo.by,Gismeteo
+HOST-SUFFIX,gismeteo.com,Gismeteo
+HOST-SUFFIX,gismeteo.net,Gismeteo
+HOST-SUFFIX,gismeteo.ru,Gismeteo
+HOST-SUFFIX,gismeteo.st,Gismeteo
+HOST-SUFFIX,meteofor.com,Gismeteo
+HOST-SUFFIX,meteofor.st,Gismeteo

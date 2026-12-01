@@ -1,0 +1,15 @@
+# NAME: Libgen
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+HOST-SUFFIX,gen.lib.rus.ec,Libgen
+HOST-SUFFIX,libgen.fun,Libgen
+HOST-SUFFIX,libgen.is,Libgen
+HOST-SUFFIX,libgen.life,Libgen
+HOST-SUFFIX,libgen.me,Libgen
+HOST-SUFFIX,libgen.rs,Libgen
+HOST-SUFFIX,libgen.st,Libgen
+HOST-SUFFIX,library.lol,Libgen

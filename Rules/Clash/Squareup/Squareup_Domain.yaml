@@ -1,0 +1,20 @@
+# NAME: Squareup
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc
+payload:
+  - '+.cash.app'
+  - '+.cashbycashapp.com'
+  - '+.gosq.co'
+  - '+.gosq.com'
+  - '+.issquaredown.com'
+  - '+.issquareup.com'
+  - '+.mkt.com'
+  - '+.sellercommunity.com'
+  - '+.squarecapital.com'
+  - '+.squarecdn.com'
+  - '+.squarecloudservices.com'
+  - '+.squareup.com'

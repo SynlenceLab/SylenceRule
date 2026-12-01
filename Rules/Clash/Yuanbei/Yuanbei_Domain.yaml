@@ -1,0 +1,13 @@
+# NAME: Yuanbei
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+payload:
+  - '+.i2oo.cn'
+  - '+.laoban100.com'
+  - '+.shengyi.ai'
+  - '+.shengyizhuanjia.com'
+  - '+.yuanbei.biz'

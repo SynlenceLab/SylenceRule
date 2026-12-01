@@ -1,0 +1,24 @@
+# NAME: Steamregioncheck
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 17
+# TOTAL: 17
+# SOURCES: acl4ssr
+HOST,ext1-hkg1.steamserver.net,Steamregioncheck
+HOST,ext1-lax1.steamserver.net,Steamregioncheck
+HOST,ext1-sgp1.steamserver.net,Steamregioncheck
+HOST,ext1-tyo3.steamserver.net,Steamregioncheck
+HOST,ext2-hkg1.steamserver.net,Steamregioncheck
+HOST,ext2-lax1.steamserver.net,Steamregioncheck
+HOST,ext2-sgp1.steamserver.net,Steamregioncheck
+HOST,ext2-tyo3.steamserver.net,Steamregioncheck
+HOST,ext3-hkg1.steamserver.net,Steamregioncheck
+HOST,ext3-sgp1.steamserver.net,Steamregioncheck
+HOST,ext3-tyo3.steamserver.net,Steamregioncheck
+HOST,ext4-hkg1.steamserver.net,Steamregioncheck
+HOST,ext4-sgp1.steamserver.net,Steamregioncheck
+HOST,ext4-tyo3.steamserver.net,Steamregioncheck
+HOST,ext5-hkg1.steamserver.net,Steamregioncheck
+HOST,ext6-hkg1.steamserver.net,Steamregioncheck
+HOST,ext7-hkg1.steamserver.net,Steamregioncheck

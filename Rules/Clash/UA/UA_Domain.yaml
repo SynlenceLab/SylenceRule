@@ -1,0 +1,9 @@
+# NAME: UA
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 4201
+# IP-CIDR6: 2325
+# TOTAL: 6526
+# SOURCES: geoip
+payload:

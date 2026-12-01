@@ -1,0 +1,52 @@
+# NAME: FacebookDev
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 1
+# HOST-SUFFIX: 43
+# TOTAL: 44
+# SOURCES: dlc
+HOST,developers.facebook.com,FacebookDev
+HOST-SUFFIX,accountkit.com,FacebookDev
+HOST-SUFFIX,atscaleconference.com,FacebookDev
+HOST-SUFFIX,botorch.org,FacebookDev
+HOST-SUFFIX,buck.build,FacebookDev
+HOST-SUFFIX,buckbuild.com,FacebookDev
+HOST-SUFFIX,componentkit.org,FacebookDev
+HOST-SUFFIX,draftjs.org,FacebookDev
+HOST-SUFFIX,f8.com,FacebookDev
+HOST-SUFFIX,facebookappcenter.info,FacebookDev
+HOST-SUFFIX,facebookappcenter.net,FacebookDev
+HOST-SUFFIX,facebookappcenter.org,FacebookDev
+HOST-SUFFIX,facebookconnect.com,FacebookDev
+HOST-SUFFIX,facebookdevelopergarage.com,FacebookDev
+HOST-SUFFIX,faciometrics.com,FacebookDev
+HOST-SUFFIX,fasttext.cc,FacebookDev
+HOST-SUFFIX,fbf8.com,FacebookDev
+HOST-SUFFIX,fbinfer.com,FacebookDev
+HOST-SUFFIX,fblitho.com,FacebookDev
+HOST-SUFFIX,fbredex.com,FacebookDev
+HOST-SUFFIX,fbrell.com,FacebookDev
+HOST-SUFFIX,flow.dev,FacebookDev
+HOST-SUFFIX,flow.org,FacebookDev
+HOST-SUFFIX,flowtype.org,FacebookDev
+HOST-SUFFIX,frescolib.org,FacebookDev
+HOST-SUFFIX,hacklang.org,FacebookDev
+HOST-SUFFIX,hhvm.com,FacebookDev
+HOST-SUFFIX,makeitopen.com,FacebookDev
+HOST-SUFFIX,mcrouter.net,FacebookDev
+HOST-SUFFIX,mcrouter.org,FacebookDev
+HOST-SUFFIX,messengerdevelopers.com,FacebookDev
+HOST-SUFFIX,ogp.me,FacebookDev
+HOST-SUFFIX,opengraphprotocol.com,FacebookDev
+HOST-SUFFIX,opengraphprotocol.org,FacebookDev
+HOST-SUFFIX,parse.com,FacebookDev
+HOST-SUFFIX,pyrobot.org,FacebookDev
+HOST-SUFFIX,react.com,FacebookDev
+HOST-SUFFIX,reactjs.com,FacebookDev
+HOST-SUFFIX,reactjs.org,FacebookDev
+HOST-SUFFIX,recoiljs.org,FacebookDev
+HOST-SUFFIX,rocksdb.com,FacebookDev
+HOST-SUFFIX,rocksdb.net,FacebookDev
+HOST-SUFFIX,rocksdb.org,FacebookDev
+HOST-SUFFIX,yogalayout.com,FacebookDev

@@ -1,0 +1,24 @@
+# NAME: Kanzhongguo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: dlc
+payload:
+  - '+.es-visiontimes.com'
+  - '+.kannewyork.com'
+  - '+.kanzhongguo.com'
+  - '+.kanzhongguo.eu'
+  - '+.secretchina.com'
+  - '+.trithucvn.net'
+  - '+.trithucvn.org'
+  - '+.vct.news'
+  - '+.visiontimes.com'
+  - '+.visiontimes.de'
+  - '+.visiontimes.fr'
+  - '+.visiontimes.it'
+  - '+.visiontimes.net'
+  - '+.visiontimesjp.com'
+  - '+.vtvan.com'
+  - '+.watchinese.com'

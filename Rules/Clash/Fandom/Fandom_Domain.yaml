@@ -1,0 +1,21 @@
+# NAME: Fandom
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 11
+# TOTAL: 12
+# SOURCES: dlc
+payload:
+  - 'fandom.zendesk.com'
+  - '+.cortexrpg.com'
+  - '+.cursecdn.com'
+  - '+.dndbeyond.com'
+  - '+.fanatical.com'
+  - '+.fandom.com'
+  - '+.futhead.com'
+  - '+.gamepedia.com'
+  - '+.muthead.com'
+  - '+.wikia.com'
+  - '+.wikia.nocookie.net'
+  - '+.wikia.org'

@@ -1,0 +1,19 @@
+# NAME: Picacg
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc, fork
+payload:
+  - '+.bikaa.xyz'
+  - '+.bikac.xyz'
+  - '+.bikaios.xyz'
+  - '+.diwodiwo.xyz'
+  - '+.manhuabika.com'
+  - '+.picacgp.com'
+  - '+.picacgy.com'
+  - '+.picacn.xyz'
+  - '+.picacomic.com'
+  - '+.picacomic.xyz'
+  - '+.wikawika.xyz'

@@ -1,0 +1,19 @@
+# NAME: GuiGuDongLi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: fork
+payload:
+  - '+.ciweekforum.com'
+  - '+.enet.com.cn'
+  - '+.enet16.cn'
+  - '+.enet16.com'
+  - '+.enet16.com.cn'
+  - '+.enet16.net'
+  - '+.enet369.com'
+  - '+.ezhu.cn'
+  - '+.ezhu.com'
+  - '+.mydor.com'
+  - '+.xingzhiheyi.com'

@@ -1,0 +1,29 @@
+# NAME: OneDrive
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-KEYWORD: 3
+# DOMAIN-SUFFIX: 19
+# PROCESS-NAME: 2
+# TOTAL: 24
+# SOURCES: acl4ssr, dlc, fork
+payload:
+  - '+.1drv.com'
+  - '+.1drv.ms'
+  - '+.livefilestore.com'
+  - '+.microsoftpersonalcontent.com'
+  - '+.oneclient.sfx.ms'
+  - '+.onedrive.co'
+  - '+.onedrive.co.uk'
+  - '+.onedrive.com'
+  - '+.onedrive.eu'
+  - '+.onedrive.live.com'
+  - '+.onedrive.net'
+  - '+.onedrive.org'
+  - '+.photos.live.com'
+  - '+.sharepoint.com'
+  - '+.sharepointonline.com'
+  - '+.skydrive.wns.windows.com'
+  - '+.spoprod-a.akamaihd.net'
+  - '+.storage.live.com'
+  - '+.storage.msn.com'

@@ -1,0 +1,20 @@
+# NAME: CategoryAndroidAppDownload
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 10
+# TOTAL: 11
+# SOURCES: dlc
+payload:
+  - 'apkmirror.disqus.com'
+  - '+.apkcombo.com'
+  - '+.apkmirror.com'
+  - '+.apkpure.com'
+  - '+.apkpure.net'
+  - '+.apkpures.xyz'
+  - '+.cdnpure.com'
+  - '+.pureapk.com'
+  - '+.uptodown.com'
+  - '+.utdstc.com'
+  - '+.winudf.com'

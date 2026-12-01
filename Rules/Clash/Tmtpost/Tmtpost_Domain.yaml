@@ -1,0 +1,16 @@
+# NAME: Tmtpost
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+payload:
+  - '+.72whys.com'
+  - '+.chaindd.com'
+  - '+.checkzeit.com'
+  - '+.tigeek.net.cn'
+  - '+.tivitv.com'
+  - '+.tmtpost.com'
+  - '+.tmtsmartlife.com'
+  - '+.tmtsmartrun.com'

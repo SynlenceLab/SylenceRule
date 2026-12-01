@@ -1,0 +1,18 @@
+# NAME: Sb
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 8
+# IP-CIDR: 26
+# IP-CIDR6: 209
+# TOTAL: 243
+# SOURCES: dlc, geoip
+payload:
+  - '+.dns.sb'
+  - '+.ip.gs'
+  - '+.ip.sb'
+  - '+.loli.net'
+  - '+.sb.sb'
+  - '+.sm.ms'
+  - '+.u.nu'
+  - '+.www.sb'

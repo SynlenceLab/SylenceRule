@@ -1,0 +1,14 @@
+# NAME: 4chan
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc, fork
+payload:
+  - '+.4cdn.org'
+  - '+.4cdn.org,4chan'
+  - '+.4chan.org'
+  - '+.4chan.org,4chan'
+  - '+.4channel.org'
+  - '+.4channel.org,4chan'

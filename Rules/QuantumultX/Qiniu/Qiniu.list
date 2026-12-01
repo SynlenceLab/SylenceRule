@@ -1,0 +1,17 @@
+# NAME: Qiniu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc
+HOST-SUFFIX,qbox.me,Qiniu
+HOST-SUFFIX,qiniu.com,Qiniu
+HOST-SUFFIX,qiniucdn.com,Qiniu
+HOST-SUFFIX,qiniudn.com,Qiniu
+HOST-SUFFIX,qiniudns.com,Qiniu
+HOST-SUFFIX,qiniup.com,Qiniu
+HOST-SUFFIX,qnsdk.com,Qiniu
+HOST-SUFFIX,qnssl.com,Qiniu
+HOST-SUFFIX,staticfile.net,Qiniu
+HOST-SUFFIX,staticfile.org,Qiniu

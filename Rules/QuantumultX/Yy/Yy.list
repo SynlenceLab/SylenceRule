@@ -1,0 +1,12 @@
+# NAME: Yy
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+HOST-SUFFIX,duowan.com,Yy
+HOST-SUFFIX,dwstatic.com,Yy
+HOST-SUFFIX,yy.com,Yy
+HOST-SUFFIX,yyeshop.cn,Yy
+HOST-SUFFIX,yystatic.com,Yy

@@ -1,0 +1,77 @@
+# NAME: CategoryAntivirus
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 2
+# HOST-SUFFIX: 67
+# TOTAL: 69
+# SOURCES: dlc
+HOST,epc-de-agent-proxy.germanywestcentral.cloudapp.azure.com,CategoryAntivirus
+HOST,eset-prod-ca48648d0ce7cadf.elb.eu-central-1.amazonaws.com,CategoryAntivirus
+HOST-SUFFIX,avast.com,CategoryAntivirus
+HOST-SUFFIX,avg.com,CategoryAntivirus
+HOST-SUFFIX,avira.com,CategoryAntivirus
+HOST-SUFFIX,bitdefender.com,CategoryAntivirus
+HOST-SUFFIX,clamwin.com,CategoryAntivirus
+HOST-SUFFIX,comodo.com,CategoryAntivirus
+HOST-SUFFIX,comodo.net,CategoryAntivirus
+HOST-SUFFIX,drweb-av.de,CategoryAntivirus
+HOST-SUFFIX,drweb-av.es,CategoryAntivirus
+HOST-SUFFIX,drweb-av.it,CategoryAntivirus
+HOST-SUFFIX,drweb-av.pl,CategoryAntivirus
+HOST-SUFFIX,drweb.by,CategoryAntivirus
+HOST-SUFFIX,drweb.cn,CategoryAntivirus
+HOST-SUFFIX,drweb.co.jp,CategoryAntivirus
+HOST-SUFFIX,drweb.com,CategoryAntivirus
+HOST-SUFFIX,drweb.fr,CategoryAntivirus
+HOST-SUFFIX,drweb.kz,CategoryAntivirus
+HOST-SUFFIX,drweb.ru,CategoryAntivirus
+HOST-SUFFIX,drweb.uz,CategoryAntivirus
+HOST-SUFFIX,e5.sk,CategoryAntivirus
+HOST-SUFFIX,eset.com,CategoryAntivirus
+HOST-SUFFIX,eset.eu,CategoryAntivirus
+HOST-SUFFIX,eset.sk,CategoryAntivirus
+HOST-SUFFIX,eset.systems,CategoryAntivirus
+HOST-SUFFIX,esetsoftware.com,CategoryAntivirus
+HOST-SUFFIX,f-secure.com,CategoryAntivirus
+HOST-SUFFIX,kaspersky-labs.com,CategoryAntivirus
+HOST-SUFFIX,kaspersky.be,CategoryAntivirus
+HOST-SUFFIX,kaspersky.ca,CategoryAntivirus
+HOST-SUFFIX,kaspersky.co.in,CategoryAntivirus
+HOST-SUFFIX,kaspersky.co.jp,CategoryAntivirus
+HOST-SUFFIX,kaspersky.co.kr,CategoryAntivirus
+HOST-SUFFIX,kaspersky.co.th,CategoryAntivirus
+HOST-SUFFIX,kaspersky.co.uk,CategoryAntivirus
+HOST-SUFFIX,kaspersky.co.za,CategoryAntivirus
+HOST-SUFFIX,kaspersky.com,CategoryAntivirus
+HOST-SUFFIX,kaspersky.com.au,CategoryAntivirus
+HOST-SUFFIX,kaspersky.com.br,CategoryAntivirus
+HOST-SUFFIX,kaspersky.com.cn,CategoryAntivirus
+HOST-SUFFIX,kaspersky.com.hk,CategoryAntivirus
+HOST-SUFFIX,kaspersky.com.pl,CategoryAntivirus
+HOST-SUFFIX,kaspersky.com.tr,CategoryAntivirus
+HOST-SUFFIX,kaspersky.com.tw,CategoryAntivirus
+HOST-SUFFIX,kaspersky.com.vn,CategoryAntivirus
+HOST-SUFFIX,kaspersky.cz,CategoryAntivirus
+HOST-SUFFIX,kaspersky.de,CategoryAntivirus
+HOST-SUFFIX,kaspersky.dk,CategoryAntivirus
+HOST-SUFFIX,kaspersky.dz,CategoryAntivirus
+HOST-SUFFIX,kaspersky.es,CategoryAntivirus
+HOST-SUFFIX,kaspersky.fi,CategoryAntivirus
+HOST-SUFFIX,kaspersky.fr,CategoryAntivirus
+HOST-SUFFIX,kaspersky.gr,CategoryAntivirus
+HOST-SUFFIX,kaspersky.it,CategoryAntivirus
+HOST-SUFFIX,kaspersky.kz,CategoryAntivirus
+HOST-SUFFIX,kaspersky.ma,CategoryAntivirus
+HOST-SUFFIX,kaspersky.my,CategoryAntivirus
+HOST-SUFFIX,kaspersky.nl,CategoryAntivirus
+HOST-SUFFIX,kaspersky.pt,CategoryAntivirus
+HOST-SUFFIX,kaspersky.ro,CategoryAntivirus
+HOST-SUFFIX,kaspersky.rs,CategoryAntivirus
+HOST-SUFFIX,kaspersky.ru,CategoryAntivirus
+HOST-SUFFIX,kaspersky.se,CategoryAntivirus
+HOST-SUFFIX,mcafee.com,CategoryAntivirus
+HOST-SUFFIX,norton.com,CategoryAntivirus
+HOST-SUFFIX,pandasecurity.com,CategoryAntivirus
+HOST-SUFFIX,symantec.com,CategoryAntivirus
+HOST-SUFFIX,symantecliveupdate.com,CategoryAntivirus

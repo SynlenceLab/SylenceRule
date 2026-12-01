@@ -1,0 +1,13 @@
+# NAME: Cambridge
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+HOST-SUFFIX,cam.ac.uk,Cambridge
+HOST-SUFFIX,cambridge.org,Cambridge
+HOST-SUFFIX,cambridgedigital.net,Cambridge
+HOST-SUFFIX,cambridgemaths.org,Cambridge
+HOST-SUFFIX,cambridgeschoolshakespeare.com,Cambridge
+HOST-SUFFIX,dlib.eastview.com,Cambridge

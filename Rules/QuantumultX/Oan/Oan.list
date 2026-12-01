@@ -1,0 +1,12 @@
+# NAME: Oan
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+HOST-SUFFIX,aweencore.com,Oan
+HOST-SUFFIX,awetv.com,Oan
+HOST-SUFFIX,herringnetwork.com,Oan
+HOST-SUFFIX,oanencore.com,Oan
+HOST-SUFFIX,oann.com,Oan

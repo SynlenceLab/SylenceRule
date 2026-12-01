@@ -1,0 +1,13 @@
+# NAME: ClubhouseIP
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 4
+# IP-CIDR: 84
+# TOTAL: 88
+# SOURCES: fork
+payload:
+  - 'ap-oversea-tls.agora.io'
+  - 'ap-oversea.agora.io'
+  - 'ap-oversea2.agora.io'
+  - 'report-oversea.agora.io'

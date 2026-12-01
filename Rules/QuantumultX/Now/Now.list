@@ -1,0 +1,13 @@
+# NAME: Now
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+HOST-SUFFIX,now-ashare.com,Now
+HOST-SUFFIX,now-tv.com,Now
+HOST-SUFFIX,now.com,Now
+HOST-SUFFIX,now.com.hk,Now
+HOST-SUFFIX,nowe.com,Now
+HOST-SUFFIX,nowe.hk,Now

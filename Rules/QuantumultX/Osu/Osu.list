@@ -1,0 +1,16 @@
+# NAME: Osu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 9
+# TOTAL: 9
+# SOURCES: dlc
+HOST,a.ppy.sh,Osu
+HOST,assets.ppy.sh,Osu
+HOST,c.ppy.sh,Osu
+HOST,lazer.ppy.sh,Osu
+HOST,m1.ppy.sh,Osu
+HOST,notify.ppy.sh,Osu
+HOST,osu.ppy.sh,Osu
+HOST,sentry.ppy.sh,Osu
+HOST,spectator.ppy.sh,Osu

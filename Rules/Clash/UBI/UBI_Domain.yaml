@@ -1,0 +1,13 @@
+# NAME: UBI
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: fork
+payload:
+  - '+.ubi.com'
+  - '+.ubisoft-orbit-savegames.s3.amazonaws.com'
+  - '+.ubisoft-uplay-savegames.s3.amazonaws.com'
+  - '+.ubisoft.com'
+  - '+.uplay.com'

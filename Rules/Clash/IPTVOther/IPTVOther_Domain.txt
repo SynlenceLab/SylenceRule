@@ -1,10 +1,3 @@
-# NAME: IPTVOther
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:20:00
-# DOMAIN: 2299
-# IP-CIDR: 515
-# TOTAL: 2814
 0813a4e76b5d404a97a4070b8e087bc4.mediatailor.us-east-1.amazonaws.com
 0b1ea79d9170498c91073ff8c460de18.mediatailor.us-west-2.amazonaws.com
 0bdf3efc906045538c63468aa2f86a96.mediatailor.us-west-2.amazonaws.com
@@ -214,7 +207,6 @@ abc-iview-mediapackagestreams-2.akamaized.net
 abcnews-streams.akamaized.net
 abp-i.akamaihd.net
 abpasmita-lh.akamaihd.net
-abr.de1se01.v2beat.live
 abscbn-ono.akamaized.net
 acv.asianetmobiletvplus.com
 ad-hls-rentv.cdnvideo.ru
@@ -634,10 +626,7 @@ dwstream2-lh.akamaihd.net
 dwstream4-lh.akamaihd.net
 e-e.cyou
 e1.vdowowza.vip.hk1.tvb.com
-e2.online.video.rbc.ru
 e20b86263a38460ba3647b18fb150000.mediatailor.us-west-2.amazonaws.com
-e3.online.video.rbc.ru
-e6.online.video.rbc.ru
 ea86081fb9454be9b3b50037f9117024.mediatailor.us-west-2.amazonaws.com
 ebsonair.ebs.co.kr
 ebsonairios.ebs.co.kr
@@ -697,7 +686,6 @@ etbvnogeo-lh.akamaihd.net
 etnowweblive-lh.akamaihd.net
 etv-oriya.akamaized.net
 eu-nl-012.worldcast.tv
-eu.live.skyfolk.mk
 eu.streamjo.com
 eu1.servers10.com
 eu10b.serverse.com
@@ -856,7 +844,6 @@ hls.shansontv.cdnvideo.ru
 hls.simon.ua
 hls.tmacaraibes.com
 hls.tv.3angels.ru
-hls.tvsoyuz.cdnvideo.ru
 hls.voceabasarabiei.md
 hls.volgograd1vtv.cdnvideo.ru
 hls.weathertv.cn
@@ -1606,7 +1593,6 @@ rifftrax.samsung.wurl.com
 rmc2hdslive-lh.akamaihd.net
 rmtv24hweblive-lh.akamaihd.net
 ron-i.akamaihd.net
-rpn1.bozztv.com
 rrr.sz.xlcdn.com
 rrsatrtmp.tulix.tv
 rt-arb.gcdn.co
@@ -2007,7 +1993,6 @@ timeline-samsung-uk.amagi.tv
 tiquiciatv.com
 tln.srfms.com
 tmpstream.hyrtv.cn
-tna5.bozztv.com
 tnv.bonus-tv.ru
 topfi.ios.internapcdn.net
 topwin-tv.my.id
@@ -2109,7 +2094,6 @@ unlimited2-cl-movistar.dps.live
 unlimited6-cl.dps.live
 us.bestvideostreaming.is
 us200.streamkit.tv
-usb.bozztv.com
 usgeowall.sinclairstoryline.com
 uskudarunv.mediatriple.net
 v1.proofix.ru
@@ -2251,14 +2235,12 @@ wttv-lh.akamaihd.net
 www.10kanal.ru
 www.336699.live
 www.cbsnews.com
-www.coninfo.net
 www.cpmp3.com
 www.dalitv.com.tw
 www.elahmad.com
 www.filmon.com
 www.gtk.tv
 www.intelintec.com.ar
-www.livestreamcdn.net
 www.liveviptv.xyz
 www.maptvnews.ma
 www.navchina.cf
@@ -2268,7 +2250,6 @@ www.pxitv.com
 www.radiosargentina.com.ar
 www.rthk.hk
 www.rtmplus.cz
-www.rtvcdn.com.au
 www.sgmsw.cn
 www.sonus.fm
 www.tiszatv.hu

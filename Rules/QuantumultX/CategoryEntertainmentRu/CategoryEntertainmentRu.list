@@ -1,0 +1,43 @@
+# NAME: CategoryEntertainmentRu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 2
+# HOST-SUFFIX: 33
+# TOTAL: 35
+# SOURCES: dlc
+HOST,kp-config-smart-tv.akamaized.net,CategoryEntertainmentRu
+HOST,kp-configs-smart-tv.s3.eu-central-1.amazonaws.com,CategoryEntertainmentRu
+HOST-SUFFIX,24h.tv,CategoryEntertainmentRu
+HOST-SUFFIX,amediateka.ru,CategoryEntertainmentRu
+HOST-SUFFIX,beeline.tv,CategoryEntertainmentRu
+HOST-SUFFIX,cdnvideo.ru,CategoryEntertainmentRu
+HOST-SUFFIX,cdnvideohub.com,CategoryEntertainmentRu
+HOST-SUFFIX,ivi.ru,CategoryEntertainmentRu
+HOST-SUFFIX,ivi.tv,CategoryEntertainmentRu
+HOST-SUFFIX,ivicdn.tv,CategoryEntertainmentRu
+HOST-SUFFIX,kinescopecdn.net,CategoryEntertainmentRu
+HOST-SUFFIX,kinopoisk-ru.clstorage.net,CategoryEntertainmentRu
+HOST-SUFFIX,kinopoisk.ru,CategoryEntertainmentRu
+HOST-SUFFIX,kinorium.com,CategoryEntertainmentRu
+HOST-SUFFIX,kp.yandex.net,CategoryEntertainmentRu
+HOST-SUFFIX,more.tv,CategoryEntertainmentRu
+HOST-SUFFIX,okko.sport,CategoryEntertainmentRu
+HOST-SUFFIX,okko.tv,CategoryEntertainmentRu
+HOST-SUFFIX,okkoapi.tv,CategoryEntertainmentRu
+HOST-SUFFIX,playfamily.ru,CategoryEntertainmentRu
+HOST-SUFFIX,premier.one,CategoryEntertainmentRu
+HOST-SUFFIX,promodj.com,CategoryEntertainmentRu
+HOST-SUFFIX,restream-media.net,CategoryEntertainmentRu
+HOST-SUFFIX,restream.ru,CategoryEntertainmentRu
+HOST-SUFFIX,rtbcdn.ru,CategoryEntertainmentRu
+HOST-SUFFIX,rutube.ru,CategoryEntertainmentRu
+HOST-SUFFIX,rutube.sport,CategoryEntertainmentRu
+HOST-SUFFIX,rutubelist.ru,CategoryEntertainmentRu
+HOST-SUFFIX,smotreshka.tv,CategoryEntertainmentRu
+HOST-SUFFIX,start.ru,CategoryEntertainmentRu
+HOST-SUFFIX,trbcdn.net,CategoryEntertainmentRu
+HOST-SUFFIX,tvigle.ru,CategoryEntertainmentRu
+HOST-SUFFIX,viju.ru,CategoryEntertainmentRu
+HOST-SUFFIX,wink.am,CategoryEntertainmentRu
+HOST-SUFFIX,wink.ru,CategoryEntertainmentRu

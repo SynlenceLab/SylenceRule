@@ -1,0 +1,17 @@
+# NAME: Le
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+payload:
+  - '+.le.com'
+  - '+.leautolink.com'
+  - '+.lecloud.com'
+  - '+.lecloudapi.com'
+  - '+.lemall.com'
+  - '+.leso.cn'
+  - '+.letv.com'
+  - '+.letvcdn.com'
+  - '+.letvimg.com'

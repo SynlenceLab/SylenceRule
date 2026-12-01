@@ -1,0 +1,14 @@
+# NAME: Hisense
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+payload:
+  - '+.hisense-home.com'
+  - '+.hisense.com'
+  - '+.hisensehitachi.com'
+  - '+.hisensekf.com'
+  - '+.hismarttv.com'
+  - '+.juhaokan.org'

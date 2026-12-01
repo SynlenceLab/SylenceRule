@@ -1,0 +1,11 @@
+# NAME: Barrons
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+HOST-SUFFIX,barrons-advisor.com,Barrons
+HOST-SUFFIX,barrons-conferences.com,Barrons
+HOST-SUFFIX,barrons.com,Barrons
+HOST-SUFFIX,wsjbarrons.com,Barrons

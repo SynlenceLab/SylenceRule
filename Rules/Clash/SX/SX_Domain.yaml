@@ -1,0 +1,9 @@
+# NAME: SX
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 18
+# IP-CIDR6: 50
+# TOTAL: 68
+# SOURCES: geoip
+payload:

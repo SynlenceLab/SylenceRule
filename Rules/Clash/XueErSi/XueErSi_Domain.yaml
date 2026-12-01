@@ -1,0 +1,20 @@
+# NAME: XueErSi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc, fork
+payload:
+  - '+.100tal.com'
+  - '+.aoshu.com'
+  - '+.eduu.com'
+  - '+.eduuu.com'
+  - '+.gaokao.com'
+  - '+.speiyou.com'
+  - '+.tal.com'
+  - '+.xesimg.com'
+  - '+.xueersi.com'
+  - '+.youjiao.com'
+  - '+.zhongkao.com'
+  - '+.zuowen.com'

@@ -1,0 +1,21 @@
+# NAME: Kurogames
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+payload:
+  - '+.aki-game.com'
+  - '+.aki-game.net'
+  - '+.aki-game2.com'
+  - '+.aki-game2.net'
+  - '+.kurobbs.com'
+  - '+.kurogame-service.com'
+  - '+.kurogame.com'
+  - '+.kurogame.net'
+  - '+.kurogame.xyz'
+  - '+.kurogames-ads.com'
+  - '+.kurogames.com'
+  - '+.kurogames.net'
+  - '+.wutheringwaves.cn'

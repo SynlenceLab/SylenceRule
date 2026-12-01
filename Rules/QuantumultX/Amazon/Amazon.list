@@ -1,14 +1,17 @@
 # NAME: Amazon
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:16:56
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST-KEYWORD: 1
-# HOST-SUFFIX: 186
+# HOST-SUFFIX: 242
 # HOST-WILDCARD: 5
 # IP-CIDR: 15
+# URL-REGEX: 4
 # USER-AGENT: 2
-# TOTAL: 209
+# TOTAL: 269
+# SOURCES: acl4ssr, dlc, fork
 HOST-SUFFIX,a2z.com,Amazon
+HOST-SUFFIX,a2z.org.cn,Amazon
 HOST-SUFFIX,aboutamazon.cn,Amazon
 HOST-SUFFIX,aboutamazon.co.uk,Amazon
 HOST-SUFFIX,aboutamazon.com,Amazon
@@ -21,6 +24,7 @@ HOST-SUFFIX,aboutamazon.in,Amazon
 HOST-SUFFIX,aboutamazon.it,Amazon
 HOST-SUFFIX,aboutamazon.jp,Amazon
 HOST-SUFFIX,aboutamazon.pl,Amazon
+HOST-SUFFIX,aboutamazon.sg,Amazon
 HOST-SUFFIX,acmvalidations.com,Amazon
 HOST-SUFFIX,acmvalidationsaws.com,Amazon
 HOST-SUFFIX,aesworkshops.com,Amazon
@@ -38,30 +42,47 @@ HOST-SUFFIX,amazon-lantern.com,Amazon
 HOST-SUFFIX,amazon-launchpad.com,Amazon
 HOST-SUFFIX,amazon.ae,Amazon
 HOST-SUFFIX,amazon.ca,Amazon
+HOST-SUFFIX,amazon.cl,Amazon
 HOST-SUFFIX,amazon.cn,Amazon
 HOST-SUFFIX,amazon.co.jp,Amazon
 HOST-SUFFIX,amazon.co.uk,Amazon
+HOST-SUFFIX,amazon.co.za,Amazon
 HOST-SUFFIX,amazon.com,Amazon
 HOST-SUFFIX,amazon.com.au,Amazon
+HOST-SUFFIX,amazon.com.be,Amazon
 HOST-SUFFIX,amazon.com.br,Amazon
+HOST-SUFFIX,amazon.com.co,Amazon
 HOST-SUFFIX,amazon.com.mx,Amazon
+HOST-SUFFIX,amazon.com.ng,Amazon
 HOST-SUFFIX,amazon.com.tr,Amazon
 HOST-SUFFIX,amazon.de,Amazon
+HOST-SUFFIX,amazon.dev,Amazon
+HOST-SUFFIX,amazon.eg,Amazon
 HOST-SUFFIX,amazon.es,Amazon
 HOST-SUFFIX,amazon.fr,Amazon
+HOST-SUFFIX,amazon.ie,Amazon
 HOST-SUFFIX,amazon.in,Amazon
 HOST-SUFFIX,amazon.it,Amazon
 HOST-SUFFIX,amazon.jobs,Amazon
 HOST-SUFFIX,amazon.jp,Amazon
+HOST-SUFFIX,amazon.lu,Amazon
 HOST-SUFFIX,amazon.nl,Amazon
+HOST-SUFFIX,amazon.pl,Amazon
 HOST-SUFFIX,amazon.red,Amazon
+HOST-SUFFIX,amazon.sa,Amazon
+HOST-SUFFIX,amazon.se,Amazon
 HOST-SUFFIX,amazon.sg,Amazon
 HOST-SUFFIX,amazonalexavoxcon.com,Amazon
 HOST-SUFFIX,amazonauthorinsights.com,Amazon
 HOST-SUFFIX,amazonaws-china.com,Amazon
+HOST-SUFFIX,amazonaws.biz,Amazon
+HOST-SUFFIX,amazonaws.cn,Amazon
 HOST-SUFFIX,amazonaws.co.uk,Amazon
 HOST-SUFFIX,amazonaws.com,Amazon
 HOST-SUFFIX,amazonaws.com.cn,Amazon
+HOST-SUFFIX,amazonaws.info,Amazon
+HOST-SUFFIX,amazonaws.net,Amazon
+HOST-SUFFIX,amazonaws.org,Amazon
 HOST-SUFFIX,amazonaws.tv,Amazon
 HOST-SUFFIX,amazonbusiness.cn,Amazon
 HOST-SUFFIX,amazonbusiness.com.cn,Amazon
@@ -71,6 +92,7 @@ HOST-SUFFIX,amazonchoice.cn,Amazon
 HOST-SUFFIX,amazonchoice.com.cn,Amazon
 HOST-SUFFIX,amazonchoices.cn,Amazon
 HOST-SUFFIX,amazonchoices.com.cn,Amazon
+HOST-SUFFIX,amazoncognito.com,Amazon
 HOST-SUFFIX,amazondevicesupport.com,Amazon
 HOST-SUFFIX,amazonfctours.com,Amazon
 HOST-SUFFIX,amazonianblog.com,Amazon
@@ -91,6 +113,7 @@ HOST-SUFFIX,amazonprimevideo.cn,Amazon
 HOST-SUFFIX,amazonprimevideo.com.cn,Amazon
 HOST-SUFFIX,amazonprimevideos.com,Amazon
 HOST-SUFFIX,amazonsdi.com,Amazon
+HOST-SUFFIX,amazonses.com,Amazon
 HOST-SUFFIX,amazonstudiosguilds.com,Amazon
 HOST-SUFFIX,amazontools.com,Amazon
 HOST-SUFFIX,amazontours.com,Amazon
@@ -99,6 +122,9 @@ HOST-SUFFIX,amazonuniversity.jobs,Amazon
 HOST-SUFFIX,amazonvideo.cc,Amazon
 HOST-SUFFIX,amazonvideo.com,Amazon
 HOST-SUFFIX,amazonvideodirect.com,Amazon
+HOST-SUFFIX,amazonwebservices.cn,Amazon
+HOST-SUFFIX,amazonwebservices.com,Amazon
+HOST-SUFFIX,amazonwebservices.com.cn,Amazon
 HOST-SUFFIX,amazonworkdocs.cn,Amazon
 HOST-SUFFIX,amazonworkdocs.com,Amazon
 HOST-SUFFIX,amazonworkdocs.com.cn,Amazon
@@ -107,13 +133,30 @@ HOST-SUFFIX,amplifyframework.com,Amazon
 HOST-SUFFIX,amzn.asia,Amazon
 HOST-SUFFIX,amzn.com,Amazon
 HOST-SUFFIX,amzn.to,Amazon
+HOST-SUFFIX,amzndns-cn.biz,Amazon
+HOST-SUFFIX,amzndns-cn.cn,Amazon
+HOST-SUFFIX,amzndns-cn.com,Amazon
+HOST-SUFFIX,amzndns-cn.net,Amazon
+HOST-SUFFIX,amzndns.co.uk,Amazon
+HOST-SUFFIX,amzndns.com,Amazon
+HOST-SUFFIX,amzndns.net,Amazon
+HOST-SUFFIX,amzndns.org,Amazon
 HOST-SUFFIX,amznl.com,Amazon
+HOST-SUFFIX,asfiovnxocqpcry.com.cn,Amazon
 HOST-SUFFIX,assoc-amazon.cn,Amazon
 HOST-SUFFIX,associates-amazon.com,Amazon
 HOST-SUFFIX,audible.com,Amazon
 HOST-SUFFIX,avodmp4s3ww-a.akamaihd.net,Amazon
 HOST-SUFFIX,aws,Amazon
+HOST-SUFFIX,aws-border.cn,Amazon
+HOST-SUFFIX,aws-icp-domain-manager.cn,Amazon
 HOST-SUFFIX,aws-iot-hackathon.com,Amazon
+HOST-SUFFIX,aws.com,Amazon
+HOST-SUFFIX,aws.dev,Amazon
+HOST-SUFFIX,awsapprunner.com,Amazon
+HOST-SUFFIX,awsapps.cn,Amazon
+HOST-SUFFIX,awsapps.com,Amazon
+HOST-SUFFIX,awsapps.com.cn,Amazon
 HOST-SUFFIX,awsautopilot.com,Amazon
 HOST-SUFFIX,awsautoscaling.com,Amazon
 HOST-SUFFIX,awsbraket.com,Amazon
@@ -123,15 +166,22 @@ HOST-SUFFIX,awsedstart.com,Amazon
 HOST-SUFFIX,awseducate.com,Amazon
 HOST-SUFFIX,awseducate.net,Amazon
 HOST-SUFFIX,awseducate.org,Amazon
+HOST-SUFFIX,awsglobalaccelerator.com,Amazon
 HOST-SUFFIX,awsloft-johannesburg.com,Amazon
 HOST-SUFFIX,awsloft-stockholm.com,Amazon
 HOST-SUFFIX,awssecworkshops.com,Amazon
+HOST-SUFFIX,awsstatic.cn,Amazon
 HOST-SUFFIX,awsstatic.com,Amazon
 HOST-SUFFIX,awsthinkbox.com,Amazon
 HOST-SUFFIX,awstrack.me,Amazon
 HOST-SUFFIX,awstrust.com,Amazon
+HOST-SUFFIX,awswaf.com,Amazon
 HOST-SUFFIX,boxofficemojo.com,Amazon
 HOST-SUFFIX,cdkworkshop.com,Amazon
+HOST-SUFFIX,cloudfront-cn.net,Amazon
+HOST-SUFFIX,cloudfront-test.cn,Amazon
+HOST-SUFFIX,cloudfront.cn,Amazon
+HOST-SUFFIX,cloudfront.com,Amazon
 HOST-SUFFIX,cloudfront.net,Amazon
 HOST-SUFFIX,containersonaws.com,Amazon
 HOST-SUFFIX,createspace.com,Amazon
@@ -165,6 +215,10 @@ HOST-SUFFIX,kindleproject.com,Amazon
 HOST-SUFFIX,llnwd.net,Amazon
 HOST-SUFFIX,media-amazon.com,Amazon
 HOST-SUFFIX,media-imdb.com,Amazon
+HOST-SUFFIX,nwcdcloud.cn,Amazon
+HOST-SUFFIX,nwcdcloud.com.cn,Amazon
+HOST-SUFFIX,nwcddns.cn,Amazon
+HOST-SUFFIX,nwcdinfosec.cn,Amazon
 HOST-SUFFIX,prime-video.com,Amazon
 HOST-SUFFIX,primeday.cn,Amazon
 HOST-SUFFIX,primeday.com.cn,Amazon
@@ -175,8 +229,12 @@ HOST-SUFFIX,primevideo.info,Amazon
 HOST-SUFFIX,primevideo.org,Amazon
 HOST-SUFFIX,primevideo.tv,Amazon
 HOST-SUFFIX,pv-cdn.net,Amazon
+HOST-SUFFIX,route53.cn,Amazon
+HOST-SUFFIX,sagemaker.com.cn,Amazon
 HOST-SUFFIX,seattlespheres.com,Amazon
+HOST-SUFFIX,serving-sys.com,Amazon
 HOST-SUFFIX,siege-amazon.com,Amazon
+HOST-SUFFIX,ss2.us,Amazon
 HOST-SUFFIX,ssl-images-amazon.com,Amazon
 HOST-SUFFIX,thinkboxsoftware.com,Amazon
 HOST-SUFFIX,ueberamazon.de,Amazon
@@ -194,26 +252,30 @@ HOST-SUFFIX,yamaxun.cn,Amazon
 HOST-SUFFIX,yamaxun.com,Amazon
 HOST-SUFFIX,z.cn,Amazon
 HOST-SUFFIX,zappos,Amazon
-HOST-WILDCARD,aboutamazon*,Amazon
-HOST-WILDCARD,amazon.*,Amazon
-HOST-WILDCARD,amazonaws.*,Amazon
-HOST-WILDCARD,kindle.*,Amazon
-HOST-WILDCARD,kindleoasis.*,Amazon
 HOST-KEYWORD,avoddashs,Amazon
-USER-AGENT,InstantVideo.US*,Amazon
-USER-AGENT,Prime%20Video*,Amazon
+URL-REGEX,^https?://[^/:]*.+\.awsdns-[0-9][0-9]\.(co\.uk|com|net|org)(?::\d+)?(?:/|$),Amazon
+URL-REGEX,^https?://[^/:]*.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)(?::\d+)?(?:/|$),Amazon
+URL-REGEX,^https?://[^/:]*.+\.awsdns-cn-[0-9][a-e0-9]\.cn(?::\d+)?(?:/|$),Amazon
+URL-REGEX,^https?:\/\/www\.amazon\.com\/(Amazon-Video|gp\/video)\/,Amazon
+HOST-WILDCARD,*.aboutamazon*,Amazon
+HOST-WILDCARD,*.amazon.*,Amazon
+HOST-WILDCARD,*.amazonaws.*,Amazon
+HOST-WILDCARD,*.kindle.*,Amazon
+HOST-WILDCARD,*.kindleoasis.*,Amazon
 IP-CIDR,13.32.0.0/15,Amazon
 IP-CIDR,13.35.0.0/17,Amazon
 IP-CIDR,18.184.0.0/15,Amazon
 IP-CIDR,18.194.0.0/15,Amazon
 IP-CIDR,18.208.0.0/13,Amazon
 IP-CIDR,18.232.0.0/14,Amazon
-IP-CIDR,52.200.0.0/13,Amazon
 IP-CIDR,52.58.0.0/15,Amazon
 IP-CIDR,52.74.0.0/16,Amazon
 IP-CIDR,52.77.0.0/16,Amazon
 IP-CIDR,52.84.0.0/15,Amazon
+IP-CIDR,52.200.0.0/13,Amazon
+IP-CIDR,54.93.0.0/16,Amazon
 IP-CIDR,54.156.0.0/14,Amazon
 IP-CIDR,54.226.0.0/15,Amazon
 IP-CIDR,54.230.156.0/22,Amazon
-IP-CIDR,54.93.0.0/16,Amazon
+USER-AGENT,InstantVideo.US*,Amazon
+USER-AGENT,Prime%20Video*,Amazon

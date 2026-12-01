@@ -1,0 +1,17 @@
+# NAME: ChinaNews
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc, fork
+payload:
+  - '+.chinanews.com'
+  - '+.chinanews.com.cn'
+  - '+.chinaqw.com'
+  - '+.cns.com.cn'
+  - '+.cnsimg.net'
+  - '+.ecns.cn'
+  - '+.inewsweek.cn'
+  - '+.jwview.com'
+  - '+.xinmeng.info'

@@ -1,9 +1,10 @@
 # NAME: YuanFuDao
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:40
-# HOST-SUFFIX: 86
-# TOTAL: 86
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 92
+# TOTAL: 92
+# SOURCES: dlc, fork
 HOST-SUFFIX,52ml.net,YuanFuDao
 HOST-SUFFIX,banmaaike.com,YuanFuDao
 HOST-SUFFIX,banmadayuwen.com,YuanFuDao
@@ -28,7 +29,13 @@ HOST-SUFFIX,bmm-mp.com,YuanFuDao
 HOST-SUFFIX,bmm-wx.com,YuanFuDao
 HOST-SUFFIX,checkmath.net,YuanFuDao
 HOST-SUFFIX,fbcontent.cn,YuanFuDao
+HOST-SUFFIX,fbstatic.cn,YuanFuDao
 HOST-SUFFIX,fdzzjs.com,YuanFuDao
+HOST-SUFFIX,fenbi.com,YuanFuDao
+HOST-SUFFIX,fenbike.cn,YuanFuDao
+HOST-SUFFIX,fenbike.com,YuanFuDao
+HOST-SUFFIX,fenbilantian.cn,YuanFuDao
+HOST-SUFFIX,fenbilantian.com,YuanFuDao
 HOST-SUFFIX,haitunzixi.com,YuanFuDao
 HOST-SUFFIX,nanguakexue.biz,YuanFuDao
 HOST-SUFFIX,nanguakexue.com,YuanFuDao

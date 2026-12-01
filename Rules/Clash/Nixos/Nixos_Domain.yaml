@@ -1,0 +1,22 @@
+# NAME: Nixos
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 12
+# TOTAL: 13
+# SOURCES: dlc
+payload:
+  - 'nix-community.github.io'
+  - '+.builtwithnix.org'
+  - '+.cachix.org'
+  - '+.mynixos.com'
+  - '+.nix-community.org'
+  - '+.nix.dev'
+  - '+.nix.store'
+  - '+.nixcon.org'
+  - '+.nixcon2017.org'
+  - '+.nixlang.com'
+  - '+.nixos.org'
+  - '+.nixos.wiki'
+  - '+.nixpkgs.org'

@@ -1,0 +1,14 @@
+# NAME: Moji
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+payload:
+  - DOMAIN-SUFFIX,airnut.com
+  - DOMAIN-SUFFIX,moji.com
+  - DOMAIN-SUFFIX,moji001.com
+  - DOMAIN-SUFFIX,moji002.com
+  - DOMAIN-SUFFIX,mojicdn.com
+  - DOMAIN-SUFFIX,mojichina.com

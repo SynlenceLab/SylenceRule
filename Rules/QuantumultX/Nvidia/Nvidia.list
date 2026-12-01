@@ -1,9 +1,12 @@
 # NAME: Nvidia
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:46
-# HOST-SUFFIX: 62
-# TOTAL: 62
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 1
+# HOST-SUFFIX: 65
+# TOTAL: 66
+# SOURCES: dlc, fork
+HOST,nvidia.custhelp.com,Nvidia
 HOST-SUFFIX,geforce.cn,Nvidia
 HOST-SUFFIX,geforce.co.kr,Nvidia
 HOST-SUFFIX,geforce.co.uk,Nvidia
@@ -17,6 +20,9 @@ HOST-SUFFIX,gputechconf.com.tw,Nvidia
 HOST-SUFFIX,gputechconf.eu,Nvidia
 HOST-SUFFIX,gputechconf.in,Nvidia
 HOST-SUFFIX,gputechconf.jp,Nvidia
+HOST-SUFFIX,hf.co,Nvidia
+HOST-SUFFIX,hf.space,Nvidia
+HOST-SUFFIX,huggingface.co,Nvidia
 HOST-SUFFIX,nvda.d2.sc.omtrdc.net,Nvidia
 HOST-SUFFIX,nvidia.asia,Nvidia
 HOST-SUFFIX,nvidia.at,Nvidia

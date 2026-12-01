@@ -1,0 +1,10 @@
+# NAME: FitnessPlus
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 2
+# TOTAL: 2
+# SOURCES: fork
+payload:
+  - 'amp-api.fitness.apple.com'
+  - 'hls-svod.itunes.apple.com'

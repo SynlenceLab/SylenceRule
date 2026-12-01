@@ -1,0 +1,9 @@
+# NAME: GQ
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 31
+# IP-CIDR6: 61
+# TOTAL: 92
+# SOURCES: geoip
+payload:

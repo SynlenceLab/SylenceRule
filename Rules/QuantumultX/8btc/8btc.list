@@ -1,11 +1,17 @@
 # NAME: 8btc
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:52
-# HOST-SUFFIX: 5
-# TOTAL: 5
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc, fork
 HOST-SUFFIX,8btc.com,8btc
+HOST-SUFFIX,8btc.com,8btc,8btc
 HOST-SUFFIX,bystack.com,8btc
+HOST-SUFFIX,bystack.com,8btc,8btc
 HOST-SUFFIX,chainnode.com,8btc
+HOST-SUFFIX,chainnode.com,8btc,8btc
 HOST-SUFFIX,matpool.com,8btc
+HOST-SUFFIX,matpool.com,8btc,8btc
 HOST-SUFFIX,matpool.net,8btc
+HOST-SUFFIX,matpool.net,8btc,8btc

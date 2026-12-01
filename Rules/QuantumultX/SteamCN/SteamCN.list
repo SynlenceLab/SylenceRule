@@ -1,14 +1,16 @@
 # NAME: SteamCN
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:15:09
-# HOST: 12
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 13
 # HOST-SUFFIX: 5
-# TOTAL: 17
+# TOTAL: 18
+# SOURCES: acl4ssr, fork
 HOST,csgo.wmsj.cn,SteamCN
 HOST,dl.steam.clngaa.com,SteamCN
 HOST,dl.steam.ksyna.com,SteamCN
 HOST,dota2.wmsj.cn,SteamCN
+HOST,gstore.val.manlaxy.com,SteamCN
 HOST,st.dl.bscstorage.net,SteamCN
 HOST,st.dl.eccdnx.com,SteamCN
 HOST,st.dl.pinyuncloud.com,SteamCN

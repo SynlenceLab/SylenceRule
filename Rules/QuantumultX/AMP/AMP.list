@@ -1,10 +1,11 @@
 # NAME: AMP
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2024-01-08 16:02:59
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST: 1
 # HOST-SUFFIX: 4
 # TOTAL: 5
+# SOURCES: dlc, fork
 HOST,amp.akamaized.net,AMP
 HOST-SUFFIX,amp.dev,AMP
 HOST-SUFFIX,ampproject.com,AMP

@@ -1,0 +1,18 @@
+# NAME: Youquan
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc
+payload:
+  - '+.aitcfw.com'
+  - '+.aizgtc.com'
+  - '+.hangzhouyq.cn'
+  - '+.hangzhouyq.com'
+  - '+.zgxytc.com'
+  - '+.zgzsa.com'
+  - '+.zhonshian.cn'
+  - '+.zhonshian.com'
+  - '+.zhonshian.com.cn'
+  - '+.zjzsa.com'

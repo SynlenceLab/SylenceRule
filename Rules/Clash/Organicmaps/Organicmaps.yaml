@@ -1,0 +1,10 @@
+# NAME: Organicmaps
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+payload:
+  - DOMAIN-SUFFIX,omaps.app
+  - DOMAIN-SUFFIX,organicmaps.app

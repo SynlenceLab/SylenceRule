@@ -1,0 +1,29 @@
+# NAME: GlobalSign
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 19
+# TOTAL: 20
+# SOURCES: dlc, fork
+payload:
+  - 'cdn.globalsigncdn.com.cdn.cloudflare.net'
+  - '+.alphassl.com'
+  - '+.easy-signing.com'
+  - '+.globalsign-media.com'
+  - '+.globalsign.be'
+  - '+.globalsign.ch'
+  - '+.globalsign.cloud'
+  - '+.globalsign.cn'
+  - '+.globalsign.co.uk'
+  - '+.globalsign.com'
+  - '+.globalsign.com.au'
+  - '+.globalsign.com.br'
+  - '+.globalsign.com.hk'
+  - '+.globalsign.com.sg'
+  - '+.globalsign.es'
+  - '+.globalsign.eu'
+  - '+.globalsign.fr'
+  - '+.globalsign.net'
+  - '+.globalsign.nl'
+  - '+.globalsigncdn.com'

@@ -1,9 +1,10 @@
 # NAME: TaiKang
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:38
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST-SUFFIX: 38
 # TOTAL: 38
+# SOURCES: dlc, fork
 HOST-SUFFIX,12333tc.com,TaiKang
 HOST-SUFFIX,95522.cn,TaiKang
 HOST-SUFFIX,95522.com.cn,TaiKang

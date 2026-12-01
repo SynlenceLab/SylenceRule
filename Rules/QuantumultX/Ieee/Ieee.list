@@ -1,0 +1,61 @@
+# NAME: Ieee
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 54
+# TOTAL: 54
+# SOURCES: dlc
+HOST-SUFFIX,computer.org,Ieee
+HOST-SUFFIX,comsoc.org,Ieee
+HOST-SUFFIX,datasheets360.com,Ieee
+HOST-SUFFIX,embs.org,Ieee
+HOST-SUFFIX,emcs.org,Ieee
+HOST-SUFFIX,globalspec.com,Ieee
+HOST-SUFFIX,grss-ieee.org,Ieee
+HOST-SUFFIX,ieee-aess.org,Ieee
+HOST-SUFFIX,ieee-cas.org,Ieee
+HOST-SUFFIX,ieee-ccnc.org,Ieee
+HOST-SUFFIX,ieee-ceda.org,Ieee
+HOST-SUFFIX,ieee-ecce.org,Ieee
+HOST-SUFFIX,ieee-edusociety.org,Ieee
+HOST-SUFFIX,ieee-ies.org,Ieee
+HOST-SUFFIX,ieee-ims.org,Ieee
+HOST-SUFFIX,ieee-into-focus.org,Ieee
+HOST-SUFFIX,ieee-isto.org,Ieee
+HOST-SUFFIX,ieee-npss.org,Ieee
+HOST-SUFFIX,ieee-pels.org,Ieee
+HOST-SUFFIX,ieee-pes.org,Ieee
+HOST-SUFFIX,ieee-ras.org,Ieee
+HOST-SUFFIX,ieee-region6.org,Ieee
+HOST-SUFFIX,ieee-sensors.org,Ieee
+HOST-SUFFIX,ieee-tems.org,Ieee
+HOST-SUFFIX,ieee-uffc.org,Ieee
+HOST-SUFFIX,ieee-vics.org,Ieee
+HOST-SUFFIX,ieee.ca,Ieee
+HOST-SUFFIX,ieee.org,Ieee
+HOST-SUFFIX,ieee.tv,Ieee
+HOST-SUFFIX,ieeeaps.org,Ieee
+HOST-SUFFIX,ieeecsc.org,Ieee
+HOST-SUFFIX,ieeecss.org,Ieee
+HOST-SUFFIX,ieeeday.org,Ieee
+HOST-SUFFIX,ieeedeis.org,Ieee
+HOST-SUFFIX,ieeefoundation.org,Ieee
+HOST-SUFFIX,ieeemagnetics.org,Ieee
+HOST-SUFFIX,ieeemce.org,Ieee
+HOST-SUFFIX,ieeenano.org,Ieee
+HOST-SUFFIX,ieeeoes.org,Ieee
+HOST-SUFFIX,ieeer10.org,Ieee
+HOST-SUFFIX,ieeer5.org,Ieee
+HOST-SUFFIX,ieeer8.org,Ieee
+HOST-SUFFIX,ieeesmc.org,Ieee
+HOST-SUFFIX,ieeesystemscouncil.org,Ieee
+HOST-SUFFIX,ieeeusa.org,Ieee
+HOST-SUFFIX,itsoc.org,Ieee
+HOST-SUFFIX,mtt.org,Ieee
+HOST-SUFFIX,photonicssociety.org,Ieee
+HOST-SUFFIX,signalprocessingsociety.org,Ieee
+HOST-SUFFIX,standardsuniversity.org,Ieee
+HOST-SUFFIX,technologyandsociety.org,Ieee
+HOST-SUFFIX,techstreet.com,Ieee
+HOST-SUFFIX,tryengineering.org,Ieee
+HOST-SUFFIX,vtsociety.org,Ieee

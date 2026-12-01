@@ -1,0 +1,13 @@
+# NAME: Godaddy
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+payload:
+  - DOMAIN-SUFFIX,godaddy
+  - DOMAIN-SUFFIX,godaddy.com
+  - DOMAIN-SUFFIX,godaddy.net
+  - DOMAIN-SUFFIX,wsimg.com
+  - DOMAIN-SUFFIX,x.co

@@ -1,0 +1,43 @@
+# NAME: Kaspersky
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 36
+# TOTAL: 36
+# SOURCES: dlc
+HOST-SUFFIX,kaspersky-labs.com,Kaspersky
+HOST-SUFFIX,kaspersky.be,Kaspersky
+HOST-SUFFIX,kaspersky.ca,Kaspersky
+HOST-SUFFIX,kaspersky.co.in,Kaspersky
+HOST-SUFFIX,kaspersky.co.jp,Kaspersky
+HOST-SUFFIX,kaspersky.co.kr,Kaspersky
+HOST-SUFFIX,kaspersky.co.th,Kaspersky
+HOST-SUFFIX,kaspersky.co.uk,Kaspersky
+HOST-SUFFIX,kaspersky.co.za,Kaspersky
+HOST-SUFFIX,kaspersky.com,Kaspersky
+HOST-SUFFIX,kaspersky.com.au,Kaspersky
+HOST-SUFFIX,kaspersky.com.br,Kaspersky
+HOST-SUFFIX,kaspersky.com.cn,Kaspersky
+HOST-SUFFIX,kaspersky.com.hk,Kaspersky
+HOST-SUFFIX,kaspersky.com.pl,Kaspersky
+HOST-SUFFIX,kaspersky.com.tr,Kaspersky
+HOST-SUFFIX,kaspersky.com.tw,Kaspersky
+HOST-SUFFIX,kaspersky.com.vn,Kaspersky
+HOST-SUFFIX,kaspersky.cz,Kaspersky
+HOST-SUFFIX,kaspersky.de,Kaspersky
+HOST-SUFFIX,kaspersky.dk,Kaspersky
+HOST-SUFFIX,kaspersky.dz,Kaspersky
+HOST-SUFFIX,kaspersky.es,Kaspersky
+HOST-SUFFIX,kaspersky.fi,Kaspersky
+HOST-SUFFIX,kaspersky.fr,Kaspersky
+HOST-SUFFIX,kaspersky.gr,Kaspersky
+HOST-SUFFIX,kaspersky.it,Kaspersky
+HOST-SUFFIX,kaspersky.kz,Kaspersky
+HOST-SUFFIX,kaspersky.ma,Kaspersky
+HOST-SUFFIX,kaspersky.my,Kaspersky
+HOST-SUFFIX,kaspersky.nl,Kaspersky
+HOST-SUFFIX,kaspersky.pt,Kaspersky
+HOST-SUFFIX,kaspersky.ro,Kaspersky
+HOST-SUFFIX,kaspersky.rs,Kaspersky
+HOST-SUFFIX,kaspersky.ru,Kaspersky
+HOST-SUFFIX,kaspersky.se,Kaspersky

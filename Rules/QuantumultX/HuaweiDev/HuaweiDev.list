@@ -1,0 +1,30 @@
+# NAME: HuaweiDev
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 23
+# TOTAL: 23
+# SOURCES: dlc
+HOST-SUFFIX,bisheng.cn,HuaweiDev
+HOST-SUFFIX,bishengcompiler.cn,HuaweiDev
+HOST-SUFFIX,devui.design,HuaweiDev
+HOST-SUFFIX,gneec.com,HuaweiDev
+HOST-SUFFIX,gneec.com.cn,HuaweiDev
+HOST-SUFFIX,gneec3.com,HuaweiDev
+HOST-SUFFIX,gneec4.com,HuaweiDev
+HOST-SUFFIX,gneec7.com,HuaweiDev
+HOST-SUFFIX,harmonyos.com,HuaweiDev
+HOST-SUFFIX,hiascend.cn,HuaweiDev
+HOST-SUFFIX,hiascend.com,HuaweiDev
+HOST-SUFFIX,hiclc.com,HuaweiDev
+HOST-SUFFIX,hikunpeng.cn,HuaweiDev
+HOST-SUFFIX,hikunpeng.com,HuaweiDev
+HOST-SUFFIX,hikunpeng.com.cn,HuaweiDev
+HOST-SUFFIX,hikunpeng.net,HuaweiDev
+HOST-SUFFIX,hisilicon.com,HuaweiDev
+HOST-SUFFIX,hisilicon.com.cn,HuaweiDev
+HOST-SUFFIX,huaweiapaas.com,HuaweiDev
+HOST-SUFFIX,mindspore.cn,HuaweiDev
+HOST-SUFFIX,owsgo.com,HuaweiDev
+HOST-SUFFIX,saasops.tech,HuaweiDev
+HOST-SUFFIX,teleows.com,HuaweiDev

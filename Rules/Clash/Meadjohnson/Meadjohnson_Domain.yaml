@@ -1,0 +1,14 @@
+# NAME: Meadjohnson
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+payload:
+  - '+.enfinitas.com.cn'
+  - '+.meadjohnson.com'
+  - '+.meadjohnson.com.cn'
+  - '+.meadjohnson.com.hk'
+  - '+.meadjohnson.com.tw'
+  - '+.meadjohnson.net'

@@ -1,0 +1,37 @@
+# NAME: GroupIb
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 30
+# TOTAL: 30
+# SOURCES: dlc
+HOST-SUFFIX,antiphishing.nl,GroupIb
+HOST-SUFFIX,antiphishing.ru,GroupIb
+HOST-SUFFIX,cert-gib.com,GroupIb
+HOST-SUFFIX,cert-gib.ru,GroupIb
+HOST-SUFFIX,cybercrimecon.com,GroupIb
+HOST-SUFFIX,f6.dev,GroupIb
+HOST-SUFFIX,f6.ru,GroupIb
+HOST-SUFFIX,f6.security,GroupIb
+HOST-SUFFIX,facct.email,GroupIb
+HOST-SUFFIX,facct.ru,GroupIb
+HOST-SUFFIX,future-cs.ru,GroupIb
+HOST-SUFFIX,g-ib.ae,GroupIb
+HOST-SUFFIX,g-ib.ru,GroupIb
+HOST-SUFFIX,g-ib.sg,GroupIb
+HOST-SUFFIX,g-ib.us,GroupIb
+HOST-SUFFIX,gib-global.com,GroupIb
+HOST-SUFFIX,gib.sg,GroupIb
+HOST-SUFFIX,gibdev.net,GroupIb
+HOST-SUFFIX,gibtds.ru,GroupIb
+HOST-SUFFIX,group-ib.ae,GroupIb
+HOST-SUFFIX,group-ib.co.uk,GroupIb
+HOST-SUFFIX,group-ib.com,GroupIb
+HOST-SUFFIX,group-ib.de,GroupIb
+HOST-SUFFIX,group-ib.eu,GroupIb
+HOST-SUFFIX,group-ib.ru,GroupIb
+HOST-SUFFIX,group-ib.sg,GroupIb
+HOST-SUFFIX,group-ib.us,GroupIb
+HOST-SUFFIX,groupib.ae,GroupIb
+HOST-SUFFIX,groupib.sg,GroupIb
+HOST-SUFFIX,groupib.us,GroupIb

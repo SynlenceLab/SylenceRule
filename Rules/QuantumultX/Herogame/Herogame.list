@@ -1,0 +1,12 @@
+# NAME: Herogame
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+HOST-SUFFIX,hero.com,Herogame
+HOST-SUFFIX,heroesports.com,Herogame
+HOST-SUFFIX,herogame.com,Herogame
+HOST-SUFFIX,shyxhy.com,Herogame
+HOST-SUFFIX,yingxiong.com,Herogame

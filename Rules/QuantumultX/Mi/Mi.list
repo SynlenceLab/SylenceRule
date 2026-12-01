@@ -1,0 +1,14 @@
+# NAME: Mi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: acl4ssr
+HOST-SUFFIX,duokan.com,Mi
+HOST-SUFFIX,mi-img.com,Mi
+HOST-SUFFIX,mi.com,Mi
+HOST-SUFFIX,miui.com,Mi
+HOST-SUFFIX,xiaomi.com,Mi
+HOST-SUFFIX,xiaomi.net,Mi
+HOST-SUFFIX,xiaomicp.com,Mi

@@ -1,0 +1,13 @@
+# NAME: Yy
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+payload:
+  - DOMAIN-SUFFIX,duowan.com
+  - DOMAIN-SUFFIX,dwstatic.com
+  - DOMAIN-SUFFIX,yy.com
+  - DOMAIN-SUFFIX,yyeshop.cn
+  - DOMAIN-SUFFIX,yystatic.com

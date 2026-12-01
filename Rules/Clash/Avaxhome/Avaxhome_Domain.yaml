@@ -1,0 +1,15 @@
+# NAME: Avaxhome
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+payload:
+  - '+.avh.world'
+  - '+.avxde.org'
+  - '+.avxhm.is'
+  - '+.avxhm.se'
+  - '+.avxlive.icu'
+  - '+.xsava.xyz'
+  - '+.zavat.pw'

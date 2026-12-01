@@ -1,0 +1,11 @@
+# NAME: Readthedocs
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+HOST-SUFFIX,readthedocs-hosted.com,Readthedocs
+HOST-SUFFIX,readthedocs.com,Readthedocs
+HOST-SUFFIX,readthedocs.io,Readthedocs
+HOST-SUFFIX,readthedocs.org,Readthedocs

@@ -1,0 +1,13 @@
+# NAME: TIDAL
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 4
+# USER-AGENT: 2
+# TOTAL: 6
+# SOURCES: acl4ssr, dlc, fork
+payload:
+  - '+.tidal-cms.s3.amazonaws.com'
+  - '+.tidal.com'
+  - '+.tidalhifi.com'
+  - '+.wimpmusic.com'

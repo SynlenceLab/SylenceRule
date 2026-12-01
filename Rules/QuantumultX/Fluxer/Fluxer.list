@@ -1,0 +1,18 @@
+# NAME: Fluxer
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc
+HOST-SUFFIX,fluxer.app,Fluxer
+HOST-SUFFIX,fluxer.com,Fluxer
+HOST-SUFFIX,fluxer.dev,Fluxer
+HOST-SUFFIX,fluxer.gg,Fluxer
+HOST-SUFFIX,fluxer.gift,Fluxer
+HOST-SUFFIX,fluxer.media,Fluxer
+HOST-SUFFIX,fluxer.tools,Fluxer
+HOST-SUFFIX,fluxerapp.com,Fluxer
+HOST-SUFFIX,fluxerstatic.com,Fluxer
+HOST-SUFFIX,fluxerstatus.com,Fluxer
+HOST-SUFFIX,fluxerusercontent.com,Fluxer

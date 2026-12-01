@@ -1,0 +1,17 @@
+# NAME: Rutracker
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+payload:
+  - '+.maintracker.org'
+  - '+.rutracker.cc'
+  - '+.rutracker.cr'
+  - '+.rutracker.me'
+  - '+.rutracker.net'
+  - '+.rutracker.nl'
+  - '+.rutracker.org'
+  - '+.rutracker.wiki'
+  - '+.rutrk.org'

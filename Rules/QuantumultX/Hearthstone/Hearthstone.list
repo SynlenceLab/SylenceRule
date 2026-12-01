@@ -1,10 +1,11 @@
 # NAME: Hearthstone
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:49
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # IP-CIDR: 4
 # TOTAL: 4
+# SOURCES: fork
+IP-CIDR,24.105.30.129/32,Hearthstone
 IP-CIDR,182.162.132.1/32,Hearthstone
 IP-CIDR,185.60.112.157/32,Hearthstone
 IP-CIDR,185.60.112.158/32,Hearthstone
-IP-CIDR,24.105.30.129/32,Hearthstone

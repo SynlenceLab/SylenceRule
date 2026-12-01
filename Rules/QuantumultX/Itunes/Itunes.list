@@ -1,0 +1,64 @@
+# NAME: Itunes
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 3
+# HOST-SUFFIX: 53
+# TOTAL: 56
+# SOURCES: dlc
+HOST,iosapps.itunes.g.aaplimg.com,Itunes
+HOST,itunesconnect.apple.com,Itunes
+HOST,osxapps.itunes.g.aaplimg.com,Itunes
+HOST-SUFFIX,12diasdepresentesdeitunes.com,Itunes
+HOST-SUFFIX,12diasderegalosdeitunes.cl,Itunes
+HOST-SUFFIX,12diasderegalosdeitunes.co,Itunes
+HOST-SUFFIX,12diasderegalosdeitunes.co.cr,Itunes
+HOST-SUFFIX,12diasderegalosdeitunes.co.ni,Itunes
+HOST-SUFFIX,12diasderegalosdeitunes.co.ve,Itunes
+HOST-SUFFIX,12diasderegalosdeitunes.com,Itunes
+HOST-SUFFIX,12diasderegalosdeitunes.com.co,Itunes
+HOST-SUFFIX,12diasderegalosdeitunes.com.hn,Itunes
+HOST-SUFFIX,12diasderegalosdeitunes.com.ni,Itunes
+HOST-SUFFIX,12diasderegalosdeitunes.com.ve,Itunes
+HOST-SUFFIX,12diasderegalosdeitunes.cr,Itunes
+HOST-SUFFIX,12diasderegalosdeitunes.gt,Itunes
+HOST-SUFFIX,12diasderegalosdeitunes.hn,Itunes
+HOST-SUFFIX,12diasderegalosdeitunes.pe,Itunes
+HOST-SUFFIX,12joursdecadeauxdeitunes.com,Itunes
+HOST-SUFFIX,apple-itunes.cn,Itunes
+HOST-SUFFIX,itun.es,Itunes
+HOST-SUFFIX,itunbes.com,Itunes
+HOST-SUFFIX,ituneas.com,Itunes
+HOST-SUFFIX,itunes-apple.cn,Itunes
+HOST-SUFFIX,itunes-apple.com.akadns.net,Itunes
+HOST-SUFFIX,itunes-radio.net,Itunes
+HOST-SUFFIX,itunes.apple.com,Itunes
+HOST-SUFFIX,itunes.ca,Itunes
+HOST-SUFFIX,itunes.co,Itunes
+HOST-SUFFIX,itunes.co.th,Itunes
+HOST-SUFFIX,itunes.com,Itunes
+HOST-SUFFIX,itunes.hk,Itunes
+HOST-SUFFIX,itunes.mx,Itunes
+HOST-SUFFIX,itunes.org,Itunes
+HOST-SUFFIX,itunes.rio,Itunes
+HOST-SUFFIX,itunes.us,Itunes
+HOST-SUFFIX,itunes12days.com,Itunes
+HOST-SUFFIX,itunesapple.cn,Itunes
+HOST-SUFFIX,itunesessentials.com,Itunes
+HOST-SUFFIX,itunesfestivals.com,Itunes
+HOST-SUFFIX,itunesiradio.com,Itunes
+HOST-SUFFIX,ituneslatino.com,Itunes
+HOST-SUFFIX,ituneslogin.net,Itunes
+HOST-SUFFIX,itunesmatch.com,Itunes
+HOST-SUFFIX,itunesparty.com,Itunes
+HOST-SUFFIX,itunesradio.cn,Itunes
+HOST-SUFFIX,itunesradio.com,Itunes
+HOST-SUFFIX,itunesradio.com.cn,Itunes
+HOST-SUFFIX,itunesradio.rio,Itunes
+HOST-SUFFIX,itunesradio.tv,Itunes
+HOST-SUFFIX,itunesradio.tw,Itunes
+HOST-SUFFIX,itunesstore.co,Itunes
+HOST-SUFFIX,itunesu.com,Itunes
+HOST-SUFFIX,itunesu.net,Itunes
+HOST-SUFFIX,iutunes.com,Itunes
+HOST-SUFFIX,wwwitunes.com,Itunes

@@ -1,0 +1,25 @@
+# NAME: LuDaShi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 17
+# TOTAL: 17
+# SOURCES: fork
+payload:
+  - '+.birdpaper.cn'
+  - '+.dualspace.com'
+  - '+.dualspacetech.com'
+  - '+.easyclean.fun'
+  - '+.kejids.cn'
+  - '+.kejids.com'
+  - '+.ludan.cn'
+  - '+.ludashi.cn'
+  - '+.ludashi.com'
+  - '+.monidashi.cn'
+  - '+.monidashi.com.cn'
+  - '+.superlitetech.com'
+  - '+.taojike.cn'
+  - '+.xiaoluerhuo.com'
+  - '+.xiaoluhaohuo.com'
+  - '+.xiaoluyouxuan.com'
+  - '+.youhua.com'

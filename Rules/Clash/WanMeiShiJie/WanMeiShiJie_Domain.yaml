@@ -1,0 +1,19 @@
+# NAME: WanMeiShiJie
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: fork
+payload:
+  - '+.counter-strike.cn'
+  - '+.counter-strike.com.cn'
+  - '+.csgo.com.cn'
+  - '+.laohu.com'
+  - '+.pwrdoverseagame.com'
+  - '+.pwrdoverseas.com'
+  - '+.wanmei.com'
+  - '+.wanmei.net'
+  - '+.wmupd.com'
+  - '+.wmupd.com.cn'
+  - '+.wmwm.com'

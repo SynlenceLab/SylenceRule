@@ -1,12 +1,13 @@
 # NAME: BiliBili
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:01
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST: 53
-# HOST-SUFFIX: 62
+# HOST-SUFFIX: 67
 # IP-CIDR: 8
 # USER-AGENT: 4
-# TOTAL: 127
+# TOTAL: 132
+# SOURCES: acl4ssr, dlc, fork
 HOST,0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com,BiliBili
 HOST,0gr4uqmtt8y41hcjsgrzdrc3s.ourdvsss.com,BiliBili
 HOST,0gr4uqmtt8y41hcjsgrzdrc3z.ourdvsss.com,BiliBili
@@ -92,6 +93,7 @@ HOST-SUFFIX,bilicdn2.com,BiliBili
 HOST-SUFFIX,bilicdn3.com,BiliBili
 HOST-SUFFIX,bilicdn4.com,BiliBili
 HOST-SUFFIX,bilicdn5.com,BiliBili
+HOST-SUFFIX,bilicomic.com,BiliBili
 HOST-SUFFIX,bilicomics.com,BiliBili
 HOST-SUFFIX,biligame.cn,BiliBili
 HOST-SUFFIX,biligame.co,BiliBili
@@ -113,19 +115,19 @@ HOST-SUFFIX,hdslb.com.w.kunlunhuf.com,BiliBili
 HOST-SUFFIX,hdslb.com.w.kunlunpi.com,BiliBili
 HOST-SUFFIX,hdslb.net,BiliBili
 HOST-SUFFIX,hdslb.org,BiliBili
+HOST-SUFFIX,huasheng.cn,BiliBili
 HOST-SUFFIX,im9.com,BiliBili
+HOST-SUFFIX,maoer.com,BiliBili
 HOST-SUFFIX,maoercdn.com,BiliBili
 HOST-SUFFIX,mcbbs.net,BiliBili
 HOST-SUFFIX,mincdn.com,BiliBili
+HOST-SUFFIX,missevan.com,BiliBili
 HOST-SUFFIX,sharejoytech.com,BiliBili
 HOST-SUFFIX,smtcdns.net,BiliBili
+HOST-SUFFIX,updream.cn,BiliBili
 HOST-SUFFIX,upos-hz-mirrorakam.akamaized.net,BiliBili
 HOST-SUFFIX,uposdash-302-bilivideo.yfcdn.net,BiliBili
 HOST-SUFFIX,yo9.com,BiliBili
-USER-AGENT,*bili*,BiliBili
-USER-AGENT,Bilibili*,BiliBili
-USER-AGENT,bili*,BiliBili
-USER-AGENT,bili-inter*,BiliBili
 IP-CIDR,106.75.74.76/32,BiliBili
 IP-CIDR,111.206.25.147/32,BiliBili
 IP-CIDR,119.3.238.64/32,BiliBili
@@ -134,3 +136,7 @@ IP-CIDR,120.92.113.99/32,BiliBili
 IP-CIDR,120.92.153.217/32,BiliBili
 IP-CIDR,134.175.207.130/32,BiliBili
 IP-CIDR,203.107.1.0/24,BiliBili
+USER-AGENT,*bili*,BiliBili
+USER-AGENT,Bilibili*,BiliBili
+USER-AGENT,bili*,BiliBili
+USER-AGENT,bili-inter*,BiliBili

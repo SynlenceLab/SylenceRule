@@ -1,0 +1,9 @@
+# NAME: GB
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 40048
+# IP-CIDR6: 23086
+# TOTAL: 63134
+# SOURCES: geoip
+payload:

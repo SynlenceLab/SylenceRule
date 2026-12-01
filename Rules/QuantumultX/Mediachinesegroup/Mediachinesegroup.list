@@ -1,0 +1,28 @@
+# NAME: Mediachinesegroup
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 21
+# TOTAL: 21
+# SOURCES: dlc
+HOST-SUFFIX,chinapress.com.my,Mediachinesegroup
+HOST-SUFFIX,enanyang.my,Mediachinesegroup
+HOST-SUFFIX,guangming.com.my,Mediachinesegroup
+HOST-SUFFIX,mediachinese.com,Mediachinesegroup
+HOST-SUFFIX,mingpao.com,Mediachinesegroup
+HOST-SUFFIX,mingpaocanada.com,Mediachinesegroup
+HOST-SUFFIX,mingpaomonthly.com,Mediachinesegroup
+HOST-SUFFIX,mingpaotor.com,Mediachinesegroup
+HOST-SUFFIX,mingpaovan.com,Mediachinesegroup
+HOST-SUFFIX,mings-fashion.com,Mediachinesegroup
+HOST-SUFFIX,mings.hk,Mediachinesegroup
+HOST-SUFFIX,mingshengbao.com,Mediachinesegroup
+HOST-SUFFIX,mingwatch.com,Mediachinesegroup
+HOST-SUFFIX,mpfinance.com,Mediachinesegroup
+HOST-SUFFIX,mpweekly.com,Mediachinesegroup
+HOST-SUFFIX,mysinchew.com,Mediachinesegroup
+HOST-SUFFIX,omghk.com,Mediachinesegroup
+HOST-SUFFIX,sinchew.com.my,Mediachinesegroup
+HOST-SUFFIX,sinchew.my,Mediachinesegroup
+HOST-SUFFIX,soccerfanz.com.my,Mediachinesegroup
+HOST-SUFFIX,yzzk.com,Mediachinesegroup

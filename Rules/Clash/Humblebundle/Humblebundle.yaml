@@ -1,0 +1,11 @@
+# NAME: Humblebundle
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 1
+# TOTAL: 2
+# SOURCES: dlc
+payload:
+  - DOMAIN,hb.imgix.net
+  - DOMAIN-SUFFIX,humblebundle.com

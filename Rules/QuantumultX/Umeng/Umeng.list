@@ -1,0 +1,18 @@
+# NAME: Umeng
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc
+HOST-SUFFIX,cnzz.com,Umeng
+HOST-SUFFIX,mobmore.com,Umeng
+HOST-SUFFIX,new-aaid.umeng.com.gds.alibabadns.com,Umeng
+HOST-SUFFIX,puata.info,Umeng
+HOST-SUFFIX,shujupie.com,Umeng
+HOST-SUFFIX,umeng.com,Umeng
+HOST-SUFFIX,umengcloud.com,Umeng
+HOST-SUFFIX,umsns.com,Umeng
+HOST-SUFFIX,umtrack.com,Umeng
+HOST-SUFFIX,uyunad.com,Umeng
+HOST-SUFFIX,whalecloud.com,Umeng

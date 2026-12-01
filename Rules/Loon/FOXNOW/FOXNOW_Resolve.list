@@ -1,0 +1,12 @@
+# NAME: FOXNOW
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 3
+# USER-AGENT: 1
+# TOTAL: 4
+# SOURCES: acl4ssr, fork
+DOMAIN-SUFFIX,fox.com
+DOMAIN-SUFFIX,foxdcg.com
+DOMAIN-SUFFIX,uplynk.com
+USER-AGENT,FOX%20NOW*

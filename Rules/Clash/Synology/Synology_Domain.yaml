@@ -1,0 +1,36 @@
+# NAME: Synology
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-KEYWORD: 1
+# DOMAIN-SUFFIX: 25
+# TOTAL: 27
+# SOURCES: dlc, fork
+payload:
+  - 'd2f0395ykn6hxb.cloudfront.net'
+  - '+.diskstation.me'
+  - '+.dscloud.biz'
+  - '+.dscloud.me'
+  - '+.dscloud.mobi'
+  - '+.dsmunas.com'
+  - '+.dsmunas.net'
+  - '+.dsmunas.org'
+  - '+.dsmynas.com'
+  - '+.dsmynas.net'
+  - '+.dsmynas.org'
+  - '+.familyds.com'
+  - '+.familyds.net'
+  - '+.familyds.org'
+  - '+.gofile.me'
+  - '+.i234.me'
+  - '+.myds.com'
+  - '+.myds.me'
+  - '+.quickconnect.cn'
+  - '+.quickconnect.to'
+  - '+.synodns.com'
+  - '+.synology.cn'
+  - '+.synology.com'
+  - '+.synology.me'
+  - '+.synologydownload.com'
+  - '+.synologyupdate.com'

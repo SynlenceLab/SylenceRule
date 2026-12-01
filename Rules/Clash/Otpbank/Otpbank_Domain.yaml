@@ -1,0 +1,20 @@
+# NAME: Otpbank
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc
+payload:
+  - '+.ckb.me'
+  - '+.dskbank.bg'
+  - '+.ipotekabank.uz'
+  - '+.mobiasbanca.md'
+  - '+.otpbank.al'
+  - '+.otpbank.com.ua'
+  - '+.otpbank.hu'
+  - '+.otpbank.ru'
+  - '+.otpbanka.hr'
+  - '+.otpbanka.rs'
+  - '+.otpbanka.si'
+  - '+.otpgroup.info'

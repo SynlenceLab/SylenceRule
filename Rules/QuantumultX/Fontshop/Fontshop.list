@@ -1,0 +1,12 @@
+# NAME: Fontshop
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 1
+# HOST-SUFFIX: 3
+# TOTAL: 4
+# SOURCES: dlc
+HOST,fontshop-prod-responsive-images.s3.amazonaws.com,Fontshop
+HOST-SUFFIX,fontbook.com,Fontshop
+HOST-SUFFIX,fontshop.com,Fontshop
+HOST-SUFFIX,fstopimages.com,Fontshop

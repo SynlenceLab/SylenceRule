@@ -1,0 +1,18 @@
+# NAME: AcFun
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# USER-AGENT: 1
+# TOTAL: 10
+# SOURCES: dlc, fork
+payload:
+  - '+.ac.fun'
+  - '+.acfun.cn'
+  - '+.acfun.com'
+  - '+.acfun.net'
+  - '+.acfun.tv'
+  - '+.acfunchina.cn'
+  - '+.acfunchina.com'
+  - '+.acfunchina.net'
+  - '+.aixifan.com'

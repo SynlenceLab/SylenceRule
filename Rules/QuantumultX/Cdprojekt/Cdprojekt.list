@@ -1,0 +1,14 @@
+# NAME: Cdprojekt
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+HOST-SUFFIX,cdpred.services,Cdprojekt
+HOST-SUFFIX,cdprojekt.com,Cdprojekt
+HOST-SUFFIX,cdprojekt.red,Cdprojekt
+HOST-SUFFIX,cdprojektred.com,Cdprojekt
+HOST-SUFFIX,cyberpunk.net,Cdprojekt
+HOST-SUFFIX,playgwent.com,Cdprojekt
+HOST-SUFFIX,thewitcher.com,Cdprojekt

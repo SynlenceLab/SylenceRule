@@ -1,0 +1,12 @@
+# NAME: Purikonejp
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc, fork
+payload:
+  - '+.api-priconne-redive.cygames.jp'
+  - '+.omotenashi.cygames.jp'
+  - '+.prd-priconne-redive.akamaized.net'
+  - '+.priconne-redive.jp'

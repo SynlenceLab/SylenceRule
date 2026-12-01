@@ -1,0 +1,17 @@
+# NAME: SMZDM
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc, fork
+payload:
+  - '+.faxianpindao.com'
+  - '+.quaolai.com'
+  - '+.smzdm.com'
+  - '+.smzdmimg.com'
+  - '+.valueq-sea.com'
+  - '+.wanwuzhinan.com'
+  - '+.zdm.net'
+  - '+.zdmimg.com'
+  - '+.zhidemai.com'

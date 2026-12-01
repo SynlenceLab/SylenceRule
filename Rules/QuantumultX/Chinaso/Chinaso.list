@@ -1,0 +1,9 @@
+# NAME: Chinaso
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+HOST-SUFFIX,chinaso.com,Chinaso
+HOST-SUFFIX,pg0.cn,Chinaso

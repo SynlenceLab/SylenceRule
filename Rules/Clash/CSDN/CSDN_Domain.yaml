@@ -1,0 +1,31 @@
+# NAME: CSDN
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 23
+# TOTAL: 23
+# SOURCES: dlc, fork
+payload:
+  - '+.atomgit.com'
+  - '+.codechina.net'
+  - '+.csdn.com'
+  - '+.csdn.net'
+  - '+.csdn.net.cn'
+  - '+.csdnimg.cn'
+  - '+.csto.com'
+  - '+.datasea.cn'
+  - '+.gitbook.cn'
+  - '+.gitchat.cn'
+  - '+.gitcode.com'
+  - '+.gitcode.net'
+  - '+.iteye.com'
+  - '+.kaifayun.com'
+  - '+.linuxpower.com.cn'
+  - '+.powerlinux.com.cn'
+  - '+.programmer.com.cn'
+  - '+.programmer.net.cn'
+  - '+.qualcomm-challenge.com'
+  - '+.tinymind.cn'
+  - '+.tinymind.com'
+  - '+.tinymind.com.cn'
+  - '+.topcto50.com'

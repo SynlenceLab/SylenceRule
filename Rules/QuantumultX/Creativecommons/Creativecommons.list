@@ -1,0 +1,11 @@
+# NAME: Creativecommons
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+HOST-SUFFIX,ccstatic.org,Creativecommons
+HOST-SUFFIX,creativecommons.engineering,Creativecommons
+HOST-SUFFIX,creativecommons.org,Creativecommons
+HOST-SUFFIX,licensebuttons.net,Creativecommons

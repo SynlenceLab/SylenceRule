@@ -1,10 +1,12 @@
 # NAME: PingAn
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:37
-# HOST-SUFFIX: 27
-# TOTAL: 27
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 38
+# TOTAL: 38
+# SOURCES: dlc, fork
 HOST-SUFFIX,1010-0000.com,PingAn
+HOST-SUFFIX,172.com,PingAn
 HOST-SUFFIX,18ebank.com,PingAn
 HOST-SUFFIX,1qianbao.cn,PingAn
 HOST-SUFFIX,1qianbao.com,PingAn
@@ -17,17 +19,27 @@ HOST-SUFFIX,4008880999.com,PingAn
 HOST-SUFFIX,4008880999.net,PingAn
 HOST-SUFFIX,eka.cn,PingAn
 HOST-SUFFIX,ekapay.cn,PingAn
+HOST-SUFFIX,lu.com,PingAn
+HOST-SUFFIX,lufax.com,PingAn
+HOST-SUFFIX,lufaxcdn.com,PingAn
+HOST-SUFFIX,lujincaifu.com,PingAn
 HOST-SUFFIX,mingyuanfund.com,PingAn
 HOST-SUFFIX,olatop.cn,PingAn
 HOST-SUFFIX,olatop.com,PingAn
 HOST-SUFFIX,olatop.net,PingAn
+HOST-SUFFIX,pacfc.com,PingAn
+HOST-SUFFIX,pafoundation.org.cn,PingAn
+HOST-SUFFIX,ph.com.cn,PingAn
+HOST-SUFFIX,pingan.cn,PingAn
 HOST-SUFFIX,pingan.com,PingAn
 HOST-SUFFIX,pingan.com.cn,PingAn
 HOST-SUFFIX,pingan.com.hk,PingAn
 HOST-SUFFIX,pinganonline.com.cn,PingAn
 HOST-SUFFIX,pinganventures.com,PingAn
+HOST-SUFFIX,yiqianbao.com,PingAn
 HOST-SUFFIX,yiqianbao.com.cn,PingAn
 HOST-SUFFIX,yiqianbao.net,PingAn
 HOST-SUFFIX,yqb.com,PingAn
 HOST-SUFFIX,yqbimg.com,PingAn
 HOST-SUFFIX,yqbimg.net,PingAn
+HOST-SUFFIX,yqbmall.com,PingAn

@@ -1,0 +1,17 @@
+# NAME: CategoryEducationIr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc
+DOMAIN-SUFFIX,done.ir
+DOMAIN-SUFFIX,faradars.org
+DOMAIN-SUFFIX,git.ir
+DOMAIN-SUFFIX,iranlms.org
+DOMAIN-SUFFIX,learnby.ir
+DOMAIN-SUFFIX,maktabkhooneh.org
+DOMAIN-SUFFIX,melotar.com
+DOMAIN-SUFFIX,newdars.com
+DOMAIN-SUFFIX,toplearn.com
+DOMAIN-SUFFIX,webinarplus.online

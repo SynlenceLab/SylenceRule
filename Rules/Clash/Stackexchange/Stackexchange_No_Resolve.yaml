@@ -1,9 +1,10 @@
 # NAME: Stackexchange
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:47
-# DOMAIN-SUFFIX: 20
-# TOTAL: 20
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 25
+# TOTAL: 25
+# SOURCES: dlc, fork
 payload:
   - DOMAIN-SUFFIX,askubuntu.com
   - DOMAIN-SUFFIX,blogoverflow.com
@@ -19,8 +20,13 @@ payload:
   - DOMAIN-SUFFIX,stackoverflow.co
   - DOMAIN-SUFFIX,stackoverflow.com
   - DOMAIN-SUFFIX,stackoverflow.email
+  - DOMAIN-SUFFIX,stackoverflow.help
+  - DOMAIN-SUFFIX,stackoverflow.net
   - DOMAIN-SUFFIX,stackoverflowbusiness.com
   - DOMAIN-SUFFIX,stackoverflowcareers.com
+  - DOMAIN-SUFFIX,stackoverflowjobs.com
+  - DOMAIN-SUFFIX,stackoverflowsolutions.com
+  - DOMAIN-SUFFIX,stackoverflowteams.com
   - DOMAIN-SUFFIX,stacksnippets.net
   - DOMAIN-SUFFIX,superuser.com
   - DOMAIN-SUFFIX,tex-talk.net

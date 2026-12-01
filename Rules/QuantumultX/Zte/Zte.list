@@ -1,0 +1,14 @@
+# NAME: Zte
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+HOST-SUFFIX,nubia.cn,Zte
+HOST-SUFFIX,nubia.com,Zte
+HOST-SUFFIX,redmagic.com,Zte
+HOST-SUFFIX,zte.com.cn,Zte
+HOST-SUFFIX,ztedevices.com,Zte
+HOST-SUFFIX,ztemall.com,Zte
+HOST-SUFFIX,ztems.com,Zte

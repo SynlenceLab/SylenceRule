@@ -1,0 +1,20 @@
+# NAME: CategoryEnterpriseQueryPlatformCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+HOST-SUFFIX,aiqicha.baidu.com,CategoryEnterpriseQueryPlatformCn
+HOST-SUFFIX,aiqicha.cn,CategoryEnterpriseQueryPlatformCn
+HOST-SUFFIX,aiqicha.com,CategoryEnterpriseQueryPlatformCn
+HOST-SUFFIX,jindidata.com,CategoryEnterpriseQueryPlatformCn
+HOST-SUFFIX,qcc.com,CategoryEnterpriseQueryPlatformCn
+HOST-SUFFIX,qichacha.com,CategoryEnterpriseQueryPlatformCn
+HOST-SUFFIX,qichamao.com,CategoryEnterpriseQueryPlatformCn
+HOST-SUFFIX,qixin.com,CategoryEnterpriseQueryPlatformCn
+HOST-SUFFIX,qyyjt.cn,CategoryEnterpriseQueryPlatformCn
+HOST-SUFFIX,tianyancha.com,CategoryEnterpriseQueryPlatformCn
+HOST-SUFFIX,x315.com,CategoryEnterpriseQueryPlatformCn
+HOST-SUFFIX,xcc.cn,CategoryEnterpriseQueryPlatformCn
+HOST-SUFFIX,xinchacha.com,CategoryEnterpriseQueryPlatformCn

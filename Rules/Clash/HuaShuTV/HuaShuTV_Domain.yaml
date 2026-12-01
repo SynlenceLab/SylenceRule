@@ -1,0 +1,14 @@
+# NAME: HuaShuTV
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: fork
+payload:
+  - '+.hzcnc.com'
+  - '+.hzdtv.tv'
+  - '+.hzman.net'
+  - '+.wasu.cn'
+  - '+.wasu.tv'
+  - '+.wasumedia.cn'

@@ -1,0 +1,14 @@
+# NAME: Kinopoisk
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 3
+# TOTAL: 5
+# SOURCES: dlc
+payload:
+  - 'kp-config-smart-tv.akamaized.net'
+  - 'kp-configs-smart-tv.s3.eu-central-1.amazonaws.com'
+  - '+.kinopoisk-ru.clstorage.net'
+  - '+.kinopoisk.ru'
+  - '+.kp.yandex.net'

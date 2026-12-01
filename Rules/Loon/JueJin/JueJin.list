@@ -1,12 +1,12 @@
 # NAME: JueJin
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:35
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # DOMAIN-SUFFIX: 12
 # TOTAL: 12
-DOMAIN-SUFFIX,b-gold-cdn.xitu.io
+# SOURCES: dlc, fork
+DOMAIN-SUFFIX,juejin.cn
 DOMAIN-SUFFIX,juejin.im
-DOMAIN-SUFFIX,mirror-gold-cdn.xitu.io
 DOMAIN-SUFFIX,p1-juejin.byteimg.com
 DOMAIN-SUFFIX,p2-juejin.byteimg.com
 DOMAIN-SUFFIX,p3-juejin.byteimg.com
@@ -16,3 +16,4 @@ DOMAIN-SUFFIX,p6-juejin.byteimg.com
 DOMAIN-SUFFIX,p7-juejin.byteimg.com
 DOMAIN-SUFFIX,p8-juejin.byteimg.com
 DOMAIN-SUFFIX,p9-juejin.byteimg.com
+DOMAIN-SUFFIX,xitu.io

@@ -1,0 +1,16 @@
+# NAME: Matrix
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+HOST-SUFFIX,arewereadyyet.com,Matrix
+HOST-SUFFIX,cinny.in,Matrix
+HOST-SUFFIX,element.io,Matrix
+HOST-SUFFIX,fluffychat.im,Matrix
+HOST-SUFFIX,matrix.org,Matrix
+HOST-SUFFIX,matrix.to,Matrix
+HOST-SUFFIX,modular.im,Matrix
+HOST-SUFFIX,riot.im,Matrix
+HOST-SUFFIX,vector.im,Matrix

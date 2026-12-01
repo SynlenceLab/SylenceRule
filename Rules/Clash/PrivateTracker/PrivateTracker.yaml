@@ -1,12 +1,13 @@
 # NAME: PrivateTracker
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-06-04 03:21:05
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # DOMAIN: 118
-# DOMAIN-KEYWORD: 4
-# DOMAIN-SUFFIX: 123
+# DOMAIN-KEYWORD: 5
+# DOMAIN-SUFFIX: 124
 # IP-CIDR: 3
-# TOTAL: 248
+# TOTAL: 250
+# SOURCES: acl4ssr, fork
 payload:
   - DOMAIN,004430.xyz
   - DOMAIN,021912.xyz
@@ -144,6 +145,7 @@ payload:
   - DOMAIN-SUFFIX,bibliotik.me
   - DOMAIN-SUFFIX,bittorrent.com
   - DOMAIN-SUFFIX,blutopia.cc
+  - DOMAIN-SUFFIX,blutopia.xyz
   - DOMAIN-SUFFIX,broadcasthe.net
   - DOMAIN-SUFFIX,bt.byr.cn
   - DOMAIN-SUFFIX,bt.neu6.edu.cn
@@ -253,6 +255,7 @@ payload:
   - DOMAIN-KEYWORD,chdbits
   - DOMAIN-KEYWORD,m-team
   - DOMAIN-KEYWORD,torrent
+  - DOMAIN-KEYWORD,tracker
+  - IP-CIDR,52.58.128.163/32
   - IP-CIDR,207.241.226.111/32
   - IP-CIDR,207.241.231.226/32
-  - IP-CIDR,52.58.128.163/32

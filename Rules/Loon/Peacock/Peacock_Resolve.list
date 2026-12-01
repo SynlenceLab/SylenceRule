@@ -1,0 +1,10 @@
+# NAME: Peacock
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 1
+# USER-AGENT: 1
+# TOTAL: 2
+# SOURCES: fork
+DOMAIN-SUFFIX,peacocktv.com
+USER-AGENT,PeacockMobile*

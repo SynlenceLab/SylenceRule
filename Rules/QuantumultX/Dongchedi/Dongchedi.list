@@ -1,0 +1,15 @@
+# NAME: Dongchedi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+HOST-SUFFIX,dcarapi.com,Dongchedi
+HOST-SUFFIX,dcarimg.com,Dongchedi
+HOST-SUFFIX,dcarlive.com,Dongchedi
+HOST-SUFFIX,dcarstatic.com,Dongchedi
+HOST-SUFFIX,dcarvod.com,Dongchedi
+HOST-SUFFIX,dcdapp.com,Dongchedi
+HOST-SUFFIX,dongchedi.com,Dongchedi
+HOST-SUFFIX,dongchediapp.com,Dongchedi

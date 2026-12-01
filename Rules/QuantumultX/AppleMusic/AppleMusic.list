@@ -1,18 +1,28 @@
 # NAME: AppleMusic
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:15:11
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST: 6
-# HOST-SUFFIX: 3
+# HOST-SUFFIX: 12
 # USER-AGENT: 1
-# TOTAL: 10
+# TOTAL: 19
+# SOURCES: dlc, fork
 HOST,aod-ssl.itunes.apple.com,AppleMusic
 HOST,aod.itunes.apple.com,AppleMusic
 HOST,audio-ssl.itunes.apple.com,AppleMusic
 HOST,audio.itunes.apple.com,AppleMusic
 HOST,mvod.itunes.apple.com,AppleMusic
 HOST,streamingaudio.itunes.apple.com,AppleMusic
+HOST-SUFFIX,applemusic.berlin,AppleMusic
+HOST-SUFFIX,applemusic.co,AppleMusic
 HOST-SUFFIX,applemusic.com,AppleMusic
+HOST-SUFFIX,applemusic.com.au,AppleMusic
+HOST-SUFFIX,applemusic.hamburg,AppleMusic
+HOST-SUFFIX,applemusic.wang,AppleMusic
+HOST-SUFFIX,applemusicconnect.com,AppleMusic
+HOST-SUFFIX,applemusicfestival.com,AppleMusic
 HOST-SUFFIX,blobstore.apple.com,AppleMusic
 HOST-SUFFIX,music.apple.com,AppleMusic
+HOST-SUFFIX,musickit.net,AppleMusic
+HOST-SUFFIX,wwwapplemusic.com,AppleMusic
 USER-AGENT,Music*,AppleMusic

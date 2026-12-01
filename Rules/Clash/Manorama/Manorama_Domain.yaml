@@ -1,0 +1,20 @@
+# NAME: Manorama
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc, fork
+payload:
+  - '+.malayalamanorama.com'
+  - '+.manorama.com'
+  - '+.manoramanews.com'
+  - '+.manoramaonline.com'
+  - '+.manoramayearbook.in'
+  - '+.onmanorama.com'
+  - '+.radiomango.fm'
+  - '+.theman.in'
+  - '+.theweek.in'
+  - '+.vanitaonline.com'
+  - '+.vanitha.in'
+  - '+.vanithaveedu.com'

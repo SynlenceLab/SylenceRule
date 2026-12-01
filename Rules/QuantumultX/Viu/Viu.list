@@ -1,0 +1,16 @@
+# NAME: Viu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 4
+# HOST-SUFFIX: 2
+# URL-REGEX: 1
+# TOTAL: 7
+# SOURCES: dlc
+HOST,api.viu.now.com,Viu
+HOST,d1k2us671qcoau.cloudfront.net,Viu
+HOST,d2anahhhmp1ffz.cloudfront.net,Viu
+HOST,dfp6rglgjqszk.cloudfront.net,Viu
+HOST-SUFFIX,viu.com,Viu
+HOST-SUFFIX,viu.tv,Viu
+URL-REGEX,^https?://ewcdn[0-9]+\.nowe\.com(?::\d+)?(?:/|$),Viu

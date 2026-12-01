@@ -1,0 +1,9 @@
+# NAME: CK
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 12
+# IP-CIDR6: 59
+# TOTAL: 71
+# SOURCES: geoip
+payload:

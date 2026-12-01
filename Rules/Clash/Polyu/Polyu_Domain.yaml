@@ -1,0 +1,13 @@
+# NAME: Polyu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+payload:
+  - '+.cpce-polyu.edu.hk'
+  - '+.hkcc-polyu.edu.hk'
+  - '+.polyu.edu.hk'
+  - '+.polyu.hk'
+  - '+.speed-polyu.edu.hk'

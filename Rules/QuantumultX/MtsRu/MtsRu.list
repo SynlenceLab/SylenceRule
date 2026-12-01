@@ -1,0 +1,20 @@
+# NAME: MtsRu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+HOST-SUFFIX,dbo-dengi.online,MtsRu
+HOST-SUFFIX,kion.ru,MtsRu
+HOST-SUFFIX,mgts.ru,MtsRu
+HOST-SUFFIX,mts-link.ru,MtsRu
+HOST-SUFFIX,mts-ws.net,MtsRu
+HOST-SUFFIX,mts.ru,MtsRu
+HOST-SUFFIX,mtsbank.ru,MtsRu
+HOST-SUFFIX,mtsdengi.ru,MtsRu
+HOST-SUFFIX,mtsmedia.ru,MtsRu
+HOST-SUFFIX,mymts.ru,MtsRu
+HOST-SUFFIX,on-media.ru,MtsRu
+HOST-SUFFIX,spd-mgts.ru,MtsRu
+HOST-SUFFIX,tvoyodbo.online,MtsRu

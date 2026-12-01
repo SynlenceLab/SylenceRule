@@ -1,0 +1,13 @@
+# NAME: Bethesda
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+HOST-SUFFIX,beth.games,Bethesda
+HOST-SUFFIX,bethesda.net,Bethesda
+HOST-SUFFIX,bethesdagamestudios.com,Bethesda
+HOST-SUFFIX,bethsoft.com,Bethesda
+HOST-SUFFIX,doom.com,Bethesda
+HOST-SUFFIX,elderscrolls.com,Bethesda

@@ -1,0 +1,17 @@
+# NAME: GaoDe
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: fork
+payload:
+  - '+.a-map.cn'
+  - '+.a-map.co'
+  - '+.a-map.link'
+  - '+.a-map.vip'
+  - '+.amap.com'
+  - '+.amapauto.com'
+  - '+.anav.com'
+  - '+.autonavi.com'
+  - '+.gaode.com'

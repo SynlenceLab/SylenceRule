@@ -1,0 +1,9 @@
+# NAME: Mobile01
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+HOST-SUFFIX,5i01.com,Mobile01
+HOST-SUFFIX,mobile01.com,Mobile01

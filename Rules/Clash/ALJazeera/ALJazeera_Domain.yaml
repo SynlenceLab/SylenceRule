@@ -1,0 +1,15 @@
+# NAME: ALJazeera
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc, fork
+payload:
+  - '+.ajplus.net'
+  - '+.aljazeera.com'
+  - '+.aljazeera.net'
+  - '+.palestineremix.com'
+  - '+.sarajevopodopsadom.com'
+  - '+.srebrenica360.com'
+  - '+.syhacked.com'

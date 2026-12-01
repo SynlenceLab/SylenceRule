@@ -1,0 +1,16 @@
+# NAME: DynDNS
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: fork
+payload:
+  - '+.blogdns.org'
+  - '+.dyn.com'
+  - '+.dyndns-ip.com'
+  - '+.dyndns-pics.com'
+  - '+.dyndns.org'
+  - '+.from-pr.com'
+  - '+.from-sd.com'
+  - '+.is-a-hunter.com'

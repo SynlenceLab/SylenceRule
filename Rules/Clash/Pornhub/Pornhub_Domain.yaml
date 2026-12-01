@@ -1,0 +1,17 @@
+# NAME: Pornhub
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: acl4ssr, dlc
+payload:
+  - '+.gaytube.com'
+  - '+.phncdn.com'
+  - '+.phprcdn.com'
+  - '+.porngub.com'
+  - '+.pornhub-deutsch.net'
+  - '+.pornhub.com'
+  - '+.pornhub.org'
+  - '+.pornhubapparel.com'
+  - '+.pornhubpremium.com'

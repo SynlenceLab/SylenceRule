@@ -1,0 +1,18 @@
+# NAME: Manhuaren
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc
+payload:
+  - '+.1kkk.com'
+  - '+.cdndm5.com'
+  - '+.dm5.cn'
+  - '+.dm5.com'
+  - '+.dm9.com'
+  - '+.gmanhua.com'
+  - '+.hkmanga.com'
+  - '+.manben.com'
+  - '+.manbenapi.com'
+  - '+.manhuaren.com'

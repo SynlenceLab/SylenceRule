@@ -1,0 +1,19 @@
+# NAME: Anker
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc
+HOST-SUFFIX,anker-in.com,Anker
+HOST-SUFFIX,anker.com,Anker
+HOST-SUFFIX,anker.com.cn,Anker
+HOST-SUFFIX,ankersolix.com,Anker
+HOST-SUFFIX,ankerwork.cn,Anker
+HOST-SUFFIX,eufy.com,Anker
+HOST-SUFFIX,eufycn.com,Anker
+HOST-SUFFIX,eufylife.com,Anker
+HOST-SUFFIX,eufymake.com,Anker
+HOST-SUFFIX,eufymake.com.cn,Anker
+HOST-SUFFIX,soundcore.com,Anker
+HOST-SUFFIX,soundcore.com.cn,Anker

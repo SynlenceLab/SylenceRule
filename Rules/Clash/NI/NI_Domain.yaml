@@ -1,0 +1,9 @@
+# NAME: NI
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 136
+# IP-CIDR6: 87
+# TOTAL: 223
+# SOURCES: geoip
+payload:

@@ -1,0 +1,22 @@
+# NAME: DiLianWangLuo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: fork
+payload:
+  - '+.acadn.cn'
+  - '+.acadn.com'
+  - '+.bbbcdns.com'
+  - '+.dlgslb.cn'
+  - '+.dlgslb.net'
+  - '+.dwion.com'
+  - '+.fastcdn.com'
+  - '+.fastcdn.com.cn'
+  - '+.flxdns.cn'
+  - '+.flxdns.com'
+  - '+.globalcdn.cn'
+  - '+.mcadn.cn'
+  - '+.tlgslb.cn'
+  - '+.tlgslb.com'

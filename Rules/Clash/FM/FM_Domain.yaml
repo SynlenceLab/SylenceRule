@@ -1,0 +1,9 @@
+# NAME: FM
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 19
+# IP-CIDR6: 70
+# TOTAL: 89
+# SOURCES: geoip
+payload:

@@ -1,20 +1,86 @@
 # NAME: DouYin
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:50
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST: 2
-# HOST-SUFFIX: 11
-# TOTAL: 13
+# HOST-SUFFIX: 76
+# TOTAL: 78
+# SOURCES: dlc, fork
 HOST,lf3-static.bytednsdoc.com,DouYin
 HOST,v5-dy-o-abtest.zjcdn.com,DouYin
+HOST-SUFFIX,activity-wbsj.com,DouYin
+HOST-SUFFIX,aihst8.com,DouYin
+HOST-SUFFIX,amemv.cn,DouYin
 HOST-SUFFIX,amemv.com,DouYin
+HOST-SUFFIX,amemv.net,DouYin
+HOST-SUFFIX,awemeughun.com,DouYin
+HOST-SUFFIX,awemeuglang.com,DouYin
+HOST-SUFFIX,awemeugsoul.com,DouYin
+HOST-SUFFIX,awemeugwave.com,DouYin
+HOST-SUFFIX,betastar.cn,DouYin
+HOST-SUFFIX,boxdouyin.com,DouYin
+HOST-SUFFIX,cookicut.com,DouYin
+HOST-SUFFIX,douyin.com,DouYin
+HOST-SUFFIX,douyinact.com,DouYin
+HOST-SUFFIX,douyinact.net,DouYin
 HOST-SUFFIX,douyincdn.com,DouYin
+HOST-SUFFIX,douyinec.com,DouYin
+HOST-SUFFIX,douyinfe.com,DouYin
+HOST-SUFFIX,douyinliving.com,DouYin
+HOST-SUFFIX,douyinmusicpromotion.com,DouYin
+HOST-SUFFIX,douyinpay.com,DouYin
 HOST-SUFFIX,douyinpic.com,DouYin
 HOST-SUFFIX,douyinstatic.com,DouYin
 HOST-SUFFIX,douyinvod.com,DouYin
+HOST-SUFFIX,duoshan.com,DouYin
+HOST-SUFFIX,huoshan.com,DouYin
+HOST-SUFFIX,huoshancdn.com,DouYin
+HOST-SUFFIX,huoshangroup.com,DouYin
+HOST-SUFFIX,huoshanimg.com,DouYin
+HOST-SUFFIX,huoshanlive.com,DouYin
+HOST-SUFFIX,huoshanparty.com,DouYin
+HOST-SUFFIX,huoshanstatic.com,DouYin
+HOST-SUFFIX,huoshante8.com,DouYin
+HOST-SUFFIX,huoshanvideo.cn,DouYin
+HOST-SUFFIX,huoshanvideo.net,DouYin
+HOST-SUFFIX,huoshanvod.com,DouYin
+HOST-SUFFIX,huoshanxiaoshipin.cn,DouYin
+HOST-SUFFIX,huoshanxiaoshipin.net,DouYin
+HOST-SUFFIX,huoshanzhibo.cn,DouYin
+HOST-SUFFIX,huoshanzhibo.com,DouYin
+HOST-SUFFIX,huoshanzhibo.net,DouYin
+HOST-SUFFIX,hypercachenode.com,DouYin
+HOST-SUFFIX,idouyinliving.com,DouYin
+HOST-SUFFIX,idouyinpic.com,DouYin
+HOST-SUFFIX,idouyinstatic.com,DouYin
 HOST-SUFFIX,idouyinvod.com,DouYin
+HOST-SUFFIX,iesdouyin.com,DouYin
+HOST-SUFFIX,iesdouyin.net,DouYin
+HOST-SUFFIX,ieshuodong.cn,DouYin
+HOST-SUFFIX,ieshuodong.net,DouYin
+HOST-SUFFIX,ihst8.com,DouYin
+HOST-SUFFIX,ihuoshanimg.com,DouYin
+HOST-SUFFIX,ihuoshanlive.com,DouYin
+HOST-SUFFIX,ihuoshanstatic.com,DouYin
+HOST-SUFFIX,ihuoshanvod.com,DouYin
 HOST-SUFFIX,ixigua.com,DouYin
 HOST-SUFFIX,ixiguavideo.com,DouYin
+HOST-SUFFIX,kolbuyer.cn,DouYin
+HOST-SUFFIX,lifexue.com,DouYin
+HOST-SUFFIX,nextvid.net,DouYin
+HOST-SUFFIX,open-douyin.com,DouYin
+HOST-SUFFIX,ppkankan01.com,DouYin
 HOST-SUFFIX,pstatp.com,DouYin
+HOST-SUFFIX,qishui.cn,DouYin
+HOST-SUFFIX,qishui.com,DouYin
+HOST-SUFFIX,qishui.com.cn,DouYin
+HOST-SUFFIX,qishuimusic.cn,DouYin
+HOST-SUFFIX,qishuimusic.com.cn,DouYin
 HOST-SUFFIX,snssdk.com,DouYin
+HOST-SUFFIX,supercachenet.com,DouYin
+HOST-SUFFIX,supercachenode.com,DouYin
 HOST-SUFFIX,toutiao.com,DouYin
+HOST-SUFFIX,ulpay.com,DouYin
+HOST-SUFFIX,ultracachenode.com,DouYin
+HOST-SUFFIX,woaihuoshan.com,DouYin
+HOST-SUFFIX,wohst8.com,DouYin

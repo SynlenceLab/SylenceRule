@@ -1,0 +1,24 @@
+# NAME: IntelDev
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 17
+# TOTAL: 17
+# SOURCES: dlc
+HOST-SUFFIX,01.org,IntelDev
+HOST-SUFFIX,acpica.com,IntelDev
+HOST-SUFFIX,clearlinux.org,IntelDev
+HOST-SUFFIX,hyperscan.io,IntelDev
+HOST-SUFFIX,intellinuxgraphics.com,IntelDev
+HOST-SUFFIX,intellinuxgraphics.net,IntelDev
+HOST-SUFFIX,oneapi.com,IntelDev
+HOST-SUFFIX,oneapi.io,IntelDev
+HOST-SUFFIX,opencas.io,IntelDev
+HOST-SUFFIX,opendroneid.org,IntelDev
+HOST-SUFFIX,openvino.ai,IntelDev
+HOST-SUFFIX,openvinotoolkit.org,IntelDev
+HOST-SUFFIX,ospray.net,IntelDev
+HOST-SUFFIX,ospray.org,IntelDev
+HOST-SUFFIX,renderingtoolkit.org,IntelDev
+HOST-SUFFIX,snap-telemetry.io,IntelDev
+HOST-SUFFIX,universalscalablefirmware.org,IntelDev

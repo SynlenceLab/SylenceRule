@@ -1,0 +1,35 @@
+# NAME: X
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 28
+# TOTAL: 28
+# SOURCES: dlc
+HOST-SUFFIX,ads-twitter.com,X
+HOST-SUFFIX,cms-twdigitalassets.com,X
+HOST-SUFFIX,grok.com,X
+HOST-SUFFIX,grokbot.com,X
+HOST-SUFFIX,grokipedia.com,X
+HOST-SUFFIX,periscope.tv,X
+HOST-SUFFIX,pscp.tv,X
+HOST-SUFFIX,t.co,X
+HOST-SUFFIX,tellapart.com,X
+HOST-SUFFIX,tweetdeck.com,X
+HOST-SUFFIX,twimg.com,X
+HOST-SUFFIX,twitpic.com,X
+HOST-SUFFIX,twitter.biz,X
+HOST-SUFFIX,twitter.com,X
+HOST-SUFFIX,twitter.jp,X
+HOST-SUFFIX,twitter.map.fastly.net,X
+HOST-SUFFIX,twittercommunity.com,X
+HOST-SUFFIX,twitterflightschool.com,X
+HOST-SUFFIX,twitterinc.com,X
+HOST-SUFFIX,twitteroauth.com,X
+HOST-SUFFIX,twitterstat.us,X
+HOST-SUFFIX,twtrdns.net,X
+HOST-SUFFIX,twttr.com,X
+HOST-SUFFIX,twttr.net,X
+HOST-SUFFIX,twvid.com,X
+HOST-SUFFIX,vine.co,X
+HOST-SUFFIX,x.ai,X
+HOST-SUFFIX,x.com,X

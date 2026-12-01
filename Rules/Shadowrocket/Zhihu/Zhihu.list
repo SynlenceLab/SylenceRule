@@ -1,10 +1,13 @@
 # NAME: Zhihu
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:49
-# DOMAIN-SUFFIX: 2
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 4
 # IP-CIDR: 5
-# TOTAL: 7
+# TOTAL: 9
+# SOURCES: dlc, fork
+DOMAIN-SUFFIX,laiyagushi.com
+DOMAIN-SUFFIX,vzuu.com
 DOMAIN-SUFFIX,zhihu.com
 DOMAIN-SUFFIX,zhimg.com
 IP-CIDR,103.41.167.226/32,no-resolve

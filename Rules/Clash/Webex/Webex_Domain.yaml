@@ -1,0 +1,24 @@
+# NAME: Webex
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: dlc
+payload:
+  - '+.webex.ca'
+  - '+.webex.co.in'
+  - '+.webex.co.it'
+  - '+.webex.co.jp'
+  - '+.webex.co.kr'
+  - '+.webex.co.nz'
+  - '+.webex.co.uk'
+  - '+.webex.com'
+  - '+.webex.com.au'
+  - '+.webex.com.br'
+  - '+.webex.com.cn'
+  - '+.webex.com.hk'
+  - '+.webex.com.mx'
+  - '+.webex.de'
+  - '+.webex.es'
+  - '+.webex.fr'

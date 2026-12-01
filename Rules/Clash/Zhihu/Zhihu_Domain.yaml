@@ -1,0 +1,14 @@
+# NAME: Zhihu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 4
+# IP-CIDR: 4
+# IP-CIDR6: 1
+# TOTAL: 9
+# SOURCES: dlc, fork
+payload:
+  - '+.laiyagushi.com'
+  - '+.vzuu.com'
+  - '+.zhihu.com'
+  - '+.zhimg.com'

@@ -1,0 +1,16 @@
+# NAME: Xiaoheihe
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+payload:
+  - '+.1xhh.cn'
+  - '+.accxiaoheihe.com'
+  - '+.chat.top'
+  - '+.debugmode.cn'
+  - '+.max-c.com'
+  - '+.maxadmin.cn'
+  - '+.maxjia.com'
+  - '+.xiaoheihe.cn'

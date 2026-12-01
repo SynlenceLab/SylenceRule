@@ -1,0 +1,12 @@
+# NAME: Clarivate
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+HOST-SUFFIX,clarivate.com,Clarivate
+HOST-SUFFIX,isiknowledge.com,Clarivate
+HOST-SUFFIX,newisiknowledge.com,Clarivate
+HOST-SUFFIX,webofknowledge.com,Clarivate
+HOST-SUFFIX,webofscience.com,Clarivate

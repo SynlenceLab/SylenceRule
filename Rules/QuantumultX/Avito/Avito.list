@@ -1,0 +1,11 @@
+# NAME: Avito
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+HOST-SUFFIX,avito.com,Avito
+HOST-SUFFIX,avito.ru,Avito
+HOST-SUFFIX,avito.st,Avito
+HOST-SUFFIX,avito.tech,Avito

@@ -1,0 +1,9 @@
+# NAME: SC
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 224
+# IP-CIDR6: 673
+# TOTAL: 897
+# SOURCES: geoip
+payload:

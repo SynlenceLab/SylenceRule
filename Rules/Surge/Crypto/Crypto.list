@@ -1,25 +1,63 @@
 # NAME: Crypto
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:20:01
-# DOMAIN: 1
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 3
 # DOMAIN-KEYWORD: 4
-# DOMAIN-SUFFIX: 196
-# TOTAL: 201
+# DOMAIN-SUFFIX: 288
+# PROCESS-NAME: 3
+# TOTAL: 298
+# SOURCES: acl4ssr, fork, quixoticheart
+DOMAIN,bybit-exchange.github.io
+DOMAIN,bybit.ada.support
 DOMAIN,token-api.metaswap.codefi.network
 DOMAIN-SUFFIX,1inch.io
 DOMAIN-SUFFIX,1ml.com
+DOMAIN-SUFFIX,365huo.xyz
 DOMAIN-SUFFIX,aave.com
 DOMAIN-SUFFIX,acinq.co
 DOMAIN-SUFFIX,aex.com
 DOMAIN-SUFFIX,aicoin.com
 DOMAIN-SUFFIX,aimoon.com
+DOMAIN-SUFFIX,altcoinsbox.com
 DOMAIN-SUFFIX,apy999.com
 DOMAIN-SUFFIX,arbitrum.io
 DOMAIN-SUFFIX,asproex.com
 DOMAIN-SUFFIX,asproexapi.com
 DOMAIN-SUFFIX,avax.network
+DOMAIN-SUFFIX,bb-os.com
 DOMAIN-SUFFIX,bibox.com
+DOMAIN-SUFFIX,biconomy.com
+DOMAIN-SUFFIX,binance.cc
+DOMAIN-SUFFIX,binance.charity
+DOMAIN-SUFFIX,binance.cloud
+DOMAIN-SUFFIX,binance.co
+DOMAIN-SUFFIX,binance.com
+DOMAIN-SUFFIX,binance.im
+DOMAIN-SUFFIX,binance.info
+DOMAIN-SUFFIX,binance.me
+DOMAIN-SUFFIX,binance.net
+DOMAIN-SUFFIX,binance.org
+DOMAIN-SUFFIX,binance.us
+DOMAIN-SUFFIX,binance.vision
+DOMAIN-SUFFIX,binanceapi.com
+DOMAIN-SUFFIX,binancecnt.com
+DOMAIN-SUFFIX,binancezh.be
+DOMAIN-SUFFIX,binancezh.biz
+DOMAIN-SUFFIX,binancezh.cc
+DOMAIN-SUFFIX,binancezh.co
+DOMAIN-SUFFIX,binancezh.com
+DOMAIN-SUFFIX,binancezh.info
+DOMAIN-SUFFIX,binancezh.ink
+DOMAIN-SUFFIX,binancezh.kim
+DOMAIN-SUFFIX,binancezh.link
+DOMAIN-SUFFIX,binancezh.live
+DOMAIN-SUFFIX,binancezh.mobi
+DOMAIN-SUFFIX,binancezh.net
+DOMAIN-SUFFIX,binancezh.pro
+DOMAIN-SUFFIX,binancezh.sh
+DOMAIN-SUFFIX,binancezh.top
+DOMAIN-SUFFIX,bingx.com
 DOMAIN-SUFFIX,bisq.io
 DOMAIN-SUFFIX,bisq.network
 DOMAIN-SUFFIX,bitbank.cc
@@ -33,7 +71,13 @@ DOMAIN-SUFFIX,bitderiv.com
 DOMAIN-SUFFIX,bitfinex.com
 DOMAIN-SUFFIX,bitflyer.com
 DOMAIN-SUFFIX,bitflyer.jp
+DOMAIN-SUFFIX,bitget.com
+DOMAIN-SUFFIX,bitget.fit
+DOMAIN-SUFFIX,bitgetapp.com
+DOMAIN-SUFFIX,bitgetapps.com
+DOMAIN-SUFFIX,bitgetimg.com
 DOMAIN-SUFFIX,bithumb.com
+DOMAIN-SUFFIX,bitmart.com
 DOMAIN-SUFFIX,bitmex.com
 DOMAIN-SUFFIX,bitnodes.earn.com
 DOMAIN-SUFFIX,bitquick.co
@@ -44,9 +88,11 @@ DOMAIN-SUFFIX,block.one
 DOMAIN-SUFFIX,blockchain.com
 DOMAIN-SUFFIX,blockchair.com
 DOMAIN-SUFFIX,bloks.io
+DOMAIN-SUFFIX,bnappweb.academy
 DOMAIN-SUFFIX,bnappzh.co
 DOMAIN-SUFFIX,bnappzh.com
 DOMAIN-SUFFIX,bnappzh.mobi
+DOMAIN-SUFFIX,bnbchain.org
 DOMAIN-SUFFIX,bnbstatic.com
 DOMAIN-SUFFIX,bntrace.com
 DOMAIN-SUFFIX,boba.network
@@ -54,19 +100,35 @@ DOMAIN-SUFFIX,bsc.getblock.io
 DOMAIN-SUFFIX,bscscan.com
 DOMAIN-SUFFIX,btc.com
 DOMAIN-SUFFIX,btcbox.co.jp
+DOMAIN-SUFFIX,byabcde.com
+DOMAIN-SUFFIX,byapis.com
+DOMAIN-SUFFIX,byapps.net
+DOMAIN-SUFFIX,bybdc6.com
+DOMAIN-SUFFIX,bybit-global.com
+DOMAIN-SUFFIX,bybit.biz
+DOMAIN-SUFFIX,bybit.cloud
 DOMAIN-SUFFIX,bybit.com
+DOMAIN-SUFFIX,bybitglobal.com
+DOMAIN-SUFFIX,bycbe.com
+DOMAIN-SUFFIX,bycsi.com
+DOMAIN-SUFFIX,byd3c3.com
+DOMAIN-SUFFIX,bymj.io
 DOMAIN-SUFFIX,bytetree.com
+DOMAIN-SUFFIX,bytick.com
 DOMAIN-SUFFIX,cbeci.org
 DOMAIN-SUFFIX,cex.io
 DOMAIN-SUFFIX,chainalysis.com
 DOMAIN-SUFFIX,chainbroker.io
 DOMAIN-SUFFIX,chippay.com
+DOMAIN-SUFFIX,cloudbet.com
 DOMAIN-SUFFIX,coin.dance
 DOMAIN-SUFFIX,coinbase.com
 DOMAIN-SUFFIX,coincheck.com
 DOMAIN-SUFFIX,coincheckup.com
 DOMAIN-SUFFIX,coincodex.com
+DOMAIN-SUFFIX,coinex.com
 DOMAIN-SUFFIX,coingecko.com
+DOMAIN-SUFFIX,coinglass.com
 DOMAIN-SUFFIX,coinmarketcap.com
 DOMAIN-SUFFIX,coinmetrics.io
 DOMAIN-SUFFIX,coinone.co.kr
@@ -98,6 +160,7 @@ DOMAIN-SUFFIX,docs.lotu.sh
 DOMAIN-SUFFIX,dogecoin.com
 DOMAIN-SUFFIX,dovemetrics.com
 DOMAIN-SUFFIX,dropsearn.com
+DOMAIN-SUFFIX,dune.com
 DOMAIN-SUFFIX,duneanalytics.com
 DOMAIN-SUFFIX,dydx.exchange
 DOMAIN-SUFFIX,earni.fi
@@ -123,15 +186,37 @@ DOMAIN-SUFFIX,flashbots.net
 DOMAIN-SUFFIX,fragment.com
 DOMAIN-SUFFIX,ftx.com
 DOMAIN-SUFFIX,gate.ac
+DOMAIN-SUFFIX,gate.com
 DOMAIN-SUFFIX,gate.io
+DOMAIN-SUFFIX,gatedata.org
+DOMAIN-SUFFIX,gateimg.com
+DOMAIN-SUFFIX,gateio.live
+DOMAIN-SUFFIX,gatetrace.com
+DOMAIN-SUFFIX,gatexsecurity.com
 DOMAIN-SUFFIX,gemini.com
 DOMAIN-SUFFIX,glassnode.com
+DOMAIN-SUFFIX,gotoda.co
+DOMAIN-SUFFIX,greentreeone.com
 DOMAIN-SUFFIX,hbabit.com
 DOMAIN-SUFFIX,hbfile.net
 DOMAIN-SUFFIX,heco-scan.com
 DOMAIN-SUFFIX,hecochain.com
 DOMAIN-SUFFIX,hecoview.com
+DOMAIN-SUFFIX,hkd.com
+DOMAIN-SUFFIX,hkd.mobi
+DOMAIN-SUFFIX,huobi.br.com
+DOMAIN-SUFFIX,huobi.co.ma
+DOMAIN-SUFFIX,huobi.com
+DOMAIN-SUFFIX,huobi.me
+DOMAIN-SUFFIX,huobi.pro
+DOMAIN-SUFFIX,huobi.sc
+DOMAIN-SUFFIX,huobi.ug
+DOMAIN-SUFFIX,huobi.ws
+DOMAIN-SUFFIX,huobiasia.vip
+DOMAIN-SUFFIX,huobigroup.com
+DOMAIN-SUFFIX,huobitoken.com
 DOMAIN-SUFFIX,icodrops.com
+DOMAIN-SUFFIX,infura.io
 DOMAIN-SUFFIX,intotheblock.com
 DOMAIN-SUFFIX,ipfs.io
 DOMAIN-SUFFIX,jaxx.io
@@ -152,6 +237,8 @@ DOMAIN-SUFFIX,mdex.com
 DOMAIN-SUFFIX,mdex.me
 DOMAIN-SUFFIX,mdex.one
 DOMAIN-SUFFIX,mexc.com
+DOMAIN-SUFFIX,mexcsensors.com
+DOMAIN-SUFFIX,mocortech.com
 DOMAIN-SUFFIX,myetherwallet.com
 DOMAIN-SUFFIX,nansen.ai
 DOMAIN-SUFFIX,nftcalendar.io
@@ -160,19 +247,27 @@ DOMAIN-SUFFIX,nftscan.com
 DOMAIN-SUFFIX,nonfungible.com
 DOMAIN-SUFFIX,nyctale.io
 DOMAIN-SUFFIX,okex.com
+DOMAIN-SUFFIX,okex.org
 DOMAIN-SUFFIX,oklink.com
+DOMAIN-SUFFIX,okx-dns.com
+DOMAIN-SUFFIX,okx-dns1.com
+DOMAIN-SUFFIX,okx-dns2.com
+DOMAIN-SUFFIX,okx.com
 DOMAIN-SUFFIX,opensea.io
 DOMAIN-SUFFIX,optimism.io
 DOMAIN-SUFFIX,pancakeswap.com
 DOMAIN-SUFFIX,pancakeswap.finance
+DOMAIN-SUFFIX,panpno.com
 DOMAIN-SUFFIX,parity.io
 DOMAIN-SUFFIX,paxful.com
 DOMAIN-SUFFIX,phantom.app
+DOMAIN-SUFFIX,pionex.com
 DOMAIN-SUFFIX,poloniex.com
 DOMAIN-SUFFIX,poly.network
 DOMAIN-SUFFIX,poolin.com
 DOMAIN-SUFFIX,raydium.io
 DOMAIN-SUFFIX,solana.com
+DOMAIN-SUFFIX,solscan.io
 DOMAIN-SUFFIX,stateofthedapps.com
 DOMAIN-SUFFIX,sunswap.com
 DOMAIN-SUFFIX,sushi.com
@@ -197,6 +292,7 @@ DOMAIN-SUFFIX,viewbase.com
 DOMAIN-SUFFIX,vitalik.ca
 DOMAIN-SUFFIX,watchtheburn.com
 DOMAIN-SUFFIX,wbtc.network
+DOMAIN-SUFFIX,wmtransfer.com
 DOMAIN-SUFFIX,zb.app
 DOMAIN-SUFFIX,zb.com
 DOMAIN-SUFFIX,zb.io
@@ -207,3 +303,6 @@ DOMAIN-KEYWORD,binance
 DOMAIN-KEYWORD,huobi
 DOMAIN-KEYWORD,metamask
 DOMAIN-KEYWORD,okx
+PROCESS-NAME,Binance.exe
+PROCESS-NAME,Huobi.exe
+PROCESS-NAME,OKX.exe

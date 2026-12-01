@@ -1,0 +1,16 @@
+# NAME: Fastly
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+HOST-SUFFIX,fastly-edge.com,Fastly
+HOST-SUFFIX,fastly-insights.com,Fastly
+HOST-SUFFIX,fastly-terrarium.com,Fastly
+HOST-SUFFIX,fastly.com,Fastly
+HOST-SUFFIX,fastly.io,Fastly
+HOST-SUFFIX,fastly.net,Fastly
+HOST-SUFFIX,fastlydns.net,Fastly
+HOST-SUFFIX,fastlylabs.com,Fastly
+HOST-SUFFIX,fastlylb.net,Fastly

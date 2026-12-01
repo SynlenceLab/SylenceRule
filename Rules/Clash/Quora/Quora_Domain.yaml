@@ -1,0 +1,15 @@
+# NAME: Quora
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 5
+# TOTAL: 6
+# SOURCES: dlc
+payload:
+  - 'www.quora.com.cdn.cloudflare.net'
+  - '+.poe.com'
+  - '+.poecdn.net'
+  - '+.qr.ae'
+  - '+.quora.com'
+  - '+.quoracdn.net'

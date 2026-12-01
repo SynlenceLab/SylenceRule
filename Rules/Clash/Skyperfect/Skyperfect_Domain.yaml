@@ -1,0 +1,15 @@
+# NAME: Skyperfect
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+payload:
+  - '+.hominis.media'
+  - '+.jsati.com'
+  - '+.jsatmobile.com'
+  - '+.skyperfectjsat.space'
+  - '+.skyperfectv.co.jp'
+  - '+.spcc-sp.com'
+  - '+.sptvbroadcast.com'

@@ -1,0 +1,19 @@
+# NAME: Umeng
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc
+payload:
+  - '+.cnzz.com'
+  - '+.mobmore.com'
+  - '+.new-aaid.umeng.com.gds.alibabadns.com'
+  - '+.puata.info'
+  - '+.shujupie.com'
+  - '+.umeng.com'
+  - '+.umengcloud.com'
+  - '+.umsns.com'
+  - '+.umtrack.com'
+  - '+.uyunad.com'
+  - '+.whalecloud.com'

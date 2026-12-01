@@ -1,10 +1,13 @@
 # NAME: PikPak
-# AUTHOR: tugepaopao
-# REPO: https://github.com/tugepaopao/Image-Storage
-# UPDATED: 2025-06-06 09:18:50
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 1
 # HOST-KEYWORD: 1
-# HOST-SUFFIX: 7
-# TOTAL: 8
+# HOST-SUFFIX: 12
+# TOTAL: 14
+# SOURCES: dlc, fork
+HOST,o4504926511693824.ingest.sentry.io,PikPak
 HOST-SUFFIX,dlandroid.rcv.sandai.net,PikPak
 HOST-SUFFIX,hub5idx.v6.shub.sandai.net,PikPak
 HOST-SUFFIX,hub5pn.wap.sandai.net,PikPak
@@ -12,4 +15,9 @@ HOST-SUFFIX,hub5pnc.sandai.net,PikPak
 HOST-SUFFIX,hub5pr.v6.phub.sandai.net,PikPak
 HOST-SUFFIX,hubciddata.sandai.net,PikPak
 HOST-SUFFIX,mypikpak.com,PikPak
+HOST-SUFFIX,mypikpak.net,PikPak
+HOST-SUFFIX,pickpackapp.com,PikPak
+HOST-SUFFIX,pikpak.io,PikPak
+HOST-SUFFIX,pikpak.me,PikPak
+HOST-SUFFIX,pikpakdrive.com,PikPak
 HOST-KEYWORD,mypikpak,PikPak

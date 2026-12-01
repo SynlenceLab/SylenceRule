@@ -1,0 +1,11 @@
+# NAME: Messenger
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+HOST-SUFFIX,fbmessenger.com,Messenger
+HOST-SUFFIX,m.me,Messenger
+HOST-SUFFIX,messenger.com,Messenger
+HOST-SUFFIX,nbabot.net,Messenger

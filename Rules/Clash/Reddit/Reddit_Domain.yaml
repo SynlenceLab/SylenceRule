@@ -1,0 +1,23 @@
+# NAME: Reddit
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 15
+# TOTAL: 15
+# SOURCES: acl4ssr, dlc, fork
+payload:
+  - '+.redd.it'
+  - '+.reddit.app.link'
+  - '+.reddit.com'
+  - '+.reddit.map.fastly.net'
+  - '+.redditblog.com'
+  - '+.reddithelp.com'
+  - '+.redditinc.com'
+  - '+.redditmail.com'
+  - '+.redditmedia.com'
+  - '+.redditspace.com'
+  - '+.redditstatic.com'
+  - '+.redditstatus.com'
+  - '+.reddituploads.com'
+  - '+.reddituploads.com.cdn-cf.behance.net'
+  - '+.reddituploads.com.cdn-cf.dropbox.com'

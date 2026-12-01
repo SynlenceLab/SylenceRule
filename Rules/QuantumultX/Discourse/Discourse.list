@@ -1,0 +1,10 @@
+# NAME: Discourse
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 3
+# TOTAL: 3
+# SOURCES: dlc
+HOST-SUFFIX,discourse-cdn.com,Discourse
+HOST-SUFFIX,discourse.group,Discourse
+HOST-SUFFIX,discourse.org,Discourse

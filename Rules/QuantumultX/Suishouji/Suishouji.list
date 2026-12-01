@@ -1,0 +1,12 @@
+# NAME: Suishouji
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+HOST-SUFFIX,feidee.cn,Suishouji
+HOST-SUFFIX,feidee.com,Suishouji
+HOST-SUFFIX,feidee.net,Suishouji
+HOST-SUFFIX,ssjlicai.com,Suishouji
+HOST-SUFFIX,sui.com,Suishouji

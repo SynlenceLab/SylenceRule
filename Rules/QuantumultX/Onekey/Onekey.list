@@ -1,0 +1,12 @@
+# NAME: Onekey
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 1
+# HOST-SUFFIX: 3
+# TOTAL: 4
+# SOURCES: dlc
+HOST,onekey.zendesk.com,Onekey
+HOST-SUFFIX,onekey-asset.com,Onekey
+HOST-SUFFIX,onekey.so,Onekey
+HOST-SUFFIX,onekeycn.com,Onekey

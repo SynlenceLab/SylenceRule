@@ -1,0 +1,11 @@
+# NAME: Vrzwk
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+HOST-SUFFIX,vrzwk.cn,Vrzwk
+HOST-SUFFIX,vrzwk.com,Vrzwk
+HOST-SUFFIX,vrzwk.net,Vrzwk
+HOST-SUFFIX,vrzwk.top,Vrzwk

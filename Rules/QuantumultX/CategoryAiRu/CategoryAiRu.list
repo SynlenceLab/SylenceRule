@@ -1,0 +1,20 @@
+# NAME: CategoryAiRu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+HOST-SUFFIX,aiesa.ru,CategoryAiRu
+HOST-SUFFIX,alice.yandex.net,CategoryAiRu
+HOST-SUFFIX,alice.yandex.ru,CategoryAiRu
+HOST-SUFFIX,alicepro.yandex.ru,CategoryAiRu
+HOST-SUFFIX,copymonkey.app,CategoryAiRu
+HOST-SUFFIX,devmachine.ai,CategoryAiRu
+HOST-SUFFIX,gerwin.io,CategoryAiRu
+HOST-SUFFIX,giga.chat,CategoryAiRu
+HOST-SUFFIX,gptunnel.ru,CategoryAiRu
+HOST-SUFFIX,polza.ai,CategoryAiRu
+HOST-SUFFIX,robotext.io,CategoryAiRu
+HOST-SUFFIX,rugpt.io,CategoryAiRu
+HOST-SUFFIX,tokenator.top,CategoryAiRu

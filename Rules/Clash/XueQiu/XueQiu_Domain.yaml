@@ -1,0 +1,19 @@
+# NAME: XueQiu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc, fork
+payload:
+  - '+.aiganggu.com'
+  - '+.danjuanapp.com'
+  - '+.danjuanfunds.com'
+  - '+.iganggu.com'
+  - '+.imedao.com'
+  - '+.imeigu.cn'
+  - '+.imeigu.com.cn'
+  - '+.ncfjj.com'
+  - '+.snowballfinance.com'
+  - '+.snowballsecurities.com'
+  - '+.xueqiu.com'

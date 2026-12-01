@@ -1,0 +1,14 @@
+# NAME: Woolite
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+HOST-SUFFIX,woolite.ca,Woolite
+HOST-SUFFIX,woolite.cn,Woolite
+HOST-SUFFIX,woolite.com,Woolite
+HOST-SUFFIX,woolite.com.cn,Woolite
+HOST-SUFFIX,woolite.pl,Woolite
+HOST-SUFFIX,woolite.us,Woolite
+HOST-SUFFIX,woolitecarpet.com,Woolite

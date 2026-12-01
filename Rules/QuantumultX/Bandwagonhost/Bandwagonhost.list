@@ -1,0 +1,14 @@
+# NAME: Bandwagonhost
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+HOST-SUFFIX,bandwagonhost.com,Bandwagonhost
+HOST-SUFFIX,bwh1.net,Bandwagonhost
+HOST-SUFFIX,bwh8.net,Bandwagonhost
+HOST-SUFFIX,bwh81.net,Bandwagonhost
+HOST-SUFFIX,bwh88.net,Bandwagonhost
+HOST-SUFFIX,bwh89.net,Bandwagonhost
+HOST-SUFFIX,bwhstatus.com,Bandwagonhost

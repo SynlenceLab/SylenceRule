@@ -1,0 +1,21 @@
+# NAME: Douyu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: acl4ssr, dlc, fork
+payload:
+  - '+.bytefcdnrd.com'
+  - '+.douyu.com'
+  - '+.douyu.tv'
+  - '+.douyuba.cn'
+  - '+.douyucdn.cn'
+  - '+.douyucdn2.cn'
+  - '+.douyupcdn.cn'
+  - '+.douyuscdn.com'
+  - '+.douyutv.com'
+  - '+.doyonoc.com'
+  - '+.edgesrv.com'
+  - '+.guguyuyin.com'
+  - '+.oywtv.com'

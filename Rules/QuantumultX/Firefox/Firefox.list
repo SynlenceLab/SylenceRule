@@ -1,0 +1,16 @@
+# NAME: Firefox
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 2
+# HOST-SUFFIX: 6
+# TOTAL: 8
+# SOURCES: dlc
+HOST,mozilla-ohttp.fastly-edge.com,Firefox
+HOST,mozilla.map.fastly.net,Firefox
+HOST-SUFFIX,extendfirefox.com,Firefox
+HOST-SUFFIX,firefox-portal-detection.com,Firefox
+HOST-SUFFIX,firefox.com,Firefox
+HOST-SUFFIX,firefox.hu,Firefox
+HOST-SUFFIX,firefoxtweetmachine.com,Firefox
+HOST-SUFFIX,firefoxusercontent.com,Firefox

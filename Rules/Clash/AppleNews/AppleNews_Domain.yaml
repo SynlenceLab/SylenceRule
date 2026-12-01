@@ -1,0 +1,10 @@
+# NAME: AppleNews
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 2
+# TOTAL: 2
+# SOURCES: acl4ssr, fork
+payload:
+  - 'gspe1-ssl.ls.apple.com'
+  - 'news-client-search.apple.com'

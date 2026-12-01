@@ -1,0 +1,16 @@
+# NAME: ApplePki
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 8
+# TOTAL: 8
+# SOURCES: dlc
+payload:
+  - 'certs-lb.apple.com.akadns.net'
+  - 'certs.apple.com'
+  - 'crl-lb.apple.com.akadns.net'
+  - 'crl.apple.com'
+  - 'ocsp.apple.com'
+  - 'ocsp2.apple.com'
+  - 'valid.apple.com'
+  - 'valid.origin-apple.com.akadns.net'

@@ -1,0 +1,9 @@
+# NAME: KP
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 14
+# IP-CIDR6: 443
+# TOTAL: 457
+# SOURCES: geoip
+payload:

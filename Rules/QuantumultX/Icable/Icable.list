@@ -1,0 +1,13 @@
+# NAME: Icable
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+HOST-SUFFIX,cabletv.com.hk,Icable
+HOST-SUFFIX,fantv.hk,Icable
+HOST-SUFFIX,hkopentv.com,Icable
+HOST-SUFFIX,hoy.tv,Icable
+HOST-SUFFIX,i-cable.com,Icable
+HOST-SUFFIX,i-cablecomm.com,Icable

@@ -1,0 +1,8 @@
+# NAME: EH
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR6: 22
+# TOTAL: 22
+# SOURCES: geoip
+payload:

@@ -1,0 +1,21 @@
+# NAME: Yomiuri
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+payload:
+  - '+.chuokoron.jp'
+  - '+.fujinkoron.jp'
+  - '+.hochi.news'
+  - '+.ryokoyomiuri.co.jp'
+  - '+.the-japan-news.com'
+  - '+.ync.ne.jp'
+  - '+.yomikyo.or.jp'
+  - '+.yomilogi.com'
+  - '+.yomiuri-johkai.co.jp'
+  - '+.yomiuri-ryokou.co.jp'
+  - '+.yomiuri-shimbun.pressreader.com'
+  - '+.yomiuri-systec.co.jp'
+  - '+.yomiuri.co.jp'

@@ -1,0 +1,21 @@
+# NAME: Beget
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc
+HOST-SUFFIX,beget.app,Beget
+HOST-SUFFIX,beget.cloud,Beget
+HOST-SUFFIX,beget.com,Beget
+HOST-SUFFIX,beget.de,Beget
+HOST-SUFFIX,beget.email,Beget
+HOST-SUFFIX,beget.hosting,Beget
+HOST-SUFFIX,beget.pro,Beget
+HOST-SUFFIX,beget.ru,Beget
+HOST-SUFFIX,beget.tech,Beget
+HOST-SUFFIX,begetcdn.cloud,Beget
+HOST-SUFFIX,beserver.ru,Beget
+HOST-SUFFIX,bget.ru,Beget
+HOST-SUFFIX,sprut.io,Beget
+HOST-SUFFIX,xn--90aefb9d.xn--p1ai,Beget

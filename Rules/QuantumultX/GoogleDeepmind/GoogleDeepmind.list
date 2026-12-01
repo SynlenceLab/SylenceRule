@@ -1,0 +1,58 @@
+# NAME: GoogleDeepmind
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 16
+# HOST-SUFFIX: 34
+# TOTAL: 50
+# SOURCES: dlc
+HOST,ai.google.dev,GoogleDeepmind
+HOST,alkalicore-pa.clients6.google.com,GoogleDeepmind
+HOST,alkalimakersuite-pa.clients6.google.com,GoogleDeepmind
+HOST,antigravity-pa.googleapis.com,GoogleDeepmind
+HOST,antigravity.googleapis.com,GoogleDeepmind
+HOST,appsgenaiserver-pa.clients.google.com,GoogleDeepmind
+HOST,appsgenaiserver-pa.clients6.google.com,GoogleDeepmind
+HOST,appsgenaiserver-pa.googleapis.com,GoogleDeepmind
+HOST,cloudaicompanion.googleapis.com,GoogleDeepmind
+HOST,cloudcode-pa.googleapis.com,GoogleDeepmind
+HOST,daily-cloudcode-pa.googleapis.com,GoogleDeepmind
+HOST,geminiweb-pa.clients.google.com,GoogleDeepmind
+HOST,geminiweb-pa.clients6.google.com,GoogleDeepmind
+HOST,notebooklm-pa.googleapis.com,GoogleDeepmind
+HOST,notebooklm.googleapis.com,GoogleDeepmind
+HOST,webchannel-alkalimakersuite-pa.clients6.google.com,GoogleDeepmind
+HOST-SUFFIX,ai.studio,GoogleDeepmind
+HOST-SUFFIX,aicode.googleapis.com,GoogleDeepmind
+HOST-SUFFIX,aida.googleapis.com,GoogleDeepmind
+HOST-SUFFIX,aisandbox-pa.googleapis.com,GoogleDeepmind
+HOST-SUFFIX,aistudio.google.com,GoogleDeepmind
+HOST-SUFFIX,antigravity-unleash.goog,GoogleDeepmind
+HOST-SUFFIX,antigravity.google,GoogleDeepmind
+HOST-SUFFIX,bard.google.com,GoogleDeepmind
+HOST-SUFFIX,deepmind.com,GoogleDeepmind
+HOST-SUFFIX,deepmind.google,GoogleDeepmind
+HOST-SUFFIX,flow.google,GoogleDeepmind
+HOST-SUFFIX,flow.google.com,GoogleDeepmind
+HOST-SUFFIX,geller-pa.googleapis.com,GoogleDeepmind
+HOST-SUFFIX,gemini.google,GoogleDeepmind
+HOST-SUFFIX,gemini.google.com,GoogleDeepmind
+HOST-SUFFIX,gemini.gstatic.com,GoogleDeepmind
+HOST-SUFFIX,gemma.ai,GoogleDeepmind
+HOST-SUFFIX,generativeai.google,GoogleDeepmind
+HOST-SUFFIX,generativelanguage.googleapis.com,GoogleDeepmind
+HOST-SUFFIX,jules.google,GoogleDeepmind
+HOST-SUFFIX,jules.google.com,GoogleDeepmind
+HOST-SUFFIX,labs.google,GoogleDeepmind
+HOST-SUFFIX,labs.google.com,GoogleDeepmind
+HOST-SUFFIX,labstailwind.pa.googleapis.com,GoogleDeepmind
+HOST-SUFFIX,makersuite.google.com,GoogleDeepmind
+HOST-SUFFIX,notebook.google,GoogleDeepmind
+HOST-SUFFIX,notebook.google.com,GoogleDeepmind
+HOST-SUFFIX,notebooklm.google,GoogleDeepmind
+HOST-SUFFIX,notebooklm.google.com,GoogleDeepmind
+HOST-SUFFIX,opal.google,GoogleDeepmind
+HOST-SUFFIX,opal.google.com,GoogleDeepmind
+HOST-SUFFIX,proactivebackend-pa.googleapis.com,GoogleDeepmind
+HOST-SUFFIX,robinfrontend-pa.googleapis.com,GoogleDeepmind
+HOST-SUFFIX,stitch.withgoogle.com,GoogleDeepmind

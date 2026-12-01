@@ -1,9 +1,10 @@
 # NAME: DaMai
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:33
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST-SUFFIX: 11
 # TOTAL: 11
+# SOURCES: fork
 HOST-SUFFIX,baotoo.com,DaMai
 HOST-SUFFIX,damai.cn,DaMai
 HOST-SUFFIX,damaicdn.cn,DaMai

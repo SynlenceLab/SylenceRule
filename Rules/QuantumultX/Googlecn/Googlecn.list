@@ -1,0 +1,55 @@
+# NAME: Googlecn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 48
+# TOTAL: 48
+# SOURCES: acl4ssr
+HOST-SUFFIX,265.com,Googlecn
+HOST-SUFFIX,2mdn.net,Googlecn
+HOST-SUFFIX,alt1-mtalk.google.com,Googlecn
+HOST-SUFFIX,alt2-mtalk.google.com,Googlecn
+HOST-SUFFIX,alt3-mtalk.google.com,Googlecn
+HOST-SUFFIX,alt4-mtalk.google.com,Googlecn
+HOST-SUFFIX,alt5-mtalk.google.com,Googlecn
+HOST-SUFFIX,alt6-mtalk.google.com,Googlecn
+HOST-SUFFIX,alt7-mtalk.google.com,Googlecn
+HOST-SUFFIX,alt8-mtalk.google.com,Googlecn
+HOST-SUFFIX,app-measurement.com,Googlecn
+HOST-SUFFIX,c.pki.goog,Googlecn
+HOST-SUFFIX,cache.pack.google.com,Googlecn
+HOST-SUFFIX,checkin.gstatic.com,Googlecn
+HOST-SUFFIX,ci.android.com,Googlecn
+HOST-SUFFIX,clickserve.dartsearch.net,Googlecn
+HOST-SUFFIX,clientservices.googleapis.com,Googlecn
+HOST-SUFFIX,connectivitycheck.gstatic.com,Googlecn
+HOST-SUFFIX,crl.pki.goog,Googlecn
+HOST-SUFFIX,csi.gstatic.com,Googlecn
+HOST-SUFFIX,dl.google.com,Googlecn
+HOST-SUFFIX,dl.l.google.com,Googlecn
+HOST-SUFFIX,fonts.googleapis.com,Googlecn
+HOST-SUFFIX,fonts.gstatic.com,Googlecn
+HOST-SUFFIX,g0.gstatic.com,Googlecn
+HOST-SUFFIX,g1.gstatic.com,Googlecn
+HOST-SUFFIX,g2.gstatic.com,Googlecn
+HOST-SUFFIX,googletagmanager.com,Googlecn
+HOST-SUFFIX,googletagservices.com,Googlecn
+HOST-SUFFIX,gtm.oasisfeng.com,Googlecn
+HOST-SUFFIX,i.pki.goog,Googlecn
+HOST-SUFFIX,imasdk.googleapis.com,Googlecn
+HOST-SUFFIX,mtalk.google.com,Googlecn
+HOST-SUFFIX,o.pki.goog,Googlecn
+HOST-SUFFIX,ocsp.pki.goog,Googlecn
+HOST-SUFFIX,recaptcha.net,Googlecn
+HOST-SUFFIX,redirector.gvt1.com,Googlecn
+HOST-SUFFIX,safebrowsing-cache.google.com,Googlecn
+HOST-SUFFIX,safebrowsing.googleapis.com,Googlecn
+HOST-SUFFIX,settings.crashlytics.com,Googlecn
+HOST-SUFFIX,ssl-google-analytics.l.google.com,Googlecn
+HOST-SUFFIX,ssl.gstatic.com,Googlecn
+HOST-SUFFIX,toolbarqueries.google.com,Googlecn
+HOST-SUFFIX,tools.google.com,Googlecn
+HOST-SUFFIX,tools.l.google.com,Googlecn
+HOST-SUFFIX,update.googleapis.com,Googlecn
+HOST-SUFFIX,www-googletagmanager.l.google.com,Googlecn
+HOST-SUFFIX,www.gstatic.com,Googlecn

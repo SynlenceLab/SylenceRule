@@ -1,0 +1,16 @@
+# NAME: Metabrainz
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+payload:
+  - '+.acousticbrainz.org'
+  - '+.bookbrainz.org'
+  - '+.coverartarchive.org'
+  - '+.critiquebrainz.org'
+  - '+.listenbrainz.org'
+  - '+.messybrainz.org'
+  - '+.metabrainz.org'
+  - '+.musicbrainz.org'

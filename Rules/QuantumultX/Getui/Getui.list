@@ -1,0 +1,14 @@
+# NAME: Getui
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+HOST-SUFFIX,gepush.com,Getui
+HOST-SUFFIX,getui.cn,Getui
+HOST-SUFFIX,getui.com,Getui
+HOST-SUFFIX,getui.net,Getui
+HOST-SUFFIX,igehuo.com,Getui
+HOST-SUFFIX,igetui.com,Getui
+HOST-SUFFIX,igexin.com,Getui

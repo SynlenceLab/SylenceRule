@@ -1,0 +1,27 @@
+# NAME: TigerFintech
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 19
+# TOTAL: 19
+# SOURCES: fork
+payload:
+  - '+.ftfast.com'
+  - '+.iotaskyt.com'
+  - '+.iotaskyty.com'
+  - '+.itiger.com'
+  - '+.itigergrowtha.com'
+  - '+.itigerup.com'
+  - '+.laohu8.com'
+  - '+.play-analytics.com'
+  - '+.skytigris.cn'
+  - '+.tbdesk.com'
+  - '+.tigerbbs.cn'
+  - '+.tigerbbs.com'
+  - '+.tigerbrokers.net'
+  - '+.tigerfintech.com'
+  - '+.tigertcp.cn'
+  - '+.tigr.link'
+  - '+.xiaohu8.com'
+  - '+.zhijianfengyi.cn'
+  - '+.zhijianfengyi.com'

@@ -1,0 +1,20 @@
+# NAME: Wsj
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+HOST-SUFFIX,careerjournal.com,Wsj
+HOST-SUFFIX,collegejournal.com,Wsj
+HOST-SUFFIX,getwsj.com,Wsj
+HOST-SUFFIX,opinionjournal.com,Wsj
+HOST-SUFFIX,realestatejournal.com,Wsj
+HOST-SUFFIX,startupjournal.com,Wsj
+HOST-SUFFIX,wsj.com,Wsj
+HOST-SUFFIX,wsj.jobs,Wsj
+HOST-SUFFIX,wsj.net,Wsj
+HOST-SUFFIX,wsjmediakit.com,Wsj
+HOST-SUFFIX,wsjplus.com,Wsj
+HOST-SUFFIX,wsjshop.com,Wsj
+HOST-SUFFIX,wsjwine.com,Wsj

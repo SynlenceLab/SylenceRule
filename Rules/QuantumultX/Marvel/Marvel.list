@@ -1,0 +1,17 @@
+# NAME: Marvel
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc
+HOST-SUFFIX,marvel.com,Marvel
+HOST-SUFFIX,marvel10thanniversary.com,Marvel
+HOST-SUFFIX,marveldimensionofheroes.com,Marvel
+HOST-SUFFIX,marvelparty.net,Marvel
+HOST-SUFFIX,marvelpinball.com,Marvel
+HOST-SUFFIX,marvelsdoubleagent.com,Marvel
+HOST-SUFFIX,marvelspotlightplays.com,Marvel
+HOST-SUFFIX,marvelsuperheroseptember.com,Marvel
+HOST-SUFFIX,marvelsuperwar.com,Marvel
+HOST-SUFFIX,themarvelexperiencetour.com,Marvel

@@ -1,0 +1,17 @@
+# NAME: Battle
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 3
+# TOTAL: 8
+# SOURCES: fork
+payload:
+  - 'blizzard.nefficient.co.kr'
+  - 'blzddist1-a.akamaihd.net'
+  - 'blzddistkr1-a.akamaihd.net'
+  - 'bnetproduct-a.akamaihd.net'
+  - 'cdn.blz-contentstack.com'
+  - '+.battle.net'
+  - '+.battlenet.com.cn'
+  - '+.blizzard.com'

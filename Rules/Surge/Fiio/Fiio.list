@@ -1,9 +1,10 @@
 # NAME: Fiio
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:34
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # DOMAIN-SUFFIX: 4
 # TOTAL: 4
+# SOURCES: fork
 DOMAIN-SUFFIX,fiio.cn
 DOMAIN-SUFFIX,fiio.com
 DOMAIN-SUFFIX,fiio.com.cn

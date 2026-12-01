@@ -1,0 +1,12 @@
+# NAME: AppleID
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 4
+# TOTAL: 4
+# SOURCES: fork
+payload:
+  - 'appleid.apple.com'
+  - 'appleid.cdn-apple.com'
+  - 'gsa.apple.com'
+  - 'idmsa.apple.com'

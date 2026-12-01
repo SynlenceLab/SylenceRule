@@ -1,0 +1,17 @@
+# NAME: Walmart
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc
+HOST-SUFFIX,w-mt.co,Walmart
+HOST-SUFFIX,wal-mart.com,Walmart
+HOST-SUFFIX,wal.co,Walmart
+HOST-SUFFIX,walmart,Walmart
+HOST-SUFFIX,walmart-content.com,Walmart
+HOST-SUFFIX,walmart.cn,Walmart
+HOST-SUFFIX,walmart.com,Walmart
+HOST-SUFFIX,walmart.pharmacy,Walmart
+HOST-SUFFIX,walmartimages.com,Walmart
+HOST-SUFFIX,wmt.co,Walmart

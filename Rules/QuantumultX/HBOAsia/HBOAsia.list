@@ -1,12 +1,13 @@
 # NAME: HBOAsia
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:52
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST: 16
 # HOST-KEYWORD: 1
 # HOST-SUFFIX: 2
 # USER-AGENT: 1
 # TOTAL: 20
+# SOURCES: fork
 HOST,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com,HBOAsia
 HOST,bcbolthboa-a.akamaihd.net,HBOAsia
 HOST,cf-images.ap-southeast-1.prod.boltdns.net,HBOAsia
@@ -25,5 +26,5 @@ HOST,s3-ap-southeast-1.amazonaws.com,HBOAsia
 HOST,wmff.warnermediacdn.com,HBOAsia
 HOST-SUFFIX,hbogoasia.com,HBOAsia
 HOST-SUFFIX,hbogoasia.hk,HBOAsia
-HOST-KEYWORD,.hbogoasia.,HBOAsia
+HOST-KEYWORD,hbogoasia,HBOAsia
 USER-AGENT,HBO%20GO%20PROD*,HBOAsia

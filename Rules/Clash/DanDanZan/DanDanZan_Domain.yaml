@@ -1,0 +1,17 @@
+# NAME: DanDanZan
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc, fork
+payload:
+  - '+.343480.com'
+  - '+.baduziyuan.com'
+  - '+.com-hs-hkdy.com'
+  - '+.czybjz.com'
+  - '+.dandanzan.cc'
+  - '+.dandanzan.com'
+  - '+.fjhps.com'
+  - '+.kuyunbo.club'
+  - '+.nunuyy.cc'

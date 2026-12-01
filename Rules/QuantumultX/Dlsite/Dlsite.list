@@ -1,0 +1,17 @@
+# NAME: Dlsite
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc
+HOST-SUFFIX,chobit.cc,Dlsite
+HOST-SUFFIX,ci-en.jp,Dlsite
+HOST-SUFFIX,ci-en.net,Dlsite
+HOST-SUFFIX,dlaf.jp,Dlsite
+HOST-SUFFIX,dlsite.com,Dlsite
+HOST-SUFFIX,dlsite.com.tw,Dlsite
+HOST-SUFFIX,dlsite.jp,Dlsite
+HOST-SUFFIX,dlsitestudio.com,Dlsite
+HOST-SUFFIX,nijiyome.jp,Dlsite
+HOST-SUFFIX,triokini.com,Dlsite

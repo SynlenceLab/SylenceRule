@@ -1,0 +1,14 @@
+# NAME: MicrosoftPki
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 5
+# HOST-SUFFIX: 1
+# TOTAL: 6
+# SOURCES: dlc
+HOST,crl.microsoft.com,MicrosoftPki
+HOST,mscrl.microsoft.com,MicrosoftPki
+HOST,ocsp.microsoft.com,MicrosoftPki
+HOST,oneocsp.microsoft.com,MicrosoftPki
+HOST,www.microsoft.com,MicrosoftPki
+HOST-SUFFIX,msocsp.com,MicrosoftPki

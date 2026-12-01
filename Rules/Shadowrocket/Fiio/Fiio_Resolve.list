@@ -1,0 +1,11 @@
+# NAME: Fiio
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: fork
+DOMAIN-SUFFIX,fiio.cn
+DOMAIN-SUFFIX,fiio.com
+DOMAIN-SUFFIX,fiio.com.cn
+DOMAIN-SUFFIX,fiio.net

@@ -1,0 +1,19 @@
+# NAME: Drweb
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc
+HOST-SUFFIX,drweb-av.de,Drweb
+HOST-SUFFIX,drweb-av.es,Drweb
+HOST-SUFFIX,drweb-av.it,Drweb
+HOST-SUFFIX,drweb-av.pl,Drweb
+HOST-SUFFIX,drweb.by,Drweb
+HOST-SUFFIX,drweb.cn,Drweb
+HOST-SUFFIX,drweb.co.jp,Drweb
+HOST-SUFFIX,drweb.com,Drweb
+HOST-SUFFIX,drweb.fr,Drweb
+HOST-SUFFIX,drweb.kz,Drweb
+HOST-SUFFIX,drweb.ru,Drweb
+HOST-SUFFIX,drweb.uz,Drweb

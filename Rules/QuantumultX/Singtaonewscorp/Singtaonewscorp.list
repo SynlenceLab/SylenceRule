@@ -1,0 +1,25 @@
+# NAME: Singtaonewscorp
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 18
+# TOTAL: 18
+# SOURCES: dlc
+HOST-SUFFIX,bastillepost.com,Singtaonewscorp
+HOST-SUFFIX,easttouch.com.hk,Singtaonewscorp
+HOST-SUFFIX,eastweek.com.hk,Singtaonewscorp
+HOST-SUFFIX,eduplus.hk,Singtaonewscorp
+HOST-SUFFIX,headlinejobs.hk,Singtaonewscorp
+HOST-SUFFIX,hkheadline.com,Singtaonewscorp
+HOST-SUFFIX,jobmarket.com.hk,Singtaonewscorp
+HOST-SUFFIX,my-magazine.me,Singtaonewscorp
+HOST-SUFFIX,pcmarket.com.hk,Singtaonewscorp
+HOST-SUFFIX,sing68.com,Singtaonewscorp
+HOST-SUFFIX,singtao.com,Singtaonewscorp
+HOST-SUFFIX,singtaobooks.com,Singtaonewscorp
+HOST-SUFFIX,singtaola.com,Singtaonewscorp
+HOST-SUFFIX,singtaonewscorp.com,Singtaonewscorp
+HOST-SUFFIX,singtaoopo.com,Singtaonewscorp
+HOST-SUFFIX,singtaousa.com,Singtaonewscorp
+HOST-SUFFIX,stheadline.com,Singtaonewscorp
+HOST-SUFFIX,thestandard.com.hk,Singtaonewscorp

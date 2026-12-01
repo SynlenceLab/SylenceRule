@@ -1,0 +1,13 @@
+# NAME: Tilda
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+HOST-SUFFIX,tilda.cc,Tilda
+HOST-SUFFIX,tilda.ru,Tilda
+HOST-SUFFIX,tilda.ws,Tilda
+HOST-SUFFIX,tildaapi.com,Tilda
+HOST-SUFFIX,tildacdn.com,Tilda
+HOST-SUFFIX,tildacdn.net,Tilda

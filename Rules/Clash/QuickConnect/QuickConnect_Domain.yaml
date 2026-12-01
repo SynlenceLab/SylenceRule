@@ -1,0 +1,15 @@
+# NAME: QuickConnect
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 3
+# TOTAL: 6
+# SOURCES: fork
+payload:
+  - 'account.synology.com'
+  - 'global.quickconnect.cn'
+  - 'sns.synology.com'
+  - '+.download.synology.com'
+  - '+.quickconnect.com'
+  - '+.quickconnect.to'

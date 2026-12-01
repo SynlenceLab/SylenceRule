@@ -1,0 +1,19 @@
+# NAME: Squareup
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc
+HOST-SUFFIX,cash.app,Squareup
+HOST-SUFFIX,cashbycashapp.com,Squareup
+HOST-SUFFIX,gosq.co,Squareup
+HOST-SUFFIX,gosq.com,Squareup
+HOST-SUFFIX,issquaredown.com,Squareup
+HOST-SUFFIX,issquareup.com,Squareup
+HOST-SUFFIX,mkt.com,Squareup
+HOST-SUFFIX,sellercommunity.com,Squareup
+HOST-SUFFIX,squarecapital.com,Squareup
+HOST-SUFFIX,squarecdn.com,Squareup
+HOST-SUFFIX,squarecloudservices.com,Squareup
+HOST-SUFFIX,squareup.com,Squareup

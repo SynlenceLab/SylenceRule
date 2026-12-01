@@ -1,9 +1,10 @@
 # NAME: RemoteDesktop
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:19:14
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # PROCESS-NAME: 9
 # TOTAL: 9
+# SOURCES: acl4ssr, fork
 payload:
   - PROCESS-NAME,CrashReport.exe
   - PROCESS-NAME,DriverInstaller.exe

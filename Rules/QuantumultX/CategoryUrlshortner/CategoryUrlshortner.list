@@ -1,0 +1,12 @@
+# NAME: CategoryUrlshortner
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+HOST-SUFFIX,bit.ly,CategoryUrlshortner
+HOST-SUFFIX,bitly.com,CategoryUrlshortner
+HOST-SUFFIX,bitly.is,CategoryUrlshortner
+HOST-SUFFIX,shorturl.at,CategoryUrlshortner
+HOST-SUFFIX,tinyurl.com,CategoryUrlshortner

@@ -1,0 +1,18 @@
+# NAME: Funshion
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: fork
+payload:
+  - '+.9iwanwan.com'
+  - '+.9ixiuxiu.com'
+  - '+.fspcdn.com'
+  - '+.fun.tv'
+  - '+.funshion.com'
+  - '+.funshion.net'
+  - '+.funshion.tv'
+  - '+.ibidian.com'
+  - '+.jvcsmart.cn'
+  - '+.jvcsmart.com.cn'

@@ -1,0 +1,18 @@
+# NAME: Ngrok
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc
+HOST-SUFFIX,equinox.io,Ngrok
+HOST-SUFFIX,ngrok-agent.com,Ngrok
+HOST-SUFFIX,ngrok-free.app,Ngrok
+HOST-SUFFIX,ngrok-free.dev,Ngrok
+HOST-SUFFIX,ngrok-free.pizza,Ngrok
+HOST-SUFFIX,ngrok.app,Ngrok
+HOST-SUFFIX,ngrok.com,Ngrok
+HOST-SUFFIX,ngrok.dev,Ngrok
+HOST-SUFFIX,ngrok.io,Ngrok
+HOST-SUFFIX,ngrok.pizza,Ngrok
+HOST-SUFFIX,ngrok.pro,Ngrok

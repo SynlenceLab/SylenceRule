@@ -1,0 +1,50 @@
+# NAME: Feishu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 43
+# TOTAL: 43
+# SOURCES: dlc
+HOST-SUFFIX,anycross.com,Feishu
+HOST-SUFFIX,blmpb.com,Feishu
+HOST-SUFFIX,bytedancehermestest.com,Feishu
+HOST-SUFFIX,falconsending.com,Feishu
+HOST-SUFFIX,fei-shu.cn,Feishu
+HOST-SUFFIX,feishu-3rd-party-services.com,Feishu
+HOST-SUFFIX,feishu-boe.net,Feishu
+HOST-SUFFIX,feishu-customer.cn,Feishu
+HOST-SUFFIX,feishu-pre.cn,Feishu
+HOST-SUFFIX,feishu-pre.net,Feishu
+HOST-SUFFIX,feishu-psc.cn,Feishu
+HOST-SUFFIX,feishu-staging.cn,Feishu
+HOST-SUFFIX,feishu.cn,Feishu
+HOST-SUFFIX,feishu.net,Feishu
+HOST-SUFFIX,feishuapp-cdn.net,Feishu
+HOST-SUFFIX,feishuapp.cn,Feishu
+HOST-SUFFIX,feishuapp.com,Feishu
+HOST-SUFFIX,feishucdn.com,Feishu
+HOST-SUFFIX,feishudoc.cn,Feishu
+HOST-SUFFIX,feishudoc.com,Feishu
+HOST-SUFFIX,feishuhuiyi.cn,Feishu
+HOST-SUFFIX,feishuhuiyi.com,Feishu
+HOST-SUFFIX,feishuimg-boe.com,Feishu
+HOST-SUFFIX,feishuimg-pre.com,Feishu
+HOST-SUFFIX,feishuimg.com,Feishu
+HOST-SUFFIX,feishukacdn.com,Feishu
+HOST-SUFFIX,feishumeetings.cn,Feishu
+HOST-SUFFIX,feishumeetings.com,Feishu
+HOST-SUFFIX,feishuoffice.cn,Feishu
+HOST-SUFFIX,feishuoffice.com,Feishu
+HOST-SUFFIX,feishuopenplatformrecord.com,Feishu
+HOST-SUFFIX,feishupkg.com,Feishu
+HOST-SUFFIX,feishustatus.cn,Feishu
+HOST-SUFFIX,feishuvc.cn,Feishu
+HOST-SUFFIX,feishuvc.com,Feishu
+HOST-SUFFIX,getfeishu.cn,Feishu
+HOST-SUFFIX,getfeishu.com,Feishu
+HOST-SUFFIX,getsays.cn,Feishu
+HOST-SUFFIX,getsays.com,Feishu
+HOST-SUFFIX,lackvc.cn,Feishu
+HOST-SUFFIX,securityfeishu.cn,Feishu
+HOST-SUFFIX,securityfs.cn,Feishu
+HOST-SUFFIX,statusfeishu.cn,Feishu

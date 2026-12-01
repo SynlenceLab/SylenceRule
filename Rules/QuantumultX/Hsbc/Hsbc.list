@@ -1,0 +1,55 @@
+# NAME: Hsbc
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 48
+# TOTAL: 48
+# SOURCES: dlc
+HOST-SUFFIX,hsbc,Hsbc
+HOST-SUFFIX,hsbc-alternatives.de,Hsbc
+HOST-SUFFIX,hsbc-transactionservices.de,Hsbc
+HOST-SUFFIX,hsbc-zertifikate.de,Hsbc
+HOST-SUFFIX,hsbc.ae,Hsbc
+HOST-SUFFIX,hsbc.am,Hsbc
+HOST-SUFFIX,hsbc.bm,Hsbc
+HOST-SUFFIX,hsbc.ca,Hsbc
+HOST-SUFFIX,hsbc.co.id,Hsbc
+HOST-SUFFIX,hsbc.co.in,Hsbc
+HOST-SUFFIX,hsbc.co.jp,Hsbc
+HOST-SUFFIX,hsbc.co.kr,Hsbc
+HOST-SUFFIX,hsbc.co.mu,Hsbc
+HOST-SUFFIX,hsbc.co.nz,Hsbc
+HOST-SUFFIX,hsbc.co.th,Hsbc
+HOST-SUFFIX,hsbc.co.uk,Hsbc
+HOST-SUFFIX,hsbc.com,Hsbc
+HOST-SUFFIX,hsbc.com.ar,Hsbc
+HOST-SUFFIX,hsbc.com.au,Hsbc
+HOST-SUFFIX,hsbc.com.bd,Hsbc
+HOST-SUFFIX,hsbc.com.bh,Hsbc
+HOST-SUFFIX,hsbc.com.br,Hsbc
+HOST-SUFFIX,hsbc.com.cn,Hsbc
+HOST-SUFFIX,hsbc.com.eg,Hsbc
+HOST-SUFFIX,hsbc.com.hk,Hsbc
+HOST-SUFFIX,hsbc.com.mo,Hsbc
+HOST-SUFFIX,hsbc.com.mt,Hsbc
+HOST-SUFFIX,hsbc.com.mx,Hsbc
+HOST-SUFFIX,hsbc.com.my,Hsbc
+HOST-SUFFIX,hsbc.com.ph,Hsbc
+HOST-SUFFIX,hsbc.com.sg,Hsbc
+HOST-SUFFIX,hsbc.com.tr,Hsbc
+HOST-SUFFIX,hsbc.com.tw,Hsbc
+HOST-SUFFIX,hsbc.com.uy,Hsbc
+HOST-SUFFIX,hsbc.com.vn,Hsbc
+HOST-SUFFIX,hsbc.de,Hsbc
+HOST-SUFFIX,hsbc.fr,Hsbc
+HOST-SUFFIX,hsbc.lk,Hsbc
+HOST-SUFFIX,hsbc.net,Hsbc
+HOST-SUFFIX,hsbc.uk,Hsbc
+HOST-SUFFIX,hsbcamanah.com.my,Hsbc
+HOST-SUFFIX,hsbcinnovationbanking.com,Hsbc
+HOST-SUFFIX,hsbcinsurance.com.cn,Hsbc
+HOST-SUFFIX,hsbcnet.com,Hsbc
+HOST-SUFFIX,hsbcprivatebank.com,Hsbc
+HOST-SUFFIX,hsbcqh.com.cn,Hsbc
+HOST-SUFFIX,hsbctrinkaus.de,Hsbc
+HOST-SUFFIX,vv1865.com,Hsbc

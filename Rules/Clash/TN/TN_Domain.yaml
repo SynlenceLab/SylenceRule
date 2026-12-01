@@ -1,0 +1,9 @@
+# NAME: TN
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 101
+# IP-CIDR6: 98
+# TOTAL: 199
+# SOURCES: geoip
+payload:

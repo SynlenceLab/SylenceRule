@@ -1,11 +1,12 @@
 # NAME: Twitter
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-09-28 02:08:26
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST-KEYWORD: 1
-# HOST-SUFFIX: 26
+# HOST-SUFFIX: 27
 # IP-CIDR: 6
-# TOTAL: 33
+# TOTAL: 34
+# SOURCES: acl4ssr, dlc, fork
 HOST-SUFFIX,ads-twitter.com,Twitter
 HOST-SUFFIX,cms-twdigitalassets.com,Twitter
 HOST-SUFFIX,grok.com,Twitter
@@ -21,6 +22,7 @@ HOST-SUFFIX,twitpic.com,Twitter
 HOST-SUFFIX,twitter.biz,Twitter
 HOST-SUFFIX,twitter.com,Twitter
 HOST-SUFFIX,twitter.jp,Twitter
+HOST-SUFFIX,twitter.map.fastly.net,Twitter
 HOST-SUFFIX,twittercommunity.com,Twitter
 HOST-SUFFIX,twitterflightschool.com,Twitter
 HOST-SUFFIX,twitterinc.com,Twitter
@@ -33,9 +35,9 @@ HOST-SUFFIX,twvid.com,Twitter
 HOST-SUFFIX,vine.co,Twitter
 HOST-SUFFIX,x.com,Twitter
 HOST-KEYWORD,twitter,Twitter
+IP-CIDR,69.195.160.0/19,Twitter
 IP-CIDR,192.133.76.0/22,Twitter
 IP-CIDR,199.59.148.0/22,Twitter
 IP-CIDR,199.96.56.0/21,Twitter
 IP-CIDR,202.160.128.0/22,Twitter
 IP-CIDR,209.237.192.0/19,Twitter
-IP-CIDR,69.195.160.0/19,Twitter

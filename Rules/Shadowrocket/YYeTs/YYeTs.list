@@ -1,9 +1,10 @@
 # NAME: YYeTs
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:40
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # DOMAIN-SUFFIX: 21
 # TOTAL: 21
+# SOURCES: acl4ssr, fork
 DOMAIN-SUFFIX,got001.com
 DOMAIN-SUFFIX,got002.com
 DOMAIN-SUFFIX,jstucdn.com

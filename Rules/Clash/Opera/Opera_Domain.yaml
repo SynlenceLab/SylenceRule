@@ -1,0 +1,24 @@
+# NAME: Opera
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 14
+# IP-CIDR: 7
+# IP-CIDR6: 1
+# TOTAL: 22
+# SOURCES: fork
+payload:
+  - '+.1npq4.tk'
+  - '+.coastbyopera.com'
+  - '+.gamingbrowsers.com'
+  - '+.opera-api.com'
+  - '+.opera-api2.com'
+  - '+.opera-browser.com'
+  - '+.opera-mini.net'
+  - '+.opera.com'
+  - '+.opera.software'
+  - '+.operacdn.com'
+  - '+.operagx.com'
+  - '+.operasoftware.com'
+  - '+.otvs.tv'
+  - '+.xn--cer18jcpe41t.com'

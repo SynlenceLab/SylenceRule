@@ -1,0 +1,18 @@
+# NAME: Snap
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 8
+# TOTAL: 9
+# SOURCES: dlc, fork
+payload:
+  - 'impala-media-production.s3.amazonaws.com'
+  - '+.sc-cdn.net'
+  - '+.sc-gw.com'
+  - '+.sc-static.net'
+  - '+.snap-dev.net'
+  - '+.snap.com'
+  - '+.snapads.com'
+  - '+.snapchat.com'
+  - '+.snapkit.co'

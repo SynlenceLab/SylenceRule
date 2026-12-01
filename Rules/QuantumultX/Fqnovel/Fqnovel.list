@@ -1,0 +1,47 @@
+# NAME: Fqnovel
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 9
+# HOST-SUFFIX: 30
+# TOTAL: 39
+# SOURCES: dlc
+HOST,ads3-normal-hl.zijieapi.com,Fqnovel
+HOST,ads3-normal.zijieapi.com,Fqnovel
+HOST,ads5-normal-hl.zijieapi.com,Fqnovel
+HOST,ads5-normal.zijieapi.com,Fqnovel
+HOST,p3-ad-sign.byteimg.com,Fqnovel
+HOST,p3-novel.byteimg.com,Fqnovel
+HOST,p6-ad-sign.byteimg.com,Fqnovel
+HOST,p6-novel.byteimg.com,Fqnovel
+HOST,p9-ad-sign.byteimg.com,Fqnovel
+HOST-SUFFIX,activity-zhendingtech.com,Fqnovel
+HOST-SUFFIX,changdunovel.com,Fqnovel
+HOST-SUFFIX,fanqiecopyright.com,Fqnovel
+HOST-SUFFIX,fanqienovel.com,Fqnovel
+HOST-SUFFIX,fanqieopen.com,Fqnovel
+HOST-SUFFIX,fanqieopenpic.com,Fqnovel
+HOST-SUFFIX,fanqieopenstatic.com,Fqnovel
+HOST-SUFFIX,fanqieopenvod.com,Fqnovel
+HOST-SUFFIX,fanqiesdk.com,Fqnovel
+HOST-SUFFIX,fanqiesdkpic.com,Fqnovel
+HOST-SUFFIX,fanqiesdkstatic.com,Fqnovel
+HOST-SUFFIX,fanqiesdkvod.com,Fqnovel
+HOST-SUFFIX,fqnovel-op.com,Fqnovel
+HOST-SUFFIX,fqnovel.com,Fqnovel
+HOST-SUFFIX,fqnovelim.com,Fqnovel
+HOST-SUFFIX,fqnovelop.com,Fqnovel
+HOST-SUFFIX,fqnovelpic.com,Fqnovel
+HOST-SUFFIX,fqnovelstatic.com,Fqnovel
+HOST-SUFFIX,fqnovelvod.com,Fqnovel
+HOST-SUFFIX,fqopenplatform.com,Fqnovel
+HOST-SUFFIX,ihaohaoxuexi.com,Fqnovel
+HOST-SUFFIX,muyewx.com,Fqnovel
+HOST-SUFFIX,novelfm.com,Fqnovel
+HOST-SUFFIX,novelfmpic.com,Fqnovel
+HOST-SUFFIX,novelfmstatic.com,Fqnovel
+HOST-SUFFIX,novelfmvod.com,Fqnovel
+HOST-SUFFIX,qznovel.com,Fqnovel
+HOST-SUFFIX,qznovelpic.com,Fqnovel
+HOST-SUFFIX,qznovelstatic.com,Fqnovel
+HOST-SUFFIX,qznovelvod.com,Fqnovel

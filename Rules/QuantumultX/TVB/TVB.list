@@ -1,11 +1,12 @@
 # NAME: TVB
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:00
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST: 3
-# HOST-SUFFIX: 18
+# HOST-SUFFIX: 19
 # USER-AGENT: 2
-# TOTAL: 23
+# TOTAL: 24
+# SOURCES: dlc, fork
 HOST,bcbolt446c5271-a.akamaihd.net,TVB
 HOST,edge.api.brightcove.com,TVB
 HOST,tvbtracking.azurewebsites.net,TVB
@@ -16,6 +17,7 @@ HOST-SUFFIX,encoretvb.com,TVB
 HOST-SUFFIX,mytvsuper.com,TVB
 HOST-SUFFIX,mytvsuperlimited.hb.omtrdc.net,TVB
 HOST-SUFFIX,mytvsuperlimited.sc.omtrdc.net,TVB
+HOST-SUFFIX,neigbuy.com,TVB
 HOST-SUFFIX,tvb.com,TVB
 HOST-SUFFIX,tvb.com.au,TVB
 HOST-SUFFIX,tvbanywhere.com,TVB

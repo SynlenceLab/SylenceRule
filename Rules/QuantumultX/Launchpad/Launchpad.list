@@ -1,0 +1,12 @@
+# NAME: Launchpad
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+HOST-SUFFIX,launchpad.net,Launchpad
+HOST-SUFFIX,launchpadcontent.net,Launchpad
+HOST-SUFFIX,launchpadlibrarian.com,Launchpad
+HOST-SUFFIX,launchpadlibrarian.net,Launchpad
+HOST-SUFFIX,launchpadlibrarian.org,Launchpad

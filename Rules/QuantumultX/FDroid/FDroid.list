@@ -1,0 +1,11 @@
+# NAME: FDroid
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+HOST-SUFFIX,f-dro1d.org,FDroid
+HOST-SUFFIX,f-droid.com,FDroid
+HOST-SUFFIX,f-droid.org,FDroid
+HOST-SUFFIX,fdroid.org,FDroid

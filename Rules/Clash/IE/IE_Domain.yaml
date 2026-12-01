@@ -1,0 +1,9 @@
+# NAME: IE
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 4091
+# IP-CIDR6: 5155
+# TOTAL: 9246
+# SOURCES: geoip
+payload:

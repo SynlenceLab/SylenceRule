@@ -1,13 +1,14 @@
 # NAME: Copilot
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:20:02
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST: 20
 # HOST-KEYWORD: 1
 # HOST-SUFFIX: 26
 # IP-ASN: 2
 # IP-CIDR: 2
 # TOTAL: 51
+# SOURCES: fork
 HOST,api.msn.com,Copilot
 HOST,api.statsig.com,Copilot
 HOST,assets.msn.com,Copilot

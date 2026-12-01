@@ -1,0 +1,26 @@
+# NAME: CategoryInsuranceIr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 19
+# TOTAL: 19
+# SOURCES: dlc
+HOST-SUFFIX,alborzinsurance.ir,CategoryInsuranceIr
+HOST-SUFFIX,bimeh.com,CategoryInsuranceIr
+HOST-SUFFIX,bimehasia.com,CategoryInsuranceIr
+HOST-SUFFIX,bimeonline.com,CategoryInsuranceIr
+HOST-SUFFIX,dana-insurance.com,CategoryInsuranceIr
+HOST-SUFFIX,dayins.com,CategoryInsuranceIr
+HOST-SUFFIX,hafezinsurance.ir,CategoryInsuranceIr
+HOST-SUFFIX,ihio.gov.ir,CategoryInsuranceIr
+HOST-SUFFIX,iraninsurance.ir,CategoryInsuranceIr
+HOST-SUFFIX,karafarin-insurance.ir,CategoryInsuranceIr
+HOST-SUFFIX,mellatinsurance.com,CategoryInsuranceIr
+HOST-SUFFIX,novininsurance.com,CategoryInsuranceIr
+HOST-SUFFIX,omid-insurance.ir,CategoryInsuranceIr
+HOST-SUFFIX,parsianinsurance.ir,CategoryInsuranceIr
+HOST-SUFFIX,razi-insurance.ir,CategoryInsuranceIr
+HOST-SUFFIX,risc.ir,CategoryInsuranceIr
+HOST-SUFFIX,sinainsurance.com,CategoryInsuranceIr
+HOST-SUFFIX,tamin.ir,CategoryInsuranceIr
+HOST-SUFFIX,tins.ir,CategoryInsuranceIr

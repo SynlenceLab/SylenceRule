@@ -1,13 +1,16 @@
 # NAME: iCloudPrivateRelay
-# AUTHOR: blackmatrix7
-# REPO: https://gitlab.com/blackmatrix7/ios_rule_script
-# UPDATED: 2024-01-08 16:01:33
-# DOMAIN: 4
-# DOMAIN-SUFFIX: 2
-# TOTAL: 6
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 6
+# TOTAL: 8
+# SOURCES: dlc, fork, sukkaw
 DOMAIN,mask-api.fe.apple-dns.net
-DOMAIN,mask-api.icloud.com
 DOMAIN,mask-t.apple-dns.net
-DOMAIN,mask.apple-dns.net
+DOMAIN-SUFFIX,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+DOMAIN-SUFFIX,mask-api.icloud.com
+DOMAIN-SUFFIX,mask-canary.icloud.com
 DOMAIN-SUFFIX,mask-h2.icloud.com
+DOMAIN-SUFFIX,mask.apple-dns.net
 DOMAIN-SUFFIX,mask.icloud.com

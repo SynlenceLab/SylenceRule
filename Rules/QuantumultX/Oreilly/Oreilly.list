@@ -1,9 +1,10 @@
 # NAME: Oreilly
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:46
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST-SUFFIX: 6
 # TOTAL: 6
+# SOURCES: dlc, fork
 HOST-SUFFIX,oreil.ly,Oreilly
 HOST-SUFFIX,oreilly.com,Oreilly
 HOST-SUFFIX,oreilly.com.cn,Oreilly

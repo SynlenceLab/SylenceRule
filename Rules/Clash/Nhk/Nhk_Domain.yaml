@@ -1,0 +1,12 @@
+# NAME: Nhk
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+payload:
+  - '+.nhk'
+  - '+.nhk.jp'
+  - '+.nhk.or.jp'
+  - '+.nhkworld.jp'

@@ -1,0 +1,20 @@
+# NAME: CategoryMoocCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 8
+# TOTAL: 11
+# SOURCES: dlc
+payload:
+  - 'moocs.unipus.cn'
+  - 'opencourse.pku.edu.cn'
+  - 'study.163.com'
+  - '+.chinesemooc.org'
+  - '+.cnmooc.org'
+  - '+.icourse163.org'
+  - '+.icourses.cn'
+  - '+.icve.com.cn'
+  - '+.mooc.cn'
+  - '+.openlearning.com'
+  - '+.pmphmooc.com'

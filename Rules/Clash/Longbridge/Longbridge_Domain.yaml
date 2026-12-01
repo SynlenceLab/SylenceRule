@@ -1,0 +1,20 @@
+# NAME: Longbridge
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc
+payload:
+  - '+.lbctrl.com'
+  - '+.lbkrs.com'
+  - '+.longbridge.cloud'
+  - '+.longbridge.cn'
+  - '+.longbridge.com'
+  - '+.longbridge.global'
+  - '+.longbridge.hk'
+  - '+.longbridge.sg'
+  - '+.longbridgeapp.com'
+  - '+.longbridgehk.com'
+  - '+.longportapp.com'
+  - '+.wbrks.com'

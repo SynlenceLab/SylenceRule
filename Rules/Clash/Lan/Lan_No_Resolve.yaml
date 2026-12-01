@@ -1,12 +1,13 @@
 # NAME: Lan
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-10-20 05:59:47
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # DOMAIN: 9
 # DOMAIN-SUFFIX: 115
 # IP-CIDR: 14
 # IP-CIDR6: 4
 # TOTAL: 142
+# SOURCES: fork
 payload:
   - DOMAIN,asusrouter.com
   - DOMAIN,instant.arubanetworks.com
@@ -140,8 +141,8 @@ payload:
   - IP-CIDR,172.16.0.0/12,no-resolve
   - IP-CIDR,192.0.0.0/24,no-resolve
   - IP-CIDR,192.0.2.0/24,no-resolve
-  - IP-CIDR,192.168.0.0/16,no-resolve
   - IP-CIDR,192.88.99.0/24,no-resolve
+  - IP-CIDR,192.168.0.0/16,no-resolve
   - IP-CIDR,198.18.0.0/15,no-resolve
   - IP-CIDR,198.51.100.0/24,no-resolve
   - IP-CIDR,203.0.113.0/24,no-resolve

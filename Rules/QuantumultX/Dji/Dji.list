@@ -1,0 +1,17 @@
+# NAME: Dji
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc
+HOST-SUFFIX,dji.com,Dji
+HOST-SUFFIX,dji.ink,Dji
+HOST-SUFFIX,dji.net,Dji
+HOST-SUFFIX,djicdn.com,Dji
+HOST-SUFFIX,djigate.com,Dji
+HOST-SUFFIX,djiits.com,Dji
+HOST-SUFFIX,djiops.com,Dji
+HOST-SUFFIX,djiservice.org,Dji
+HOST-SUFFIX,robomaster.com,Dji
+HOST-SUFFIX,skypixel.com,Dji

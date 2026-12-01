@@ -1,12 +1,19 @@
 # NAME: Atlassian
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:42
-# DOMAIN-SUFFIX: 5
-# TOTAL: 5
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc, fork
 payload:
+  - DOMAIN-SUFFIX,atl-paas.net
+  - DOMAIN-SUFFIX,atlassian-dev.net
   - DOMAIN-SUFFIX,atlassian.com
+  - DOMAIN-SUFFIX,atlassian.net
+  - DOMAIN-SUFFIX,bitbucket.io
   - DOMAIN-SUFFIX,bitbucket.org
+  - DOMAIN-SUFFIX,jira.com
+  - DOMAIN-SUFFIX,ss-inf.net
   - DOMAIN-SUFFIX,statuspage.io
   - DOMAIN-SUFFIX,trello.com
   - DOMAIN-SUFFIX,trellocdn.com

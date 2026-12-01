@@ -1,0 +1,14 @@
+# NAME: KuaiDi100
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc, fork
+payload:
+  - '+.baidiapp.com'
+  - '+.baidinet.com'
+  - '+.ckd.im'
+  - '+.kd100.com'
+  - '+.kuaidi100.com'
+  - '+.kuaidilab.com'

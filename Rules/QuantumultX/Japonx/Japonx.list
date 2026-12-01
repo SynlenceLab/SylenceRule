@@ -1,10 +1,11 @@
 # NAME: Japonx
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:16:58
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST-KEYWORD: 2
-# HOST-SUFFIX: 8
-# TOTAL: 10
+# HOST-SUFFIX: 12
+# TOTAL: 14
+# SOURCES: acl4ssr, dlc, fork
 HOST-SUFFIX,japonx.com,Japonx
 HOST-SUFFIX,japonx.net,Japonx
 HOST-SUFFIX,japonx.tv,Japonx
@@ -13,5 +14,9 @@ HOST-SUFFIX,japronx.com,Japonx
 HOST-SUFFIX,japronx.net,Japonx
 HOST-SUFFIX,japronx.tv,Japonx
 HOST-SUFFIX,japronx.vip,Japonx
+HOST-SUFFIX,x18r.co,Japonx
+HOST-SUFFIX,x18r.com,Japonx
+HOST-SUFFIX,z18r.co,Japonx
+HOST-SUFFIX,z18r.com,Japonx
 HOST-KEYWORD,japonx,Japonx
 HOST-KEYWORD,japronx,Japonx

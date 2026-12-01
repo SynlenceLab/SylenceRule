@@ -1,0 +1,17 @@
+# NAME: Comssone
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+payload:
+  - '+.comss.club'
+  - '+.comss.info'
+  - '+.comss.me'
+  - '+.comss.net'
+  - '+.comss.news'
+  - '+.comss.one'
+  - '+.comss.online'
+  - '+.comss.org'
+  - '+.comss.ru'

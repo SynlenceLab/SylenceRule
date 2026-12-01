@@ -1,0 +1,19 @@
+# NAME: Carrotquest
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc
+HOST-SUFFIX,carrot-mail.io,Carrotquest
+HOST-SUFFIX,carrotquest-mail.io,Carrotquest
+HOST-SUFFIX,carrotquest.app,Carrotquest
+HOST-SUFFIX,carrotquest.io,Carrotquest
+HOST-SUFFIX,carrottrack.app,Carrotquest
+HOST-SUFFIX,dashly.app,Carrotquest
+HOST-SUFFIX,dashly.help,Carrotquest
+HOST-SUFFIX,dashly.io,Carrotquest
+HOST-SUFFIX,dashly.me,Carrotquest
+HOST-SUFFIX,dashlytrack.app,Carrotquest
+HOST-SUFFIX,mail-carrotquest.io,Carrotquest
+HOST-SUFFIX,pushgrow.io,Carrotquest

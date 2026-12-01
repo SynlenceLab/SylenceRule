@@ -1,0 +1,17 @@
+# NAME: Mainichi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc
+HOST-SUFFIX,machigoto.jp,Mainichi
+HOST-SUFFIX,mainichi-athletepartners.jp,Mainichi
+HOST-SUFFIX,mainichi.jp,Mainichi
+HOST-SUFFIX,mainichibooks.com,Mainichi
+HOST-SUFFIX,meijinsen.jp,Mainichi
+HOST-SUFFIX,mirailab.tech,Mainichi
+HOST-SUFFIX,mottainai.info,Mainichi
+HOST-SUFFIX,newsgawakaru.com,Mainichi
+HOST-SUFFIX,sponichi.co.jp,Mainichi
+HOST-SUFFIX,weekly-economist.com,Mainichi

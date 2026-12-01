@@ -1,7 +1,8 @@
 # NAME: AnandTech
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2024-01-08 16:02:59
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST-SUFFIX: 1
 # TOTAL: 1
+# SOURCES: dlc, fork
 HOST-SUFFIX,anandtech.com,AnandTech

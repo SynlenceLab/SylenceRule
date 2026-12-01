@@ -1,0 +1,9 @@
+# NAME: 0x0
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+payload:
+  - DOMAIN-SUFFIX,0x0.st

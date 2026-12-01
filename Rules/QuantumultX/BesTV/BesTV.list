@@ -1,9 +1,10 @@
 # NAME: BesTV
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:20:01
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST-SUFFIX: 7
 # TOTAL: 7
+# SOURCES: dlc, fork
 HOST-SUFFIX,bbtv.cn,BesTV
 HOST-SUFFIX,bestv.com.cn,BesTV
 HOST-SUFFIX,bestvcdn.cn,BesTV

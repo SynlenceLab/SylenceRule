@@ -1,0 +1,9 @@
+# NAME: BV
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 2
+# IP-CIDR6: 17
+# TOTAL: 19
+# SOURCES: geoip
+payload:

@@ -1,0 +1,27 @@
+# NAME: MeiTuan
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 19
+# TOTAL: 19
+# SOURCES: dlc, fork
+payload:
+  - '+.100.me'
+  - '+.51ping.com'
+  - '+.baobaoaichi.cn'
+  - '+.ddcorp.net'
+  - '+.ddfresh.net'
+  - '+.ddimg.mobi'
+  - '+.ddmaicai.net'
+  - '+.ddmc.mobi'
+  - '+.dduser.mobi'
+  - '+.ddxq.mobi'
+  - '+.dianping.com'
+  - '+.dpfile.com'
+  - '+.imaicai.mobi'
+  - '+.maoyan.com'
+  - '+.meituan.com'
+  - '+.meituan.net'
+  - '+.mtyun.com'
+  - '+.neixin.cn'
+  - '+.sankuai.com'

@@ -1,0 +1,20 @@
+# NAME: Wargaming
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc
+payload:
+  - '+.masteroforion.com'
+  - '+.wargaming.com'
+  - '+.wargaming.net'
+  - '+.wgcdn.co'
+  - '+.wgcrowd.io'
+  - '+.worldoftanks.com'
+  - '+.worldoftanks.eu'
+  - '+.worldofwarplanes.com'
+  - '+.worldofwarships.asia'
+  - '+.worldofwarships.com'
+  - '+.wotblitz.com'
+  - '+.wowsblitz.com'

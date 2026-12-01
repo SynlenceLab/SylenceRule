@@ -1,0 +1,86 @@
+# NAME: MicrosoftDev
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 20
+# HOST-SUFFIX: 58
+# TOTAL: 78
+# SOURCES: dlc
+HOST,az764295.vo.msecnd.net,MicrosoftDev
+HOST,bingsettingssearch.trafficmanager.net,MicrosoftDev
+HOST,builds.dotnet.microsoft.com,MicrosoftDev
+HOST,default.exp-tas.com,MicrosoftDev
+HOST,developer.microsoft.com,MicrosoftDev
+HOST,dotnetcli.trafficmanager.net,MicrosoftDev
+HOST,download.visualstudio.microsoft.com,MicrosoftDev
+HOST,dtlgalleryint.cloudapp.net,MicrosoftDev
+HOST,packages.microsoft.com,MicrosoftDev
+HOST,poshtestgallery.cloudapp.net,MicrosoftDev
+HOST,psg-int-centralus.cloudapp.net,MicrosoftDev
+HOST,psg-int-eastus.cloudapp.net,MicrosoftDev
+HOST,rink.hockeyapp.net,MicrosoftDev
+HOST,sundry-star-net-geo.trafficmanager.net,MicrosoftDev
+HOST,vscode-sync-insiders.trafficmanager.net,MicrosoftDev
+HOST,vscode-sync.trafficmanager.net,MicrosoftDev
+HOST,vscode.blob.core.windows.net,MicrosoftDev
+HOST,vscode.download.prss.microsoft.com,MicrosoftDev
+HOST,vscode.search.windows.net,MicrosoftDev
+HOST,vsmarketplacebadge.apphb.com,MicrosoftDev
+HOST-SUFFIX,adaptivecards.io,MicrosoftDev
+HOST-SUFFIX,api-extractor.com,MicrosoftDev
+HOST-SUFFIX,apisof.net,MicrosoftDev
+HOST-SUFFIX,appcenter.ms,MicrosoftDev
+HOST-SUFFIX,blazor.net,MicrosoftDev
+HOST-SUFFIX,botframework.com,MicrosoftDev
+HOST-SUFFIX,codethemicrobit.com,MicrosoftDev
+HOST-SUFFIX,devopsassessment.net,MicrosoftDev
+HOST-SUFFIX,dot.net,MicrosoftDev
+HOST-SUFFIX,gamesstack.com,MicrosoftDev
+HOST-SUFFIX,graphengine.io,MicrosoftDev
+HOST-SUFFIX,insiderdevtour.com,MicrosoftDev
+HOST-SUFFIX,jwt.ms,MicrosoftDev
+HOST-SUFFIX,microbit.org,MicrosoftDev
+HOST-SUFFIX,microsoftadc.com,MicrosoftDev
+HOST-SUFFIX,microsoftgamestack.com,MicrosoftDev
+HOST-SUFFIX,microsoftiotinsiderlabs.com,MicrosoftDev
+HOST-SUFFIX,microsoftreactor.cn,MicrosoftDev
+HOST-SUFFIX,microsoftreactor.com.cn,MicrosoftDev
+HOST-SUFFIX,microsoftreactor.info,MicrosoftDev
+HOST-SUFFIX,microsoftreactor.net,MicrosoftDev
+HOST-SUFFIX,microsoftreactor.org,MicrosoftDev
+HOST-SUFFIX,microsoftsilverlight.com,MicrosoftDev
+HOST-SUFFIX,microsoftsilverlight.net,MicrosoftDev
+HOST-SUFFIX,microsoftsilverlight.org,MicrosoftDev
+HOST-SUFFIX,microsoftsqlserver.com,MicrosoftDev
+HOST-SUFFIX,mmdnn.com,MicrosoftDev
+HOST-SUFFIX,mono-project.com,MicrosoftDev
+HOST-SUFFIX,msdn.com,MicrosoftDev
+HOST-SUFFIX,msinnovationchallenge.com,MicrosoftDev
+HOST-SUFFIX,mspairlift.com,MicrosoftDev
+HOST-SUFFIX,msropendata.com,MicrosoftDev
+HOST-SUFFIX,nuget.org,MicrosoftDev
+HOST-SUFFIX,nugettest.org,MicrosoftDev
+HOST-SUFFIX,opentranslatorstothings.org,MicrosoftDev
+HOST-SUFFIX,poshtestgallery.com,MicrosoftDev
+HOST-SUFFIX,pwabuilder.com,MicrosoftDev
+HOST-SUFFIX,reactorms.com.cn,MicrosoftDev
+HOST-SUFFIX,sankie.net,MicrosoftDev
+HOST-SUFFIX,sqlserveronlinux.com,MicrosoftDev
+HOST-SUFFIX,timelinestoryteller.com,MicrosoftDev
+HOST-SUFFIX,uwpcommunitytoolkit.com,MicrosoftDev
+HOST-SUFFIX,vfsforgit.com,MicrosoftDev
+HOST-SUFFIX,vfsforgit.org,MicrosoftDev
+HOST-SUFFIX,visualstudio-staging.com,MicrosoftDev
+HOST-SUFFIX,visualstudio.co,MicrosoftDev
+HOST-SUFFIX,visualstudio.co.uk,MicrosoftDev
+HOST-SUFFIX,visualstudio.com,MicrosoftDev
+HOST-SUFFIX,visualstudio.eu,MicrosoftDev
+HOST-SUFFIX,visualstudio.net,MicrosoftDev
+HOST-SUFFIX,vsassets.io,MicrosoftDev
+HOST-SUFFIX,vscode-cdn.net,MicrosoftDev
+HOST-SUFFIX,vscode-unpkg.net,MicrosoftDev
+HOST-SUFFIX,vscode-webview.net,MicrosoftDev
+HOST-SUFFIX,vscode.dev,MicrosoftDev
+HOST-SUFFIX,vscodeedu.app,MicrosoftDev
+HOST-SUFFIX,vscodeedu.com,MicrosoftDev
+HOST-SUFFIX,xamarin.com,MicrosoftDev

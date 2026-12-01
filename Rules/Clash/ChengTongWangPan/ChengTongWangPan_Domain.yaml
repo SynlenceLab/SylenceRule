@@ -1,0 +1,12 @@
+# NAME: ChengTongWangPan
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: fork
+payload:
+  - '+.ctfile.com'
+  - '+.ctfile.net'
+  - '+.n802.com'
+  - '+.tv002.com'

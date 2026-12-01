@@ -1,9 +1,10 @@
 # NAME: CAS
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:31
-# DOMAIN-SUFFIX: 43
-# TOTAL: 43
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 44
+# TOTAL: 44
+# SOURCES: dlc, fork
 payload:
   - DOMAIN-SUFFIX,acas.ac.cn
   - DOMAIN-SUFFIX,agklab.cn
@@ -29,6 +30,7 @@ payload:
   - DOMAIN-SUFFIX,iauthor.cn
   - DOMAIN-SUFFIX,infotech.ac.cn
   - DOMAIN-SUFFIX,ipres2020.cn
+  - DOMAIN-SUFFIX,iscas.ac.cn
   - DOMAIN-SUFFIX,jdis.org
   - DOMAIN-SUFFIX,las.ac.cn
   - DOMAIN-SUFFIX,lis.ac.cn

@@ -1,0 +1,16 @@
+# NAME: TeamViewer
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 3
+# IP-CIDR: 4
+# IP-CIDR6: 4
+# TOTAL: 13
+# SOURCES: acl4ssr, dlc, fork
+payload:
+  - 'client-teamviewer-com.trafficmanager.net'
+  - 'teamviewer.com.cdn.cloudflare.net'
+  - '+.teamviewer.cn'
+  - '+.teamviewer.com'
+  - '+.teamviewer.us'

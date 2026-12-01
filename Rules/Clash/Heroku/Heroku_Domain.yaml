@@ -1,0 +1,20 @@
+# NAME: Heroku
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc, fork
+payload:
+  - '+.codei.sh'
+  - '+.codeish.co'
+  - '+.codeish.io'
+  - '+.heroku-app.com'
+  - '+.heroku-charge.com'
+  - '+.heroku.co'
+  - '+.heroku.com'
+  - '+.heroku.me'
+  - '+.herokuapp.com'
+  - '+.herokucdn.com'
+  - '+.herokucharge.com'
+  - '+.herokussl.com'

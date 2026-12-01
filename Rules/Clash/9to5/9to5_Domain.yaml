@@ -1,0 +1,22 @@
+# NAME: 9to5
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc, fork
+payload:
+  - '+.9to5google.com'
+  - '+.9to5google.com,9to5'
+  - '+.9to5mac.com'
+  - '+.9to5mac.com,9to5'
+  - '+.9to5terminal.com'
+  - '+.9to5terminal.com,9to5'
+  - '+.9to5toys.com'
+  - '+.9to5toys.com,9to5'
+  - '+.dronedj.com'
+  - '+.dronedj.com,9to5'
+  - '+.electrek.co'
+  - '+.electrek.co,9to5'
+  - '+.spaceexplored.com'
+  - '+.spaceexplored.com,9to5'

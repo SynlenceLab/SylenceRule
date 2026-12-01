@@ -1,0 +1,11 @@
+# NAME: Dola
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+HOST-SUFFIX,cici.com,Dola
+HOST-SUFFIX,ciciai.com,Dola
+HOST-SUFFIX,ciciaicdn.com,Dola
+HOST-SUFFIX,dola.com,Dola

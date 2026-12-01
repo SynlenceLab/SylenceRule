@@ -1,0 +1,19 @@
+# NAME: Otpbank
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc
+HOST-SUFFIX,ckb.me,Otpbank
+HOST-SUFFIX,dskbank.bg,Otpbank
+HOST-SUFFIX,ipotekabank.uz,Otpbank
+HOST-SUFFIX,mobiasbanca.md,Otpbank
+HOST-SUFFIX,otpbank.al,Otpbank
+HOST-SUFFIX,otpbank.com.ua,Otpbank
+HOST-SUFFIX,otpbank.hu,Otpbank
+HOST-SUFFIX,otpbank.ru,Otpbank
+HOST-SUFFIX,otpbanka.hr,Otpbank
+HOST-SUFFIX,otpbanka.rs,Otpbank
+HOST-SUFFIX,otpbanka.si,Otpbank
+HOST-SUFFIX,otpgroup.info,Otpbank

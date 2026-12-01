@@ -1,0 +1,27 @@
+# NAME: Xhamster
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 17
+# TOTAL: 18
+# SOURCES: dlc
+payload:
+  - 'widgets.stripst.com'
+  - '+.freexh.blog'
+  - '+.freexh.live'
+  - '+.netxh.blog'
+  - '+.xhamster.com'
+  - '+.xhamster.desi'
+  - '+.xhamster.xxx'
+  - '+.xhamster18.com'
+  - '+.xhamster18.desi'
+  - '+.xhamster19.com'
+  - '+.xhamster2.com'
+  - '+.xhamster3.com'
+  - '+.xhamsterlive.com'
+  - '+.xhapp.live'
+  - '+.xhcdn.com'
+  - '+.xhnews.live'
+  - '+.xhpingcdn.com'
+  - '+.xhreal5.com'

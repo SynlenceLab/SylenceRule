@@ -1,11 +1,12 @@
 # NAME: NetEase
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-12-10 02:08:50
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 117
+# DOMAIN-SUFFIX: 125
 # IP-CIDR: 28
-# TOTAL: 146
+# TOTAL: 154
+# SOURCES: acl4ssr, dlc, fork
 payload:
   - DOMAIN,netease.ugcvideoss.ourdvs.com
   - DOMAIN-SUFFIX,126.am
@@ -22,6 +23,7 @@ payload:
   - DOMAIN-SUFFIX,163adl.com
   - DOMAIN-SUFFIX,163cms.cn
   - DOMAIN-SUFFIX,163cms.com
+  - DOMAIN-SUFFIX,163cn.tv
   - DOMAIN-SUFFIX,163fen.com
   - DOMAIN-SUFFIX,163img.cn
   - DOMAIN-SUFFIX,163img.com
@@ -32,6 +34,7 @@ payload:
   - DOMAIN-SUFFIX,163mail.net
   - DOMAIN-SUFFIX,163nasa.com
   - DOMAIN-SUFFIX,163nos.com
+  - DOMAIN-SUFFIX,163qiyukf.com
   - DOMAIN-SUFFIX,163yun.com
   - DOMAIN-SUFFIX,166.com
   - DOMAIN-SUFFIX,166.net
@@ -95,12 +98,16 @@ payload:
   - DOMAIN-SUFFIX,playfab.cn
   - DOMAIN-SUFFIX,qiyukf.com
   - DOMAIN-SUFFIX,qiyukf.net
+  - DOMAIN-SUFFIX,qiyukf.net.cn
   - DOMAIN-SUFFIX,static163.net
   - DOMAIN-SUFFIX,tx163.com
+  - DOMAIN-SUFFIX,weiyang.cn
   - DOMAIN-SUFFIX,yaoluu.com
+  - DOMAIN-SUFFIX,ydshengxue.com
   - DOMAIN-SUFFIX,ydstatic.cn
   - DOMAIN-SUFFIX,ydstatic.com
   - DOMAIN-SUFFIX,yeah.net
+  - DOMAIN-SUFFIX,yjwujian.cn
   - DOMAIN-SUFFIX,yodao.cn
   - DOMAIN-SUFFIX,yodao.com
   - DOMAIN-SUFFIX,yodao.com.cn
@@ -108,6 +115,7 @@ payload:
   - DOMAIN-SUFFIX,yodao.net
   - DOMAIN-SUFFIX,yodao.org
   - DOMAIN-SUFFIX,youdao.com
+  - DOMAIN-SUFFIX,youdaoads.com
   - DOMAIN-SUFFIX,yqkk.link
   - DOMAIN-SUFFIX,ytiao.cn
   - DOMAIN-SUFFIX,ytiny.cn
@@ -124,7 +132,22 @@ payload:
   - DOMAIN-SUFFIX,yunxinsvr.com
   - DOMAIN-SUFFIX,yunxinvcloud.com
   - DOMAIN-SUFFIX,yunxinvideo.com
+  - DOMAIN-SUFFIX,yysls.cn
   - DOMAIN-SUFFIX,zhuanzfx.com
+  - IP-CIDR,39.105.63.80/32
+  - IP-CIDR,39.105.175.128/32
+  - IP-CIDR,45.254.48.1/32
+  - IP-CIDR,47.100.127.239/32
+  - IP-CIDR,59.111.19.33/32
+  - IP-CIDR,59.111.21.14/31
+  - IP-CIDR,59.111.160.195/32
+  - IP-CIDR,59.111.160.197/32
+  - IP-CIDR,59.111.179.214/32
+  - IP-CIDR,59.111.181.35/32
+  - IP-CIDR,59.111.181.38/32
+  - IP-CIDR,59.111.181.60/32
+  - IP-CIDR,59.111.181.155/32
+  - IP-CIDR,59.111.238.29/32
   - IP-CIDR,101.71.154.241/32
   - IP-CIDR,103.126.92.132/31
   - IP-CIDR,112.13.119.17/32
@@ -139,17 +162,3 @@ payload:
   - IP-CIDR,182.92.170.253/32
   - IP-CIDR,193.112.159.225/32
   - IP-CIDR,223.252.199.66/31
-  - IP-CIDR,39.105.175.128/32
-  - IP-CIDR,39.105.63.80/32
-  - IP-CIDR,45.254.48.1/32
-  - IP-CIDR,47.100.127.239/32
-  - IP-CIDR,59.111.160.195/32
-  - IP-CIDR,59.111.160.197/32
-  - IP-CIDR,59.111.179.214/32
-  - IP-CIDR,59.111.181.155/32
-  - IP-CIDR,59.111.181.35/32
-  - IP-CIDR,59.111.181.38/32
-  - IP-CIDR,59.111.181.60/32
-  - IP-CIDR,59.111.19.33/32
-  - IP-CIDR,59.111.21.14/31
-  - IP-CIDR,59.111.238.29/32

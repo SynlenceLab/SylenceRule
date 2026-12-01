@@ -1,0 +1,10 @@
+# NAME: FlipBoard
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: fork
+payload:
+  - '+.flipboard.com'
+  - '+.flipchina.cn'

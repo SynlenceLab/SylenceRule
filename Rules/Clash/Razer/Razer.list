@@ -1,8 +1,16 @@
 # NAME: Razer
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:47
-# DOMAIN-SUFFIX: 2
-# TOTAL: 2
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc, fork
 DOMAIN-SUFFIX,razer.com
+DOMAIN-SUFFIX,razerapi.com
+DOMAIN-SUFFIX,razerofficial.com
+DOMAIN-SUFFIX,razersupport.com
+DOMAIN-SUFFIX,razersynapse.com
 DOMAIN-SUFFIX,razerzone.com
+DOMAIN-SUFFIX,razerzone.jp
+DOMAIN-SUFFIX,respawnbyrazer.com
+DOMAIN-SUFFIX,rzr.to

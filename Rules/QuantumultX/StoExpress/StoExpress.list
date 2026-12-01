@@ -1,0 +1,13 @@
+# NAME: StoExpress
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+HOST-SUFFIX,sto-express.cn,StoExpress
+HOST-SUFFIX,sto-express.com,StoExpress
+HOST-SUFFIX,sto-express.com.cn,StoExpress
+HOST-SUFFIX,sto.cn,StoExpress
+HOST-SUFFIX,stointl.com,StoExpress
+HOST-SUFFIX,stosolution.com,StoExpress

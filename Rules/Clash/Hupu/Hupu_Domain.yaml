@@ -1,0 +1,20 @@
+# NAME: Hupu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc, fork
+payload:
+  - '+.afpchinesesports.com'
+  - '+.goalhi.cn'
+  - '+.hellof1.com'
+  - '+.hoopchina.com'
+  - '+.hoopchina.com.cn'
+  - '+.hupu.com'
+  - '+.hupu.gg'
+  - '+.hupu.io'
+  - '+.hupucdn.com'
+  - '+.hupujrs.com'
+  - '+.shihuo.cn'
+  - '+.vwanjia.com'

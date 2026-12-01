@@ -1,0 +1,9 @@
+# NAME: BB
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 171
+# IP-CIDR6: 72
+# TOTAL: 243
+# SOURCES: geoip
+payload:

@@ -1,31 +1,12 @@
 # NAME: Privacy
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-12-08 02:06:16
-# HOST: 19
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST-KEYWORD: 9
-# HOST-SUFFIX: 39897
+# HOST-SUFFIX: 39916
 # IP-CIDR: 11
 # TOTAL: 39936
-HOST,hmma.baidu.com,Privacy
-HOST,ios-pclog.i4.cn,Privacy
-HOST,js.users.51.la,Privacy
-HOST,mc.51.la,Privacy
-HOST,o33249.ingest.sentry.io,Privacy
-HOST,opencloud.wostore.cn,Privacy
-HOST,p1-play.edge4k.com,Privacy
-HOST,p1-play.kgslb.com,Privacy
-HOST,p2-play.edge4k.com,Privacy
-HOST,play.kakao.com,Privacy
-HOST,safebrowsing.googleapis.com,Privacy
-HOST,safebrowsing.urlsec.qq.com,Privacy
-HOST,track.58.com,Privacy
-HOST,track.tenjin.com,Privacy
-HOST,track.tenjin.io,Privacy
-HOST,tracking.intl.miui.com,Privacy
-HOST,tracklog.58.com,Privacy
-HOST,wc.51.la,Privacy
-HOST,zgsdk.zhugeio.com,Privacy
+# SOURCES: fork
 HOST-SUFFIX,0.myikas.com,Privacy
 HOST-SUFFIX,0.net.easyjet.com,Privacy
 HOST-SUFFIX,00px.net,Privacy
@@ -14246,6 +14227,7 @@ HOST-SUFFIX,hmg.wiwo.de,Privacy
 HOST-SUFFIX,hmgnjf.autoscout24.it,Privacy
 HOST-SUFFIX,hmjyvj.glamira.it,Privacy
 HOST-SUFFIX,hmlvxk.julian-fashion.com,Privacy
+HOST-SUFFIX,hmma.baidu.com,Privacy
 HOST-SUFFIX,hmoctt.leboutique.com,Privacy
 HOST-SUFFIX,hmpfja.up-t.jp,Privacy
 HOST-SUFFIX,hmvbmf.vidaxl.es,Privacy
@@ -16127,6 +16109,7 @@ HOST-SUFFIX,ioovmg.flexicar.es,Privacy
 HOST-SUFFIX,ioovrf.coen.co.jp,Privacy
 HOST-SUFFIX,iopqct.drogasil.com.br,Privacy
 HOST-SUFFIX,iopxiu.wingly.io,Privacy
+HOST-SUFFIX,ios-pclog.i4.cn,Privacy
 HOST-SUFFIX,ios.asktagapp.com,Privacy
 HOST-SUFFIX,iot-business.vodafone.com,Privacy
 HOST-SUFFIX,iot.informaengage.com,Privacy
@@ -16489,6 +16472,7 @@ HOST-SUFFIX,jrucbb.guestreservations.com,Privacy
 HOST-SUFFIX,jrxrit.europcar.de,Privacy
 HOST-SUFFIX,jrzgcz.ciociariaoggi.it,Privacy
 HOST-SUFFIX,jrzgcz.latinaoggi.eu,Privacy
+HOST-SUFFIX,js.users.51.la,Privacy
 HOST-SUFFIX,js.verisoul.ai,Privacy
 HOST-SUFFIX,jscoinminer.com,Privacy
 HOST-SUFFIX,jshkyh.29cm.co.kr,Privacy
@@ -20150,6 +20134,7 @@ HOST-SUFFIX,mbox5.offermatica.com,Privacy
 HOST-SUFFIX,mbox9.offermatica.com,Privacy
 HOST-SUFFIX,mbox9e.offermatica.com,Privacy
 HOST-SUFFIX,mbs.modernbuilderssupply.com,Privacy
+HOST-SUFFIX,mc.51.la,Privacy
 HOST-SUFFIX,mc.webvisor.com,Privacy
 HOST-SUFFIX,mc.webvisor.org,Privacy
 HOST-SUFFIX,mc.yandex.com,Privacy
@@ -22812,6 +22797,7 @@ HOST-SUFFIX,o.xbox.com,Privacy
 HOST-SUFFIX,o1ych4jb.com,Privacy
 HOST-SUFFIX,o2.ikontwerpflyers.nl,Privacy
 HOST-SUFFIX,o2de.mno.link,Privacy
+HOST-SUFFIX,o33249.ingest.sentry.io,Privacy
 HOST-SUFFIX,o398.trumbulltimes.com,Privacy
 HOST-SUFFIX,o3gxzoewxl1x.cp.zomro.com,Privacy
 HOST-SUFFIX,o68c.sfr.fr,Privacy
@@ -23236,6 +23222,7 @@ HOST-SUFFIX,open.ticketbro.com,Privacy
 HOST-SUFFIX,open.trakks.com,Privacy
 HOST-SUFFIX,open.uzitapp.com,Privacy
 HOST-SUFFIX,open.wynk.in,Privacy
+HOST-SUFFIX,opencloud.wostore.cn,Privacy
 HOST-SUFFIX,openshop.m-shop.me,Privacy
 HOST-SUFFIX,oph7o.montecarlosbm-corporate.com,Privacy
 HOST-SUFFIX,ophan.theguardian.com,Privacy
@@ -23458,10 +23445,13 @@ HOST-SUFFIX,p01.sc.origins.en25.com,Privacy
 HOST-SUFFIX,p03.sc.origins.en25.com,Privacy
 HOST-SUFFIX,p04.sc.origins.en25.com,Privacy
 HOST-SUFFIX,p06.sc.origins.en25.com,Privacy
+HOST-SUFFIX,p1-play.edge4k.com,Privacy
+HOST-SUFFIX,p1-play.kgslb.com,Privacy
 HOST-SUFFIX,p1.danskebank.co.uk,Privacy
 HOST-SUFFIX,p1.danskebank.dk,Privacy
 HOST-SUFFIX,p1.danskebank.ie,Privacy
 HOST-SUFFIX,p16-tiktokcdn-com.akamaized.net.iberostar.com,Privacy
+HOST-SUFFIX,p2-play.edge4k.com,Privacy
 HOST-SUFFIX,p2.danskebank.co.uk,Privacy
 HOST-SUFFIX,p2.danskebank.dk,Privacy
 HOST-SUFFIX,p2.danskebank.fi,Privacy
@@ -24033,6 +24023,7 @@ HOST-SUFFIX,play.fanslide.com,Privacy
 HOST-SUFFIX,play.goldplay.me,Privacy
 HOST-SUFFIX,play.jdb888.club,Privacy
 HOST-SUFFIX,play.journey8.com,Privacy
+HOST-SUFFIX,play.kakao.com,Privacy
 HOST-SUFFIX,play.maxgame.store,Privacy
 HOST-SUFFIX,play.nekobot.vip,Privacy
 HOST-SUFFIX,play.rheo.tv,Privacy
@@ -25680,6 +25671,8 @@ HOST-SUFFIX,sadobemetrics.la-z-boy.com,Privacy
 HOST-SUFFIX,saec-metrics.base.be,Privacy
 HOST-SUFFIX,saec-metrics.telenet.be,Privacy
 HOST-SUFFIX,saegissolutions.actonservice.com,Privacy
+HOST-SUFFIX,safebrowsing.googleapis.com,Privacy
+HOST-SUFFIX,safebrowsing.urlsec.qq.com,Privacy
 HOST-SUFFIX,safepass.citizen.com,Privacy
 HOST-SUFFIX,safetravelsapp.progressive.com,Privacy
 HOST-SUFFIX,safety.west.com,Privacy
@@ -35461,6 +35454,7 @@ HOST-SUFFIX,track-test.workframe.com,Privacy
 HOST-SUFFIX,track-v4.ipadpresence.com,Privacy
 HOST-SUFFIX,track-visit.monday.com,Privacy
 HOST-SUFFIX,track.360playvid.info,Privacy
+HOST-SUFFIX,track.58.com,Privacy
 HOST-SUFFIX,track.91app.io,Privacy
 HOST-SUFFIX,track.abrdn.com,Privacy
 HOST-SUFFIX,track.abrdnacp.com,Privacy
@@ -35636,6 +35630,8 @@ HOST-SUFFIX,track.strife.com,Privacy
 HOST-SUFFIX,track.sunmedia.tv,Privacy
 HOST-SUFFIX,track.tappx.com,Privacy
 HOST-SUFFIX,track.td3x.com,Privacy
+HOST-SUFFIX,track.tenjin.com,Privacy
+HOST-SUFFIX,track.tenjin.io,Privacy
 HOST-SUFFIX,track.tesiteca.it,Privacy
 HOST-SUFFIX,track.thebase.in,Privacy
 HOST-SUFFIX,track.thesaurus.com,Privacy
@@ -36039,6 +36035,7 @@ HOST-SUFFIX,tracking.innovamarketinsights.com,Privacy
 HOST-SUFFIX,tracking.insead.edu,Privacy
 HOST-SUFFIX,tracking.insperity.com,Privacy
 HOST-SUFFIX,tracking.intentsify.io,Privacy
+HOST-SUFFIX,tracking.intl.miui.com,Privacy
 HOST-SUFFIX,tracking.janssenmed.cz,Privacy
 HOST-SUFFIX,tracking.janssenmed.ro,Privacy
 HOST-SUFFIX,tracking.janssenmed.sk,Privacy
@@ -36432,6 +36429,7 @@ HOST-SUFFIX,trackingssl.homeras.be,Privacy
 HOST-SUFFIX,trackingssl.vivay-broker.be,Privacy
 HOST-SUFFIX,trackingssl.yongo.be,Privacy
 HOST-SUFFIX,trackla.stackla.com,Privacy
+HOST-SUFFIX,tracklog.58.com,Privacy
 HOST-SUFFIX,trackmarketing.staubli.com,Privacy
 HOST-SUFFIX,trackr.vivenu.com,Privacy
 HOST-SUFFIX,tracks.arubamediamarketing.it,Privacy
@@ -38142,6 +38140,7 @@ HOST-SUFFIX,wbtrkk.teufelaudio.fr,Privacy
 HOST-SUFFIX,wbtrkk.teufelaudio.it,Privacy
 HOST-SUFFIX,wbtrkk.teufelaudio.nl,Privacy
 HOST-SUFFIX,wbtrkk.teufelaudio.pl,Privacy
+HOST-SUFFIX,wc.51.la,Privacy
 HOST-SUFFIX,wchjfv.apartmenttherapy.com,Privacy
 HOST-SUFFIX,wco.crownpeak.com,Privacy
 HOST-SUFFIX,wcs.naver.com,Privacy
@@ -39799,6 +39798,7 @@ HOST-SUFFIX,zftrez.unisportstore.no,Privacy
 HOST-SUFFIX,zfvdeu.novaconcursos.com.br,Privacy
 HOST-SUFFIX,zgfilz.propertyfinder.eg,Privacy
 HOST-SUFFIX,zgqgig.skillbox.ru,Privacy
+HOST-SUFFIX,zgsdk.zhugeio.com,Privacy
 HOST-SUFFIX,zgumwv.stepstone.de,Privacy
 HOST-SUFFIX,zgwxoy.autoscout24.ro,Privacy
 HOST-SUFFIX,zh-tw.siemensplmevents.com,Privacy
@@ -39923,23 +39923,23 @@ HOST-SUFFIX,zz.bdstatic.com,Privacy
 HOST-SUFFIX,zzaoea.costacrociere.it,Privacy
 HOST-SUFFIX,zzqyxd.smartpozyczka.pl,Privacy
 HOST-SUFFIX,zzsqqx.shopjapan.co.jp,Privacy
-HOST-KEYWORD,analytics.,Privacy
+HOST-KEYWORD,analytics,Privacy
 HOST-KEYWORD,app-analytics,Privacy
-HOST-KEYWORD,app-log.,Privacy
-HOST-KEYWORD,applog.,Privacy
+HOST-KEYWORD,app-log,Privacy
+HOST-KEYWORD,applog,Privacy
 HOST-KEYWORD,fzlm,Privacy
-HOST-KEYWORD,ios-log.,Privacy
-HOST-KEYWORD,ioslog.,Privacy
-HOST-KEYWORD,pc-log.,Privacy
-HOST-KEYWORD,pclog.,Privacy
+HOST-KEYWORD,ios-log,Privacy
+HOST-KEYWORD,ioslog,Privacy
+HOST-KEYWORD,pc-log,Privacy
+HOST-KEYWORD,pclog,Privacy
 IP-CIDR,0.0.0.1/32,Privacy
-IP-CIDR,109.123.233.251/32,Privacy
-IP-CIDR,157.148.47.204/32,Privacy
-IP-CIDR,185.193.38.148/32,Privacy
-IP-CIDR,219.143.187.136/32,Privacy
 IP-CIDR,34.215.155.61/32,Privacy
 IP-CIDR,35.194.26.233/32,Privacy
 IP-CIDR,35.239.57.233/32,Privacy
 IP-CIDR,44.228.85.26/32,Privacy
 IP-CIDR,45.32.105.134/32,Privacy
 IP-CIDR,77.162.125.199/32,Privacy
+IP-CIDR,109.123.233.251/32,Privacy
+IP-CIDR,157.148.47.204/32,Privacy
+IP-CIDR,185.193.38.148/32,Privacy
+IP-CIDR,219.143.187.136/32,Privacy

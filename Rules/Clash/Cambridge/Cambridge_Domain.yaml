@@ -1,0 +1,14 @@
+# NAME: Cambridge
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+payload:
+  - '+.cam.ac.uk'
+  - '+.cambridge.org'
+  - '+.cambridgedigital.net'
+  - '+.cambridgemaths.org'
+  - '+.cambridgeschoolshakespeare.com'
+  - '+.dlib.eastview.com'

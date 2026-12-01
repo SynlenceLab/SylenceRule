@@ -1,0 +1,15 @@
+# NAME: Mojitianqi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: fork
+payload:
+  - '+.airnut.com'
+  - '+.moji.com'
+  - '+.mojicb.com'
+  - '+.mojichina.com'
+  - '+.mojitest.com'
+  - '+.moweather.com'
+  - '+.xiaomo.cn'

@@ -1,0 +1,15 @@
+# NAME: Mi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: acl4ssr
+payload:
+  - '+.duokan.com'
+  - '+.mi-img.com'
+  - '+.mi.com'
+  - '+.miui.com'
+  - '+.xiaomi.com'
+  - '+.xiaomi.net'
+  - '+.xiaomicp.com'

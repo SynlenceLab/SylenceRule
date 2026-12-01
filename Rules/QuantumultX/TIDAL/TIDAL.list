@@ -1,10 +1,11 @@
 # NAME: TIDAL
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:00
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST-SUFFIX: 4
 # USER-AGENT: 2
 # TOTAL: 6
+# SOURCES: acl4ssr, dlc, fork
 HOST-SUFFIX,tidal-cms.s3.amazonaws.com,TIDAL
 HOST-SUFFIX,tidal.com,TIDAL
 HOST-SUFFIX,tidalhifi.com,TIDAL

@@ -1,0 +1,24 @@
+# NAME: Megafon
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 17
+# TOTAL: 17
+# SOURCES: dlc
+HOST-SUFFIX,inplat.ru,Megafon
+HOST-SUFFIX,megafon.cloud,Megafon
+HOST-SUFFIX,megafon.com,Megafon
+HOST-SUFFIX,megafon.ru,Megafon
+HOST-SUFFIX,megafonpro.ru,Megafon
+HOST-SUFFIX,megapbx.ru,Megafon
+HOST-SUFFIX,megatech-it.ru,Megafon
+HOST-SUFFIX,mgfn.ru,Megafon
+HOST-SUFFIX,mobileid.ru,Megafon
+HOST-SUFFIX,multifon.ru,Megafon
+HOST-SUFFIX,report-megafon.ru,Megafon
+HOST-SUFFIX,scartel.ru,Megafon
+HOST-SUFFIX,xn--80a9a4b.xn--p1ai,Megafon
+HOST-SUFFIX,xn--80aj3b.xn--p1ai,Megafon
+HOST-SUFFIX,xn--80arpq.xn--p1ai,Megafon
+HOST-SUFFIX,yota.ru,Megafon
+HOST-SUFFIX,yotagamer.ru,Megafon

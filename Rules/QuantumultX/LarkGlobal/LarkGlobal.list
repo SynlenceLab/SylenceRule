@@ -1,0 +1,38 @@
+# NAME: LarkGlobal
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 31
+# TOTAL: 31
+# SOURCES: dlc
+HOST-SUFFIX,frontier-lark-lb-v3.lf.bytelb.net,LarkGlobal
+HOST-SUFFIX,lark-passport-qa-sg.net,LarkGlobal
+HOST-SUFFIX,lark.cn,LarkGlobal
+HOST-SUFFIX,larkcloud.com,LarkGlobal
+HOST-SUFFIX,larkcloud.net,LarkGlobal
+HOST-SUFFIX,larkfn.com,LarkGlobal
+HOST-SUFFIX,larkmeetings.cn,LarkGlobal
+HOST-SUFFIX,larkmeetings.com,LarkGlobal
+HOST-SUFFIX,larkoffice.com,LarkGlobal
+HOST-SUFFIX,larkoffice.com.bytedns1.com,LarkGlobal
+HOST-SUFFIX,larkofficeapp-boe.com,LarkGlobal
+HOST-SUFFIX,larkofficeapp-pre.com,LarkGlobal
+HOST-SUFFIX,larkofficeapp.com,LarkGlobal
+HOST-SUFFIX,larkofficeboe.com,LarkGlobal
+HOST-SUFFIX,larkofficecdn.com,LarkGlobal
+HOST-SUFFIX,larkofficeimg.com,LarkGlobal
+HOST-SUFFIX,larkofficepkg.com,LarkGlobal
+HOST-SUFFIX,larkofficepre.com,LarkGlobal
+HOST-SUFFIX,larkrooms.cn,LarkGlobal
+HOST-SUFFIX,larkrooms.com,LarkGlobal
+HOST-SUFFIX,larksuite-pre.com,LarkGlobal
+HOST-SUFFIX,larksuite.com,LarkGlobal
+HOST-SUFFIX,larksuite.com.ttdns1.com,LarkGlobal
+HOST-SUFFIX,larksuite.com.ttdns2.com,LarkGlobal
+HOST-SUFFIX,larksuitecdn.com,LarkGlobal
+HOST-SUFFIX,larksuiteimg-boe.com,LarkGlobal
+HOST-SUFFIX,larksuiteimg-pre.com,LarkGlobal
+HOST-SUFFIX,larksuiteimg.com,LarkGlobal
+HOST-SUFFIX,larkvc.com,LarkGlobal
+HOST-SUFFIX,statuslarkoffice.com,LarkGlobal
+HOST-SUFFIX,thelarkcloud.com,LarkGlobal

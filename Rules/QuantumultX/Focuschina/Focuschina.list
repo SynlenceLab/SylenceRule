@@ -1,0 +1,12 @@
+# NAME: Focuschina
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+HOST-SUFFIX,focuschina.com,Focuschina
+HOST-SUFFIX,made-in-china.com,Focuschina
+HOST-SUFFIX,micstatic.com,Focuschina
+HOST-SUFFIX,trademessenger.com,Focuschina
+HOST-SUFFIX,vemic.com,Focuschina

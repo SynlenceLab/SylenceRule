@@ -1,25 +1,62 @@
 # NAME: Crypto
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:20:01
-# HOST: 1
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 3
 # HOST-KEYWORD: 4
-# HOST-SUFFIX: 196
-# TOTAL: 201
+# HOST-SUFFIX: 288
+# TOTAL: 295
+# SOURCES: acl4ssr, fork, quixoticheart
+HOST,bybit-exchange.github.io,Crypto
+HOST,bybit.ada.support,Crypto
 HOST,token-api.metaswap.codefi.network,Crypto
 HOST-SUFFIX,1inch.io,Crypto
 HOST-SUFFIX,1ml.com,Crypto
+HOST-SUFFIX,365huo.xyz,Crypto
 HOST-SUFFIX,aave.com,Crypto
 HOST-SUFFIX,acinq.co,Crypto
 HOST-SUFFIX,aex.com,Crypto
 HOST-SUFFIX,aicoin.com,Crypto
 HOST-SUFFIX,aimoon.com,Crypto
+HOST-SUFFIX,altcoinsbox.com,Crypto
 HOST-SUFFIX,apy999.com,Crypto
 HOST-SUFFIX,arbitrum.io,Crypto
 HOST-SUFFIX,asproex.com,Crypto
 HOST-SUFFIX,asproexapi.com,Crypto
 HOST-SUFFIX,avax.network,Crypto
+HOST-SUFFIX,bb-os.com,Crypto
 HOST-SUFFIX,bibox.com,Crypto
+HOST-SUFFIX,biconomy.com,Crypto
+HOST-SUFFIX,binance.cc,Crypto
+HOST-SUFFIX,binance.charity,Crypto
+HOST-SUFFIX,binance.cloud,Crypto
+HOST-SUFFIX,binance.co,Crypto
+HOST-SUFFIX,binance.com,Crypto
+HOST-SUFFIX,binance.im,Crypto
+HOST-SUFFIX,binance.info,Crypto
+HOST-SUFFIX,binance.me,Crypto
+HOST-SUFFIX,binance.net,Crypto
+HOST-SUFFIX,binance.org,Crypto
+HOST-SUFFIX,binance.us,Crypto
+HOST-SUFFIX,binance.vision,Crypto
+HOST-SUFFIX,binanceapi.com,Crypto
+HOST-SUFFIX,binancecnt.com,Crypto
+HOST-SUFFIX,binancezh.be,Crypto
+HOST-SUFFIX,binancezh.biz,Crypto
+HOST-SUFFIX,binancezh.cc,Crypto
+HOST-SUFFIX,binancezh.co,Crypto
+HOST-SUFFIX,binancezh.com,Crypto
+HOST-SUFFIX,binancezh.info,Crypto
+HOST-SUFFIX,binancezh.ink,Crypto
+HOST-SUFFIX,binancezh.kim,Crypto
+HOST-SUFFIX,binancezh.link,Crypto
+HOST-SUFFIX,binancezh.live,Crypto
+HOST-SUFFIX,binancezh.mobi,Crypto
+HOST-SUFFIX,binancezh.net,Crypto
+HOST-SUFFIX,binancezh.pro,Crypto
+HOST-SUFFIX,binancezh.sh,Crypto
+HOST-SUFFIX,binancezh.top,Crypto
+HOST-SUFFIX,bingx.com,Crypto
 HOST-SUFFIX,bisq.io,Crypto
 HOST-SUFFIX,bisq.network,Crypto
 HOST-SUFFIX,bitbank.cc,Crypto
@@ -33,7 +70,13 @@ HOST-SUFFIX,bitderiv.com,Crypto
 HOST-SUFFIX,bitfinex.com,Crypto
 HOST-SUFFIX,bitflyer.com,Crypto
 HOST-SUFFIX,bitflyer.jp,Crypto
+HOST-SUFFIX,bitget.com,Crypto
+HOST-SUFFIX,bitget.fit,Crypto
+HOST-SUFFIX,bitgetapp.com,Crypto
+HOST-SUFFIX,bitgetapps.com,Crypto
+HOST-SUFFIX,bitgetimg.com,Crypto
 HOST-SUFFIX,bithumb.com,Crypto
+HOST-SUFFIX,bitmart.com,Crypto
 HOST-SUFFIX,bitmex.com,Crypto
 HOST-SUFFIX,bitnodes.earn.com,Crypto
 HOST-SUFFIX,bitquick.co,Crypto
@@ -44,9 +87,11 @@ HOST-SUFFIX,block.one,Crypto
 HOST-SUFFIX,blockchain.com,Crypto
 HOST-SUFFIX,blockchair.com,Crypto
 HOST-SUFFIX,bloks.io,Crypto
+HOST-SUFFIX,bnappweb.academy,Crypto
 HOST-SUFFIX,bnappzh.co,Crypto
 HOST-SUFFIX,bnappzh.com,Crypto
 HOST-SUFFIX,bnappzh.mobi,Crypto
+HOST-SUFFIX,bnbchain.org,Crypto
 HOST-SUFFIX,bnbstatic.com,Crypto
 HOST-SUFFIX,bntrace.com,Crypto
 HOST-SUFFIX,boba.network,Crypto
@@ -54,19 +99,35 @@ HOST-SUFFIX,bsc.getblock.io,Crypto
 HOST-SUFFIX,bscscan.com,Crypto
 HOST-SUFFIX,btc.com,Crypto
 HOST-SUFFIX,btcbox.co.jp,Crypto
+HOST-SUFFIX,byabcde.com,Crypto
+HOST-SUFFIX,byapis.com,Crypto
+HOST-SUFFIX,byapps.net,Crypto
+HOST-SUFFIX,bybdc6.com,Crypto
+HOST-SUFFIX,bybit-global.com,Crypto
+HOST-SUFFIX,bybit.biz,Crypto
+HOST-SUFFIX,bybit.cloud,Crypto
 HOST-SUFFIX,bybit.com,Crypto
+HOST-SUFFIX,bybitglobal.com,Crypto
+HOST-SUFFIX,bycbe.com,Crypto
+HOST-SUFFIX,bycsi.com,Crypto
+HOST-SUFFIX,byd3c3.com,Crypto
+HOST-SUFFIX,bymj.io,Crypto
 HOST-SUFFIX,bytetree.com,Crypto
+HOST-SUFFIX,bytick.com,Crypto
 HOST-SUFFIX,cbeci.org,Crypto
 HOST-SUFFIX,cex.io,Crypto
 HOST-SUFFIX,chainalysis.com,Crypto
 HOST-SUFFIX,chainbroker.io,Crypto
 HOST-SUFFIX,chippay.com,Crypto
+HOST-SUFFIX,cloudbet.com,Crypto
 HOST-SUFFIX,coin.dance,Crypto
 HOST-SUFFIX,coinbase.com,Crypto
 HOST-SUFFIX,coincheck.com,Crypto
 HOST-SUFFIX,coincheckup.com,Crypto
 HOST-SUFFIX,coincodex.com,Crypto
+HOST-SUFFIX,coinex.com,Crypto
 HOST-SUFFIX,coingecko.com,Crypto
+HOST-SUFFIX,coinglass.com,Crypto
 HOST-SUFFIX,coinmarketcap.com,Crypto
 HOST-SUFFIX,coinmetrics.io,Crypto
 HOST-SUFFIX,coinone.co.kr,Crypto
@@ -98,6 +159,7 @@ HOST-SUFFIX,docs.lotu.sh,Crypto
 HOST-SUFFIX,dogecoin.com,Crypto
 HOST-SUFFIX,dovemetrics.com,Crypto
 HOST-SUFFIX,dropsearn.com,Crypto
+HOST-SUFFIX,dune.com,Crypto
 HOST-SUFFIX,duneanalytics.com,Crypto
 HOST-SUFFIX,dydx.exchange,Crypto
 HOST-SUFFIX,earni.fi,Crypto
@@ -123,15 +185,37 @@ HOST-SUFFIX,flashbots.net,Crypto
 HOST-SUFFIX,fragment.com,Crypto
 HOST-SUFFIX,ftx.com,Crypto
 HOST-SUFFIX,gate.ac,Crypto
+HOST-SUFFIX,gate.com,Crypto
 HOST-SUFFIX,gate.io,Crypto
+HOST-SUFFIX,gatedata.org,Crypto
+HOST-SUFFIX,gateimg.com,Crypto
+HOST-SUFFIX,gateio.live,Crypto
+HOST-SUFFIX,gatetrace.com,Crypto
+HOST-SUFFIX,gatexsecurity.com,Crypto
 HOST-SUFFIX,gemini.com,Crypto
 HOST-SUFFIX,glassnode.com,Crypto
+HOST-SUFFIX,gotoda.co,Crypto
+HOST-SUFFIX,greentreeone.com,Crypto
 HOST-SUFFIX,hbabit.com,Crypto
 HOST-SUFFIX,hbfile.net,Crypto
 HOST-SUFFIX,heco-scan.com,Crypto
 HOST-SUFFIX,hecochain.com,Crypto
 HOST-SUFFIX,hecoview.com,Crypto
+HOST-SUFFIX,hkd.com,Crypto
+HOST-SUFFIX,hkd.mobi,Crypto
+HOST-SUFFIX,huobi.br.com,Crypto
+HOST-SUFFIX,huobi.co.ma,Crypto
+HOST-SUFFIX,huobi.com,Crypto
+HOST-SUFFIX,huobi.me,Crypto
+HOST-SUFFIX,huobi.pro,Crypto
+HOST-SUFFIX,huobi.sc,Crypto
+HOST-SUFFIX,huobi.ug,Crypto
+HOST-SUFFIX,huobi.ws,Crypto
+HOST-SUFFIX,huobiasia.vip,Crypto
+HOST-SUFFIX,huobigroup.com,Crypto
+HOST-SUFFIX,huobitoken.com,Crypto
 HOST-SUFFIX,icodrops.com,Crypto
+HOST-SUFFIX,infura.io,Crypto
 HOST-SUFFIX,intotheblock.com,Crypto
 HOST-SUFFIX,ipfs.io,Crypto
 HOST-SUFFIX,jaxx.io,Crypto
@@ -152,6 +236,8 @@ HOST-SUFFIX,mdex.com,Crypto
 HOST-SUFFIX,mdex.me,Crypto
 HOST-SUFFIX,mdex.one,Crypto
 HOST-SUFFIX,mexc.com,Crypto
+HOST-SUFFIX,mexcsensors.com,Crypto
+HOST-SUFFIX,mocortech.com,Crypto
 HOST-SUFFIX,myetherwallet.com,Crypto
 HOST-SUFFIX,nansen.ai,Crypto
 HOST-SUFFIX,nftcalendar.io,Crypto
@@ -160,19 +246,27 @@ HOST-SUFFIX,nftscan.com,Crypto
 HOST-SUFFIX,nonfungible.com,Crypto
 HOST-SUFFIX,nyctale.io,Crypto
 HOST-SUFFIX,okex.com,Crypto
+HOST-SUFFIX,okex.org,Crypto
 HOST-SUFFIX,oklink.com,Crypto
+HOST-SUFFIX,okx-dns.com,Crypto
+HOST-SUFFIX,okx-dns1.com,Crypto
+HOST-SUFFIX,okx-dns2.com,Crypto
+HOST-SUFFIX,okx.com,Crypto
 HOST-SUFFIX,opensea.io,Crypto
 HOST-SUFFIX,optimism.io,Crypto
 HOST-SUFFIX,pancakeswap.com,Crypto
 HOST-SUFFIX,pancakeswap.finance,Crypto
+HOST-SUFFIX,panpno.com,Crypto
 HOST-SUFFIX,parity.io,Crypto
 HOST-SUFFIX,paxful.com,Crypto
 HOST-SUFFIX,phantom.app,Crypto
+HOST-SUFFIX,pionex.com,Crypto
 HOST-SUFFIX,poloniex.com,Crypto
 HOST-SUFFIX,poly.network,Crypto
 HOST-SUFFIX,poolin.com,Crypto
 HOST-SUFFIX,raydium.io,Crypto
 HOST-SUFFIX,solana.com,Crypto
+HOST-SUFFIX,solscan.io,Crypto
 HOST-SUFFIX,stateofthedapps.com,Crypto
 HOST-SUFFIX,sunswap.com,Crypto
 HOST-SUFFIX,sushi.com,Crypto
@@ -197,6 +291,7 @@ HOST-SUFFIX,viewbase.com,Crypto
 HOST-SUFFIX,vitalik.ca,Crypto
 HOST-SUFFIX,watchtheburn.com,Crypto
 HOST-SUFFIX,wbtc.network,Crypto
+HOST-SUFFIX,wmtransfer.com,Crypto
 HOST-SUFFIX,zb.app,Crypto
 HOST-SUFFIX,zb.com,Crypto
 HOST-SUFFIX,zb.io,Crypto

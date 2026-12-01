@@ -1,0 +1,11 @@
+# NAME: Reuters
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+HOST-SUFFIX,reut.rs,Reuters
+HOST-SUFFIX,reuters.com,Reuters
+HOST-SUFFIX,reuters.tv,Reuters
+HOST-SUFFIX,reutersmedia.net,Reuters

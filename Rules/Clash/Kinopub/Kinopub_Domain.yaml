@@ -1,0 +1,27 @@
+# NAME: Kinopub
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 18
+# URL-REGEX: 1
+# TOTAL: 19
+# SOURCES: dlc
+payload:
+  - '+.ahc.ovh'
+  - '+.api.alador.space'
+  - '+.cdn-service.space'
+  - '+.cdn2cdn.com'
+  - '+.cdn2site.com'
+  - '+.gfw.ovh'
+  - '+.kino.pub'
+  - '+.kino.watch'
+  - '+.kinopub.online'
+  - '+.kpdl.link'
+  - '+.m.alador.space'
+  - '+.mos-gorsud.co'
+  - '+.pushbr.com'
+  - '+.smarttvcdn.online'
+  - '+.srvkp.com'
+  - '+.support-kp.com'
+  - '+.teleos.club'
+  - '+.tsx.ovh'

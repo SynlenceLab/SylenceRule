@@ -1,10 +1,11 @@
 # NAME: BaiDuTieBa
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:19:14
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST: 31
 # HOST-SUFFIX: 1
 # TOTAL: 32
+# SOURCES: fork
 HOST,als.baidu.com,BaiDuTieBa
 HOST,cdn.hiphotos.baidu.com,BaiDuTieBa
 HOST,cpro.baidustatic.com,BaiDuTieBa

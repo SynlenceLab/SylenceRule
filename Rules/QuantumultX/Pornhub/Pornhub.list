@@ -1,0 +1,16 @@
+# NAME: Pornhub
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: acl4ssr, dlc
+HOST-SUFFIX,gaytube.com,Pornhub
+HOST-SUFFIX,phncdn.com,Pornhub
+HOST-SUFFIX,phprcdn.com,Pornhub
+HOST-SUFFIX,porngub.com,Pornhub
+HOST-SUFFIX,pornhub-deutsch.net,Pornhub
+HOST-SUFFIX,pornhub.com,Pornhub
+HOST-SUFFIX,pornhub.org,Pornhub
+HOST-SUFFIX,pornhubapparel.com,Pornhub
+HOST-SUFFIX,pornhubpremium.com,Pornhub

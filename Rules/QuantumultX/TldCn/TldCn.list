@@ -1,0 +1,56 @@
+# NAME: TldCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 49
+# TOTAL: 49
+# SOURCES: dlc
+HOST-SUFFIX,alibaba,TldCn
+HOST-SUFFIX,alipay,TldCn
+HOST-SUFFIX,anquan,TldCn
+HOST-SUFFIX,baidu,TldCn
+HOST-SUFFIX,citic,TldCn
+HOST-SUFFIX,cn,TldCn
+HOST-SUFFIX,icbc,TldCn
+HOST-SUFFIX,shouji,TldCn
+HOST-SUFFIX,sina,TldCn
+HOST-SUFFIX,sohu,TldCn
+HOST-SUFFIX,taobao,TldCn
+HOST-SUFFIX,tmall,TldCn
+HOST-SUFFIX,unicom,TldCn
+HOST-SUFFIX,weibo,TldCn
+HOST-SUFFIX,xihuan,TldCn
+HOST-SUFFIX,xn--1qqw23a,TldCn
+HOST-SUFFIX,xn--3bst00m,TldCn
+HOST-SUFFIX,xn--3ds443g,TldCn
+HOST-SUFFIX,xn--55qw42g,TldCn
+HOST-SUFFIX,xn--55qx5d,TldCn
+HOST-SUFFIX,xn--5tzm5g,TldCn
+HOST-SUFFIX,xn--6frz82g,TldCn
+HOST-SUFFIX,xn--6qq986b3xl,TldCn
+HOST-SUFFIX,xn--8y0a063a,TldCn
+HOST-SUFFIX,xn--9et52u,TldCn
+HOST-SUFFIX,xn--9krt00a,TldCn
+HOST-SUFFIX,xn--czr694b,TldCn
+HOST-SUFFIX,xn--czrs0t,TldCn
+HOST-SUFFIX,xn--czru2d,TldCn
+HOST-SUFFIX,xn--fiq228c5hs,TldCn
+HOST-SUFFIX,xn--fiq64b,TldCn
+HOST-SUFFIX,xn--fiqs8s,TldCn
+HOST-SUFFIX,xn--fiqz9s,TldCn
+HOST-SUFFIX,xn--fjq720a,TldCn
+HOST-SUFFIX,xn--g2xx48c,TldCn
+HOST-SUFFIX,xn--hxt814e,TldCn
+HOST-SUFFIX,xn--imr513n,TldCn
+HOST-SUFFIX,xn--io0a7i,TldCn
+HOST-SUFFIX,xn--kput3i,TldCn
+HOST-SUFFIX,xn--nyqy26a,TldCn
+HOST-SUFFIX,xn--otu796d,TldCn
+HOST-SUFFIX,xn--rhqv96g,TldCn
+HOST-SUFFIX,xn--ses554g,TldCn
+HOST-SUFFIX,xn--unup4y,TldCn
+HOST-SUFFIX,xn--vhquv,TldCn
+HOST-SUFFIX,xn--vuq861b,TldCn
+HOST-SUFFIX,xn--xhq521b,TldCn
+HOST-SUFFIX,xn--zfr164b,TldCn
+HOST-SUFFIX,yun,TldCn

@@ -1,0 +1,9 @@
+# NAME: GP
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 117
+# IP-CIDR6: 55
+# TOTAL: 172
+# SOURCES: geoip
+payload:

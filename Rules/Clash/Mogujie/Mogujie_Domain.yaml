@@ -1,0 +1,18 @@
+# NAME: Mogujie
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc, fork
+payload:
+  - '+.juangua.com'
+  - '+.linkeye.net'
+  - '+.meili-inc.com'
+  - '+.mogu.com'
+  - '+.mogucdn.com'
+  - '+.mogujie.com'
+  - '+.mogujielive.com'
+  - '+.styledata.cn'
+  - '+.uniny.com'
+  - '+.xdgogogo.com'

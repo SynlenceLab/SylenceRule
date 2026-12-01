@@ -1,0 +1,9 @@
+# NAME: MH
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 18
+# IP-CIDR6: 52
+# TOTAL: 70
+# SOURCES: geoip
+payload:

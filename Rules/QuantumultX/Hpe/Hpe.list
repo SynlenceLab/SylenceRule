@@ -1,0 +1,24 @@
+# NAME: Hpe
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 1
+# HOST-SUFFIX: 15
+# TOTAL: 16
+# SOURCES: dlc
+HOST,hpefonts.s3.amazonaws.com,Hpe
+HOST-SUFFIX,greenlakeaas.com,Hpe
+HOST-SUFFIX,greenlakehybridcloud.com,Hpe
+HOST-SUFFIX,hewlett-packard.asia,Hpe
+HOST-SUFFIX,hewlett-packard.ch,Hpe
+HOST-SUFFIX,hewlett-packard.co,Hpe
+HOST-SUFFIX,hewlett-packard.co.il,Hpe
+HOST-SUFFIX,hewlett-packard.co.uk,Hpe
+HOST-SUFFIX,hewlett-packard.com.cn,Hpe
+HOST-SUFFIX,hewlett-packard.com.mx,Hpe
+HOST-SUFFIX,hewlett-packard.com.sg,Hpe
+HOST-SUFFIX,hewlett-packard.jp,Hpe
+HOST-SUFFIX,hewlett-packard.mobi,Hpe
+HOST-SUFFIX,hewlettpackard.enterprises,Hpe
+HOST-SUFFIX,hpe.com,Hpe
+HOST-SUFFIX,hpecyber.com,Hpe

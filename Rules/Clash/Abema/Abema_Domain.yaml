@@ -1,0 +1,30 @@
+# NAME: Abema
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 16
+# TOTAL: 21
+# SOURCES: dlc, fork
+payload:
+  - 'abematv.akamaized.net'
+  - 'ds-linear-abematv.akamaized.net'
+  - 'ds-vod-abematv.akamaized.net'
+  - 'linear-abematv.akamaized.net'
+  - 'vod-abematv.akamaized.net'
+  - '+.abema-tv.com'
+  - '+.abema.io'
+  - '+.abema.tv'
+  - '+.abematv.co.jp'
+  - '+.adx.promo'
+  - '+.ameba.jp'
+  - '+.amebame.com'
+  - '+.amebaownd.com'
+  - '+.amebaowndme.com'
+  - '+.ameblo.jp'
+  - '+.bucketeer.jp'
+  - '+.dokusho-ojikan.jp'
+  - '+.hayabusa.dev'
+  - '+.hayabusa.io'
+  - '+.hayabusa.media'
+  - '+.winticket.jp'

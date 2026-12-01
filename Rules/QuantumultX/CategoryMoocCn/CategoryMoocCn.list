@@ -1,0 +1,19 @@
+# NAME: CategoryMoocCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 3
+# HOST-SUFFIX: 8
+# TOTAL: 11
+# SOURCES: dlc
+HOST,moocs.unipus.cn,CategoryMoocCn
+HOST,opencourse.pku.edu.cn,CategoryMoocCn
+HOST,study.163.com,CategoryMoocCn
+HOST-SUFFIX,chinesemooc.org,CategoryMoocCn
+HOST-SUFFIX,cnmooc.org,CategoryMoocCn
+HOST-SUFFIX,icourse163.org,CategoryMoocCn
+HOST-SUFFIX,icourses.cn,CategoryMoocCn
+HOST-SUFFIX,icve.com.cn,CategoryMoocCn
+HOST-SUFFIX,mooc.cn,CategoryMoocCn
+HOST-SUFFIX,openlearning.com,CategoryMoocCn
+HOST-SUFFIX,pmphmooc.com,CategoryMoocCn

@@ -1,0 +1,9 @@
+# NAME: LR
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 80
+# IP-CIDR6: 82
+# TOTAL: 162
+# SOURCES: geoip
+payload:

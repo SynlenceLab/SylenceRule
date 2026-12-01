@@ -1,0 +1,16 @@
+# NAME: Baishancloud
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+HOST-SUFFIX,baishan.com,Baishancloud
+HOST-SUFFIX,baishancdnx.cn,Baishancloud
+HOST-SUFFIX,baishancloud.com,Baishancloud
+HOST-SUFFIX,bsclink.cn,Baishancloud
+HOST-SUFFIX,qingcdn.com,Baishancloud
+HOST-SUFFIX,saxyit.com,Baishancloud
+HOST-SUFFIX,trpcdn.com,Baishancloud
+HOST-SUFFIX,trpcdn.net,Baishancloud
+HOST-SUFFIX,yundun.com,Baishancloud

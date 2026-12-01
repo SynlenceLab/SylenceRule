@@ -1,0 +1,12 @@
+# NAME: Netcraze
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+HOST-SUFFIX,crazedns.ru,Netcraze
+HOST-SUFFIX,netcraze.club,Netcraze
+HOST-SUFFIX,netcraze.link,Netcraze
+HOST-SUFFIX,netcraze.pro,Netcraze
+HOST-SUFFIX,netcraze.ru,Netcraze

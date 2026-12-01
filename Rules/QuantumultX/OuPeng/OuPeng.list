@@ -1,9 +1,10 @@
 # NAME: OuPeng
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:37
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST-SUFFIX: 9
 # TOTAL: 9
+# SOURCES: fork
 HOST-SUFFIX,adbxb.cn,OuPeng
 HOST-SUFFIX,adbxb.com,OuPeng
 HOST-SUFFIX,opfed.com,OuPeng

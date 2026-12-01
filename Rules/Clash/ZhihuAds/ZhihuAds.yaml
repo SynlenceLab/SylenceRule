@@ -1,11 +1,12 @@
 # NAME: ZhihuAds
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2024-01-08 16:00:43
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # DOMAIN: 3
 # IP-CIDR: 1
 # IP-CIDR6: 1
 # TOTAL: 5
+# SOURCES: fork
 payload:
   - DOMAIN,appcloud2.in.zhihu.com
   - DOMAIN,mqtt.zhihu.com

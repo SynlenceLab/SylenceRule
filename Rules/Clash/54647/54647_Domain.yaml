@@ -1,0 +1,12 @@
+# NAME: 54647
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+payload:
+  - '+.54647.global'
+  - '+.54647.io'
+  - '+.54647.online'
+  - '+.54647.org'

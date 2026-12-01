@@ -1,0 +1,17 @@
+# NAME: Alibabacloud
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+payload:
+  - '+.alibabacloud.co.in'
+  - '+.alibabacloud.com'
+  - '+.alibabacloud.com.au'
+  - '+.alibabacloud.com.hk'
+  - '+.alibabacloud.com.my'
+  - '+.alibabacloud.com.sg'
+  - '+.alibabacloud.com.tw'
+  - '+.alibabacloudsso.com'
+  - '+.alicloud.com'

@@ -1,0 +1,13 @@
+# NAME: Upai
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+HOST-SUFFIX,aicdn.com,Upai
+HOST-SUFFIX,oncdp.com,Upai
+HOST-SUFFIX,upai.com,Upai
+HOST-SUFFIX,upaiyun.com,Upai
+HOST-SUFFIX,upcdn.net,Upai
+HOST-SUFFIX,upyun.com,Upai

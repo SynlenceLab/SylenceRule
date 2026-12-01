@@ -1,0 +1,9 @@
+# NAME: PA
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 576
+# IP-CIDR6: 338
+# TOTAL: 914
+# SOURCES: geoip
+payload:

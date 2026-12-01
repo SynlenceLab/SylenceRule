@@ -1,0 +1,10 @@
+# NAME: YouTubeMusic
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 1
+# USER-AGENT: 4
+# TOTAL: 5
+# SOURCES: acl4ssr, fork
+payload:
+  - 'music.youtube.com'

@@ -1,0 +1,20 @@
+# NAME: ZDNS
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc, fork
+payload:
+  - '+.zcmbc.com.cn'
+  - '+.zdns.cn'
+  - '+.zdns.net.cn'
+  - '+.zdns.org.cn'
+  - '+.zdnscloud.biz'
+  - '+.zdnscloud.cn'
+  - '+.zdnscloud.com'
+  - '+.zdnscloud.com.cn'
+  - '+.zdnscloud.info'
+  - '+.zdnscloud.net'
+  - '+.zdnscloud.net.cn'
+  - '+.zdnscloud.org.cn'

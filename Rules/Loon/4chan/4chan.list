@@ -1,9 +1,13 @@
 # NAME: 4chan
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2024-01-08 16:02:56
-# DOMAIN-SUFFIX: 3
-# TOTAL: 3
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc, fork
 DOMAIN-SUFFIX,4cdn.org
+DOMAIN-SUFFIX,4cdn.org,4chan
 DOMAIN-SUFFIX,4chan.org
+DOMAIN-SUFFIX,4chan.org,4chan
 DOMAIN-SUFFIX,4channel.org
+DOMAIN-SUFFIX,4channel.org,4chan

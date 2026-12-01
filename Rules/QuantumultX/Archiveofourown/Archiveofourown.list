@@ -1,0 +1,11 @@
+# NAME: Archiveofourown
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+HOST-SUFFIX,ao3.org,Archiveofourown
+HOST-SUFFIX,archiveofourown.com,Archiveofourown
+HOST-SUFFIX,archiveofourown.net,Archiveofourown
+HOST-SUFFIX,archiveofourown.org,Archiveofourown

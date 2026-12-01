@@ -1,0 +1,27 @@
+# NAME: FangZhengDianZi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 19
+# TOTAL: 19
+# SOURCES: fork
+payload:
+  - '+.cloudpress.cn'
+  - '+.cloudpub.cn'
+  - '+.fangzhengshufa.com'
+  - '+.founder.com.cn'
+  - '+.founderfx.cn'
+  - '+.founderfx.com.cn'
+  - '+.founderss.cn'
+  - '+.foundertype.com'
+  - '+.fzdzyun.cn'
+  - '+.fzdzyun.com'
+  - '+.fzdzyun.com.cn'
+  - '+.fzyun.cn'
+  - '+.fzyun.net'
+  - '+.newaircloud.com'
+  - '+.study-cloud.cn'
+  - '+.study-cloud.com'
+  - '+.w2press.cn'
+  - '+.wisestcloud.com'
+  - '+.xiezixiansheng.com'

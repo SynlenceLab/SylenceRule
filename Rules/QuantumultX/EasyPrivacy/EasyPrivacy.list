@@ -1,18 +1,10 @@
 # NAME: EasyPrivacy
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:44
-# HOST: 8
-# HOST-SUFFIX: 39939
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 39947
 # TOTAL: 39947
-HOST,109.123.233.251,EasyPrivacy
-HOST,185.193.38.148,EasyPrivacy
-HOST,34.215.155.61,EasyPrivacy
-HOST,35.194.26.233,EasyPrivacy
-HOST,35.239.57.233,EasyPrivacy
-HOST,44.228.85.26,EasyPrivacy
-HOST,45.32.105.134,EasyPrivacy
-HOST,77.162.125.199,EasyPrivacy
+# SOURCES: fork
 HOST-SUFFIX,0.myikas.com,EasyPrivacy
 HOST-SUFFIX,0.net.easyjet.com,EasyPrivacy
 HOST-SUFFIX,00px.net,EasyPrivacy
@@ -28,6 +20,7 @@ HOST-SUFFIX,10298198.info.sofi.org,EasyPrivacy
 HOST-SUFFIX,10298198.m.sofi.org,EasyPrivacy
 HOST-SUFFIX,10298198.o.sofi.org,EasyPrivacy
 HOST-SUFFIX,102d.pandasuite.io,EasyPrivacy
+HOST-SUFFIX,109.123.233.251,EasyPrivacy
 HOST-SUFFIX,10stepswp.advancedtech.com,EasyPrivacy
 HOST-SUFFIX,11959579.fun.joyrun.com,EasyPrivacy
 HOST-SUFFIX,11b6n4ty2x3.taxliencode.com,EasyPrivacy
@@ -44,6 +37,7 @@ HOST-SUFFIX,16ao.mathon.fr,EasyPrivacy
 HOST-SUFFIX,16i6nuuc2ej.koelewijn.nl,EasyPrivacy
 HOST-SUFFIX,176.net.jumia.ma,EasyPrivacy
 HOST-SUFFIX,18052925.im.intermiles.com,EasyPrivacy
+HOST-SUFFIX,185.193.38.148,EasyPrivacy
 HOST-SUFFIX,19035924.automated.almosafer.com,EasyPrivacy
 HOST-SUFFIX,19035924.email.almosafer.com,EasyPrivacy
 HOST-SUFFIX,19035924.loyalty.almosafer.com,EasyPrivacy
@@ -98,6 +92,9 @@ HOST-SUFFIX,2tty.overstappen.nl,EasyPrivacy
 HOST-SUFFIX,2yqcaqbfnv.nextgen.shareablee.com,EasyPrivacy
 HOST-SUFFIX,3347.wolf-gordon.com,EasyPrivacy
 HOST-SUFFIX,3347.wolfgordon.com,EasyPrivacy
+HOST-SUFFIX,34.215.155.61,EasyPrivacy
+HOST-SUFFIX,35.194.26.233,EasyPrivacy
+HOST-SUFFIX,35.239.57.233,EasyPrivacy
 HOST-SUFFIX,3565433061881492849.academyofconsciousleadership.com,EasyPrivacy
 HOST-SUFFIX,3587285621425460184.academyofconsciousleadership.net,EasyPrivacy
 HOST-SUFFIX,360direct.qualfon.com,EasyPrivacy
@@ -119,6 +116,8 @@ HOST-SUFFIX,3wn3w3skxpym.round.t3.gg,EasyPrivacy
 HOST-SUFFIX,40caidaylimpia.catzolab.net,EasyPrivacy
 HOST-SUFFIX,4251.tech,EasyPrivacy
 HOST-SUFFIX,4399stat.5054399.com,EasyPrivacy
+HOST-SUFFIX,44.228.85.26,EasyPrivacy
+HOST-SUFFIX,45.32.105.134,EasyPrivacy
 HOST-SUFFIX,46rtpw.ru,EasyPrivacy
 HOST-SUFFIX,48z7wyjdsywu.www.revistaferramental.com.br,EasyPrivacy
 HOST-SUFFIX,492733704185584515.academyforconsciousculture.com,EasyPrivacy
@@ -158,6 +157,7 @@ HOST-SUFFIX,71-177.net.jumia.ma,EasyPrivacy
 HOST-SUFFIX,71efe2183b8663ad5bf9d7a9320aeb48.leboncoin.fr,EasyPrivacy
 HOST-SUFFIX,757d.pandasuite.io,EasyPrivacy
 HOST-SUFFIX,76ef.pandasuite.io,EasyPrivacy
+HOST-SUFFIX,77.162.125.199,EasyPrivacy
 HOST-SUFFIX,7701534.emails.tntdrama.com,EasyPrivacy
 HOST-SUFFIX,771fnypadw0j.pt.themoneytizer.com,EasyPrivacy
 HOST-SUFFIX,78rkcgj4i8c6.www.cefirates.com,EasyPrivacy

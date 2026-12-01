@@ -1,0 +1,15 @@
+# NAME: Nodeseek
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+payload:
+  - '+.22112211.xyz'
+  - '+.deepflood.com'
+  - '+.nodeget.com'
+  - '+.nodeimage.com'
+  - '+.nodequality.com'
+  - '+.nodeseek.com'
+  - '+.nodeseek.org'

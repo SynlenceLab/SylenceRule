@@ -1,0 +1,9 @@
+# NAME: Github1s
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+HOST-SUFFIX,github1s.com,Github1s
+HOST-SUFFIX,sourcegraph.com,Github1s

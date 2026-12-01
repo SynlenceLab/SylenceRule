@@ -1,0 +1,13 @@
+# NAME: Archlinux
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+HOST-SUFFIX,archlinux.de,Archlinux
+HOST-SUFFIX,archlinux.org,Archlinux
+HOST-SUFFIX,archlinux.page,Archlinux
+HOST-SUFFIX,archlinuxarm.org,Archlinux
+HOST-SUFFIX,archlinuxcn.org,Archlinux
+HOST-SUFFIX,pkgbuild.com,Archlinux

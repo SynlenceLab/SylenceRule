@@ -1,0 +1,17 @@
+# NAME: Changyou
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+payload:
+  - '+.17173.com'
+  - '+.17173cdn.com'
+  - '+.1y.com'
+  - '+.1ycdn.com'
+  - '+.changyou.com'
+  - '+.cy.com'
+  - '+.playcool.com'
+  - '+.yeyou.com'
+  - '+.yeyoucdn.com'

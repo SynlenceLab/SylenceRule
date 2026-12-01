@@ -1,0 +1,12 @@
+# NAME: HinetEca
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+HOST-SUFFIX,eca.hinet.net,HinetEca
+HOST-SUFFIX,gtlsca.nat.gov.tw,HinetEca
+HOST-SUFFIX,pki.hinet.net,HinetEca
+HOST-SUFFIX,publicca.hinet.net,HinetEca
+HOST-SUFFIX,tls.hinet.net,HinetEca

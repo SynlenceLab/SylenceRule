@@ -1,0 +1,21 @@
+# NAME: ShenMa
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: fork
+payload:
+  - '+.shenma-inc.com'
+  - '+.sm.cn'
+  - '+.smapi.cn'
+  - '+.uczzd.cn'
+  - '+.uczzd.com'
+  - '+.uczzd.com.cn'
+  - '+.uczzd.net'
+  - '+.xiaoshuo1-sm.com'
+  - '+.xiaoshuo2-sm.com'
+  - '+.xiaoshuo3-sm.com'
+  - '+.xiaoshuo4-sm.com'
+  - '+.xiaoshuo5-sm.com'
+  - '+.yisou.com'

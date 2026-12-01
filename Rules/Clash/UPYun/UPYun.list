@@ -1,9 +1,10 @@
 # NAME: UPYun
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:39
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # DOMAIN-SUFFIX: 16
 # TOTAL: 16
+# SOURCES: fork
 DOMAIN-SUFFIX,aicdn.com
 DOMAIN-SUFFIX,aicdn2.com
 DOMAIN-SUFFIX,aicdn3.com

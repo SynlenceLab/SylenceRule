@@ -1,9 +1,11 @@
 # NAME: Eleme
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:33
-# HOST-SUFFIX: 13
-# TOTAL: 13
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 15
+# TOTAL: 15
+# SOURCES: dlc, fork
+HOST-SUFFIX,doservice.com,Eleme
 HOST-SUFFIX,ele.me,Eleme
 HOST-SUFFIX,ele.to,Eleme
 HOST-SUFFIX,eleme.cn,Eleme
@@ -12,6 +14,7 @@ HOST-SUFFIX,eleme.io,Eleme
 HOST-SUFFIX,elemecdn.cn,Eleme
 HOST-SUFFIX,elemecdn.com,Eleme
 HOST-SUFFIX,elenet.me,Eleme
+HOST-SUFFIX,fengniaojipei.net,Eleme
 HOST-SUFFIX,fengniaopaotui.cn,Eleme
 HOST-SUFFIX,fengniaozhongbao.cn,Eleme
 HOST-SUFFIX,xingxuanwaimai.com,Eleme

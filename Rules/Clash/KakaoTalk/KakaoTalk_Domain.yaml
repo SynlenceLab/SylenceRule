@@ -1,0 +1,18 @@
+# NAME: KakaoTalk
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# IP-CIDR: 6
+# TOTAL: 15
+# SOURCES: acl4ssr, fork
+payload:
+  - '+.daum.net'
+  - '+.daumcdn.net'
+  - '+.daumkakao.io'
+  - '+.daumpotplayer.com'
+  - '+.kakao.co.kr'
+  - '+.kakao.com'
+  - '+.kakaocdn.net'
+  - '+.kakaocorp.com'
+  - '+.potplayer.tv'

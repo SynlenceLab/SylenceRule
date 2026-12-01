@@ -1,0 +1,12 @@
+# NAME: Bilibili2
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 3
+# URL-REGEX: 1
+# TOTAL: 4
+# SOURCES: dlc
+DOMAIN-SUFFIX,bili2.cc
+DOMAIN-SUFFIX,bili888.com
+DOMAIN-SUFFIX,bili999.com
+URL-REGEX,^https?://[^/:]*(^|\.)bilibili3(0[1-9]|1[0-2])\.xyz(?::\d+)?(?:/|$)

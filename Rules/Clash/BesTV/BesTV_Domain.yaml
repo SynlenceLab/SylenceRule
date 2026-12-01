@@ -1,0 +1,15 @@
+# NAME: BesTV
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc, fork
+payload:
+  - '+.bbtv.cn'
+  - '+.bestv.com.cn'
+  - '+.bestvcdn.cn'
+  - '+.bestvcdn.com'
+  - '+.bestvcdn.com.cn'
+  - '+.bestvcdn.net'
+  - '+.smgbb.cn'

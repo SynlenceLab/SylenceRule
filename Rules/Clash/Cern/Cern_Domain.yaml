@@ -1,0 +1,15 @@
+# NAME: Cern
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+payload:
+  - '+.ams02.space'
+  - '+.cern'
+  - '+.cern.ch'
+  - '+.cixp.net'
+  - '+.dotcernpilot.info'
+  - '+.ippog.org'
+  - '+.linearcollider.org'

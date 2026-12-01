@@ -1,0 +1,18 @@
+# NAME: TldRu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc
+HOST-SUFFIX,moscow,TldRu
+HOST-SUFFIX,ru,TldRu
+HOST-SUFFIX,su,TldRu
+HOST-SUFFIX,tatar,TldRu
+HOST-SUFFIX,xn--80adxhks,TldRu
+HOST-SUFFIX,xn--80asehdb,TldRu
+HOST-SUFFIX,xn--80aswg,TldRu
+HOST-SUFFIX,xn--c1avg,TldRu
+HOST-SUFFIX,xn--d1acj3b,TldRu
+HOST-SUFFIX,xn--p1acf,TldRu
+HOST-SUFFIX,xn--p1ai,TldRu

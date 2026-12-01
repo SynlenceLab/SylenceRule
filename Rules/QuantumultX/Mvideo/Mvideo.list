@@ -1,0 +1,11 @@
+# NAME: Mvideo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 1
+# HOST-SUFFIX: 2
+# TOTAL: 3
+# SOURCES: dlc
+HOST,mvideo.edna.io,Mvideo
+HOST-SUFFIX,acmvid.com,Mvideo
+HOST-SUFFIX,mvideo.ru,Mvideo

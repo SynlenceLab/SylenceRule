@@ -1,9 +1,10 @@
 # NAME: CAS
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:31
-# HOST-SUFFIX: 43
-# TOTAL: 43
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 44
+# TOTAL: 44
+# SOURCES: dlc, fork
 HOST-SUFFIX,acas.ac.cn,CAS
 HOST-SUFFIX,agklab.cn,CAS
 HOST-SUFFIX,berlin8.org,CAS
@@ -28,6 +29,7 @@ HOST-SUFFIX,iauthor.ac.cn,CAS
 HOST-SUFFIX,iauthor.cn,CAS
 HOST-SUFFIX,infotech.ac.cn,CAS
 HOST-SUFFIX,ipres2020.cn,CAS
+HOST-SUFFIX,iscas.ac.cn,CAS
 HOST-SUFFIX,jdis.org,CAS
 HOST-SUFFIX,las.ac.cn,CAS
 HOST-SUFFIX,lis.ac.cn,CAS

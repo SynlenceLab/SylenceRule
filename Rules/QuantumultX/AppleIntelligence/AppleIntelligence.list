@@ -1,0 +1,13 @@
+# NAME: AppleIntelligence
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 6
+# TOTAL: 6
+# SOURCES: dlc, quixoticheart
+HOST,apple-relay.apple.com,AppleIntelligence
+HOST,apple-relay.cloudflare.com,AppleIntelligence
+HOST,apple-relay.fastly-edge.com,AppleIntelligence
+HOST,apple-relay.mask.apple-dns.net,AppleIntelligence
+HOST,cp4.cloudflare.com,AppleIntelligence
+HOST,gspe1-ssl.ls.apple.com,AppleIntelligence

@@ -1,0 +1,16 @@
+# NAME: Vilavpn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+HOST-SUFFIX,vilavpn.com,Vilavpn
+HOST-SUFFIX,vilavpn.xyz,Vilavpn
+HOST-SUFFIX,vilavpn1.xyz,Vilavpn
+HOST-SUFFIX,vilavpn2.xyz,Vilavpn
+HOST-SUFFIX,vilavpn3.xyz,Vilavpn
+HOST-SUFFIX,vilavpn4.xyz,Vilavpn
+HOST-SUFFIX,vilavpn5.xyz,Vilavpn
+HOST-SUFFIX,vilavpn6.xyz,Vilavpn
+HOST-SUFFIX,vilavpn7.xyz,Vilavpn

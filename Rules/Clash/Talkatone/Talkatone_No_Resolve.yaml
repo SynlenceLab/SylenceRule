@@ -1,0 +1,17 @@
+# NAME: Talkatone
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+payload:
+  - DOMAIN-SUFFIX,agkn.com
+  - DOMAIN-SUFFIX,cohere.com
+  - DOMAIN-SUFFIX,inmobi.com
+  - DOMAIN-SUFFIX,ip-api.com
+  - DOMAIN-SUFFIX,kochava.com
+  - DOMAIN-SUFFIX,mobilefuse.com
+  - DOMAIN-SUFFIX,talkatone.com
+  - DOMAIN-SUFFIX,tktn.at
+  - DOMAIN-SUFFIX,tktn.be

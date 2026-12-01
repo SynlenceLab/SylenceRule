@@ -1,18 +1,70 @@
 # NAME: Yandex
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:49
-# HOST-SUFFIX: 34
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 3
+# HOST-SUFFIX: 120
 # IP-CIDR: 16
 # IP6-CIDR: 2
-# TOTAL: 52
+# TOTAL: 141
+# SOURCES: dlc, fork
+HOST,kp-config-smart-tv.akamaized.net,Yandex
+HOST,kp-configs-smart-tv.s3.eu-central-1.amazonaws.com,Yandex
+HOST,report.ap.yandex-net.ru,Yandex
+HOST-SUFFIX,adfox.ru,Yandex
+HOST-SUFFIX,admetrica.ru,Yandex
+HOST-SUFFIX,berizaryad.ru,Yandex
+HOST-SUFFIX,beru.ru,Yandex
+HOST-SUFFIX,bookmate.ru,Yandex
+HOST-SUFFIX,cabconnect.org,Yandex
+HOST-SUFFIX,clck.ru,Yandex
+HOST-SUFFIX,clstorage.net,Yandex
+HOST-SUFFIX,delivery-club.ru,Yandex
+HOST-SUFFIX,driveawaytaxi.org,Yandex
+HOST-SUFFIX,edadeal.ru,Yandex
+HOST-SUFFIX,elama.ru,Yandex
+HOST-SUFFIX,foodfox.ru,Yandex
+HOST-SUFFIX,gogettaxi.org,Yandex
+HOST-SUFFIX,goup.ai,Yandex
+HOST-SUFFIX,hayya.ae,Yandex
+HOST-SUFFIX,kinopoisk.ru,Yandex
+HOST-SUFFIX,market.ru,Yandex
+HOST-SUFFIX,meteum.ai,Yandex
+HOST-SUFFIX,my-manager-account.com,Yandex
+HOST-SUFFIX,naydex.net,Yandex
+HOST-SUFFIX,realtyverif.ru,Yandex
+HOST-SUFFIX,rostaxi.org,Yandex
+HOST-SUFFIX,rutaxi.ru,Yandex
+HOST-SUFFIX,shedevrum.ai,Yandex
+HOST-SUFFIX,shedevrum.com,Yandex
+HOST-SUFFIX,shedevrum.ru,Yandex
+HOST-SUFFIX,sourcecraft.dev,Yandex
+HOST-SUFFIX,static-storage.net,Yandex
+HOST-SUFFIX,support-uber.com,Yandex
+HOST-SUFFIX,taxiaid.org,Yandex
+HOST-SUFFIX,taxiguru.org,Yandex
+HOST-SUFFIX,taxitax.org,Yandex
+HOST-SUFFIX,thequestion.ru,Yandex
+HOST-SUFFIX,turbopages.org,Yandex
+HOST-SUFFIX,vezet.ru,Yandex
+HOST-SUFFIX,webvisor.com,Yandex
+HOST-SUFFIX,webvisor.org,Yandex
 HOST-SUFFIX,xn--d1acpjx3f.xn--p1ai,Yandex
+HOST-SUFFIX,ya.cc,Yandex
 HOST-SUFFIX,ya.ru,Yandex
 HOST-SUFFIX,yadi.sk,Yandex
+HOST-SUFFIX,yads.tech,Yandex
 HOST-SUFFIX,yandex,Yandex
+HOST-SUFFIX,yandex-ad.cn,Yandex
+HOST-SUFFIX,yandex-bank.net,Yandex
+HOST-SUFFIX,yandex-metrica.ru,Yandex
+HOST-SUFFIX,yandex-team.com,Yandex
+HOST-SUFFIX,yandex-team.ru,Yandex
 HOST-SUFFIX,yandex.aero,Yandex
+HOST-SUFFIX,yandex.asia,Yandex
 HOST-SUFFIX,yandex.az,Yandex
 HOST-SUFFIX,yandex.by,Yandex
+HOST-SUFFIX,yandex.cloud,Yandex
 HOST-SUFFIX,yandex.co.il,Yandex
 HOST-SUFFIX,yandex.com,Yandex
 HOST-SUFFIX,yandex.com.am,Yandex
@@ -25,21 +77,68 @@ HOST-SUFFIX,yandex.ee,Yandex
 HOST-SUFFIX,yandex.eu,Yandex
 HOST-SUFFIX,yandex.fi,Yandex
 HOST-SUFFIX,yandex.fr,Yandex
+HOST-SUFFIX,yandex.it,Yandex
 HOST-SUFFIX,yandex.jobs,Yandex
 HOST-SUFFIX,yandex.kg,Yandex
 HOST-SUFFIX,yandex.kz,Yandex
 HOST-SUFFIX,yandex.lt,Yandex
 HOST-SUFFIX,yandex.lv,Yandex
+HOST-SUFFIX,yandex.market,Yandex
 HOST-SUFFIX,yandex.md,Yandex
+HOST-SUFFIX,yandex.mobi,Yandex
 HOST-SUFFIX,yandex.net,Yandex
+HOST-SUFFIX,yandex.net.ru,Yandex
+HOST-SUFFIX,yandex.org,Yandex
+HOST-SUFFIX,yandex.pl,Yandex
+HOST-SUFFIX,yandex.pro,Yandex
 HOST-SUFFIX,yandex.ru,Yandex
 HOST-SUFFIX,yandex.st,Yandex
 HOST-SUFFIX,yandex.sx,Yandex
+HOST-SUFFIX,yandex.taxi,Yandex
 HOST-SUFFIX,yandex.tj,Yandex
 HOST-SUFFIX,yandex.tm,Yandex
+HOST-SUFFIX,yandex.tr,Yandex
+HOST-SUFFIX,yandex.travel,Yandex
 HOST-SUFFIX,yandex.ua,Yandex
 HOST-SUFFIX,yandex.uz,Yandex
+HOST-SUFFIX,yandexadexchange.net,Yandex
+HOST-SUFFIX,yandexcloud.net,Yandex
+HOST-SUFFIX,yandexcom.net,Yandex
+HOST-SUFFIX,yandexdataschool.com,Yandex
+HOST-SUFFIX,yandexdataschool.ru,Yandex
+HOST-SUFFIX,yandexgo.com,Yandex
+HOST-SUFFIX,yandexlyceum.ru,Yandex
+HOST-SUFFIX,yandexmetrica.com,Yandex
+HOST-SUFFIX,yandexwebcache.net,Yandex
+HOST-SUFFIX,yango-ads.com,Yandex
+HOST-SUFFIX,yango-b2b.com,Yandex
+HOST-SUFFIX,yango-team.com,Yandex
+HOST-SUFFIX,yango-tech.com,Yandex
+HOST-SUFFIX,yango.africa,Yandex
+HOST-SUFFIX,yango.ao,Yandex
+HOST-SUFFIX,yango.bh,Yandex
+HOST-SUFFIX,yango.co.il,Yandex
+HOST-SUFFIX,yango.com,Yandex
+HOST-SUFFIX,yango.fi,Yandex
+HOST-SUFFIX,yango.qa,Yandex
+HOST-SUFFIX,yango.taxi,Yandex
+HOST-SUFFIX,yango.tech,Yandex
+HOST-SUFFIX,yangofellowship.com,Yandex
+HOST-SUFFIX,yastat.net,Yandex
+HOST-SUFFIX,yastatic-net.ru,Yandex
 HOST-SUFFIX,yastatic.net,Yandex
+HOST-SUFFIX,yb-payment.ru,Yandex
+HOST-SUFFIX,yccdn.ru,Yandex
+HOST-SUFFIX,ydb.tech,Yandex
+HOST-SUFFIX,yndx.net,Yandex
+IP-CIDR,5.45.192.0/18,Yandex
+IP-CIDR,5.255.192.0/18,Yandex
+IP-CIDR,37.9.64.0/18,Yandex
+IP-CIDR,37.140.128.0/18,Yandex
+IP-CIDR,77.88.0.0/18,Yandex
+IP-CIDR,87.250.224.0/19,Yandex
+IP-CIDR,93.158.128.0/18,Yandex
+IP-CIDR,95.108.128.0/17,Yandex
 IP-CIDR,100.43.64.0/19,Yandex
 IP-CIDR,141.8.128.0/18,Yandex
 IP-CIDR,178.154.128.0/18,Yandex
@@ -48,13 +147,5 @@ IP-CIDR,185.32.187.0/24,Yandex
 IP-CIDR,199.21.96.0/22,Yandex
 IP-CIDR,199.36.240.0/22,Yandex
 IP-CIDR,213.180.192.0/19,Yandex
-IP-CIDR,37.140.128.0/18,Yandex
-IP-CIDR,37.9.64.0/18,Yandex
-IP-CIDR,5.255.192.0/18,Yandex
-IP-CIDR,5.45.192.0/18,Yandex
-IP-CIDR,77.88.0.0/18,Yandex
-IP-CIDR,87.250.224.0/19,Yandex
-IP-CIDR,93.158.128.0/18,Yandex
-IP-CIDR,95.108.128.0/17,Yandex
 IP6-CIDR,2620:10f:d000::/44,Yandex
 IP6-CIDR,2a02:6b8::/29,Yandex

@@ -1,0 +1,62 @@
+# NAME: CategoryNewsIr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 55
+# TOTAL: 55
+# SOURCES: dlc
+HOST-SUFFIX,7sobh.com,CategoryNewsIr
+HOST-SUFFIX,abrarnews.com,CategoryNewsIr
+HOST-SUFFIX,aftabeyazd.ir,CategoryNewsIr
+HOST-SUFFIX,aftabnews.ir,CategoryNewsIr
+HOST-SUFFIX,alef.ir,CategoryNewsIr
+HOST-SUFFIX,asianews.ir,CategoryNewsIr
+HOST-SUFFIX,asriran.com,CategoryNewsIr
+HOST-SUFFIX,bornanews.ir,CategoryNewsIr
+HOST-SUFFIX,donya-e-eqtesad.com,CategoryNewsIr
+HOST-SUFFIX,ebtekarnews.com,CategoryNewsIr
+HOST-SUFFIX,ecobourse.ir,CategoryNewsIr
+HOST-SUFFIX,eghtesadnews.com,CategoryNewsIr
+HOST-SUFFIX,entekhab.ir,CategoryNewsIr
+HOST-SUFFIX,ettelaat.com,CategoryNewsIr
+HOST-SUFFIX,fararu.com,CategoryNewsIr
+HOST-SUFFIX,farsnews.ir,CategoryNewsIr
+HOST-SUFFIX,financialtribune.com,CategoryNewsIr
+HOST-SUFFIX,hamshahrionline.ir,CategoryNewsIr
+HOST-SUFFIX,hawzahnews.com,CategoryNewsIr
+HOST-SUFFIX,ibena.ir,CategoryNewsIr
+HOST-SUFFIX,ibna.ir,CategoryNewsIr
+HOST-SUFFIX,ilna.ir,CategoryNewsIr
+HOST-SUFFIX,imna.ir,CategoryNewsIr
+HOST-SUFFIX,ipna.ir,CategoryNewsIr
+HOST-SUFFIX,iqna.ir,CategoryNewsIr
+HOST-SUFFIX,iran-newspaper.com,CategoryNewsIr
+HOST-SUFFIX,iraneconomist.com,CategoryNewsIr
+HOST-SUFFIX,irdiplomacy.ir,CategoryNewsIr
+HOST-SUFFIX,irib.ir,CategoryNewsIr
+HOST-SUFFIX,irna.ir,CategoryNewsIr
+HOST-SUFFIX,isna.ir,CategoryNewsIr
+HOST-SUFFIX,jamejamonline.ir,CategoryNewsIr
+HOST-SUFFIX,kayhan.ir,CategoryNewsIr
+HOST-SUFFIX,khabaronline.ir,CategoryNewsIr
+HOST-SUFFIX,khabarvarzeshi.com,CategoryNewsIr
+HOST-SUFFIX,khorasannews.com,CategoryNewsIr
+HOST-SUFFIX,mardomsalari.ir,CategoryNewsIr
+HOST-SUFFIX,mashreghnews.ir,CategoryNewsIr
+HOST-SUFFIX,mehrnews.com,CategoryNewsIr
+HOST-SUFFIX,newspaper.fdn.ir,CategoryNewsIr
+HOST-SUFFIX,pana.ir,CategoryNewsIr
+HOST-SUFFIX,parsine.com,CategoryNewsIr
+HOST-SUFFIX,qodsna.com,CategoryNewsIr
+HOST-SUFFIX,resalat-news.com,CategoryNewsIr
+HOST-SUFFIX,saat24.com,CategoryNewsIr
+HOST-SUFFIX,shabestan.ir,CategoryNewsIr
+HOST-SUFFIX,shana.ir,CategoryNewsIr
+HOST-SUFFIX,sharghdaily.ir,CategoryNewsIr
+HOST-SUFFIX,snn.ir,CategoryNewsIr
+HOST-SUFFIX,sobhanehonline.com,CategoryNewsIr
+HOST-SUFFIX,tabnak.ir,CategoryNewsIr
+HOST-SUFFIX,tasnimnews.com,CategoryNewsIr
+HOST-SUFFIX,tehrantimes.com,CategoryNewsIr
+HOST-SUFFIX,tejaratnews.com,CategoryNewsIr
+HOST-SUFFIX,yjc.ir,CategoryNewsIr

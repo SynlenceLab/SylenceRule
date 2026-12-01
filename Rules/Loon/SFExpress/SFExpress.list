@@ -1,17 +1,20 @@
 # NAME: SFExpress
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:37
-# DOMAIN-SUFFIX: 20
-# TOTAL: 20
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 22
+# TOTAL: 22
+# SOURCES: dlc, fork
 DOMAIN-SUFFIX,feng1.com
 DOMAIN-SUFFIX,fslinker.com
 DOMAIN-SUFFIX,hbjia.net
+DOMAIN-SUFFIX,ibobscs.com
 DOMAIN-SUFFIX,rongechain.com
 DOMAIN-SUFFIX,sf-airlines.com
 DOMAIN-SUFFIX,sf-cityrush.com
 DOMAIN-SUFFIX,sf-express.com
 DOMAIN-SUFFIX,sf-financial.com
+DOMAIN-SUFFIX,sf-international.com
 DOMAIN-SUFFIX,sf-intra-city.com
 DOMAIN-SUFFIX,sf-jf.com
 DOMAIN-SUFFIX,sf-saas.cn

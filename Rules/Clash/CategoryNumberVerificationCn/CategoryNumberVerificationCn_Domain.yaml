@@ -1,0 +1,16 @@
+# NAME: CategoryNumberVerificationCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 1
+# URL-REGEX: 1
+# TOTAL: 7
+# SOURCES: dlc
+payload:
+  - 'enrichgw.10010.com'
+  - 'hap.10010.com'
+  - 'hs.wosms.cn'
+  - 'id6.me'
+  - 'opencloud.wostore.cn'
+  - '+.cmpassport.com'

@@ -1,0 +1,9 @@
+# NAME: BI
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 33
+# IP-CIDR6: 67
+# TOTAL: 100
+# SOURCES: geoip
+payload:

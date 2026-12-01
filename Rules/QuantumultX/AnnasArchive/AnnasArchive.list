@@ -1,0 +1,15 @@
+# NAME: AnnasArchive
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+HOST-SUFFIX,annas-archive.gd,AnnasArchive
+HOST-SUFFIX,annas-archive.gl,AnnasArchive
+HOST-SUFFIX,annas-archive.in,AnnasArchive
+HOST-SUFFIX,annas-archive.li,AnnasArchive
+HOST-SUFFIX,annas-archive.org,AnnasArchive
+HOST-SUFFIX,annas-archive.pk,AnnasArchive
+HOST-SUFFIX,annas-archive.pm,AnnasArchive
+HOST-SUFFIX,annas-archive.se,AnnasArchive

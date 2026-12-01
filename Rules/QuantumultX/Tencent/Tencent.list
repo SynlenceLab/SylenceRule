@@ -1,11 +1,12 @@
 # NAME: Tencent
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-10-20 02:09:09
-# HOST-SUFFIX: 2498
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 2595
 # IP-CIDR: 20
 # USER-AGENT: 5
-# TOTAL: 2523
+# TOTAL: 2620
+# SOURCES: acl4ssr, dlc, fork
 HOST-SUFFIX,001dl.cn,Tencent
 HOST-SUFFIX,002dl.cn,Tencent
 HOST-SUFFIX,003dl.cn,Tencent
@@ -41,6 +42,7 @@ HOST-SUFFIX,700chat.com,Tencent
 HOST-SUFFIX,7888.com,Tencent
 HOST-SUFFIX,7grandcross.com,Tencent
 HOST-SUFFIX,91facts.com,Tencent
+HOST-SUFFIX,97ting.com,Tencent
 HOST-SUFFIX,9uma.cn,Tencent
 HOST-SUFFIX,abetterchoice.cn,Tencent
 HOST-SUFFIX,accessibility-union.cn,Tencent
@@ -66,6 +68,7 @@ HOST-SUFFIX,adshonor.net,Tencent
 HOST-SUFFIX,agcloudcs.com,Tencent
 HOST-SUFFIX,agpolis.com,Tencent
 HOST-SUFFIX,aigclsp.com,Tencent
+HOST-SUFFIX,aireads.cn,Tencent
 HOST-SUFFIX,aitangyou.com,Tencent
 HOST-SUFFIX,aitransfy.com,Tencent
 HOST-SUFFIX,aizools.com,Tencent
@@ -105,6 +108,7 @@ HOST-SUFFIX,bgrwgglz.com,Tencent
 HOST-SUFFIX,binaryai.cn,Tencent
 HOST-SUFFIX,binaryai.net,Tencent
 HOST-SUFFIX,binaryai.tech,Tencent
+HOST-SUFFIX,binglianhuajianzhan.com,Tencent
 HOST-SUFFIX,bitosscdn.com,Tencent
 HOST-SUFFIX,bj-tencentclb.cloud,Tencent
 HOST-SUFFIX,bj-tencentclb.com,Tencent
@@ -167,6 +171,14 @@ HOST-SUFFIX,cgoec-tencentclb.cloud,Tencent
 HOST-SUFFIX,cgoec-tencentclb.com,Tencent
 HOST-SUFFIX,cgoec-tencentclb.net,Tencent
 HOST-SUFFIX,cgoec-tencentclb.work,Tencent
+HOST-SUFFIX,chatdrama.cn,Tencent
+HOST-SUFFIX,chatdrama.net,Tencent
+HOST-SUFFIX,chatqidian.cn,Tencent
+HOST-SUFFIX,chatqidian.net,Tencent
+HOST-SUFFIX,chattext.cn,Tencent
+HOST-SUFFIX,chatwrite.net,Tencent
+HOST-SUFFIX,chatxiaoxiang.com,Tencent
+HOST-SUFFIX,chatyuewen.cn,Tencent
 HOST-SUFFIX,chinatechie.cn,Tencent
 HOST-SUFFIX,chinatechie.com,Tencent
 HOST-SUFFIX,chinatechie.com.cn,Tencent
@@ -286,6 +298,7 @@ HOST-SUFFIX,discuz.chat,Tencent
 HOST-SUFFIX,discuz.com,Tencent
 HOST-SUFFIX,discuz.net,Tencent
 HOST-SUFFIX,discuz.org,Tencent
+HOST-SUFFIX,dishu3.com,Tencent
 HOST-SUFFIX,dllzff.cn,Tencent
 HOST-SUFFIX,dns.pub,Tencent
 HOST-SUFFIX,dnsapi.cn,Tencent
@@ -353,6 +366,7 @@ HOST-SUFFIX,dnsxv4.net,Tencent
 HOST-SUFFIX,dnsxv5.com,Tencent
 HOST-SUFFIX,dnsxv5.net,Tencent
 HOST-SUFFIX,doh.pub,Tencent
+HOST-SUFFIX,dot.pub,Tencent
 HOST-SUFFIX,dothework.cn,Tencent
 HOST-SUFFIX,douyu.com,Tencent
 HOST-SUFFIX,douyu.tv,Tencent
@@ -452,6 +466,7 @@ HOST-SUFFIX,events.pub,Tencent
 HOST-SUFFIX,exmailgz.com,Tencent
 HOST-SUFFIX,extqq.com,Tencent
 HOST-SUFFIX,eyaodev.xyz,Tencent
+HOST-SUFFIX,fanxingliveshow.com,Tencent
 HOST-SUFFIX,fatfreader.com,Tencent
 HOST-SUFFIX,feie.work,Tencent
 HOST-SUFFIX,ffbuddy.com,Tencent
@@ -593,11 +608,14 @@ HOST-SUFFIX,gcloudsvcs.com,Tencent
 HOST-SUFFIX,gdtadx.com,Tencent
 HOST-SUFFIX,gdtimg.com,Tencent
 HOST-SUFFIX,geekpwn.com,Tencent
+HOST-SUFFIX,ggoplay.com,Tencent
+HOST-SUFFIX,ggowan.com,Tencent
 HOST-SUFFIX,gitdrone.cn,Tencent
 HOST-SUFFIX,globaltenpay.cn,Tencent
 HOST-SUFFIX,globaltenpay.com,Tencent
 HOST-SUFFIX,gmedev.cn,Tencent
 HOST-SUFFIX,gmertc.com,Tencent
+HOST-SUFFIX,go2map.com,Tencent
 HOST-SUFFIX,gongyi.net,Tencent
 HOST-SUFFIX,goto-game.cn,Tencent
 HOST-SUFFIX,goto-game.com,Tencent
@@ -642,8 +660,10 @@ HOST-SUFFIX,haihub.co,Tencent
 HOST-SUFFIX,haina.com,Tencent
 HOST-SUFFIX,haina.net,Tencent
 HOST-SUFFIX,haiwaioo.com,Tencent
+HOST-SUFFIX,happyhlddz.com,Tencent
 HOST-SUFFIX,hayday-game.cn,Tencent
 HOST-SUFFIX,haydaypop.cn,Tencent
+HOST-SUFFIX,hdyxgame.com,Tencent
 HOST-SUFFIX,helixapp.cn,Tencent
 HOST-SUFFIX,helmicro.com,Tencent
 HOST-SUFFIX,heyyo.com,Tencent
@@ -718,6 +738,7 @@ HOST-SUFFIX,industryai.com.cn,Tencent
 HOST-SUFFIX,insightpower.cn,Tencent
 HOST-SUFFIX,intencent.com,Tencent
 HOST-SUFFIX,intlgame.cn,Tencent
+HOST-SUFFIX,intltencentcos.com,Tencent
 HOST-SUFFIX,ioasaas.com,Tencent
 HOST-SUFFIX,iot-tencent.com,Tencent
 HOST-SUFFIX,iqmie.com,Tencent
@@ -755,18 +776,37 @@ HOST-SUFFIX,jxemailbk.com.cn,Tencent
 HOST-SUFFIX,jxqy.city,Tencent
 HOST-SUFFIX,kachabank.com.cn,Tencent
 HOST-SUFFIX,kefu01.com,Tencent
+HOST-SUFFIX,kgimg.com,Tencent
+HOST-SUFFIX,kglink.cn,Tencent
+HOST-SUFFIX,koowo.cn,Tencent
+HOST-SUFFIX,koowo.com,Tencent
 HOST-SUFFIX,kr-tencentclb.cloud,Tencent
 HOST-SUFFIX,kr-tencentclb.com,Tencent
 HOST-SUFFIX,kr-tencentclb.net,Tencent
 HOST-SUFFIX,kr-tencentclb.work,Tencent
 HOST-SUFFIX,kting.info,Tencent
+HOST-SUFFIX,ktv.com,Tencent
+HOST-SUFFIX,kugoo.com,Tencent
+HOST-SUFFIX,kugou.com,Tencent
+HOST-SUFFIX,kugou.net,Tencent
+HOST-SUFFIX,kugouaudio.com,Tencent
+HOST-SUFFIX,kugouipv6.com,Tencent
+HOST-SUFFIX,kugoukid.com,Tencent
+HOST-SUFFIX,kugouliveshow.com,Tencent
+HOST-SUFFIX,kugouringtone.com,Tencent
+HOST-SUFFIX,kugousenior.com,Tencent
+HOST-SUFFIX,kugoustore.com,Tencent
+HOST-SUFFIX,kugouvoice.com,Tencent
+HOST-SUFFIX,kugouyouth.com,Tencent
 HOST-SUFFIX,kuledushu.com,Tencent
+HOST-SUFFIX,kuwo.cn,Tencent
 HOST-SUFFIX,kwsou.cn,Tencent
 HOST-SUFFIX,kxmz.org.cn,Tencent
 HOST-SUFFIX,l1xn.cn,Tencent
 HOST-SUFFIX,labycore.cn,Tencent
 HOST-SUFFIX,lazyaudio.com,Tencent
 HOST-SUFFIX,leshare.work,Tencent
+HOST-SUFFIX,levelinfinite.com,Tencent
 HOST-SUFFIX,lexiang-app.com,Tencent
 HOST-SUFFIX,lexiang-asset.com,Tencent
 HOST-SUFFIX,lexiang-asset.net,Tencent
@@ -817,6 +857,7 @@ HOST-SUFFIX,mgobe-webattle.com,Tencent
 HOST-SUFFIX,mgse.info,Tencent
 HOST-SUFFIX,mh2u.cn,Tencent
 HOST-SUFFIX,microaiav.com,Tencent
+HOST-SUFFIX,midasbuy.com,Tencent
 HOST-SUFFIX,miloli.info,Tencent
 HOST-SUFFIX,mini-program-acc.com,Tencent
 HOST-SUFFIX,minishops.co,Tencent
@@ -875,6 +916,7 @@ HOST-SUFFIX,nextplayground.com,Tencent
 HOST-SUFFIX,nextplayground.com.cn,Tencent
 HOST-SUFFIX,nextstudios.com,Tencent
 HOST-SUFFIX,nextworkshop.net,Tencent
+HOST-SUFFIX,nikke-en.com,Tencent
 HOST-SUFFIX,nintendoswitch.cn,Tencent
 HOST-SUFFIX,nintendoswitch.com.cn,Tencent
 HOST-SUFFIX,nj-tencentclb.cloud,Tencent
@@ -904,6 +946,9 @@ HOST-SUFFIX,opengame0.com,Tencent
 HOST-SUFFIX,openhippy.com,Tencent
 HOST-SUFFIX,openmidas.com,Tencent
 HOST-SUFFIX,oracle-on-qcloud.cn,Tencent
+HOST-SUFFIX,oracle-tencent.cn,Tencent
+HOST-SUFFIX,oracle-tencent.com,Tencent
+HOST-SUFFIX,oracle-tencent.com.cn,Tencent
 HOST-SUFFIX,oracle-tencent.net,Tencent
 HOST-SUFFIX,oracle-tencent.net.cn,Tencent
 HOST-SUFFIX,oracle-tencent.org,Tencent
@@ -928,6 +973,7 @@ HOST-SUFFIX,pfif.cn,Tencent
 HOST-SUFFIX,pfif.com.cn,Tencent
 HOST-SUFFIX,pfif.net.cn,Tencent
 HOST-SUFFIX,pgosglobal.com,Tencent
+HOST-SUFFIX,pinyin.cn,Tencent
 HOST-SUFFIX,playbattleaces.com,Tencent
 HOST-SUFFIX,plusrtc.com,Tencent
 HOST-SUFFIX,pn1waq.com,Tencent
@@ -1002,6 +1048,7 @@ HOST-SUFFIX,qcloudwzgj.com,Tencent
 HOST-SUFFIX,qcloudzygj.cn,Tencent
 HOST-SUFFIX,qcloudzygj.com,Tencent
 HOST-SUFFIX,qcly.xyz,Tencent
+HOST-SUFFIX,qd.ink,Tencent
 HOST-SUFFIX,qdcloudsolution.com,Tencent
 HOST-SUFFIX,qdd.gd,Tencent
 HOST-SUFFIX,qdd.gg,Tencent
@@ -1083,6 +1130,7 @@ HOST-SUFFIX,qqmail.com,Tencent
 HOST-SUFFIX,qqmapyx.com,Tencent
 HOST-SUFFIX,qqmra.cn,Tencent
 HOST-SUFFIX,qqmra.com,Tencent
+HOST-SUFFIX,qqmusic.com,Tencent
 HOST-SUFFIX,qqmusic.store,Tencent
 HOST-SUFFIX,qqnaozhong.com,Tencent
 HOST-SUFFIX,qqopenapp.com,Tencent
@@ -1157,13 +1205,17 @@ HOST-SUFFIX,ringofelysiumonline.com,Tencent
 HOST-SUFFIX,rmall-solution.com,Tencent
 HOST-SUFFIX,rmwxgame.com,Tencent
 HOST-SUFFIX,roblox.cn,Tencent
+HOST-SUFFIX,robloxdev.cn,Tencent
 HOST-SUFFIX,romzj.com,Tencent
 HOST-SUFFIX,ronghe-edu.org.cn,Tencent
 HOST-SUFFIX,rongheedu.org.cn,Tencent
+HOST-SUFFIX,rongshuxia.com,Tencent
 HOST-SUFFIX,rootjl.com,Tencent
 HOST-SUFFIX,rtx.com.cn,Tencent
 HOST-SUFFIX,rtxapp.com,Tencent
 HOST-SUFFIX,rtxonline.com,Tencent
+HOST-SUFFIX,rumt-sg.com,Tencent
+HOST-SUFFIX,rumt-us.com,Tencent
 HOST-SUFFIX,rumt-zh.com,Tencent
 HOST-SUFFIX,ruyh.cn,Tencent
 HOST-SUFFIX,rxwsls.com,Tencent
@@ -1183,6 +1235,7 @@ HOST-SUFFIX,sao-tencentclb.com,Tencent
 HOST-SUFFIX,sao-tencentclb.net,Tencent
 HOST-SUFFIX,sao-tencentclb.work,Tencent
 HOST-SUFFIX,sccreator.cn,Tencent
+HOST-SUFFIX,sccreators.cn,Tencent
 HOST-SUFFIX,scescdn.cn,Tencent
 HOST-SUFFIX,scid.cn,Tencent
 HOST-SUFFIX,scl0.cn,Tencent
@@ -1198,8 +1251,12 @@ HOST-SUFFIX,sg-tencentclb.cloud,Tencent
 HOST-SUFFIX,sg-tencentclb.com,Tencent
 HOST-SUFFIX,sg-tencentclb.net,Tencent
 HOST-SUFFIX,sg-tencentclb.work,Tencent
+HOST-SUFFIX,sg.cn,Tencent
 HOST-SUFFIX,sgrastudio.com,Tencent
+HOST-SUFFIX,sgtmos.com,Tencent
 HOST-SUFFIX,sgurl.cn,Tencent
+HOST-SUFFIX,sgyeyou.com,Tencent
+HOST-SUFFIX,sgyouxi.com,Tencent
 HOST-SUFFIX,sh-tencentclb.cloud,Tencent
 HOST-SUFFIX,sh-tencentclb.com,Tencent
 HOST-SUFFIX,sh-tencentclb.net,Tencent
@@ -1241,19 +1298,32 @@ HOST-SUFFIX,sjwec-tencentclb.cloud,Tencent
 HOST-SUFFIX,sjwec-tencentclb.com,Tencent
 HOST-SUFFIX,sjwec-tencentclb.net,Tencent
 HOST-SUFFIX,sjwec-tencentclb.work,Tencent
+HOST-SUFFIX,skydweller.cn,Tencent
 HOST-SUFFIX,smoba.net,Tencent
 HOST-SUFFIX,smtcdns.com,Tencent
 HOST-SUFFIX,smtcdns.net,Tencent
 HOST-SUFFIX,snapplay.com,Tencent
 HOST-SUFFIX,snoba.net,Tencent
+HOST-SUFFIX,sogo.com,Tencent
 HOST-SUFFIX,sogou-compress.com,Tencent
 HOST-SUFFIX,sogou-diskmgr.com,Tencent
+HOST-SUFFIX,sogou-inc.com,Tencent
 HOST-SUFFIX,sogou-inner.com,Tencent
 HOST-SUFFIX,sogou-kantu-pic.com,Tencent
 HOST-SUFFIX,sogou-kantu.com,Tencent
+HOST-SUFFIX,sogou-op.org,Tencent
 HOST-SUFFIX,sogou-pdf.com,Tencent
 HOST-SUFFIX,sogou-wallpaper.com,Tencent
+HOST-SUFFIX,sogou.cn,Tencent
+HOST-SUFFIX,sogou.com,Tencent
+HOST-SUFFIX,sogou.com.cn,Tencent
+HOST-SUFFIX,sogou.net,Tencent
+HOST-SUFFIX,sogoucdn.com,Tencent
+HOST-SUFFIX,sogoucdndl.com,Tencent
+HOST-SUFFIX,sogouimecdn.com,Tencent
 HOST-SUFFIX,soso.com,Tencent
+HOST-SUFFIX,soso.com.cn,Tencent
+HOST-SUFFIX,sososnap.com,Tencent
 HOST-SUFFIX,spark-page.com,Tencent
 HOST-SUFFIX,spark-page0.com,Tencent
 HOST-SUFFIX,spark-page1.com,Tencent
@@ -1288,6 +1358,7 @@ HOST-SUFFIX,surveyqq.com,Tencent
 HOST-SUFFIX,swd7.cn,Tencent
 HOST-SUFFIX,systemserviceable.com,Tencent
 HOST-SUFFIX,syurl.cn,Tencent
+HOST-SUFFIX,syxlgame.com,Tencent
 HOST-SUFFIX,szjr-tencentclb.cloud,Tencent
 HOST-SUFFIX,szjr-tencentclb.com,Tencent
 HOST-SUFFIX,szjr-tencentclb.net,Tencent
@@ -1524,6 +1595,7 @@ HOST-SUFFIX,tdnsx1.com,Tencent
 HOST-SUFFIX,techo.chat,Tencent
 HOST-SUFFIX,techo.pub,Tencent
 HOST-SUFFIX,techo.show,Tencent
+HOST-SUFFIX,teemo.cn,Tencent
 HOST-SUFFIX,tefscloud.com,Tencent
 HOST-SUFFIX,tefscloud.net,Tencent
 HOST-SUFFIX,ten.design,Tencent
@@ -1598,6 +1670,7 @@ HOST-SUFFIX,tencentclb.work,Tencent
 HOST-SUFFIX,tencentclb.zone,Tencent
 HOST-SUFFIX,tencentcloud-aiot.com,Tencent
 HOST-SUFFIX,tencentcloud-demo.com,Tencent
+HOST-SUFFIX,tencentcloud.com,Tencent
 HOST-SUFFIX,tencentcloud.io,Tencent
 HOST-SUFFIX,tencentcloudapi.cn,Tencent
 HOST-SUFFIX,tencentcloudapi.com,Tencent
@@ -1792,6 +1865,7 @@ HOST-SUFFIX,tencentfilm.com,Tencent
 HOST-SUFFIX,tencentfoundation.org,Tencent
 HOST-SUFFIX,tencentga.com,Tencent
 HOST-SUFFIX,tencentgames.co,Tencent
+HOST-SUFFIX,tencentgames.com,Tencent
 HOST-SUFFIX,tencentgames.us,Tencent
 HOST-SUFFIX,tencentgme.com,Tencent
 HOST-SUFFIX,tencentgoosefs.cn,Tencent
@@ -1833,6 +1907,7 @@ HOST-SUFFIX,tencentmfa.cn,Tencent
 HOST-SUFFIX,tencentmfa.com,Tencent
 HOST-SUFFIX,tencentmfa.com.cn,Tencent
 HOST-SUFFIX,tencentmind.com,Tencent
+HOST-SUFFIX,tencentmiying.com,Tencent
 HOST-SUFFIX,tencentmovie.com,Tencent
 HOST-SUFFIX,tencentmusic.com,Tencent
 HOST-SUFFIX,tencentntp.cn,Tencent
@@ -1918,6 +1993,7 @@ HOST-SUFFIX,tengmed.com,Tencent
 HOST-SUFFIX,tengyunqq.com,Tencent
 HOST-SUFFIX,tenovatech.com,Tencent
 HOST-SUFFIX,tenpay.com,Tencent
+HOST-SUFFIX,tenpayglobal.com,Tencent
 HOST-SUFFIX,tenpayglobal.com.cn,Tencent
 HOST-SUFFIX,tensure.com,Tencent
 HOST-SUFFIX,tenwukong.com,Tencent
@@ -1959,8 +2035,10 @@ HOST-SUFFIX,timedl.com,Tencent
 HOST-SUFFIX,timibase.com,Tencent
 HOST-SUFFIX,timmerse.com,Tencent
 HOST-SUFFIX,tingbook.com,Tencent
+HOST-SUFFIX,tingmall.com,Tencent
 HOST-SUFFIX,tisi.org,Tencent
 HOST-SUFFIX,titanm.com,Tencent
+HOST-SUFFIX,tjstats.com,Tencent
 HOST-SUFFIX,tlbsbigdata.com,Tencent
 HOST-SUFFIX,tlinkaccess.cn,Tencent
 HOST-SUFFIX,tlinkaccess.com,Tencent
@@ -2215,6 +2293,7 @@ HOST-SUFFIX,ugc-up-dom.net,Tencent
 HOST-SUFFIX,ugcimg.cn,Tencent
 HOST-SUFFIX,ugdtimg.com,Tencent
 HOST-SUFFIX,uisa0.cn,Tencent
+HOST-SUFFIX,ultimatemusic.cn,Tencent
 HOST-SUFFIX,um.run,Tencent
 HOST-SUFFIX,uncnn.cn,Tencent
 HOST-SUFFIX,univod.cn,Tencent
@@ -2306,12 +2385,14 @@ HOST-SUFFIX,vurl3.vip,Tencent
 HOST-SUFFIX,vxo7tu.com,Tencent
 HOST-SUFFIX,wangzherongyao.com,Tencent
 HOST-SUFFIX,wanjiashow.com,Tencent
+HOST-SUFFIX,wannianqingjianzhan.com,Tencent
 HOST-SUFFIX,warframeofficial.com,Tencent
 HOST-SUFFIX,wavecommittee.com,Tencent
 HOST-SUFFIX,wcbygame.com,Tencent
 HOST-SUFFIX,we-park.cn,Tencent
 HOST-SUFFIX,we-pass.com,Tencent
 HOST-SUFFIX,webacc.net,Tencent
+HOST-SUFFIX,webnovel.com,Tencent
 HOST-SUFFIX,websec1.com,Tencent
 HOST-SUFFIX,websec1.net,Tencent
 HOST-SUFFIX,wechat.com,Tencent
@@ -2357,6 +2438,8 @@ HOST-SUFFIX,wesimiot.com,Tencent
 HOST-SUFFIX,wesing-game.com,Tencent
 HOST-SUFFIX,wesingapp.cn,Tencent
 HOST-SUFFIX,wesingapp.com,Tencent
+HOST-SUFFIX,wesure.cn,Tencent
+HOST-SUFFIX,wesure100.com,Tencent
 HOST-SUFFIX,wetest.cn,Tencent
 HOST-SUFFIX,wetest.host,Tencent
 HOST-SUFFIX,wetest.net,Tencent
@@ -2423,6 +2506,8 @@ HOST-SUFFIX,xgamecenter.com,Tencent
 HOST-SUFFIX,xgz0.cn,Tencent
 HOST-SUFFIX,xgz1.cn,Tencent
 HOST-SUFFIX,xgz2.cn,Tencent
+HOST-SUFFIX,xiangrikuijianzhan.com,Tencent
+HOST-SUFFIX,xiangrikuisite.com,Tencent
 HOST-SUFFIX,xijingjianzhan.com,Tencent
 HOST-SUFFIX,xijingjianzhan0.com,Tencent
 HOST-SUFFIX,xijingjianzhan1.com,Tencent
@@ -2434,12 +2519,16 @@ HOST-SUFFIX,xijingjianzhan6.com,Tencent
 HOST-SUFFIX,xijingjianzhan7.com,Tencent
 HOST-SUFFIX,xijingjianzhan8.com,Tencent
 HOST-SUFFIX,xijingjianzhan9.com,Tencent
+HOST-SUFFIX,ximalaya.com,Tencent
 HOST-SUFFIX,xindongdinglv.com,Tencent
+HOST-SUFFIX,xinyan.cn,Tencent
 HOST-SUFFIX,xinyueclub.com,Tencent
 HOST-SUFFIX,xiyec-tencentclb.cloud,Tencent
 HOST-SUFFIX,xiyec-tencentclb.com,Tencent
 HOST-SUFFIX,xiyec-tencentclb.net,Tencent
 HOST-SUFFIX,xiyec-tencentclb.work,Tencent
+HOST-SUFFIX,xmcdn.com,Tencent
+HOST-SUFFIX,xn--owtw8cc49ajfl.cn,Tencent
 HOST-SUFFIX,xn--r70as2s.xn--fiqs8s,Tencent
 HOST-SUFFIX,xqa1.cn,Tencent
 HOST-SUFFIX,xqd1.cn,Tencent
@@ -2452,11 +2541,15 @@ HOST-SUFFIX,xs8.cn,Tencent
 HOST-SUFFIX,xuz0.cn,Tencent
 HOST-SUFFIX,xxsy.com,Tencent
 HOST-SUFFIX,xxsy.net,Tencent
+HOST-SUFFIX,xxsypro.com,Tencent
 HOST-SUFFIX,yakgamer.com,Tencent
 HOST-SUFFIX,yayagushi.cn,Tencent
 HOST-SUFFIX,yayagushi.com,Tencent
+HOST-SUFFIX,yeyousg.com,Tencent
 HOST-SUFFIX,yfsail.net,Tencent
 HOST-SUFFIX,yidiancun.cn,Tencent
+HOST-SUFFIX,yidianliulan.cn,Tencent
+HOST-SUFFIX,yidianliulan.com,Tencent
 HOST-SUFFIX,yirgalab.com,Tencent
 HOST-SUFFIX,ym.link,Tencent
 HOST-SUFFIX,ym.run,Tencent
@@ -2473,12 +2566,17 @@ HOST-SUFFIX,yuntus.cn,Tencent
 HOST-SUFFIX,yuntus.com,Tencent
 HOST-SUFFIX,yuntus.com.cn,Tencent
 HOST-SUFFIX,yuntus.net,Tencent
+HOST-SUFFIX,yuweikuijianzhan.com,Tencent
 HOST-SUFFIX,yux.team,Tencent
 HOST-SUFFIX,ywurl.cn,Tencent
 HOST-SUFFIX,ywurl.com,Tencent
+HOST-SUFFIX,yxdmgame.com,Tencent
 HOST-SUFFIX,yximg.cn,Tencent
 HOST-SUFFIX,yxsgame.com,Tencent
+HOST-SUFFIX,yxwsgame.com,Tencent
 HOST-SUFFIX,yxzggame.com,Tencent
+HOST-SUFFIX,yzyxgame.com,Tencent
+HOST-SUFFIX,zcjbgame.com,Tencent
 HOST-SUFFIX,zenvideo.cn,Tencent
 HOST-SUFFIX,zhiqi.info,Tencent
 HOST-SUFFIX,zhixinliancos.cn,Tencent
@@ -2504,28 +2602,28 @@ HOST-SUFFIX,zw-tencentclb.net,Tencent
 HOST-SUFFIX,zw-tencentclb.work,Tencent
 HOST-SUFFIX,zxgcloud.com,Tencent
 HOST-SUFFIX,zxgstock.com,Tencent
-USER-AGENT,MOO%E9%9F%B3%E4%B9%90*,Tencent
-USER-AGENT,QQ%E9%9F%B3%E4%B9%90,Tencent
-USER-AGENT,TencentMidasConnect*,Tencent
-USER-AGENT,live4iphone*,Tencent
-USER-AGENT,qqlive4iphone*,Tencent
+IP-CIDR,27.159.95.0/32,Tencent
+IP-CIDR,58.58.81.129/32,Tencent
 IP-CIDR,101.32.104.4/32,Tencent
 IP-CIDR,101.32.104.41/32,Tencent
 IP-CIDR,101.32.104.56/32,Tencent
 IP-CIDR,101.32.118.25/32,Tencent
 IP-CIDR,101.32.133.16/32,Tencent
-IP-CIDR,101.32.133.209/32,Tencent
 IP-CIDR,101.32.133.53/32,Tencent
-IP-CIDR,103.238.16.0/23,Tencent
+IP-CIDR,101.32.133.209/32,Tencent
 IP-CIDR,103.7.28.0/22,Tencent
+IP-CIDR,103.238.16.0/23,Tencent
 IP-CIDR,119.147.8.78/32,Tencent
 IP-CIDR,120.41.44.0/32,Tencent
 IP-CIDR,122.5.0.129/32,Tencent
-IP-CIDR,129.226.107.244/32,Tencent
 IP-CIDR,129.226.3.47/32,Tencent
-IP-CIDR,140.249.239.0/32,Tencent
+IP-CIDR,129.226.107.244/32,Tencent
 IP-CIDR,140.249.28.0/32,Tencent
+IP-CIDR,140.249.239.0/32,Tencent
 IP-CIDR,150.138.137.0/32,Tencent
 IP-CIDR,150.139.143.0/32,Tencent
-IP-CIDR,27.159.95.0/32,Tencent
-IP-CIDR,58.58.81.129/32,Tencent
+USER-AGENT,MOO%E9%9F%B3%E4%B9%90*,Tencent
+USER-AGENT,QQ%E9%9F%B3%E4%B9%90,Tencent
+USER-AGENT,TencentMidasConnect*,Tencent
+USER-AGENT,live4iphone*,Tencent
+USER-AGENT,qqlive4iphone*,Tencent

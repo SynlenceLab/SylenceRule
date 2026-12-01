@@ -1,0 +1,17 @@
+# NAME: Gog
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 5
+# TOTAL: 8
+# SOURCES: dlc, fork
+payload:
+  - 'gog-cdn-lumen.secure2.footprint.net'
+  - 'gog-cdn.akamaized.net'
+  - 'gog.salesmanago.com'
+  - '+.gog-services.com'
+  - '+.gog-statics.com'
+  - '+.gog.com'
+  - '+.gog.qtlglb.com'
+  - '+.gogalaxy.com'

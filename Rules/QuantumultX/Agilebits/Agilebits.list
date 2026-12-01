@@ -1,0 +1,23 @@
+# NAME: Agilebits
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 1
+# HOST-SUFFIX: 14
+# TOTAL: 15
+# SOURCES: dlc
+HOST,1password.drift.click,Agilebits
+HOST-SUFFIX,1infra.net,Agilebits
+HOST-SUFFIX,1password.ca,Agilebits
+HOST-SUFFIX,1password.co,Agilebits
+HOST-SUFFIX,1password.com,Agilebits
+HOST-SUFFIX,1password.community,Agilebits
+HOST-SUFFIX,1password.dev,Agilebits
+HOST-SUFFIX,1password.eu,Agilebits
+HOST-SUFFIX,1password.io,Agilebits
+HOST-SUFFIX,1passwordservices.com,Agilebits
+HOST-SUFFIX,1passwordusercontent.ca,Agilebits
+HOST-SUFFIX,1passwordusercontent.com,Agilebits
+HOST-SUFFIX,1passwordusercontent.eu,Agilebits
+HOST-SUFFIX,agilebits.com,Agilebits
+HOST-SUFFIX,passage.id,Agilebits

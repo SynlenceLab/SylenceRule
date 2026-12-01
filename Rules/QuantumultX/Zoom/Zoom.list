@@ -1,0 +1,11 @@
+# NAME: Zoom
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: acl4ssr, dlc
+HOST-SUFFIX,zoom.com,Zoom
+HOST-SUFFIX,zoom.com.cn,Zoom
+HOST-SUFFIX,zoom.us,Zoom
+HOST-SUFFIX,zoomgov.com,Zoom

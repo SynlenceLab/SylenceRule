@@ -1,0 +1,25 @@
+# NAME: Hpe
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 15
+# TOTAL: 16
+# SOURCES: dlc
+payload:
+  - 'hpefonts.s3.amazonaws.com'
+  - '+.greenlakeaas.com'
+  - '+.greenlakehybridcloud.com'
+  - '+.hewlett-packard.asia'
+  - '+.hewlett-packard.ch'
+  - '+.hewlett-packard.co'
+  - '+.hewlett-packard.co.il'
+  - '+.hewlett-packard.co.uk'
+  - '+.hewlett-packard.com.cn'
+  - '+.hewlett-packard.com.mx'
+  - '+.hewlett-packard.com.sg'
+  - '+.hewlett-packard.jp'
+  - '+.hewlett-packard.mobi'
+  - '+.hewlettpackard.enterprises'
+  - '+.hpe.com'
+  - '+.hpecyber.com'

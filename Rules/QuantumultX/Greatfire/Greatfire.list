@@ -1,0 +1,19 @@
+# NAME: Greatfire
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc
+HOST-SUFFIX,applecensorship.com,Greatfire
+HOST-SUFFIX,freebrowser.org,Greatfire
+HOST-SUFFIX,freewechat.com,Greatfire
+HOST-SUFFIX,freeweibo.com,Greatfire
+HOST-SUFFIX,freezhihu.org,Greatfire
+HOST-SUFFIX,googlecensorship.org,Greatfire
+HOST-SUFFIX,googleplaycensorship.com,Greatfire
+HOST-SUFFIX,greatfire.org,Greatfire
+HOST-SUFFIX,greatfirevpn.com,Greatfire
+HOST-SUFFIX,manyvoices.news,Greatfire
+HOST-SUFFIX,pao-pao.net,Greatfire
+HOST-SUFFIX,wikiunblocked.org,Greatfire

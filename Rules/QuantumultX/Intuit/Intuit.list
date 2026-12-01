@@ -1,0 +1,42 @@
+# NAME: Intuit
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 35
+# TOTAL: 35
+# SOURCES: dlc
+HOST-SUFFIX,creditkarma.com,Intuit
+HOST-SUFFIX,gopayment.com,Intuit
+HOST-SUFFIX,gopayments.com,Intuit
+HOST-SUFFIX,intuit,Intuit
+HOST-SUFFIX,intuit-gopayment.com,Intuit
+HOST-SUFFIX,intuit.ca,Intuit
+HOST-SUFFIX,intuit.co.uk,Intuit
+HOST-SUFFIX,intuit.com,Intuit
+HOST-SUFFIX,intuit.com.au,Intuit
+HOST-SUFFIX,intuit.fr,Intuit
+HOST-SUFFIX,intuitaffiliate.com,Intuit
+HOST-SUFFIX,intuitbenefits.com,Intuit
+HOST-SUFFIX,intuitcdn.net,Intuit
+HOST-SUFFIX,intuitfullservicepayroll.com,Intuit
+HOST-SUFFIX,intuitinnovationday.com,Intuit
+HOST-SUFFIX,intuitlabs.com,Intuit
+HOST-SUFFIX,intuitpayments.com,Intuit
+HOST-SUFFIX,mailchimp.com,Intuit
+HOST-SUFFIX,myproseries.com,Intuit
+HOST-SUFFIX,payroll.com,Intuit
+HOST-SUFFIX,proseries.com,Intuit
+HOST-SUFFIX,quickbook.com.br,Intuit
+HOST-SUFFIX,quickbooks.co.uk,Intuit
+HOST-SUFFIX,quickbooks.co.za,Intuit
+HOST-SUFFIX,quickbooks.com,Intuit
+HOST-SUFFIX,quickbooks.com.au,Intuit
+HOST-SUFFIX,quickbooks.com.br,Intuit
+HOST-SUFFIX,quickbooks.fr,Intuit
+HOST-SUFFIX,quickbooks.in,Intuit
+HOST-SUFFIX,quickbooks2000.com,Intuit
+HOST-SUFFIX,quickbooksenligne.ca,Intuit
+HOST-SUFFIX,quickbooksgetconnected.co.za,Intuit
+HOST-SUFFIX,quickbooksonline.com,Intuit
+HOST-SUFFIX,turbo.com,Intuit
+HOST-SUFFIX,turbotax.com,Intuit

@@ -1,0 +1,13 @@
+# NAME: Xvideos
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+payload:
+  - '+.xv-ru.com'
+  - '+.xvideos-ar.com'
+  - '+.xvideos-cdn.com'
+  - '+.xvideos-india.com'
+  - '+.xvideos.com'

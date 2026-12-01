@@ -1,0 +1,37 @@
+# NAME: 12306
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 30
+# TOTAL: 30
+# SOURCES: fork
+DOMAIN-SUFFIX,12306.cn
+DOMAIN-SUFFIX,12306.cn,12306
+DOMAIN-SUFFIX,95306.cn
+DOMAIN-SUFFIX,95306.cn,12306
+DOMAIN-SUFFIX,95572.com
+DOMAIN-SUFFIX,95572.com,12306
+DOMAIN-SUFFIX,china-railway.com.cn
+DOMAIN-SUFFIX,china-railway.com.cn,12306
+DOMAIN-SUFFIX,china-ric.com
+DOMAIN-SUFFIX,china-ric.com,12306
+DOMAIN-SUFFIX,crct.com
+DOMAIN-SUFFIX,crct.com,12306
+DOMAIN-SUFFIX,cre.cn
+DOMAIN-SUFFIX,cre.cn,12306
+DOMAIN-SUFFIX,crecc.com.cn
+DOMAIN-SUFFIX,crecc.com.cn,12306
+DOMAIN-SUFFIX,creip.cn
+DOMAIN-SUFFIX,creip.cn,12306
+DOMAIN-SUFFIX,crscl.com.cn
+DOMAIN-SUFFIX,crscl.com.cn,12306
+DOMAIN-SUFFIX,gzrailway.com.cn
+DOMAIN-SUFFIX,gzrailway.com.cn,12306
+DOMAIN-SUFFIX,nntlj.com
+DOMAIN-SUFFIX,nntlj.com,12306
+DOMAIN-SUFFIX,peoplerail.com
+DOMAIN-SUFFIX,peoplerail.com,12306
+DOMAIN-SUFFIX,rails.cn
+DOMAIN-SUFFIX,rails.cn,12306
+DOMAIN-SUFFIX,tdpress.com
+DOMAIN-SUFFIX,tdpress.com,12306

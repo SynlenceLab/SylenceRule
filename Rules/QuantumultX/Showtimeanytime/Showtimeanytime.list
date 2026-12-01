@@ -1,0 +1,9 @@
+# NAME: Showtimeanytime
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+HOST-SUFFIX,showtime.com,Showtimeanytime
+HOST-SUFFIX,showtimeanytime.com,Showtimeanytime

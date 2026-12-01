@@ -1,0 +1,13 @@
+# NAME: Kinopoisk
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 2
+# HOST-SUFFIX: 3
+# TOTAL: 5
+# SOURCES: dlc
+HOST,kp-config-smart-tv.akamaized.net,Kinopoisk
+HOST,kp-configs-smart-tv.s3.eu-central-1.amazonaws.com,Kinopoisk
+HOST-SUFFIX,kinopoisk-ru.clstorage.net,Kinopoisk
+HOST-SUFFIX,kinopoisk.ru,Kinopoisk
+HOST-SUFFIX,kp.yandex.net,Kinopoisk

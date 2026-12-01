@@ -1,0 +1,9 @@
+# NAME: PE
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 1177
+# IP-CIDR6: 704
+# TOTAL: 1881
+# SOURCES: geoip
+payload:

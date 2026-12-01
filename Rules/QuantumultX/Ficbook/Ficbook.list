@@ -1,0 +1,13 @@
+# NAME: Ficbook
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+HOST-SUFFIX,fanfictionero.com,Ficbook
+HOST-SUFFIX,fic.fan,Ficbook
+HOST-SUFFIX,ficador.com,Ficbook
+HOST-SUFFIX,ficbook.net,Ficbook
+HOST-SUFFIX,ficmania.com,Ficbook
+HOST-SUFFIX,teinon.net,Ficbook

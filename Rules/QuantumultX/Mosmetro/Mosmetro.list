@@ -1,0 +1,9 @@
+# NAME: Mosmetro
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+HOST-SUFFIX,mosmetro.ru,Mosmetro
+HOST-SUFFIX,mosmetro.tech,Mosmetro

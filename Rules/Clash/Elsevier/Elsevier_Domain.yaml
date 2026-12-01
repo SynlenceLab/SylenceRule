@@ -1,0 +1,22 @@
+# NAME: Elsevier
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc
+payload:
+  - '+.cell.com'
+  - '+.clinicalkey.com'
+  - '+.els-cdn.com'
+  - '+.elsevier-ae.com'
+  - '+.elsevier.com'
+  - '+.elsevier.io'
+  - '+.engineeringvillage.com'
+  - '+.evise.com'
+  - '+.fundinginstitutional.com'
+  - '+.knovel.com'
+  - '+.mendeley.com'
+  - '+.reaxys.com'
+  - '+.scival.com'
+  - '+.scopus.com'

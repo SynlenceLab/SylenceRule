@@ -1,9 +1,10 @@
 # NAME: CMB
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:32
-# DOMAIN-SUFFIX: 38
-# TOTAL: 38
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 39
+# TOTAL: 39
+# SOURCES: dlc, fork
 payload:
   - DOMAIN-SUFFIX,8008205555.cn
   - DOMAIN-SUFFIX,8008205555.com
@@ -37,6 +38,7 @@ payload:
   - DOMAIN-SUFFIX,cnkidoi.com
   - DOMAIN-SUFFIX,cnkidoi.net
   - DOMAIN-SUFFIX,cnkidoi.org
+  - DOMAIN-SUFFIX,joying.com
   - DOMAIN-SUFFIX,test-cignacmb.com
   - DOMAIN-SUFFIX,wuxizazhi.cn
   - DOMAIN-SUFFIX,wuxizazhi.com

@@ -1,0 +1,17 @@
+# NAME: Ddmaicai
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+payload:
+  - '+.100.me'
+  - '+.ddcorp.net'
+  - '+.ddfresh.net'
+  - '+.ddimg.mobi'
+  - '+.ddmaicai.net'
+  - '+.ddmc.mobi'
+  - '+.dduser.mobi'
+  - '+.ddxq.mobi'
+  - '+.imaicai.mobi'

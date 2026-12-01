@@ -1,0 +1,29 @@
+# NAME: Firebase
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 14
+# HOST-SUFFIX: 7
+# TOTAL: 21
+# SOURCES: dlc
+HOST,crashlyticsreports-pa.googleapis.com,Firebase
+HOST,firebase.googleapis.com,Firebase
+HOST,firebaseappcheck.googleapis.com,Firebase
+HOST,firebaseappdistribution.googleapis.com,Firebase
+HOST,firebaseapptesters.googleapis.com,Firebase
+HOST,firebasedynamiclinks-ipv4.googleapis.com,Firebase
+HOST,firebasedynamiclinks-ipv6.googleapis.com,Firebase
+HOST,firebasedynamiclinks.googleapis.com,Firebase
+HOST,firebaseinappmessaging.googleapis.com,Firebase
+HOST,firebaseinstallations.googleapis.com,Firebase
+HOST,firebaselogging-pa.googleapis.com,Firebase
+HOST,firebaselogging.googleapis.com,Firebase
+HOST,firebaseperusertopics-pa.googleapis.com,Firebase
+HOST,firebaseremoteconfig.googleapis.com,Firebase
+HOST-SUFFIX,crashlytics.com,Firebase
+HOST-SUFFIX,firebase.com,Firebase
+HOST-SUFFIX,firebase.dev,Firebase
+HOST-SUFFIX,firebase.google.com,Firebase
+HOST-SUFFIX,firebase.io,Firebase
+HOST-SUFFIX,firebaseapp.com,Firebase
+HOST-SUFFIX,firebaseio.com,Firebase

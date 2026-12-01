@@ -1,0 +1,17 @@
+# NAME: Sohusogo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: acl4ssr
+HOST-SUFFIX,go2map.com,Sohusogo
+HOST-SUFFIX,sogo.com,Sohusogo
+HOST-SUFFIX,sogou.com,Sohusogo
+HOST-SUFFIX,sogoucdn.com,Sohusogo
+HOST-SUFFIX,sohu-inc.com,Sohusogo
+HOST-SUFFIX,sohu.com,Sohusogo
+HOST-SUFFIX,sohucs.com,Sohusogo
+HOST-SUFFIX,sohuno.com,Sohusogo
+HOST-SUFFIX,sohurdc.com,Sohusogo
+HOST-SUFFIX,v-56.com,Sohusogo

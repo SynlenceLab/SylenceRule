@@ -1,0 +1,18 @@
+# NAME: Bitrix
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc
+HOST-SUFFIX,1c-bitrix.ru,Bitrix
+HOST-SUFFIX,bitrix.info,Bitrix
+HOST-SUFFIX,bitrix24.com,Bitrix
+HOST-SUFFIX,bitrix24.net,Bitrix
+HOST-SUFFIX,bitrix24.ru,Bitrix
+HOST-SUFFIX,bitrix24.tech,Bitrix
+HOST-SUFFIX,bitrix24public.com,Bitrix
+HOST-SUFFIX,bitrix24shop.ru,Bitrix
+HOST-SUFFIX,bitrix24site.ru,Bitrix
+HOST-SUFFIX,bitrixphone.com,Bitrix
+HOST-SUFFIX,bitrixsoft.com,Bitrix

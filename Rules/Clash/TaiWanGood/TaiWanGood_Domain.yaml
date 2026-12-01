@@ -1,0 +1,12 @@
+# NAME: TaiWanGood
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 1
+# USER-AGENT: 1
+# TOTAL: 3
+# SOURCES: acl4ssr, fork
+payload:
+  - 'hamifans.emome.net'
+  - '+.skyking.com.tw'

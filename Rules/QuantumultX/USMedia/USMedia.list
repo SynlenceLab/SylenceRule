@@ -1,11 +1,12 @@
 # NAME: USMedia
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:20:02
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST: 4
 # HOST-SUFFIX: 93
 # USER-AGENT: 1
 # TOTAL: 98
+# SOURCES: fork
 HOST,espn.api.edge.bamgrid.com,USMedia
 HOST,espn.hb.omtrdc.net,USMedia
 HOST,espndotcom.tt.omtrdc.net,USMedia

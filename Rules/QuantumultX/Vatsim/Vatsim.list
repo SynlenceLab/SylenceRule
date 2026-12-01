@@ -1,0 +1,32 @@
+# NAME: Vatsim
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 25
+# TOTAL: 25
+# SOURCES: dlc
+HOST-SUFFIX,vat-apac.com,Vatsim
+HOST-SUFFIX,vatca.org,Vatsim
+HOST-SUFFIX,vatcan.ca,Vatsim
+HOST-SUFFIX,vatcar.net,Vatsim
+HOST-SUFFIX,vateud.net,Vatsim
+HOST-SUFFIX,vathk.com,Vatsim
+HOST-SUFFIX,vatil.org.il,Vatsim
+HOST-SUFFIX,vatjpn.org,Vatsim
+HOST-SUFFIX,vatkor.net,Vatsim
+HOST-SUFFIX,vatmex.com.mx,Vatsim
+HOST-SUFFIX,vatnz.net,Vatsim
+HOST-SUFFIX,vatpac.org,Vatsim
+HOST-SUFFIX,vatprc.net,Vatsim
+HOST-SUFFIX,vatroc.net,Vatsim
+HOST-SUFFIX,vats.im,Vatsim
+HOST-SUFFIX,vatsea.org,Vatsim
+HOST-SUFFIX,vatsim.com.br,Vatsim
+HOST-SUFFIX,vatsim.dev,Vatsim
+HOST-SUFFIX,vatsim.me,Vatsim
+HOST-SUFFIX,vatsim.net,Vatsim
+HOST-SUFFIX,vatsim.uk,Vatsim
+HOST-SUFFIX,vatssa.com,Vatsim
+HOST-SUFFIX,vatsur.org,Vatsim
+HOST-SUFFIX,vatusa.net,Vatsim
+HOST-SUFFIX,vatwa.net,Vatsim

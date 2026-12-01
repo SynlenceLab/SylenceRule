@@ -1,0 +1,16 @@
+# NAME: Schwab
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+HOST-SUFFIX,aboutschwab.com,Schwab
+HOST-SUFFIX,schwab.co.uk,Schwab
+HOST-SUFFIX,schwab.com,Schwab
+HOST-SUFFIX,schwab.com.hk,Schwab
+HOST-SUFFIX,schwab.com.sg,Schwab
+HOST-SUFFIX,schwabassetmanagement.com,Schwab
+HOST-SUFFIX,schwabcdn.com,Schwab
+HOST-SUFFIX,schwabplan.com,Schwab
+HOST-SUFFIX,thinkorswim.com,Schwab

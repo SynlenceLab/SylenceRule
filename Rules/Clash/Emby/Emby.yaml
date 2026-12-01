@@ -1,12 +1,13 @@
 # NAME: Emby
-# AUTHOR: justdoiting
-# REPO: https://github.com/justdoiting/emby-rules
-# UPDATED: 2025-06-06 09:18:50
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # DOMAIN: 3
-# DOMAIN-KEYWORD: 3
+# DOMAIN-KEYWORD: 2
 # DOMAIN-SUFFIX: 45
 # PROCESS-NAME: 1
-# TOTAL: 52
+# TOTAL: 51
+# SOURCES: fork
 payload:
   - DOMAIN,emby.enjoyit.eu.org
   - DOMAIN,emby.lcloud.wiki
@@ -56,7 +57,6 @@ payload:
   - DOMAIN-SUFFIX,pornemby.club
   - DOMAIN-SUFFIX,servers.xeton.dev
   - DOMAIN-SUFFIX,xmsl.org
-  - DOMAIN-KEYWORD,emby.wtf
   - DOMAIN-KEYWORD,jmsooo
   - DOMAIN-KEYWORD,odysseyplus
   - PROCESS-NAME,com.mb.android

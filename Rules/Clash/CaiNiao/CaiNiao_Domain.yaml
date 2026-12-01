@@ -1,0 +1,21 @@
+# NAME: CaiNiao
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc, fork
+payload:
+  - '+.56che.com'
+  - '+.56xiniao.com'
+  - '+.cainiao-inc.cn'
+  - '+.cainiao-inc.com'
+  - '+.cainiao-inc.net'
+  - '+.cainiao.com'
+  - '+.cainiao.com.cn'
+  - '+.cainiaoyizhan.com'
+  - '+.danniao.com'
+  - '+.dianwoda.cn'
+  - '+.dianwoda.com'
+  - '+.guoguo-app.com'
+  - '+.xiaog.xyz'

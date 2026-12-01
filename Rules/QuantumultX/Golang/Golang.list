@@ -1,0 +1,15 @@
+# NAME: Golang
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+HOST-SUFFIX,go-lang.com,Golang
+HOST-SUFFIX,go-lang.net,Golang
+HOST-SUFFIX,go-lang.org,Golang
+HOST-SUFFIX,go.dev,Golang
+HOST-SUFFIX,godoc.org,Golang
+HOST-SUFFIX,golang.com,Golang
+HOST-SUFFIX,golang.net,Golang
+HOST-SUFFIX,golang.org,Golang

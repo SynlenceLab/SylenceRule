@@ -1,0 +1,16 @@
+# NAME: CategoryNumberVerificationCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 5
+# HOST-SUFFIX: 1
+# URL-REGEX: 1
+# TOTAL: 7
+# SOURCES: dlc
+HOST,enrichgw.10010.com,CategoryNumberVerificationCn
+HOST,hap.10010.com,CategoryNumberVerificationCn
+HOST,hs.wosms.cn,CategoryNumberVerificationCn
+HOST,id6.me,CategoryNumberVerificationCn
+HOST,opencloud.wostore.cn,CategoryNumberVerificationCn
+HOST-SUFFIX,cmpassport.com,CategoryNumberVerificationCn
+URL-REGEX,^https?://nis.+\.10010\.com(?::\d+)?(?:/|$),CategoryNumberVerificationCn

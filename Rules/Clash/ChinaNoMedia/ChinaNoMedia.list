@@ -1,30 +1,14 @@
 # NAME: ChinaNoMedia
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-06-22 02:37:35
-# DOMAIN: 17
-# DOMAIN-KEYWORD: 9
-# DOMAIN-SUFFIX: 3583
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-KEYWORD: 8
+# DOMAIN-SUFFIX: 3600
+# DOMAIN-WILDCARD: 1
 # IP-CIDR: 11
 # IP-CIDR6: 4
 # TOTAL: 3624
-DOMAIN,analytics.strava.com
-DOMAIN,blzddist1-a.akamaihd.net
-DOMAIN,cdn.angruo.com
-DOMAIN,client.amplifi.com
-DOMAIN,download.jetbrains.com
-DOMAIN,download.microsoft.com
-DOMAIN,images-cn.ssl-images-amazon.com
-DOMAIN,ip.istatmenus.app
-DOMAIN,kc.kexinshe.com
-DOMAIN,ntservicepack.microsoft.com
-DOMAIN,origin-a.akamaihd.ne
-DOMAIN,origin-a.akamaihd.net
-DOMAIN,sms.imagetasks.com
-DOMAIN,steamcommunity-a.akamaihd.net
-DOMAIN,weixin.com
-DOMAIN,www.libvideo.com
-DOMAIN,www.yxssp.com
+# SOURCES: fork
 DOMAIN-SUFFIX,00cdn.com
 DOMAIN-SUFFIX,0123456789.com
 DOMAIN-SUFFIX,0379home.com
@@ -422,6 +406,7 @@ DOMAIN-SUFFIX,amapauto.com
 DOMAIN-SUFFIX,amd.com
 DOMAIN-SUFFIX,amemv.com
 DOMAIN-SUFFIX,ams.org
+DOMAIN-SUFFIX,analytics.strava.com
 DOMAIN-SUFFIX,andfx.net
 DOMAIN-SUFFIX,anfensi.com
 DOMAIN-SUFFIX,animebytes.tv
@@ -563,6 +548,7 @@ DOMAIN-SUFFIX,bktencent.com
 DOMAIN-SUFFIX,blackdragon.com
 DOMAIN-SUFFIX,blogjava.net
 DOMAIN-SUFFIX,blyun.com
+DOMAIN-SUFFIX,blzddist1-a.akamaihd.net
 DOMAIN-SUFFIX,bmj.com
 DOMAIN-SUFFIX,bobbns.com
 DOMAIN-SUFFIX,bobo.com
@@ -651,6 +637,7 @@ DOMAIN-SUFFIX,ccnew.com
 DOMAIN-SUFFIX,cctalk.com
 DOMAIN-SUFFIX,cczq.com
 DOMAIN-SUFFIX,cczq.net
+DOMAIN-SUFFIX,cdn.angruo.com
 DOMAIN-SUFFIX,cdn20.com
 DOMAIN-SUFFIX,cdn30.org
 DOMAIN-SUFFIX,cdncl.net
@@ -820,6 +807,7 @@ DOMAIN-SUFFIX,clarivate.com
 DOMAIN-SUFFIX,clashroyaleapp.com
 DOMAIN-SUFFIX,classix-unlimited.co.uk
 DOMAIN-SUFFIX,click.qianqian.com
+DOMAIN-SUFFIX,client.amplifi.com
 DOMAIN-SUFFIX,clk1.top
 DOMAIN-SUFFIX,cloud-beijing.com
 DOMAIN-SUFFIX,cloud-hebi.com
@@ -1169,6 +1157,8 @@ DOMAIN-SUFFIX,douyu.tv
 DOMAIN-SUFFIX,douyuscdn.com
 DOMAIN-SUFFIX,douyutv.com
 DOMAIN-SUFFIX,downcc.com
+DOMAIN-SUFFIX,download.jetbrains.com
+DOMAIN-SUFFIX,download.microsoft.com
 DOMAIN-SUFFIX,downxia.com
 DOMAIN-SUFFIX,downyi.com
 DOMAIN-SUFFIX,dpfile.com
@@ -1722,6 +1712,7 @@ DOMAIN-SUFFIX,ikafan.com
 DOMAIN-SUFFIX,im-cc.com
 DOMAIN-SUFFIX,im2maker.com
 DOMAIN-SUFFIX,images-amazon.com
+DOMAIN-SUFFIX,images-cn.ssl-images-amazon.com
 DOMAIN-SUFFIX,imcapptest.com
 DOMAIN-SUFFIX,imedao.com
 DOMAIN-SUFFIX,imf.org
@@ -1740,6 +1731,7 @@ DOMAIN-SUFFIX,inftab.com
 DOMAIN-SUFFIX,intltencentcos.com
 DOMAIN-SUFFIX,iop.org
 DOMAIN-SUFFIX,ip-cdn.com
+DOMAIN-SUFFIX,ip.istatmenus.app
 DOMAIN-SUFFIX,ip.la
 DOMAIN-SUFFIX,ip138.com
 DOMAIN-SUFFIX,ipapark.com
@@ -1972,6 +1964,7 @@ DOMAIN-SUFFIX,kaola.com
 DOMAIN-SUFFIX,kaopu001.com
 DOMAIN-SUFFIX,karger.com
 DOMAIN-SUFFIX,kaspersky-labs.com
+DOMAIN-SUFFIX,kc.kexinshe.com
 DOMAIN-SUFFIX,kcbebank.com
 DOMAIN-SUFFIX,keboyunxiao.com
 DOMAIN-SUFFIX,kechuang.org
@@ -2391,6 +2384,7 @@ DOMAIN-SUFFIX,nowscore.com
 DOMAIN-SUFFIX,npmmirror.com
 DOMAIN-SUFFIX,nruan.com
 DOMAIN-SUFFIX,ntalker.com
+DOMAIN-SUFFIX,ntservicepack.microsoft.com
 DOMAIN-SUFFIX,nuomi.com
 DOMAIN-SUFFIX,nvsheng.com
 DOMAIN-SUFFIX,nx-sc.com
@@ -2443,6 +2437,8 @@ DOMAIN-SUFFIX,oracle-tencent.net
 DOMAIN-SUFFIX,oracle.com
 DOMAIN-SUFFIX,oray.com
 DOMAIN-SUFFIX,orient-fund.com
+DOMAIN-SUFFIX,origin-a.akamaihd.ne
+DOMAIN-SUFFIX,origin-a.akamaihd.net
 DOMAIN-SUFFIX,osapublishing.org
 DOMAIN-SUFFIX,oschina.net
 DOMAIN-SUFFIX,ottcn.com
@@ -2770,6 +2766,7 @@ DOMAIN-SUFFIX,skysea.com
 DOMAIN-SUFFIX,slk1.net
 DOMAIN-SUFFIX,sllssrq.com
 DOMAIN-SUFFIX,smartisan.com
+DOMAIN-SUFFIX,sms.imagetasks.com
 DOMAIN-SUFFIX,smtcdns.com
 DOMAIN-SUFFIX,smzdm.com
 DOMAIN-SUFFIX,snapdrop.net
@@ -2827,6 +2824,7 @@ DOMAIN-SUFFIX,startssl.com
 DOMAIN-SUFFIX,staticdn.net
 DOMAIN-SUFFIX,staticfile.org
 DOMAIN-SUFFIX,stcn.com
+DOMAIN-SUFFIX,steamcommunity-a.akamaihd.net
 DOMAIN-SUFFIX,steampp.net
 DOMAIN-SUFFIX,stockstar.com
 DOMAIN-SUFFIX,suanya.com
@@ -3224,6 +3222,7 @@ DOMAIN-SUFFIX,weilaicaijing.com
 DOMAIN-SUFFIX,weilaiyunxiao.com
 DOMAIN-SUFFIX,weiphone.com
 DOMAIN-SUFFIX,weiphone.net
+DOMAIN-SUFFIX,weixin.com
 DOMAIN-SUFFIX,weixinbridge.com
 DOMAIN-SUFFIX,weiyangx.com
 DOMAIN-SUFFIX,weiyun.com
@@ -3294,6 +3293,8 @@ DOMAIN-SUFFIX,wuliujie.com
 DOMAIN-SUFFIX,wumii.com
 DOMAIN-SUFFIX,wuming.com
 DOMAIN-SUFFIX,wuximediaglobal.com
+DOMAIN-SUFFIX,www.libvideo.com
+DOMAIN-SUFFIX,www.yxssp.com
 DOMAIN-SUFFIX,wxsbank.com
 DOMAIN-SUFFIX,wxzq.com
 DOMAIN-SUFFIX,wywyx.com
@@ -3608,7 +3609,6 @@ DOMAIN-SUFFIX,zuoyebang.com
 DOMAIN-SUFFIX,zybang.com
 DOMAIN-SUFFIX,zyh365.com
 DOMAIN-SUFFIX,zzdtec.com
-DOMAIN-KEYWORD,.tmall.com
 DOMAIN-KEYWORD,alicdn
 DOMAIN-KEYWORD,alipay
 DOMAIN-KEYWORD,aliyun
@@ -3617,9 +3617,10 @@ DOMAIN-KEYWORD,beplay
 DOMAIN-KEYWORD,microsoft
 DOMAIN-KEYWORD,officecdn
 DOMAIN-KEYWORD,taobao
+DOMAIN-WILDCARD,*.windows-*.net
 IP-CIDR,1.255.62.0/24,no-resolve
-IP-CIDR,101.32.118.0/23,no-resolve
 IP-CIDR,101.32.96.0/20,no-resolve
+IP-CIDR,101.32.118.0/23,no-resolve
 IP-CIDR,119.28.28.28/32,no-resolve
 IP-CIDR,120.195.181.180/32,no-resolve
 IP-CIDR,129.226.0.0/16,no-resolve

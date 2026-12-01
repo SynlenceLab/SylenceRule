@@ -1,0 +1,9 @@
+# NAME: AQ
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 13
+# IP-CIDR6: 129
+# TOTAL: 142
+# SOURCES: geoip
+payload:

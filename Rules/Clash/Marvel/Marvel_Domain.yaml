@@ -1,0 +1,18 @@
+# NAME: Marvel
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc
+payload:
+  - '+.marvel.com'
+  - '+.marvel10thanniversary.com'
+  - '+.marveldimensionofheroes.com'
+  - '+.marvelparty.net'
+  - '+.marvelpinball.com'
+  - '+.marvelsdoubleagent.com'
+  - '+.marvelspotlightplays.com'
+  - '+.marvelsuperheroseptember.com'
+  - '+.marvelsuperwar.com'
+  - '+.themarvelexperiencetour.com'

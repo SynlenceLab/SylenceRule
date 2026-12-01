@@ -1,0 +1,18 @@
+# NAME: Vodafone
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc
+HOST-SUFFIX,myvodafone.com.au,Vodafone
+HOST-SUFFIX,myvodafone.com.ws,Vodafone
+HOST-SUFFIX,vodafone.co.uk,Vodafone
+HOST-SUFFIX,vodafone.com,Vodafone
+HOST-SUFFIX,vodafone.com.au,Vodafone
+HOST-SUFFIX,vodafone.com.tr,Vodafone
+HOST-SUFFIX,vodafone.de,Vodafone
+HOST-SUFFIX,vodafone.it,Vodafone
+HOST-SUFFIX,vodafone.nl,Vodafone
+HOST-SUFFIX,vodafoneziggo.nl,Vodafone
+HOST-SUFFIX,ziggo.nl,Vodafone

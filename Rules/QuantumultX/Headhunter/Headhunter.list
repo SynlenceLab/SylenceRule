@@ -1,0 +1,15 @@
+# NAME: Headhunter
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+HOST-SUFFIX,hh.by,Headhunter
+HOST-SUFFIX,hh.kz,Headhunter
+HOST-SUFFIX,hh.ru,Headhunter
+HOST-SUFFIX,hhcdn.ru,Headhunter
+HOST-SUFFIX,rabota.by,Headhunter
+HOST-SUFFIX,setka.ru,Headhunter
+HOST-SUFFIX,talantix.ru,Headhunter
+HOST-SUFFIX,zarplata.ru,Headhunter

@@ -1,0 +1,11 @@
+# NAME: Justmysocks
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+HOST-SUFFIX,justmysocks.net,Justmysocks
+HOST-SUFFIX,justmysocks1.net,Justmysocks
+HOST-SUFFIX,justmysocks2.net,Justmysocks
+HOST-SUFFIX,justmysocks4.net,Justmysocks

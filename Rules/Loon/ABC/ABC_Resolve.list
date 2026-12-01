@@ -1,0 +1,18 @@
+# NAME: ABC
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: acl4ssr, dlc, fork
+DOMAIN-SUFFIX,95599.cn
+DOMAIN-SUFFIX,abc-studios.com
+DOMAIN-SUFFIX,abc.com
+DOMAIN-SUFFIX,abchina.com
+DOMAIN-SUFFIX,abcnews.com
+DOMAIN-SUFFIX,bscabank.com
+DOMAIN-SUFFIX,edgedatg.com
+DOMAIN-SUFFIX,go.com
+DOMAIN-SUFFIX,openaboc.cn
+DOMAIN-SUFFIX,openaboc.com
+DOMAIN-SUFFIX,openaboc.com.cn

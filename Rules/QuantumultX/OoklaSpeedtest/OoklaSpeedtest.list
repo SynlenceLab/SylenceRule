@@ -1,0 +1,30 @@
+# NAME: OoklaSpeedtest
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 1
+# HOST-SUFFIX: 19
+# URL-REGEX: 1
+# TOTAL: 21
+# SOURCES: dlc
+HOST,www.speedtest.net.cdn.cloudflare.net,OoklaSpeedtest
+HOST-SUFFIX,cdnst.net,OoklaSpeedtest
+HOST-SUFFIX,cellmaps.com,OoklaSpeedtest
+HOST-SUFFIX,ekahau.cloud,OoklaSpeedtest
+HOST-SUFFIX,ekahau.com,OoklaSpeedtest
+HOST-SUFFIX,ookla-speedtest-central.hgconair.hgc.com.hk,OoklaSpeedtest
+HOST-SUFFIX,ookla.com,OoklaSpeedtest
+HOST-SUFFIX,ooklaserver.net,OoklaSpeedtest
+HOST-SUFFIX,pingtest.net,OoklaSpeedtest
+HOST-SUFFIX,speedtest.app,OoklaSpeedtest
+HOST-SUFFIX,speedtest.cc,OoklaSpeedtest
+HOST-SUFFIX,speedtest.co,OoklaSpeedtest
+HOST-SUFFIX,speedtest.ee,OoklaSpeedtest
+HOST-SUFFIX,speedtest.in,OoklaSpeedtest
+HOST-SUFFIX,speedtest.me,OoklaSpeedtest
+HOST-SUFFIX,speedtest.net,OoklaSpeedtest
+HOST-SUFFIX,speedtest.ng,OoklaSpeedtest
+HOST-SUFFIX,speedtest.tv,OoklaSpeedtest
+HOST-SUFFIX,speedtestcustom.com,OoklaSpeedtest
+HOST-SUFFIX,webtest.net,OoklaSpeedtest
+URL-REGEX,^https?://speed\.(coe|open)\.ad\.[a-z]{2,6}\.prod\.hosts\.ooklaserver\.net(?::\d+)?(?:/|$),OoklaSpeedtest

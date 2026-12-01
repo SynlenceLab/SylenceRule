@@ -1,0 +1,10 @@
+# NAME: iTalkBB
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 3
+# TOTAL: 3
+# SOURCES: fork
+DOMAIN-SUFFIX,api.tv.colnv.com
+DOMAIN-SUFFIX,italkbb.com
+DOMAIN-SUFFIX,italkbbtv.com

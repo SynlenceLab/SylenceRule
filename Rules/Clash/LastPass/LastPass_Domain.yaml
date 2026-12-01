@@ -1,0 +1,13 @@
+# NAME: LastPass
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 3
+# PROCESS-NAME: 1
+# USER-AGENT: 1
+# TOTAL: 5
+# SOURCES: dlc, fork
+payload:
+  - '+.lastpass.com'
+  - '+.lastpass.eu'
+  - '+.lputil.com'

@@ -1,0 +1,9 @@
+# NAME: TC
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 20
+# IP-CIDR6: 53
+# TOTAL: 73
+# SOURCES: geoip
+payload:

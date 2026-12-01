@@ -1,0 +1,21 @@
+# NAME: GoogleRegistry
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+payload:
+  - DOMAIN-SUFFIX,charlestonroadregistry.com
+  - DOMAIN-SUFFIX,crr.com
+  - DOMAIN-SUFFIX,get.app
+  - DOMAIN-SUFFIX,get.dev
+  - DOMAIN-SUFFIX,get.how
+  - DOMAIN-SUFFIX,get.new
+  - DOMAIN-SUFFIX,get.page
+  - DOMAIN-SUFFIX,get.rsvp
+  - DOMAIN-SUFFIX,hey.boo
+  - DOMAIN-SUFFIX,iam.soy
+  - DOMAIN-SUFFIX,new.day
+  - DOMAIN-SUFFIX,registry.google
+  - DOMAIN-SUFFIX,xn--p8j9a0d9c9a.xn--q9jyb4c

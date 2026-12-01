@@ -1,12 +1,16 @@
 # NAME: Adobe
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:16:57
-# HOST: 1
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 4
 # HOST-KEYWORD: 1
-# HOST-SUFFIX: 135
-# TOTAL: 137
+# HOST-SUFFIX: 139
+# TOTAL: 144
+# SOURCES: acl4ssr, dlc, fork
+HOST,adobeereg.com,Adobe
 HOST,cc-ext-prod-pkgs.s3.amazonaws.com,Adobe
+HOST,crl.versign.net,Adobe
+HOST,ood.opsource.net,Adobe
 HOST-SUFFIX,10xfotolia.com,Adobe
 HOST-SUFFIX,2o7.net,Adobe
 HOST-SUFFIX,acrobat.com,Adobe
@@ -45,6 +49,7 @@ HOST-SUFFIX,adobesign.com,Adobe
 HOST-SUFFIX,adobesigncdn.com,Adobe
 HOST-SUFFIX,adobespark.com,Adobe
 HOST-SUFFIX,adobess.com,Adobe
+HOST-SUFFIX,adobestats.io,Adobe
 HOST-SUFFIX,adobestock.com,Adobe
 HOST-SUFFIX,adobetag.com,Adobe
 HOST-SUFFIX,adobetarget.com,Adobe
@@ -65,9 +70,11 @@ HOST-SUFFIX,compresspdf.new,Adobe
 HOST-SUFFIX,cotolia.com,Adobe
 HOST-SUFFIX,creativecloud.com,Adobe
 HOST-SUFFIX,creativesdk.com,Adobe
+HOST-SUFFIX,ctldl.windowsupdate.com,Adobe
 HOST-SUFFIX,demandbase.com,Adobe
 HOST-SUFFIX,demdex.net,Adobe
 HOST-SUFFIX,developria.com,Adobe
+HOST-SUFFIX,digicert.com,Adobe
 HOST-SUFFIX,dollarfotoclub.com,Adobe
 HOST-SUFFIX,dollarphotoclub.com,Adobe
 HOST-SUFFIX,dollarphotosclub.com,Adobe
@@ -136,6 +143,7 @@ HOST-SUFFIX,symcd.com,Adobe
 HOST-SUFFIX,tenbyfotolia.com,Adobe
 HOST-SUFFIX,thawte.com,Adobe
 HOST-SUFFIX,toutapp.com,Adobe
+HOST-SUFFIX,tubemogul.com,Adobe
 HOST-SUFFIX,typekit.com,Adobe
 HOST-SUFFIX,typekit.net,Adobe
 HOST-SUFFIX,verisign.com,Adobe

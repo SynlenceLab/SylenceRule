@@ -1,0 +1,26 @@
+# NAME: Disneyplus
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 19
+# TOTAL: 19
+# SOURCES: acl4ssr
+HOST-SUFFIX,adobedtm.com,Disneyplus
+HOST-SUFFIX,bam.nr-data.net,Disneyplus
+HOST-SUFFIX,bamgrid.com,Disneyplus
+HOST-SUFFIX,braze.com,Disneyplus
+HOST-SUFFIX,cdn.optimizely.com,Disneyplus
+HOST-SUFFIX,cdn.registerdisney.go.com,Disneyplus
+HOST-SUFFIX,cws.conviva.com,Disneyplus
+HOST-SUFFIX,d9.flashtalking.com,Disneyplus
+HOST-SUFFIX,disney-plus.net,Disneyplus
+HOST-SUFFIX,disney-portal.my.onetrust.com,Disneyplus
+HOST-SUFFIX,disney.demdex.net,Disneyplus
+HOST-SUFFIX,disney.my.sentry.io,Disneyplus
+HOST-SUFFIX,disneyplus.bn5x.net,Disneyplus
+HOST-SUFFIX,disneyplus.com,Disneyplus
+HOST-SUFFIX,disneyplus.com.ssl.sc.omtrdc.net,Disneyplus
+HOST-SUFFIX,disneystreaming.com,Disneyplus
+HOST-SUFFIX,dssott.com,Disneyplus
+HOST-SUFFIX,execute-api.us-east-1.amazonaws.com,Disneyplus
+HOST-SUFFIX,js-agent.newrelic.com,Disneyplus

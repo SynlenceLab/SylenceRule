@@ -1,10 +1,16 @@
 # NAME: 36kr
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:30
-# DOMAIN-SUFFIX: 4
-# TOTAL: 4
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc, fork
 DOMAIN-SUFFIX,36dianping.com
+DOMAIN-SUFFIX,36dianping.com,36kr
 DOMAIN-SUFFIX,36kr.com
+DOMAIN-SUFFIX,36kr.com,36kr
 DOMAIN-SUFFIX,36krcdn.com
+DOMAIN-SUFFIX,36krcdn.com,36kr
 DOMAIN-SUFFIX,36krcnd.com
+DOMAIN-SUFFIX,36krcnd.com,36kr
+DOMAIN-SUFFIX,36linkr.com

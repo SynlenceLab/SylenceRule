@@ -1,0 +1,20 @@
+# NAME: Mindbox
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc
+payload:
+  - '+.botmechanic.io'
+  - '+.ceosummit.ru'
+  - '+.mind-box.ru'
+  - '+.mindbox-notifications.ru'
+  - '+.mindbox.cloud'
+  - '+.mindbox.group'
+  - '+.mindbox.ru'
+  - '+.mindbox.site'
+  - '+.mindbox.so'
+  - '+.popmechanic.io'
+  - '+.popmechanic.ru'
+  - '+.summitceo.ru'

@@ -1,0 +1,18 @@
+# NAME: SouFang
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: fork
+payload:
+  - '+.fang.com'
+  - '+.hkproperty.com'
+  - '+.houselight.cn'
+  - '+.nree.cn'
+  - '+.soufun.com'
+  - '+.soufun.com.cn'
+  - '+.soufunimg.com'
+  - '+.txsf.com'
+  - '+.villachina.com'
+  - '+.villachina.com.cn'

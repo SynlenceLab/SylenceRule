@@ -1,0 +1,13 @@
+# NAME: Starplus
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+HOST-SUFFIX,star.api.edge.bamgrid.com,Starplus
+HOST-SUFFIX,star.connections.edge.bamgrid.com,Starplus
+HOST-SUFFIX,star.content.edge.bamgrid.com,Starplus
+HOST-SUFFIX,star.playback.edge.bamgrid.com,Starplus
+HOST-SUFFIX,starott.com,Starplus
+HOST-SUFFIX,starplus.com,Starplus

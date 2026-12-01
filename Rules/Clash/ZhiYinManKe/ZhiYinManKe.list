@@ -1,9 +1,10 @@
 # NAME: ZhiYinManKe
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:24
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # DOMAIN-SUFFIX: 17
 # TOTAL: 17
+# SOURCES: fork
 DOMAIN-SUFFIX,51kanmanhua.com
 DOMAIN-SUFFIX,mkdata.top
 DOMAIN-SUFFIX,mkpush.com

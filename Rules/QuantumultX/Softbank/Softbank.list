@@ -1,0 +1,27 @@
+# NAME: Softbank
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 20
+# TOTAL: 20
+# SOURCES: dlc
+HOST-SUFFIX,sb-mobile.jp,Softbank
+HOST-SUFFIX,sb-telecom.net,Softbank
+HOST-SUFFIX,softbank,Softbank
+HOST-SUFFIX,softbank-ipo.com,Softbank
+HOST-SUFFIX,softbank-jp.com,Softbank
+HOST-SUFFIX,softbank-robotics.com,Softbank
+HOST-SUFFIX,softbank-telecom.com,Softbank
+HOST-SUFFIX,softbank-telecom.net,Softbank
+HOST-SUFFIX,softbank.jp,Softbank
+HOST-SUFFIX,softbank.tv,Softbank
+HOST-SUFFIX,softbankbb.com,Softbank
+HOST-SUFFIX,softbankbb.net,Softbank
+HOST-SUFFIX,softbankci.com,Softbank
+HOST-SUFFIX,softbankhawksstore.jp,Softbank
+HOST-SUFFIX,softbankmobile.net,Softbank
+HOST-SUFFIX,softbankrobotics.com,Softbank
+HOST-SUFFIX,softbanktelecom.com,Softbank
+HOST-SUFFIX,softbankusa.net,Softbank
+HOST-SUFFIX,softbankventuresasia.com,Softbank
+HOST-SUFFIX,softbankworld.com,Softbank

@@ -1,0 +1,9 @@
+# NAME: Figma
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc, fork
+payload:
+  - '+.figma.com'

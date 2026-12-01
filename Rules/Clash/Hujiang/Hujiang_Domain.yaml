@@ -1,0 +1,13 @@
+# NAME: Hujiang
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+payload:
+  - '+.cctalk.com'
+  - '+.hjapi.com'
+  - '+.hjfile.cn'
+  - '+.hujiang.com'
+  - '+.yeshj.com'

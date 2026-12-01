@@ -1,0 +1,36 @@
+# NAME: AwsCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 26
+# URL-REGEX: 2
+# TOTAL: 28
+# SOURCES: dlc
+HOST-SUFFIX,a2z.org.cn,AwsCn
+HOST-SUFFIX,amazonaws.cn,AwsCn
+HOST-SUFFIX,amazonaws.com.cn,AwsCn
+HOST-SUFFIX,amazonwebservices.cn,AwsCn
+HOST-SUFFIX,amazonwebservices.com.cn,AwsCn
+HOST-SUFFIX,amazonworkdocs.cn,AwsCn
+HOST-SUFFIX,amazonworkdocs.com.cn,AwsCn
+HOST-SUFFIX,amzndns-cn.biz,AwsCn
+HOST-SUFFIX,amzndns-cn.cn,AwsCn
+HOST-SUFFIX,amzndns-cn.com,AwsCn
+HOST-SUFFIX,amzndns-cn.net,AwsCn
+HOST-SUFFIX,asfiovnxocqpcry.com.cn,AwsCn
+HOST-SUFFIX,aws-border.cn,AwsCn
+HOST-SUFFIX,aws-icp-domain-manager.cn,AwsCn
+HOST-SUFFIX,awsapps.cn,AwsCn
+HOST-SUFFIX,awsapps.com.cn,AwsCn
+HOST-SUFFIX,awsstatic.cn,AwsCn
+HOST-SUFFIX,cloudfront-cn.net,AwsCn
+HOST-SUFFIX,cloudfront-test.cn,AwsCn
+HOST-SUFFIX,cloudfront.cn,AwsCn
+HOST-SUFFIX,nwcdcloud.cn,AwsCn
+HOST-SUFFIX,nwcdcloud.com.cn,AwsCn
+HOST-SUFFIX,nwcddns.cn,AwsCn
+HOST-SUFFIX,nwcdinfosec.cn,AwsCn
+HOST-SUFFIX,route53.cn,AwsCn
+HOST-SUFFIX,sagemaker.com.cn,AwsCn
+URL-REGEX,^https?://[^/:]*.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)(?::\d+)?(?:/|$),AwsCn
+URL-REGEX,^https?://[^/:]*.+\.awsdns-cn-[0-9][a-e0-9]\.cn(?::\d+)?(?:/|$),AwsCn

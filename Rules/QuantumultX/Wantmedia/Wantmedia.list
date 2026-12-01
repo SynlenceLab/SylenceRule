@@ -1,0 +1,21 @@
+# NAME: Wantmedia
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc
+HOST-SUFFIX,benliton.com,Wantmedia
+HOST-SUFFIX,chinatimes.com,Wantmedia
+HOST-SUFFIX,chinatimes.com.tw,Wantmedia
+HOST-SUFFIX,ctee.com.tw,Wantmedia
+HOST-SUFFIX,ctitv.com.tw,Wantmedia
+HOST-SUFFIX,ctv.com.tw,Wantmedia
+HOST-SUFFIX,ctwant.com,Wantmedia
+HOST-SUFFIX,infotimes.com.tw,Wantmedia
+HOST-SUFFIX,lecoin.cc,Wantmedia
+HOST-SUFFIX,loveparents.org,Wantmedia
+HOST-SUFFIX,superstation.com.tw,Wantmedia
+HOST-SUFFIX,want-media.com,Wantmedia
+HOST-SUFFIX,wantblogger.com,Wantmedia
+HOST-SUFFIX,zwtvusa.com,Wantmedia

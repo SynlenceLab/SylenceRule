@@ -1,0 +1,15 @@
+# NAME: Mucinex
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+HOST-SUFFIX,mucinex.ca,Mucinex
+HOST-SUFFIX,mucinex.cn,Mucinex
+HOST-SUFFIX,mucinex.co.nz,Mucinex
+HOST-SUFFIX,mucinex.com,Mucinex
+HOST-SUFFIX,mucinex.com.cn,Mucinex
+HOST-SUFFIX,mucinex.net,Mucinex
+HOST-SUFFIX,mucinex.tv,Mucinex
+HOST-SUFFIX,mucinexprofessional.com,Mucinex

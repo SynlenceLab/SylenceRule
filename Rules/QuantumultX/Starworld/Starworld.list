@@ -1,0 +1,32 @@
+# NAME: Starworld
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 25
+# TOTAL: 25
+# SOURCES: dlc
+HOST-SUFFIX,360-api.cn,Starworld
+HOST-SUFFIX,360-g.cn,Starworld
+HOST-SUFFIX,360-g.net,Starworld
+HOST-SUFFIX,360-game.net,Starworld
+HOST-SUFFIX,360pay.cn,Starworld
+HOST-SUFFIX,360sjyh.cn,Starworld
+HOST-SUFFIX,gamepack.cn,Starworld
+HOST-SUFFIX,qftexpay.cn,Starworld
+HOST-SUFFIX,qikoo.com,Starworld
+HOST-SUFFIX,qiku.com,Starworld
+HOST-SUFFIX,qikucdn.com,Starworld
+HOST-SUFFIX,starworldgames.com,Starworld
+HOST-SUFFIX,theworld.cn,Starworld
+HOST-SUFFIX,warsaga.cn,Starworld
+HOST-SUFFIX,wggames.cn,Starworld
+HOST-SUFFIX,worldofship.cn,Starworld
+HOST-SUFFIX,worldoftank.cn,Starworld
+HOST-SUFFIX,worldoftanks.cn,Starworld
+HOST-SUFFIX,worldoftanks.com.cn,Starworld
+HOST-SUFFIX,wotgame.cn,Starworld
+HOST-SUFFIX,wowsgame.cn,Starworld
+HOST-SUFFIX,woxihuan.com,Starworld
+HOST-SUFFIX,wztsy.cn,Starworld
+HOST-SUFFIX,wztsy.com,Starworld
+HOST-SUFFIX,yiwanzhushou.com,Starworld

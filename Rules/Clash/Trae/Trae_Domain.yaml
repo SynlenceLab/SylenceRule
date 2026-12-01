@@ -1,0 +1,20 @@
+# NAME: Trae
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc
+payload:
+  - '+.doudou.com'
+  - '+.marscode.cn'
+  - '+.marscode.com.cn'
+  - '+.mcbaas.work'
+  - '+.mcdemo.show'
+  - '+.mchost.guru'
+  - '+.mcprev.cn'
+  - '+.tcwqqdy.guru'
+  - '+.trae.cn'
+  - '+.trae.com.cn'
+  - '+.trae.guru'
+  - '+.yoma.cn'

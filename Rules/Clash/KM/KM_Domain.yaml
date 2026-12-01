@@ -1,0 +1,9 @@
+# NAME: KM
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 39
+# IP-CIDR6: 61
+# TOTAL: 100
+# SOURCES: geoip
+payload:

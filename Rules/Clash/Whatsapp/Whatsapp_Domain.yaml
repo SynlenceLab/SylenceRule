@@ -1,0 +1,25 @@
+# NAME: Whatsapp
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-KEYWORD: 1
+# DOMAIN-SUFFIX: 13
+# IP-CIDR: 15
+# TOTAL: 30
+# SOURCES: acl4ssr, dlc, fork
+payload:
+  - 'graph.facebook.com'
+  - '+.bintray.com'
+  - '+.wa.me'
+  - '+.whatsapp-plus.info'
+  - '+.whatsapp-plus.me'
+  - '+.whatsapp-plus.net'
+  - '+.whatsapp.biz'
+  - '+.whatsapp.cc'
+  - '+.whatsapp.com'
+  - '+.whatsapp.info'
+  - '+.whatsapp.net'
+  - '+.whatsapp.org'
+  - '+.whatsapp.tv'
+  - '+.whatsappbrand.com'

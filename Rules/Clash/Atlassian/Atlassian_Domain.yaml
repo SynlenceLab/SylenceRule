@@ -1,0 +1,19 @@
+# NAME: Atlassian
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc, fork
+payload:
+  - '+.atl-paas.net'
+  - '+.atlassian-dev.net'
+  - '+.atlassian.com'
+  - '+.atlassian.net'
+  - '+.bitbucket.io'
+  - '+.bitbucket.org'
+  - '+.jira.com'
+  - '+.ss-inf.net'
+  - '+.statuspage.io'
+  - '+.trello.com'
+  - '+.trellocdn.com'

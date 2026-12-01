@@ -1,0 +1,9 @@
+# NAME: GE
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 456
+# IP-CIDR6: 225
+# TOTAL: 681
+# SOURCES: geoip
+payload:

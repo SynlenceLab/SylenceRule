@@ -1,0 +1,13 @@
+# NAME: Cygames
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+DOMAIN-SUFFIX,cygames.co.jp
+DOMAIN-SUFFIX,cygames.com
+DOMAIN-SUFFIX,cygames.jp
+DOMAIN-SUFFIX,umamusume.akamaized.net
+DOMAIN-SUFFIX,worldflipper.akamaized.net
+DOMAIN-SUFFIX,worldflipper.jp

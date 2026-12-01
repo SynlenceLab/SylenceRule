@@ -1,0 +1,32 @@
+# NAME: TVB
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 19
+# USER-AGENT: 2
+# TOTAL: 24
+# SOURCES: dlc, fork
+payload:
+  - 'bcbolt446c5271-a.akamaihd.net'
+  - 'edge.api.brightcove.com'
+  - 'tvbtracking.azurewebsites.net'
+  - '+.bigbigchannel.com.hk'
+  - '+.bigbigshop.com'
+  - '+.content.jwplatform.com'
+  - '+.encoretvb.com'
+  - '+.mytvsuper.com'
+  - '+.mytvsuperlimited.hb.omtrdc.net'
+  - '+.mytvsuperlimited.sc.omtrdc.net'
+  - '+.neigbuy.com'
+  - '+.tvb.com'
+  - '+.tvb.com.au'
+  - '+.tvbanywhere.com'
+  - '+.tvbanywhere.com.sg'
+  - '+.tvbc.com.cn'
+  - '+.tvbeventpower.com.hk'
+  - '+.tvbusa.com'
+  - '+.tvbweekly.com'
+  - '+.tvmedia.net.au'
+  - '+.videos-f.jwpsrv.com'
+  - '+.youboranqs01.com'

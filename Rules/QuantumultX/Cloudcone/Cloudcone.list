@@ -1,0 +1,11 @@
+# NAME: Cloudcone
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+HOST-SUFFIX,clco.cc,Cloudcone
+HOST-SUFFIX,cloudc.one,Cloudcone
+HOST-SUFFIX,cloudcone.com,Cloudcone
+HOST-SUFFIX,cloudcone.net,Cloudcone

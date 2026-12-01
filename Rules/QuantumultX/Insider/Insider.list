@@ -1,0 +1,23 @@
+# NAME: Insider
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: dlc
+HOST-SUFFIX,businessinsider.co.za,Insider
+HOST-SUFFIX,businessinsider.com,Insider
+HOST-SUFFIX,businessinsider.com.au,Insider
+HOST-SUFFIX,businessinsider.com.pl,Insider
+HOST-SUFFIX,businessinsider.de,Insider
+HOST-SUFFIX,businessinsider.es,Insider
+HOST-SUFFIX,businessinsider.fr,Insider
+HOST-SUFFIX,businessinsider.in,Insider
+HOST-SUFFIX,businessinsider.jp,Insider
+HOST-SUFFIX,businessinsider.mx,Insider
+HOST-SUFFIX,businessinsider.my,Insider
+HOST-SUFFIX,businessinsider.nl,Insider
+HOST-SUFFIX,businessinsider.sg,Insider
+HOST-SUFFIX,insider-intelligence.com,Insider
+HOST-SUFFIX,insider.com,Insider
+HOST-SUFFIX,insiderintelligence.com,Insider

@@ -1,0 +1,11 @@
+# NAME: Ethereum
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+HOST-SUFFIX,devcon.org,Ethereum
+HOST-SUFFIX,ethereum.foundation,Ethereum
+HOST-SUFFIX,ethereum.org,Ethereum
+HOST-SUFFIX,etherscan.io,Ethereum

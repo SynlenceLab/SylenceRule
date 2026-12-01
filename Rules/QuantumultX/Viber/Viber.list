@@ -1,0 +1,13 @@
+# NAME: Viber
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+HOST-SUFFIX,s-bid.rmp.rakuten.com,Viber
+HOST-SUFFIX,vbcdn.com,Viber
+HOST-SUFFIX,vbcdn.net,Viber
+HOST-SUFFIX,viber.co,Viber
+HOST-SUFFIX,viber.com,Viber
+HOST-SUFFIX,viber.me,Viber

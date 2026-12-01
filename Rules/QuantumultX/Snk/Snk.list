@@ -1,0 +1,11 @@
+# NAME: Snk
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+HOST-SUFFIX,snk-corp.co.jp,Snk
+HOST-SUFFIX,snk-corp.info,Snk
+HOST-SUFFIX,snkesports.com,Snk
+HOST-SUFFIX,snkplaymore.info,Snk

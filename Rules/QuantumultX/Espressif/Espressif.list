@@ -1,0 +1,14 @@
+# NAME: Espressif
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+HOST-SUFFIX,esp32.com,Espressif
+HOST-SUFFIX,esp8266.cn,Espressif
+HOST-SUFFIX,esp8266.com,Espressif
+HOST-SUFFIX,esp8266.com.cn,Espressif
+HOST-SUFFIX,espressif.cn,Espressif
+HOST-SUFFIX,espressif.com,Espressif
+HOST-SUFFIX,espressif.com.cn,Espressif

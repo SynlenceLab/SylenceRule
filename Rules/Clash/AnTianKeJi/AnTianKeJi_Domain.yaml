@@ -1,0 +1,19 @@
+# NAME: AnTianKeJi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: fork
+payload:
+  - '+.antiy.cn'
+  - '+.antiy.com'
+  - '+.antiy.net.cn'
+  - '+.antiycloud.com'
+  - '+.avlinsight.com'
+  - '+.avlsec.com'
+  - '+.avlyun.cn'
+  - '+.avlyun.com'
+  - '+.avlyun.net'
+  - '+.avlyun.org'
+  - '+.cloud-backup.com.cn'

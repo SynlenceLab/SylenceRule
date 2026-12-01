@@ -1,0 +1,24 @@
+# NAME: Raiffeisenbank
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: dlc
+payload:
+  - DOMAIN-SUFFIX,aval.ua
+  - DOMAIN-SUFFIX,priorbank.by
+  - DOMAIN-SUFFIX,raiffeisen-kosovo.com
+  - DOMAIN-SUFFIX,raiffeisen-media.ru
+  - DOMAIN-SUFFIX,raiffeisen.al
+  - DOMAIN-SUFFIX,raiffeisen.hu
+  - DOMAIN-SUFFIX,raiffeisen.ro
+  - DOMAIN-SUFFIX,raiffeisen.ru
+  - DOMAIN-SUFFIX,raiffeisen.ua
+  - DOMAIN-SUFFIX,raiffeisenbank.ba
+  - DOMAIN-SUFFIX,raiffeisenbank.rs
+  - DOMAIN-SUFFIX,rb.cz
+  - DOMAIN-SUFFIX,rba.hr
+  - DOMAIN-SUFFIX,rbinternational.com
+  - DOMAIN-SUFFIX,rzb.at
+  - DOMAIN-SUFFIX,tatrabanka.sk

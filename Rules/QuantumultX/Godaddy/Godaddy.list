@@ -1,0 +1,12 @@
+# NAME: Godaddy
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+HOST-SUFFIX,godaddy,Godaddy
+HOST-SUFFIX,godaddy.com,Godaddy
+HOST-SUFFIX,godaddy.net,Godaddy
+HOST-SUFFIX,wsimg.com,Godaddy
+HOST-SUFFIX,x.co,Godaddy

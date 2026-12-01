@@ -1,0 +1,16 @@
+# NAME: Limelight
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc, fork
+payload:
+  - '+.delvenetworks.com'
+  - '+.limelight.com'
+  - '+.lldns.net'
+  - '+.llnw-trials.com'
+  - '+.llnw.com'
+  - '+.llnw.net'
+  - '+.llnwd.net'
+  - '+.llnwi.net'

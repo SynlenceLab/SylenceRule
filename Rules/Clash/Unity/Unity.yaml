@@ -1,10 +1,11 @@
 # NAME: Unity
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:50
-# DOMAIN-SUFFIX: 9
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 10
 # PROCESS-NAME: 1
-# TOTAL: 10
+# TOTAL: 11
+# SOURCES: dlc, fork
 payload:
   - DOMAIN-SUFFIX,multiplay.cn
   - DOMAIN-SUFFIX,unity.cn
@@ -15,4 +16,5 @@ payload:
   - DOMAIN-SUFFIX,unityedu.cn
   - DOMAIN-SUFFIX,unityedu.com
   - DOMAIN-SUFFIX,unityedu.com.cn
+  - DOMAIN-SUFFIX,vivox.com
   - PROCESS-NAME,UnityHub.exe

@@ -1,0 +1,15 @@
+# NAME: Muji
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+HOST-SUFFIX,muji.com,Muji
+HOST-SUFFIX,muji.com.cn,Muji
+HOST-SUFFIX,muji.com.hk,Muji
+HOST-SUFFIX,muji.eu,Muji
+HOST-SUFFIX,muji.net,Muji
+HOST-SUFFIX,muji.tw,Muji
+HOST-SUFFIX,muji.us,Muji
+HOST-SUFFIX,mujikorea.net,Muji

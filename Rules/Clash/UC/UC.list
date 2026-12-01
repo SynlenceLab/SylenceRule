@@ -1,9 +1,10 @@
 # NAME: UC
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:39
-# DOMAIN-SUFFIX: 38
-# TOTAL: 38
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 40
+# TOTAL: 40
+# SOURCES: dlc, fork
 DOMAIN-SUFFIX,appchaoshi.cn
 DOMAIN-SUFFIX,appsmall.mobi
 DOMAIN-SUFFIX,babybubble.cn
@@ -26,6 +27,7 @@ DOMAIN-SUFFIX,tinypap.cn
 DOMAIN-SUFFIX,tinyppa.cn
 DOMAIN-SUFFIX,u-mob.cn
 DOMAIN-SUFFIX,ubibibi.com
+DOMAIN-SUFFIX,uc-engine.cn
 DOMAIN-SUFFIX,uc-test.cn
 DOMAIN-SUFFIX,uc-test.com
 DOMAIN-SUFFIX,uc.cn
@@ -35,6 +37,7 @@ DOMAIN-SUFFIX,ucfly.com
 DOMAIN-SUFFIX,ucweb.cn
 DOMAIN-SUFFIX,ucweb.com
 DOMAIN-SUFFIX,ucweb.com.cn
+DOMAIN-SUFFIX,uczzd.cn
 DOMAIN-SUFFIX,uflowx.com
 DOMAIN-SUFFIX,xiaomengquan.cn
 DOMAIN-SUFFIX,xmq123.cn

@@ -1,0 +1,25 @@
+# NAME: TakeTwo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 3
+# HOST-SUFFIX: 14
+# TOTAL: 17
+# SOURCES: dlc
+HOST,gamedownloads-rockstargames-com.akamaized.net,TakeTwo
+HOST,media-rockstargames-com.akamaized.net,TakeTwo
+HOST,videos-rockstargames-com.akamaized.net,TakeTwo
+HOST-SUFFIX,2k.com,TakeTwo
+HOST-SUFFIX,2kcoretech.online,TakeTwo
+HOST-SUFFIX,2kct.onl,TakeTwo
+HOST-SUFFIX,2kgames.com,TakeTwo
+HOST-SUFFIX,2ksports.com,TakeTwo
+HOST-SUFFIX,2kweb.online,TakeTwo
+HOST-SUFFIX,rockstargames.com,TakeTwo
+HOST-SUFFIX,rockstarnorth.com,TakeTwo
+HOST-SUFFIX,rsg.ms,TakeTwo
+HOST-SUFFIX,rsg.sc,TakeTwo
+HOST-SUFFIX,take2games.com,TakeTwo
+HOST-SUFFIX,zynga.com,TakeTwo
+HOST-SUFFIX,zyngaplayersupport.com,TakeTwo
+HOST-SUFFIX,zyngapoker.com,TakeTwo

@@ -1,0 +1,16 @@
+# NAME: Hikvision
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+payload:
+  - DOMAIN-SUFFIX,eziot.com
+  - DOMAIN-SUFFIX,ezviz.com
+  - DOMAIN-SUFFIX,hik-cloud.com
+  - DOMAIN-SUFFIX,hik-express.com
+  - DOMAIN-SUFFIX,hikiot.com
+  - DOMAIN-SUFFIX,hikmall.com
+  - DOMAIN-SUFFIX,hikvision.com
+  - DOMAIN-SUFFIX,ys7.com

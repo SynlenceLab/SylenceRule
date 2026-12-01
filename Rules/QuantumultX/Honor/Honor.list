@@ -1,0 +1,15 @@
+# NAME: Honor
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+HOST-SUFFIX,hihonor.cn,Honor
+HOST-SUFFIX,hihonor.com,Honor
+HOST-SUFFIX,hihonorcdn.com,Honor
+HOST-SUFFIX,hihonorcloud.com,Honor
+HOST-SUFFIX,honor.cn,Honor
+HOST-SUFFIX,honor.com,Honor
+HOST-SUFFIX,honor.com.cn,Honor
+HOST-SUFFIX,honorfile.com,Honor

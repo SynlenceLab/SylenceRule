@@ -1,0 +1,14 @@
+# NAME: Colorfulclouds
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+payload:
+  - '+.caiyunai.com'
+  - '+.caiyunapp.com'
+  - '+.caiyuncdn.com'
+  - '+.colorfulclouds.com'
+  - '+.colorfulclouds.net'
+  - '+.xiaomengai.com'

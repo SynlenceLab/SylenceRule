@@ -1,0 +1,17 @@
+# NAME: CategoryContainer
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+payload:
+  - DOMAIN-SUFFIX,azurecr.io
+  - DOMAIN-SUFFIX,docker.io
+  - DOMAIN-SUFFIX,ecr.aws
+  - DOMAIN-SUFFIX,gcr.io
+  - DOMAIN-SUFFIX,ghcr.io
+  - DOMAIN-SUFFIX,mcr.microsoft.com
+  - DOMAIN-SUFFIX,quay.io
+  - DOMAIN-SUFFIX,registry.gitlab.com
+  - DOMAIN-SUFFIX,registry.k8s.io

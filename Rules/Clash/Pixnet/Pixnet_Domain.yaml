@@ -1,0 +1,17 @@
+# NAME: Pixnet
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc, fork
+payload:
+  - '+.pimg.tw'
+  - '+.pixanalytics.com'
+  - '+.pixfs.net'
+  - '+.pixinsight.com.tw'
+  - '+.pixnet.cc'
+  - '+.pixnet.net'
+  - '+.pixnet.pro'
+  - '+.pixnet.tw'
+  - '+.pixplug.in'

@@ -1,0 +1,20 @@
+# NAME: Hkt
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+HOST-SUFFIX,1010.com.hk,Hkt
+HOST-SUFFIX,esmarthealth.com,Hkt
+HOST-SUFFIX,hkcsl.com,Hkt
+HOST-SUFFIX,hkt,Hkt
+HOST-SUFFIX,hkt-enterprise.com,Hkt
+HOST-SUFFIX,hkt-eye.com,Hkt
+HOST-SUFFIX,hkt.com,Hkt
+HOST-SUFFIX,hkteducation.com,Hkt
+HOST-SUFFIX,hktpremier.com,Hkt
+HOST-SUFFIX,hktshop.com,Hkt
+HOST-SUFFIX,netvigator.com,Hkt
+HOST-SUFFIX,theclub.com.hk,Hkt
+HOST-SUFFIX,uhub.com,Hkt

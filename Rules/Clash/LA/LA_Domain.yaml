@@ -1,0 +1,9 @@
+# NAME: LA
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 240
+# IP-CIDR6: 117
+# TOTAL: 357
+# SOURCES: geoip
+payload:

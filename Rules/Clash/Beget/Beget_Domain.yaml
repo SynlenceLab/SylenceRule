@@ -1,0 +1,22 @@
+# NAME: Beget
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc
+payload:
+  - '+.beget.app'
+  - '+.beget.cloud'
+  - '+.beget.com'
+  - '+.beget.de'
+  - '+.beget.email'
+  - '+.beget.hosting'
+  - '+.beget.pro'
+  - '+.beget.ru'
+  - '+.beget.tech'
+  - '+.begetcdn.cloud'
+  - '+.beserver.ru'
+  - '+.bget.ru'
+  - '+.sprut.io'
+  - '+.xn--90aefb9d.xn--p1ai'

@@ -1,0 +1,9 @@
+# NAME: GI
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 83
+# IP-CIDR6: 77
+# TOTAL: 160
+# SOURCES: geoip
+payload:

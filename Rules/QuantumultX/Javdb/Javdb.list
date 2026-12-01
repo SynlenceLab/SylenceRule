@@ -1,0 +1,13 @@
+# NAME: Javdb
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 4
+# URL-REGEX: 1
+# TOTAL: 5
+# SOURCES: dlc
+HOST-SUFFIX,jav.app,Javdb
+HOST-SUFFIX,javdb.com,Javdb
+HOST-SUFFIX,jdbimgs.com,Javdb
+HOST-SUFFIX,jdbstatic.com,Javdb
+URL-REGEX,^https?://[^/:]*(^|\.)javdb\d+\.com(?::\d+)?(?:/|$),Javdb

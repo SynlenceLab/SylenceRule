@@ -1,0 +1,13 @@
+# NAME: Forza
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 1
+# HOST-SUFFIX: 4
+# TOTAL: 5
+# SOURCES: dlc
+HOST,prodforza.blob.core.windows.net,Forza
+HOST-SUFFIX,forza.net,Forza
+HOST-SUFFIX,forzamotorsport.net,Forza
+HOST-SUFFIX,forzaracingchampionship.com,Forza
+HOST-SUFFIX,forzarc.com,Forza

@@ -1,0 +1,27 @@
+# NAME: GoogleRegistryTld
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 20
+# TOTAL: 20
+# SOURCES: dlc
+HOST-SUFFIX,app,GoogleRegistryTld
+HOST-SUFFIX,boo,GoogleRegistryTld
+HOST-SUFFIX,dad,GoogleRegistryTld
+HOST-SUFFIX,day,GoogleRegistryTld
+HOST-SUFFIX,dev,GoogleRegistryTld
+HOST-SUFFIX,esq,GoogleRegistryTld
+HOST-SUFFIX,foo,GoogleRegistryTld
+HOST-SUFFIX,how,GoogleRegistryTld
+HOST-SUFFIX,ing,GoogleRegistryTld
+HOST-SUFFIX,meme,GoogleRegistryTld
+HOST-SUFFIX,mov,GoogleRegistryTld
+HOST-SUFFIX,new,GoogleRegistryTld
+HOST-SUFFIX,nexus,GoogleRegistryTld
+HOST-SUFFIX,page,GoogleRegistryTld
+HOST-SUFFIX,phd,GoogleRegistryTld
+HOST-SUFFIX,prof,GoogleRegistryTld
+HOST-SUFFIX,rsvp,GoogleRegistryTld
+HOST-SUFFIX,soy,GoogleRegistryTld
+HOST-SUFFIX,xn--q9jyb4c,GoogleRegistryTld
+HOST-SUFFIX,zip,GoogleRegistryTld

@@ -1,0 +1,57 @@
+# NAME: VerisignPki
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 50
+# TOTAL: 50
+# SOURCES: dlc
+HOST-SUFFIX,adobe-crl.verisign.com,VerisignPki
+HOST-SUFFIX,certipath-aia.verisign.com,VerisignPki
+HOST-SUFFIX,certipath-crl.verisign.com,VerisignPki
+HOST-SUFFIX,crl.verisign.com,VerisignPki
+HOST-SUFFIX,csc3-2004-aia.verisign.com,VerisignPki
+HOST-SUFFIX,csc3-2004-crl.verisign.com,VerisignPki
+HOST-SUFFIX,csc3-2009-2-aia.verisign.com,VerisignPki
+HOST-SUFFIX,csc3-2009-2-crl.verisign.com,VerisignPki
+HOST-SUFFIX,csc3-2009-aia.verisign.com,VerisignPki
+HOST-SUFFIX,csc3-2009-crl.verisign.com,VerisignPki
+HOST-SUFFIX,csc3-2010-aia.verisign.com,VerisignPki
+HOST-SUFFIX,csc3-2010-crl.verisign.com,VerisignPki
+HOST-SUFFIX,eca-client-crl.verisign.com,VerisignPki
+HOST-SUFFIX,eca-client-ocsp.verisign.com,VerisignPki
+HOST-SUFFIX,evintl-aia.verisign.com,VerisignPki
+HOST-SUFFIX,evintl-crl.verisign.com,VerisignPki
+HOST-SUFFIX,evintl-ocsp.verisign.com,VerisignPki
+HOST-SUFFIX,evintl-t1-crl.verisign.com,VerisignPki
+HOST-SUFFIX,evsecure-aia.verisign.com,VerisignPki
+HOST-SUFFIX,evsecure-crl.verisign.com,VerisignPki
+HOST-SUFFIX,evsecure-ocsp.verisign.com,VerisignPki
+HOST-SUFFIX,evsecure-t1-aia.verisign.com,VerisignPki
+HOST-SUFFIX,evsecure-t1-crl.verisign.com,VerisignPki
+HOST-SUFFIX,ocsp.verisign.com,VerisignPki
+HOST-SUFFIX,onsitecrl.verisign.com,VerisignPki
+HOST-SUFFIX,orgc3-crl.verisign.com,VerisignPki
+HOST-SUFFIX,pki-ocsp.verisign.com,VerisignPki
+HOST-SUFFIX,ssp-aia.verisign.com,VerisignPki
+HOST-SUFFIX,ssp-crl.verisign.com,VerisignPki
+HOST-SUFFIX,ssp-ocsp.verisign.com,VerisignPki
+HOST-SUFFIX,svr-wimax-ocsp.verisign.com,VerisignPki
+HOST-SUFFIX,svrintl-aia.verisign.com,VerisignPki
+HOST-SUFFIX,svrintl-crl.verisign.com,VerisignPki
+HOST-SUFFIX,svrintl-g3-aia.verisign.com,VerisignPki
+HOST-SUFFIX,svrintl-g3-crl.verisign.com,VerisignPki
+HOST-SUFFIX,svrintl-t1-aia.verisign.com,VerisignPki
+HOST-SUFFIX,svrintl-t1-crl.verisign.com,VerisignPki
+HOST-SUFFIX,svrsecure-aia.verisign.com,VerisignPki
+HOST-SUFFIX,svrsecure-crl.verisign.com,VerisignPki
+HOST-SUFFIX,svrsecure-g2-aia.verisign.com,VerisignPki
+HOST-SUFFIX,svrsecure-g2-crl.verisign.com,VerisignPki
+HOST-SUFFIX,svrsecure-g3-aia.verisign.com,VerisignPki
+HOST-SUFFIX,svrsecure-g3-crl.verisign.com,VerisignPki
+HOST-SUFFIX,svrsecure-oracle-aia.verisign.com,VerisignPki
+HOST-SUFFIX,svrsecure-oracle-crl.verisign.com,VerisignPki
+HOST-SUFFIX,svrsecure-oracle-ocsp.verisign.com,VerisignPki
+HOST-SUFFIX,svrsecure-t1-aia.verisign.com,VerisignPki
+HOST-SUFFIX,svrsecure-t1-crl.verisign.com,VerisignPki
+HOST-SUFFIX,svrtrial-g2-aia.verisign.com,VerisignPki
+HOST-SUFFIX,svrtrial-g2-crl.verisign.com,VerisignPki

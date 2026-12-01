@@ -1,9 +1,10 @@
 # NAME: FengHuangWang
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:34
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST-SUFFIX: 9
 # TOTAL: 9
+# SOURCES: fork
 HOST-SUFFIX,fengcx.com,FengHuangWang
 HOST-SUFFIX,fengedu.com,FengHuangWang
 HOST-SUFFIX,fengzhibo.com.cn,FengHuangWang

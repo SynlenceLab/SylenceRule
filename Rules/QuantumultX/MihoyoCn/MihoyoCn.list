@@ -1,0 +1,24 @@
+# NAME: MihoyoCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 15
+# URL-REGEX: 1
+# TOTAL: 16
+# SOURCES: dlc
+HOST-SUFFIX,benghuai.com,MihoyoCn
+HOST-SUFFIX,bh3.com,MihoyoCn
+HOST-SUFFIX,bhsr.com,MihoyoCn
+HOST-SUFFIX,juequling.com,MihoyoCn
+HOST-SUFFIX,mhystatic.com,MihoyoCn
+HOST-SUFFIX,mhyurl.cn,MihoyoCn
+HOST-SUFFIX,mihayo.com,MihoyoCn
+HOST-SUFFIX,mihayou.com,MihoyoCn
+HOST-SUFFIX,mihoyo.com,MihoyoCn
+HOST-SUFFIX,mihoyocg.com,MihoyoCn
+HOST-SUFFIX,mihoyogift.com,MihoyoCn
+HOST-SUFFIX,mihoyomall.com,MihoyoCn
+HOST-SUFFIX,miyoushe.com,MihoyoCn
+HOST-SUFFIX,themisweeps.com,MihoyoCn
+HOST-SUFFIX,yuanshen.com,MihoyoCn
+URL-REGEX,^https?://.+-mihayo\.akamaized\.net(?::\d+)?(?:/|$),MihoyoCn

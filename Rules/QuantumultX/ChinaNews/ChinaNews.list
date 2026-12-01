@@ -1,10 +1,16 @@
 # NAME: ChinaNews
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:32
-# HOST-SUFFIX: 4
-# TOTAL: 4
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc, fork
 HOST-SUFFIX,chinanews.com,ChinaNews
 HOST-SUFFIX,chinanews.com.cn,ChinaNews
+HOST-SUFFIX,chinaqw.com,ChinaNews
 HOST-SUFFIX,cns.com.cn,ChinaNews
+HOST-SUFFIX,cnsimg.net,ChinaNews
 HOST-SUFFIX,ecns.cn,ChinaNews
+HOST-SUFFIX,inewsweek.cn,ChinaNews
+HOST-SUFFIX,jwview.com,ChinaNews
+HOST-SUFFIX,xinmeng.info,ChinaNews

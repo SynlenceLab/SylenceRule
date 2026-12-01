@@ -1,0 +1,21 @@
+# NAME: Gaijin
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+payload:
+  - '+.acesofthunder.net'
+  - '+.activematter.game'
+  - '+.artstorm.com'
+  - '+.crossout.net'
+  - '+.crsed.net'
+  - '+.cubicodyssey.game'
+  - '+.enlisted.net'
+  - '+.gaijin.net'
+  - '+.gaijinent.com'
+  - '+.modernwarships.com'
+  - '+.star-conflict.com'
+  - '+.warthunder.com'
+  - '+.wtmobile.com'

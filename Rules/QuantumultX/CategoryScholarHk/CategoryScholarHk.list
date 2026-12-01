@@ -1,0 +1,29 @@
+# NAME: CategoryScholarHk
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 22
+# TOTAL: 22
+# SOURCES: dlc
+HOST-SUFFIX,cityu.hk,CategoryScholarHk
+HOST-SUFFIX,cuhk.hk,CategoryScholarHk
+HOST-SUFFIX,edu.hk,CategoryScholarHk
+HOST-SUFFIX,eduhk.hk,CategoryScholarHk
+HOST-SUFFIX,hkbu.hk,CategoryScholarHk
+HOST-SUFFIX,hku.hk,CategoryScholarHk
+HOST-SUFFIX,hkust.hk,CategoryScholarHk
+HOST-SUFFIX,polyu.hk,CategoryScholarHk
+HOST-SUFFIX,xn--fiq80y.hk,CategoryScholarHk
+HOST-SUFFIX,xn--fiq80y.xn--j6w193g,CategoryScholarHk
+HOST-SUFFIX,xn--fiq80y3xbiwr.hk,CategoryScholarHk
+HOST-SUFFIX,xn--fiq80y3xbiwr.xn--j6w193g,CategoryScholarHk
+HOST-SUFFIX,xn--fiq80y3xbiwrs0kiu9d.hk,CategoryScholarHk
+HOST-SUFFIX,xn--fiq80y3xbiwrs0kiu9d.xn--j6w193g,CategoryScholarHk
+HOST-SUFFIX,xn--pssu7ci2j23mp9ny48b.hk,CategoryScholarHk
+HOST-SUFFIX,xn--pssu7ci2j23mp9ny48b.xn--j6w193g,CategoryScholarHk
+HOST-SUFFIX,xn--pssu7ci3q5oge0ai91q.xn--j6w193g,CategoryScholarHk
+HOST-SUFFIX,xn--pssu7cv61af44b.hk,CategoryScholarHk
+HOST-SUFFIX,xn--pssu7cv61af44b.xn--j6w193g,CategoryScholarHk
+HOST-SUFFIX,xn--pssu7cz8nr8ibkx1e8a.xn--j6w193g,CategoryScholarHk
+HOST-SUFFIX,xn--uis44a.xn--j6w193g,CategoryScholarHk
+HOST-SUFFIX,xn--wcvs22d.xn--j6w193g,CategoryScholarHk

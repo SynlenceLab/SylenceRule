@@ -1,0 +1,13 @@
+# NAME: Zhubajie
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+payload:
+  - DOMAIN-SUFFIX,tianpeng.com
+  - DOMAIN-SUFFIX,zbj.com
+  - DOMAIN-SUFFIX,zbjdev.com
+  - DOMAIN-SUFFIX,zbjimg.com
+  - DOMAIN-SUFFIX,zhubajie.com

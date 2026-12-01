@@ -1,0 +1,19 @@
+# NAME: LineTV
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 5
+# PROCESS-NAME: 1
+# USER-AGENT: 1
+# TOTAL: 10
+# SOURCES: acl4ssr, fork
+payload:
+  - 'd17lx9ucc6k9fc.cloudfront.net'
+  - 'd3pgb93pk7bvxj.cloudfront.net'
+  - 'd3vm9lcxb6xcm4.cloudfront.net'
+  - '+.chocotv.com.tw'
+  - '+.d3c7rimkq79yfu.cloudfront.net'
+  - '+.line-cdn.net'
+  - '+.line-scdn.net'
+  - '+.linetv.tw'

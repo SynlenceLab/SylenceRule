@@ -1,0 +1,24 @@
+# NAME: Thelinuxfoundation
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 1
+# HOST-SUFFIX: 15
+# TOTAL: 16
+# SOURCES: dlc
+HOST,amp.akamaized.net,Thelinuxfoundation
+HOST-SUFFIX,amp.dev,Thelinuxfoundation
+HOST-SUFFIX,ampproject.com,Thelinuxfoundation
+HOST-SUFFIX,ampproject.net,Thelinuxfoundation
+HOST-SUFFIX,ampproject.org,Thelinuxfoundation
+HOST-SUFFIX,electronjs.org,Thelinuxfoundation
+HOST-SUFFIX,jquery.com,Thelinuxfoundation
+HOST-SUFFIX,jquerymobile.com,Thelinuxfoundation
+HOST-SUFFIX,jqueryui.com,Thelinuxfoundation
+HOST-SUFFIX,kernel.org,Thelinuxfoundation
+HOST-SUFFIX,lfai.foundation,Thelinuxfoundation
+HOST-SUFFIX,linux.org,Thelinuxfoundation
+HOST-SUFFIX,linuxfoundation.org,Thelinuxfoundation
+HOST-SUFFIX,mochajs.org,Thelinuxfoundation
+HOST-SUFFIX,nodejs.org,Thelinuxfoundation
+HOST-SUFFIX,openjsf.org,Thelinuxfoundation

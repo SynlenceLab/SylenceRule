@@ -1,0 +1,18 @@
+# NAME: Dji
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc
+payload:
+  - '+.dji.com'
+  - '+.dji.ink'
+  - '+.dji.net'
+  - '+.djicdn.com'
+  - '+.djigate.com'
+  - '+.djiits.com'
+  - '+.djiops.com'
+  - '+.djiservice.org'
+  - '+.robomaster.com'
+  - '+.skypixel.com'

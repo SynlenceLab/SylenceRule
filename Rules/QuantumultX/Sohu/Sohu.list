@@ -1,15 +1,25 @@
 # NAME: Sohu
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:38
-# HOST-SUFFIX: 53
-# TOTAL: 53
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 62
+# TOTAL: 62
+# SOURCES: dlc, fork
+HOST-SUFFIX,17173.com,Sohu
+HOST-SUFFIX,17173cdn.com,Sohu
+HOST-SUFFIX,1y.com,Sohu
+HOST-SUFFIX,1ycdn.com,Sohu
+HOST-SUFFIX,56.com,Sohu
+HOST-SUFFIX,56img.com,Sohu
 HOST-SUFFIX,acoloo.com,Sohu
 HOST-SUFFIX,baokang.com,Sohu
+HOST-SUFFIX,changyou.com,Sohu
+HOST-SUFFIX,cy.com,Sohu
 HOST-SUFFIX,didipai.com,Sohu
 HOST-SUFFIX,dm518.cn,Sohu
 HOST-SUFFIX,domeos.cn,Sohu
 HOST-SUFFIX,domeos.com.cn,Sohu
+HOST-SUFFIX,focus-img.cn,Sohu
 HOST-SUFFIX,focus.cn,Sohu
 HOST-SUFFIX,gfeel.com.cn,Sohu
 HOST-SUFFIX,ggoplay.com,Sohu
@@ -20,9 +30,9 @@ HOST-SUFFIX,hixiaoe.com,Sohu
 HOST-SUFFIX,imancheng.cn,Sohu
 HOST-SUFFIX,itc.cn,Sohu
 HOST-SUFFIX,itc.com.cn,Sohu
-HOST-SUFFIX,k.sohu,Sohu
-HOST-SUFFIX,m.sohu,Sohu
+HOST-SUFFIX,kuaizhan.com,Sohu
 HOST-SUFFIX,pinyin.cn,Sohu
+HOST-SUFFIX,playcool.com,Sohu
 HOST-SUFFIX,qd.ink,Sohu
 HOST-SUFFIX,sg.cn,Sohu
 HOST-SUFFIX,sgyeyou.com,Sohu
@@ -35,6 +45,7 @@ HOST-SUFFIX,sogou.com,Sohu
 HOST-SUFFIX,sogou.com.cn,Sohu
 HOST-SUFFIX,sogou.net,Sohu
 HOST-SUFFIX,sogoucdn.com,Sohu
+HOST-SUFFIX,sohu,Sohu
 HOST-SUFFIX,sohu-inc.com,Sohu
 HOST-SUFFIX,sohu.cn,Sohu
 HOST-SUFFIX,sohu.com,Sohu
@@ -48,12 +59,11 @@ HOST-SUFFIX,sohusce.com,Sohu
 HOST-SUFFIX,soso.com,Sohu
 HOST-SUFFIX,soso.com.cn,Sohu
 HOST-SUFFIX,sososnap.com,Sohu
-HOST-SUFFIX,t.sohu,Sohu
 HOST-SUFFIX,teemo.cn,Sohu
-HOST-SUFFIX,tv.sohu,Sohu
-HOST-SUFFIX,v.sohu,Sohu
 HOST-SUFFIX,wowenwen.com,Sohu
 HOST-SUFFIX,xinyan.cn,Sohu
+HOST-SUFFIX,yeyou.com,Sohu
+HOST-SUFFIX,yeyoucdn.com,Sohu
 HOST-SUFFIX,yeyousg.com,Sohu
 HOST-SUFFIX,yidianliulan.cn,Sohu
 HOST-SUFFIX,yidianliulan.com,Sohu

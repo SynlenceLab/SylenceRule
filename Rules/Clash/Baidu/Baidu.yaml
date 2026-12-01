@@ -1,9 +1,10 @@
 # NAME: Baidu
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:01
-# DOMAIN-SUFFIX: 251
-# TOTAL: 251
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 273
+# TOTAL: 273
+# SOURCES: acl4ssr, dlc, fork
 payload:
   - DOMAIN-SUFFIX,17swan.com
   - DOMAIN-SUFFIX,37swan.com
@@ -14,11 +15,13 @@ payload:
   - DOMAIN-SUFFIX,aipage.com
   - DOMAIN-SUFFIX,aiqicha.cn
   - DOMAIN-SUFFIX,aiqicha.com
+  - DOMAIN-SUFFIX,antpcdn.com
   - DOMAIN-SUFFIX,apollo-platform.com
   - DOMAIN-SUFFIX,apollo-share.com
   - DOMAIN-SUFFIX,apollo.auto
   - DOMAIN-SUFFIX,baeapps.com
   - DOMAIN-SUFFIX,baetyl.tech
+  - DOMAIN-SUFFIX,baidu
   - DOMAIN-SUFFIX,baidu-1img.cn
   - DOMAIN-SUFFIX,baidu-2img.cn
   - DOMAIN-SUFFIX,baidu-3img.cn
@@ -118,6 +121,7 @@ payload:
   - DOMAIN-SUFFIX,cloud-control.top
   - DOMAIN-SUFFIX,clouda.com
   - DOMAIN-SUFFIX,cloudajs.org
+  - DOMAIN-SUFFIX,combofin.com
   - DOMAIN-SUFFIX,content4ads.com
   - DOMAIN-SUFFIX,daoru.in
   - DOMAIN-SUFFIX,data-schema.org.cn
@@ -140,9 +144,23 @@ payload:
   - DOMAIN-SUFFIX,dushifen.com
   - DOMAIN-SUFFIX,duurl.cn
   - DOMAIN-SUFFIX,duxiaomai.net
+  - DOMAIN-SUFFIX,duxiaoman-int.com
+  - DOMAIN-SUFFIX,duxiaoman.com
+  - DOMAIN-SUFFIX,duxiaomanfintech.com
+  - DOMAIN-SUFFIX,duxiaomanfund.com
+  - DOMAIN-SUFFIX,duxiaomantech.com
   - DOMAIN-SUFFIX,duxuetang.cn
   - DOMAIN-SUFFIX,duxuetang.com
   - DOMAIN-SUFFIX,dwz.cn
+  - DOMAIN-SUFFIX,dxm-cdn.com
+  - DOMAIN-SUFFIX,dxm-int.com
+  - DOMAIN-SUFFIX,dxmbaoxian.com
+  - DOMAIN-SUFFIX,dxmjinr.com
+  - DOMAIN-SUFFIX,dxmlcf.com
+  - DOMAIN-SUFFIX,dxmlcfintech.com
+  - DOMAIN-SUFFIX,dxmpay.com
+  - DOMAIN-SUFFIX,dxmstatic.com
+  - DOMAIN-SUFFIX,dxmyqh.com
   - DOMAIN-SUFFIX,estrongs.com
   - DOMAIN-SUFFIX,eyoubaidu.com
   - DOMAIN-SUFFIX,fhldns.cn
@@ -170,6 +188,7 @@ payload:
   - DOMAIN-SUFFIX,jomodns.cn
   - DOMAIN-SUFFIX,jomodns.com
   - DOMAIN-SUFFIX,jomodns.net
+  - DOMAIN-SUFFIX,jomoxc.com
   - DOMAIN-SUFFIX,jpaas.cn
   - DOMAIN-SUFFIX,kanduoduo.com.cn
   - DOMAIN-SUFFIX,lasmasas.com
@@ -193,9 +212,11 @@ payload:
   - DOMAIN-SUFFIX,openrasp.org
   - DOMAIN-SUFFIX,openrasp.org.cn
   - DOMAIN-SUFFIX,paddlepaddle.org.cn
+  - DOMAIN-SUFFIX,paydxm.com
   - DOMAIN-SUFFIX,popincdn.com
   - DOMAIN-SUFFIX,pubbcsapp.com
   - DOMAIN-SUFFIX,qianqian.com
+  - DOMAIN-SUFFIX,quyaoya.com
   - DOMAIN-SUFFIX,qxllq.com
   - DOMAIN-SUFFIX,sanguows.com
   - DOMAIN-SUFFIX,searchcraft.cn
@@ -219,6 +240,7 @@ payload:
   - DOMAIN-SUFFIX,wenku.in
   - DOMAIN-SUFFIX,wshifen.com
   - DOMAIN-SUFFIX,wssanguo.com
+  - DOMAIN-SUFFIX,xdrtc.com
   - DOMAIN-SUFFIX,xianfae.com
   - DOMAIN-SUFFIX,xiaodutv.cn
   - DOMAIN-SUFFIX,xiaodutv.com
@@ -238,6 +260,7 @@ payload:
   - DOMAIN-SUFFIX,yjs-cdn8.com
   - DOMAIN-SUFFIX,yjs-cdn9.com
   - DOMAIN-SUFFIX,yjsops.com
+  - DOMAIN-SUFFIX,yoojia.com
   - DOMAIN-SUFFIX,youyou.com
   - DOMAIN-SUFFIX,youyou001.com
   - DOMAIN-SUFFIX,yunjiasu-cdn-dnssec.net

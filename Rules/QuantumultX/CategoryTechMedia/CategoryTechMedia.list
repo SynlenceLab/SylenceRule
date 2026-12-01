@@ -1,0 +1,33 @@
+# NAME: CategoryTechMedia
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 26
+# TOTAL: 26
+# SOURCES: dlc
+HOST-SUFFIX,9to5google.com,CategoryTechMedia
+HOST-SUFFIX,9to5mac.com,CategoryTechMedia
+HOST-SUFFIX,9to5terminal.com,CategoryTechMedia
+HOST-SUFFIX,9to5toys.com,CategoryTechMedia
+HOST-SUFFIX,androidauthority.com,CategoryTechMedia
+HOST-SUFFIX,androidpolice.com,CategoryTechMedia
+HOST-SUFFIX,appleinsider.com,CategoryTechMedia
+HOST-SUFFIX,digitaltrends.com,CategoryTechMedia
+HOST-SUFFIX,dronedj.com,CategoryTechMedia
+HOST-SUFFIX,electrek.co,CategoryTechMedia
+HOST-SUFFIX,engadget.com,CategoryTechMedia
+HOST-SUFFIX,macrumors.com,CategoryTechMedia
+HOST-SUFFIX,slashdot.org,CategoryTechMedia
+HOST-SUFFIX,spaceexplored.com,CategoryTechMedia
+HOST-SUFFIX,startupschool.org,CategoryTechMedia
+HOST-SUFFIX,technews.tw,CategoryTechMedia
+HOST-SUFFIX,techradar.com,CategoryTechMedia
+HOST-SUFFIX,techspot.com,CategoryTechMedia
+HOST-SUFFIX,thetype.cloud,CategoryTechMedia
+HOST-SUFFIX,thetype.com,CategoryTechMedia
+HOST-SUFFIX,theverge.com,CategoryTechMedia
+HOST-SUFFIX,tomsguide.com,CategoryTechMedia
+HOST-SUFFIX,typeisbeautiful.com,CategoryTechMedia
+HOST-SUFFIX,ycombinator.com,CategoryTechMedia
+HOST-SUFFIX,zdnet.com,CategoryTechMedia
+HOST-SUFFIX,zdnet.redvideo.io,CategoryTechMedia

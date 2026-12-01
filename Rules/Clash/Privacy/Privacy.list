@@ -1,31 +1,12 @@
 # NAME: Privacy
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-12-08 02:06:17
-# DOMAIN: 19
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # DOMAIN-KEYWORD: 9
-# DOMAIN-SUFFIX: 39897
+# DOMAIN-SUFFIX: 39916
 # IP-CIDR: 11
 # TOTAL: 39936
-DOMAIN,hmma.baidu.com
-DOMAIN,ios-pclog.i4.cn
-DOMAIN,js.users.51.la
-DOMAIN,mc.51.la
-DOMAIN,o33249.ingest.sentry.io
-DOMAIN,opencloud.wostore.cn
-DOMAIN,p1-play.edge4k.com
-DOMAIN,p1-play.kgslb.com
-DOMAIN,p2-play.edge4k.com
-DOMAIN,play.kakao.com
-DOMAIN,safebrowsing.googleapis.com
-DOMAIN,safebrowsing.urlsec.qq.com
-DOMAIN,track.58.com
-DOMAIN,track.tenjin.com
-DOMAIN,track.tenjin.io
-DOMAIN,tracking.intl.miui.com
-DOMAIN,tracklog.58.com
-DOMAIN,wc.51.la
-DOMAIN,zgsdk.zhugeio.com
+# SOURCES: fork
 DOMAIN-SUFFIX,0.myikas.com
 DOMAIN-SUFFIX,0.net.easyjet.com
 DOMAIN-SUFFIX,00px.net
@@ -14246,6 +14227,7 @@ DOMAIN-SUFFIX,hmg.wiwo.de
 DOMAIN-SUFFIX,hmgnjf.autoscout24.it
 DOMAIN-SUFFIX,hmjyvj.glamira.it
 DOMAIN-SUFFIX,hmlvxk.julian-fashion.com
+DOMAIN-SUFFIX,hmma.baidu.com
 DOMAIN-SUFFIX,hmoctt.leboutique.com
 DOMAIN-SUFFIX,hmpfja.up-t.jp
 DOMAIN-SUFFIX,hmvbmf.vidaxl.es
@@ -16127,6 +16109,7 @@ DOMAIN-SUFFIX,ioovmg.flexicar.es
 DOMAIN-SUFFIX,ioovrf.coen.co.jp
 DOMAIN-SUFFIX,iopqct.drogasil.com.br
 DOMAIN-SUFFIX,iopxiu.wingly.io
+DOMAIN-SUFFIX,ios-pclog.i4.cn
 DOMAIN-SUFFIX,ios.asktagapp.com
 DOMAIN-SUFFIX,iot-business.vodafone.com
 DOMAIN-SUFFIX,iot.informaengage.com
@@ -16489,6 +16472,7 @@ DOMAIN-SUFFIX,jrucbb.guestreservations.com
 DOMAIN-SUFFIX,jrxrit.europcar.de
 DOMAIN-SUFFIX,jrzgcz.ciociariaoggi.it
 DOMAIN-SUFFIX,jrzgcz.latinaoggi.eu
+DOMAIN-SUFFIX,js.users.51.la
 DOMAIN-SUFFIX,js.verisoul.ai
 DOMAIN-SUFFIX,jscoinminer.com
 DOMAIN-SUFFIX,jshkyh.29cm.co.kr
@@ -20150,6 +20134,7 @@ DOMAIN-SUFFIX,mbox5.offermatica.com
 DOMAIN-SUFFIX,mbox9.offermatica.com
 DOMAIN-SUFFIX,mbox9e.offermatica.com
 DOMAIN-SUFFIX,mbs.modernbuilderssupply.com
+DOMAIN-SUFFIX,mc.51.la
 DOMAIN-SUFFIX,mc.webvisor.com
 DOMAIN-SUFFIX,mc.webvisor.org
 DOMAIN-SUFFIX,mc.yandex.com
@@ -22812,6 +22797,7 @@ DOMAIN-SUFFIX,o.xbox.com
 DOMAIN-SUFFIX,o1ych4jb.com
 DOMAIN-SUFFIX,o2.ikontwerpflyers.nl
 DOMAIN-SUFFIX,o2de.mno.link
+DOMAIN-SUFFIX,o33249.ingest.sentry.io
 DOMAIN-SUFFIX,o398.trumbulltimes.com
 DOMAIN-SUFFIX,o3gxzoewxl1x.cp.zomro.com
 DOMAIN-SUFFIX,o68c.sfr.fr
@@ -23236,6 +23222,7 @@ DOMAIN-SUFFIX,open.ticketbro.com
 DOMAIN-SUFFIX,open.trakks.com
 DOMAIN-SUFFIX,open.uzitapp.com
 DOMAIN-SUFFIX,open.wynk.in
+DOMAIN-SUFFIX,opencloud.wostore.cn
 DOMAIN-SUFFIX,openshop.m-shop.me
 DOMAIN-SUFFIX,oph7o.montecarlosbm-corporate.com
 DOMAIN-SUFFIX,ophan.theguardian.com
@@ -23458,10 +23445,13 @@ DOMAIN-SUFFIX,p01.sc.origins.en25.com
 DOMAIN-SUFFIX,p03.sc.origins.en25.com
 DOMAIN-SUFFIX,p04.sc.origins.en25.com
 DOMAIN-SUFFIX,p06.sc.origins.en25.com
+DOMAIN-SUFFIX,p1-play.edge4k.com
+DOMAIN-SUFFIX,p1-play.kgslb.com
 DOMAIN-SUFFIX,p1.danskebank.co.uk
 DOMAIN-SUFFIX,p1.danskebank.dk
 DOMAIN-SUFFIX,p1.danskebank.ie
 DOMAIN-SUFFIX,p16-tiktokcdn-com.akamaized.net.iberostar.com
+DOMAIN-SUFFIX,p2-play.edge4k.com
 DOMAIN-SUFFIX,p2.danskebank.co.uk
 DOMAIN-SUFFIX,p2.danskebank.dk
 DOMAIN-SUFFIX,p2.danskebank.fi
@@ -24033,6 +24023,7 @@ DOMAIN-SUFFIX,play.fanslide.com
 DOMAIN-SUFFIX,play.goldplay.me
 DOMAIN-SUFFIX,play.jdb888.club
 DOMAIN-SUFFIX,play.journey8.com
+DOMAIN-SUFFIX,play.kakao.com
 DOMAIN-SUFFIX,play.maxgame.store
 DOMAIN-SUFFIX,play.nekobot.vip
 DOMAIN-SUFFIX,play.rheo.tv
@@ -25680,6 +25671,8 @@ DOMAIN-SUFFIX,sadobemetrics.la-z-boy.com
 DOMAIN-SUFFIX,saec-metrics.base.be
 DOMAIN-SUFFIX,saec-metrics.telenet.be
 DOMAIN-SUFFIX,saegissolutions.actonservice.com
+DOMAIN-SUFFIX,safebrowsing.googleapis.com
+DOMAIN-SUFFIX,safebrowsing.urlsec.qq.com
 DOMAIN-SUFFIX,safepass.citizen.com
 DOMAIN-SUFFIX,safetravelsapp.progressive.com
 DOMAIN-SUFFIX,safety.west.com
@@ -35461,6 +35454,7 @@ DOMAIN-SUFFIX,track-test.workframe.com
 DOMAIN-SUFFIX,track-v4.ipadpresence.com
 DOMAIN-SUFFIX,track-visit.monday.com
 DOMAIN-SUFFIX,track.360playvid.info
+DOMAIN-SUFFIX,track.58.com
 DOMAIN-SUFFIX,track.91app.io
 DOMAIN-SUFFIX,track.abrdn.com
 DOMAIN-SUFFIX,track.abrdnacp.com
@@ -35636,6 +35630,8 @@ DOMAIN-SUFFIX,track.strife.com
 DOMAIN-SUFFIX,track.sunmedia.tv
 DOMAIN-SUFFIX,track.tappx.com
 DOMAIN-SUFFIX,track.td3x.com
+DOMAIN-SUFFIX,track.tenjin.com
+DOMAIN-SUFFIX,track.tenjin.io
 DOMAIN-SUFFIX,track.tesiteca.it
 DOMAIN-SUFFIX,track.thebase.in
 DOMAIN-SUFFIX,track.thesaurus.com
@@ -36039,6 +36035,7 @@ DOMAIN-SUFFIX,tracking.innovamarketinsights.com
 DOMAIN-SUFFIX,tracking.insead.edu
 DOMAIN-SUFFIX,tracking.insperity.com
 DOMAIN-SUFFIX,tracking.intentsify.io
+DOMAIN-SUFFIX,tracking.intl.miui.com
 DOMAIN-SUFFIX,tracking.janssenmed.cz
 DOMAIN-SUFFIX,tracking.janssenmed.ro
 DOMAIN-SUFFIX,tracking.janssenmed.sk
@@ -36432,6 +36429,7 @@ DOMAIN-SUFFIX,trackingssl.homeras.be
 DOMAIN-SUFFIX,trackingssl.vivay-broker.be
 DOMAIN-SUFFIX,trackingssl.yongo.be
 DOMAIN-SUFFIX,trackla.stackla.com
+DOMAIN-SUFFIX,tracklog.58.com
 DOMAIN-SUFFIX,trackmarketing.staubli.com
 DOMAIN-SUFFIX,trackr.vivenu.com
 DOMAIN-SUFFIX,tracks.arubamediamarketing.it
@@ -38142,6 +38140,7 @@ DOMAIN-SUFFIX,wbtrkk.teufelaudio.fr
 DOMAIN-SUFFIX,wbtrkk.teufelaudio.it
 DOMAIN-SUFFIX,wbtrkk.teufelaudio.nl
 DOMAIN-SUFFIX,wbtrkk.teufelaudio.pl
+DOMAIN-SUFFIX,wc.51.la
 DOMAIN-SUFFIX,wchjfv.apartmenttherapy.com
 DOMAIN-SUFFIX,wco.crownpeak.com
 DOMAIN-SUFFIX,wcs.naver.com
@@ -39799,6 +39798,7 @@ DOMAIN-SUFFIX,zftrez.unisportstore.no
 DOMAIN-SUFFIX,zfvdeu.novaconcursos.com.br
 DOMAIN-SUFFIX,zgfilz.propertyfinder.eg
 DOMAIN-SUFFIX,zgqgig.skillbox.ru
+DOMAIN-SUFFIX,zgsdk.zhugeio.com
 DOMAIN-SUFFIX,zgumwv.stepstone.de
 DOMAIN-SUFFIX,zgwxoy.autoscout24.ro
 DOMAIN-SUFFIX,zh-tw.siemensplmevents.com
@@ -39923,23 +39923,23 @@ DOMAIN-SUFFIX,zz.bdstatic.com
 DOMAIN-SUFFIX,zzaoea.costacrociere.it
 DOMAIN-SUFFIX,zzqyxd.smartpozyczka.pl
 DOMAIN-SUFFIX,zzsqqx.shopjapan.co.jp
-DOMAIN-KEYWORD,analytics.
+DOMAIN-KEYWORD,analytics
 DOMAIN-KEYWORD,app-analytics
-DOMAIN-KEYWORD,app-log.
-DOMAIN-KEYWORD,applog.
+DOMAIN-KEYWORD,app-log
+DOMAIN-KEYWORD,applog
 DOMAIN-KEYWORD,fzlm
-DOMAIN-KEYWORD,ios-log.
-DOMAIN-KEYWORD,ioslog.
-DOMAIN-KEYWORD,pc-log.
-DOMAIN-KEYWORD,pclog.
+DOMAIN-KEYWORD,ios-log
+DOMAIN-KEYWORD,ioslog
+DOMAIN-KEYWORD,pc-log
+DOMAIN-KEYWORD,pclog
 IP-CIDR,0.0.0.1/32,no-resolve
-IP-CIDR,109.123.233.251/32,no-resolve
-IP-CIDR,157.148.47.204/32,no-resolve
-IP-CIDR,185.193.38.148/32,no-resolve
-IP-CIDR,219.143.187.136/32,no-resolve
 IP-CIDR,34.215.155.61/32,no-resolve
 IP-CIDR,35.194.26.233/32,no-resolve
 IP-CIDR,35.239.57.233/32,no-resolve
 IP-CIDR,44.228.85.26/32,no-resolve
 IP-CIDR,45.32.105.134/32,no-resolve
 IP-CIDR,77.162.125.199/32,no-resolve
+IP-CIDR,109.123.233.251/32,no-resolve
+IP-CIDR,157.148.47.204/32,no-resolve
+IP-CIDR,185.193.38.148/32,no-resolve
+IP-CIDR,219.143.187.136/32,no-resolve

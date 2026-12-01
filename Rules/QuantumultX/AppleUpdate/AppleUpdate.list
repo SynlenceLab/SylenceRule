@@ -1,0 +1,28 @@
+# NAME: AppleUpdate
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 21
+# TOTAL: 21
+# SOURCES: dlc
+HOST-SUFFIX,appldnld.apple.com,AppleUpdate
+HOST-SUFFIX,configuration.apple.com,AppleUpdate
+HOST-SUFFIX,fcs-keys-pub-prod.cdn-apple.com,AppleUpdate
+HOST-SUFFIX,gdmf-ados.apple.com,AppleUpdate
+HOST-SUFFIX,gdmf.apple.com,AppleUpdate
+HOST-SUFFIX,gg.apple.com,AppleUpdate
+HOST-SUFFIX,gs.apple.com,AppleUpdate
+HOST-SUFFIX,gsra.apple.com,AppleUpdate
+HOST-SUFFIX,ig.apple.com,AppleUpdate
+HOST-SUFFIX,mesu.apple.com,AppleUpdate
+HOST-SUFFIX,oscdn.apple.com,AppleUpdate
+HOST-SUFFIX,osrecovery.apple.com,AppleUpdate
+HOST-SUFFIX,skl.apple.com,AppleUpdate
+HOST-SUFFIX,swcdn.apple.com,AppleUpdate
+HOST-SUFFIX,swdist.apple.com,AppleUpdate
+HOST-SUFFIX,swdownload.apple.com,AppleUpdate
+HOST-SUFFIX,swscan.apple.com,AppleUpdate
+HOST-SUFFIX,updates-http.cdn-apple.com,AppleUpdate
+HOST-SUFFIX,updates.cdn-apple.com,AppleUpdate
+HOST-SUFFIX,wkms-public.apple.com,AppleUpdate
+HOST-SUFFIX,xp.apple.com,AppleUpdate

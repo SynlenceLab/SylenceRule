@@ -1,0 +1,21 @@
+# NAME: Nixos
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 1
+# HOST-SUFFIX: 12
+# TOTAL: 13
+# SOURCES: dlc
+HOST,nix-community.github.io,Nixos
+HOST-SUFFIX,builtwithnix.org,Nixos
+HOST-SUFFIX,cachix.org,Nixos
+HOST-SUFFIX,mynixos.com,Nixos
+HOST-SUFFIX,nix-community.org,Nixos
+HOST-SUFFIX,nix.dev,Nixos
+HOST-SUFFIX,nix.store,Nixos
+HOST-SUFFIX,nixcon.org,Nixos
+HOST-SUFFIX,nixcon2017.org,Nixos
+HOST-SUFFIX,nixlang.com,Nixos
+HOST-SUFFIX,nixos.org,Nixos
+HOST-SUFFIX,nixos.wiki,Nixos
+HOST-SUFFIX,nixpkgs.org,Nixos

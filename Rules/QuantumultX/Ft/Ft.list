@@ -1,0 +1,29 @@
+# NAME: Ft
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 22
+# TOTAL: 22
+# SOURCES: dlc
+HOST-SUFFIX,agendaweek.com,Ft
+HOST-SUFFIX,excedo.com,Ft
+HOST-SUFFIX,exec-appointments.com,Ft
+HOST-SUFFIX,fdiintelligence.com,Ft
+HOST-SUFFIX,financialadvisoriq.com,Ft
+HOST-SUFFIX,ft.com,Ft
+HOST-SUFFIX,ftadviser.com,Ft
+HOST-SUFFIX,ftchinese.com,Ft
+HOST-SUFFIX,ftiecla.com,Ft
+HOST-SUFFIX,fundfire.com,Ft
+HOST-SUFFIX,gisplanning.com,Ft
+HOST-SUFFIX,globalriskregulator.com,Ft
+HOST-SUFFIX,ignites.com,Ft
+HOST-SUFFIX,ignitesasia.com,Ft
+HOST-SUFFIX,igniteseurope.com,Ft
+HOST-SUFFIX,investorschronicle.co.uk,Ft
+HOST-SUFFIX,mandatewire.com,Ft
+HOST-SUFFIX,pensions-expert.com,Ft
+HOST-SUFFIX,pwmnet.com,Ft
+HOST-SUFFIX,thebanker.com,Ft
+HOST-SUFFIX,thebankerdatabase.com,Ft
+HOST-SUFFIX,thenextweb.com,Ft

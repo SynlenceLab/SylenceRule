@@ -1,0 +1,14 @@
+# NAME: Cern
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+HOST-SUFFIX,ams02.space,Cern
+HOST-SUFFIX,cern,Cern
+HOST-SUFFIX,cern.ch,Cern
+HOST-SUFFIX,cixp.net,Cern
+HOST-SUFFIX,dotcernpilot.info,Cern
+HOST-SUFFIX,ippog.org,Cern
+HOST-SUFFIX,linearcollider.org,Cern

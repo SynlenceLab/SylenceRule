@@ -1,0 +1,20 @@
+# NAME: Pixiv
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: acl4ssr, dlc, fork
+payload:
+  - '+.ads-pixiv.net'
+  - '+.booth.pm'
+  - '+.fanbox.cc'
+  - '+.pixiv-recommend.net'
+  - '+.pixiv.cat'
+  - '+.pixiv.co.jp'
+  - '+.pixiv.help'
+  - '+.pixiv.me'
+  - '+.pixiv.net'
+  - '+.pixiv.org'
+  - '+.pixivision.net'
+  - '+.pximg.net'

@@ -1,0 +1,10 @@
+# NAME: Mgtvtv
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 3
+# TOTAL: 3
+# SOURCES: acl4ssr
+HOST-SUFFIX,hitv.com,Mgtvtv
+HOST-SUFFIX,hunantv.com,Mgtvtv
+HOST-SUFFIX,mgtv.com,Mgtvtv

@@ -1,0 +1,13 @@
+# NAME: Patreon
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 3
+# TOTAL: 4
+# SOURCES: dlc, fork
+payload:
+  - 'live-patreon-marketing.pantheonsite.io'
+  - '+.patreon.com'
+  - '+.patreoncommunity.com'
+  - '+.patreonusercontent.com'

@@ -1,0 +1,11 @@
+# NAME: Nudevista
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+HOST-SUFFIX,nudevista.com,Nudevista
+HOST-SUFFIX,nudevista.es,Nudevista
+HOST-SUFFIX,nudevista.net,Nudevista
+HOST-SUFFIX,nudevista.vip,Nudevista

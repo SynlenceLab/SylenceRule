@@ -1,0 +1,18 @@
+# NAME: Bilibilihmt
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 3
+# IP-CIDR: 12
+# TOTAL: 20
+# SOURCES: acl4ssr
+payload:
+  - 'p-bstarstatic.akamaized.net'
+  - 'p.bstarstatic.com'
+  - 'upos-bstar-mirrorakam.akamaized.net'
+  - 'upos-bstar1-mirrorakam.akamaized.net'
+  - 'upos-hz-mirrorakam.akamaized.net'
+  - '+.acgvideo.com'
+  - '+.bilibili.com'
+  - '+.bilibili.tv'

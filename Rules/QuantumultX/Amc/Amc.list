@@ -1,0 +1,12 @@
+# NAME: Amc
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+HOST-SUFFIX,amc.com,Amc
+HOST-SUFFIX,amcn.com,Amc
+HOST-SUFFIX,amcnetworks.com,Amc
+HOST-SUFFIX,amcplus.com,Amc
+HOST-SUFFIX,e5a6ae085b6c43020dea230eb0c0ecc33a188227507da97b8ecc05eb8beace6.us-east-1.prod.service.minerva.devices.a2z.com,Amc

@@ -1,0 +1,13 @@
+# NAME: Hisense
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+HOST-SUFFIX,hisense-home.com,Hisense
+HOST-SUFFIX,hisense.com,Hisense
+HOST-SUFFIX,hisensehitachi.com,Hisense
+HOST-SUFFIX,hisensekf.com,Hisense
+HOST-SUFFIX,hismarttv.com,Hisense
+HOST-SUFFIX,juhaokan.org,Hisense

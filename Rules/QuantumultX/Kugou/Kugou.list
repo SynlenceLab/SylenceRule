@@ -1,0 +1,23 @@
+# NAME: Kugou
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: dlc
+HOST-SUFFIX,fanxingliveshow.com,Kugou
+HOST-SUFFIX,kgimg.com,Kugou
+HOST-SUFFIX,kglink.cn,Kugou
+HOST-SUFFIX,ktv.com,Kugou
+HOST-SUFFIX,kugoo.com,Kugou
+HOST-SUFFIX,kugou.com,Kugou
+HOST-SUFFIX,kugou.net,Kugou
+HOST-SUFFIX,kugouaudio.com,Kugou
+HOST-SUFFIX,kugouipv6.com,Kugou
+HOST-SUFFIX,kugoukid.com,Kugou
+HOST-SUFFIX,kugouliveshow.com,Kugou
+HOST-SUFFIX,kugouringtone.com,Kugou
+HOST-SUFFIX,kugousenior.com,Kugou
+HOST-SUFFIX,kugoustore.com,Kugou
+HOST-SUFFIX,kugouvoice.com,Kugou
+HOST-SUFFIX,kugouyouth.com,Kugou

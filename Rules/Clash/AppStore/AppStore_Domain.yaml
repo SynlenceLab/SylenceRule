@@ -1,0 +1,10 @@
+# NAME: AppStore
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 2
+# TOTAL: 2
+# SOURCES: fork
+payload:
+  - 'apps.apple.com'
+  - 'itunes.apple.com'

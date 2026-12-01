@@ -1,0 +1,17 @@
+# NAME: Mdn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 1
+# HOST-SUFFIX: 8
+# TOTAL: 9
+# SOURCES: dlc
+HOST,mdn.mozillademos.org,Mdn
+HOST-SUFFIX,developer.allizom.org,Mdn
+HOST-SUFFIX,developer.mozilla.org,Mdn
+HOST-SUFFIX,mdn.allizom.net,Mdn
+HOST-SUFFIX,mdn.dev,Mdn
+HOST-SUFFIX,mdn.mozilla.net,Mdn
+HOST-SUFFIX,mdn.mozit.cloud,Mdn
+HOST-SUFFIX,mdnplay.dev,Mdn
+HOST-SUFFIX,mdnyalp.dev,Mdn

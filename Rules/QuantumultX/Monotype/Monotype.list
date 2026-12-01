@@ -1,0 +1,22 @@
+# NAME: Monotype
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 1
+# HOST-SUFFIX: 13
+# TOTAL: 14
+# SOURCES: dlc
+HOST,fontshop-prod-responsive-images.s3.amazonaws.com,Monotype
+HOST-SUFFIX,bitstream.com,Monotype
+HOST-SUFFIX,fontbook.com,Monotype
+HOST-SUFFIX,fontexplorerx.com,Monotype
+HOST-SUFFIX,fonts.com,Monotype
+HOST-SUFFIX,fonts.net,Monotype
+HOST-SUFFIX,fontshop.com,Monotype
+HOST-SUFFIX,fstopimages.com,Monotype
+HOST-SUFFIX,itcfonts.com,Monotype
+HOST-SUFFIX,linotype.com,Monotype
+HOST-SUFFIX,monotype.com,Monotype
+HOST-SUFFIX,monotypeimaging.com,Monotype
+HOST-SUFFIX,myfonts.com,Monotype
+HOST-SUFFIX,myfonts.net,Monotype

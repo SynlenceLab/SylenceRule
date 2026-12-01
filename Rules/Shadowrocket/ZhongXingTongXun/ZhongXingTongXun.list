@@ -1,9 +1,10 @@
 # NAME: ZhongXingTongXun
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:54
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # DOMAIN-SUFFIX: 20
 # TOTAL: 20
+# SOURCES: fork
 DOMAIN-SUFFIX,3gcare.cn
 DOMAIN-SUFFIX,nubia.cc
 DOMAIN-SUFFIX,nubia.cn

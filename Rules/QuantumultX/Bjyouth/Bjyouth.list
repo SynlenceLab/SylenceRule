@@ -1,0 +1,11 @@
+# NAME: Bjyouth
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+HOST-SUFFIX,bjyouth.gov.cn,Bjyouth
+HOST-SUFFIX,bjyouth.net,Bjyouth
+HOST-SUFFIX,sqqnh.cn,Bjyouth
+HOST-SUFFIX,sqqnh.org,Bjyouth

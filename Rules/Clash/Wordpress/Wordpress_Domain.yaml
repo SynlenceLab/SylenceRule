@@ -1,0 +1,18 @@
+# NAME: Wordpress
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc, fork
+payload:
+  - '+.videopress.com'
+  - '+.w.org'
+  - '+.wordcamp.org'
+  - '+.wordpress.com'
+  - '+.wordpress.net'
+  - '+.wordpress.org'
+  - '+.wordpress.tv'
+  - '+.wp-themes.com'
+  - '+.wp.com'
+  - '+.wpvip.com'

@@ -1,0 +1,20 @@
+# NAME: Origin
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 6
+# TOTAL: 11
+# SOURCES: acl4ssr, dlc, fork
+payload:
+  - 'cloudsync-prod.s3.amazonaws.com'
+  - 'eaasserts-a.akamaihd.net'
+  - 'origin-a.akamaihd.net'
+  - 'originasserts.akamaized.net'
+  - 'rtm.tnt-ea.com'
+  - '+.dawngate.com'
+  - '+.ea.com'
+  - '+.eastore.com'
+  - '+.lordofultima.com'
+  - '+.origin.com'
+  - '+.origin.tv'

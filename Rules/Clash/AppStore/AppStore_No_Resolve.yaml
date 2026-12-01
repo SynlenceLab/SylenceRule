@@ -1,9 +1,10 @@
 # NAME: AppStore
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:15:10
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # DOMAIN: 2
 # TOTAL: 2
+# SOURCES: fork
 payload:
   - DOMAIN,apps.apple.com
   - DOMAIN,itunes.apple.com

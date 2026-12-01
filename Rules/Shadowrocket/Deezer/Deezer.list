@@ -1,10 +1,11 @@
 # NAME: Deezer
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:16:57
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # DOMAIN-SUFFIX: 2
 # USER-AGENT: 1
 # TOTAL: 3
+# SOURCES: acl4ssr, dlc, fork
 DOMAIN-SUFFIX,deezer.com
 DOMAIN-SUFFIX,dzcdn.net
 USER-AGENT,Deezer*

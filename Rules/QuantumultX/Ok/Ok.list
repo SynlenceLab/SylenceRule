@@ -1,0 +1,27 @@
+# NAME: Ok
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 2
+# HOST-SUFFIX: 17
+# TOTAL: 19
+# SOURCES: dlc
+HOST,st-ok-pts.cdn-vk.ru,Ok
+HOST,st-ok.cdn-vk.ru,Ok
+HOST-SUFFIX,apiok.ru,Ok
+HOST-SUFFIX,insideok.ru,Ok
+HOST-SUFFIX,odkl.ru,Ok
+HOST-SUFFIX,odnoklasniki.by,Ok
+HOST-SUFFIX,odnoklasniki.ua,Ok
+HOST-SUFFIX,odnoklassniki.am,Ok
+HOST-SUFFIX,odnoklassniki.by,Ok
+HOST-SUFFIX,odnoklassniki.co.ee,Ok
+HOST-SUFFIX,odnoklassniki.eu,Ok
+HOST-SUFFIX,odnoklassniki.lv,Ok
+HOST-SUFFIX,odnoklassniki.ru,Ok
+HOST-SUFFIX,odnoklassniki.tj,Ok
+HOST-SUFFIX,ok.me,Ok
+HOST-SUFFIX,ok.ru,Ok
+HOST-SUFFIX,okcdn.ru,Ok
+HOST-SUFFIX,okl.lt,Ok
+HOST-SUFFIX,oktech.ru,Ok

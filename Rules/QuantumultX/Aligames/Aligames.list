@@ -1,0 +1,12 @@
+# NAME: Aligames
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+HOST-SUFFIX,9game.cn,Aligames
+HOST-SUFFIX,aligames.com,Aligames
+HOST-SUFFIX,jiaoyimao.cn,Aligames
+HOST-SUFFIX,jiaoyimao.com,Aligames
+HOST-SUFFIX,lingxigames.com,Aligames

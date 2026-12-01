@@ -1,0 +1,9 @@
+# NAME: FO
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 25
+# IP-CIDR6: 70
+# TOTAL: 95
+# SOURCES: geoip
+payload:

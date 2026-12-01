@@ -1,0 +1,17 @@
+# NAME: HunanTV
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 8
+# USER-AGENT: 1
+# TOTAL: 9
+# SOURCES: dlc, fork
+payload:
+  - '+.hifuntv.com'
+  - '+.hitv.com'
+  - '+.hnbntv.com'
+  - '+.hunaniptv.com'
+  - '+.hunantv.com'
+  - '+.imgo.tv'
+  - '+.mgtv.com'
+  - '+.tazai.com'

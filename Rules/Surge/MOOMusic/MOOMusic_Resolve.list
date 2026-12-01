@@ -1,0 +1,9 @@
+# NAME: MOOMusic
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# USER-AGENT: 2
+# TOTAL: 2
+# SOURCES: fork
+USER-AGENT,TencentMidasConnect*
+USER-AGENT,TencentMidasConnect*,MOOMusic

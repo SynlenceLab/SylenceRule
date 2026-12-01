@@ -1,9 +1,10 @@
 # NAME: ZhangYue
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:40
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # DOMAIN-SUFFIX: 26
 # TOTAL: 26
+# SOURCES: fork
 DOMAIN-SUFFIX,corp3g.cn
 DOMAIN-SUFFIX,ireader.com
 DOMAIN-SUFFIX,ireader.com.cn

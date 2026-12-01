@@ -1,0 +1,16 @@
+# NAME: Eset
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 2
+# HOST-SUFFIX: 6
+# TOTAL: 8
+# SOURCES: dlc
+HOST,epc-de-agent-proxy.germanywestcentral.cloudapp.azure.com,Eset
+HOST,eset-prod-ca48648d0ce7cadf.elb.eu-central-1.amazonaws.com,Eset
+HOST-SUFFIX,e5.sk,Eset
+HOST-SUFFIX,eset.com,Eset
+HOST-SUFFIX,eset.eu,Eset
+HOST-SUFFIX,eset.sk,Eset
+HOST-SUFFIX,eset.systems,Eset
+HOST-SUFFIX,esetsoftware.com,Eset

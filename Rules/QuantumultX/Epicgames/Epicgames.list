@@ -1,0 +1,41 @@
+# NAME: Epicgames
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 30
+# URL-REGEX: 3
+# TOTAL: 33
+# SOURCES: dlc
+HOST-SUFFIX,3lateral.com,Epicgames
+HOST-SUFFIX,artstation.com,Epicgames
+HOST-SUFFIX,artstationmedia.com,Epicgames
+HOST-SUFFIX,battlebreakers.com,Epicgames
+HOST-SUFFIX,capturingreality.com,Epicgames
+HOST-SUFFIX,cubicmotion.com,Epicgames
+HOST-SUFFIX,eac-cdn.com,Epicgames
+HOST-SUFFIX,easy.ac,Epicgames
+HOST-SUFFIX,easyanticheat.net,Epicgames
+HOST-SUFFIX,egdownload.fastly-edge.com,Epicgames
+HOST-SUFFIX,epicgames.com,Epicgames
+HOST-SUFFIX,epicgames.dev,Epicgames
+HOST-SUFFIX,epicgamescdn.com,Epicgames
+HOST-SUFFIX,fab.com,Epicgames
+HOST-SUFFIX,fortnite-vod.akamaized.net,Epicgames
+HOST-SUFFIX,fortnite.com,Epicgames
+HOST-SUFFIX,hyprsense.com,Epicgames
+HOST-SUFFIX,paragon.com,Epicgames
+HOST-SUFFIX,playparagon.com,Epicgames
+HOST-SUFFIX,quixel.com,Epicgames
+HOST-SUFFIX,quixel.se,Epicgames
+HOST-SUFFIX,radgametools.com,Epicgames
+HOST-SUFFIX,realityscan.com,Epicgames
+HOST-SUFFIX,roborecall.com,Epicgames
+HOST-SUFFIX,shadowcomplex.com,Epicgames
+HOST-SUFFIX,sketchfab.com,Epicgames
+HOST-SUFFIX,spyjinx.com,Epicgames
+HOST-SUFFIX,twinmotion.com,Epicgames
+HOST-SUFFIX,unrealengine.com,Epicgames
+HOST-SUFFIX,unrealtournament.com,Epicgames
+URL-REGEX,^https?://cdn\d-epicgames-\d+\.file\.myqcloud\.com(?::\d+)?(?:/|$),Epicgames
+URL-REGEX,^https?://epicgames-download\d-\d+\.file\.myqcloud\.com(?::\d+)?(?:/|$),Epicgames
+URL-REGEX,^https?://epicgames-download\d\.akamaized\.net(?::\d+)?(?:/|$),Epicgames

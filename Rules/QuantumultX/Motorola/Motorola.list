@@ -1,0 +1,32 @@
+# NAME: Motorola
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 25
+# TOTAL: 25
+# SOURCES: dlc
+HOST-SUFFIX,hellomoto.com,Motorola
+HOST-SUFFIX,moto.com,Motorola
+HOST-SUFFIX,motorola.ca,Motorola
+HOST-SUFFIX,motorola.cl,Motorola
+HOST-SUFFIX,motorola.co,Motorola
+HOST-SUFFIX,motorola.co.id,Motorola
+HOST-SUFFIX,motorola.co.jp,Motorola
+HOST-SUFFIX,motorola.co.th,Motorola
+HOST-SUFFIX,motorola.co.uk,Motorola
+HOST-SUFFIX,motorola.com,Motorola
+HOST-SUFFIX,motorola.com.au,Motorola
+HOST-SUFFIX,motorola.com.co,Motorola
+HOST-SUFFIX,motorola.com.pe,Motorola
+HOST-SUFFIX,motorola.com.pr,Motorola
+HOST-SUFFIX,motorola.de,Motorola
+HOST-SUFFIX,motorola.es,Motorola
+HOST-SUFFIX,motorola.fr,Motorola
+HOST-SUFFIX,motorola.gr,Motorola
+HOST-SUFFIX,motorola.in,Motorola
+HOST-SUFFIX,motorola.it,Motorola
+HOST-SUFFIX,motorola.net,Motorola
+HOST-SUFFIX,motorola.vn,Motorola
+HOST-SUFFIX,motorolacareers.com,Motorola
+HOST-SUFFIX,motorolanews.com,Motorola
+HOST-SUFFIX,motorolasolutions.com,Motorola

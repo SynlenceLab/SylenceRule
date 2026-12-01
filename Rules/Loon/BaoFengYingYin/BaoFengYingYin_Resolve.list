@@ -1,0 +1,15 @@
+# NAME: BaoFengYingYin
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: fork
+DOMAIN-SUFFIX,baofeng.com
+DOMAIN-SUFFIX,baofeng.mobi
+DOMAIN-SUFFIX,baofeng.net
+DOMAIN-SUFFIX,baofengtv.com
+DOMAIN-SUFFIX,bfimg.com
+DOMAIN-SUFFIX,bfshow.cn
+DOMAIN-SUFFIX,bjtndao.org
+DOMAIN-SUFFIX,stormshow.cn

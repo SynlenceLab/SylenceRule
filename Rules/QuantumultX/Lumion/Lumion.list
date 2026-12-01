@@ -1,0 +1,13 @@
+# NAME: Lumion
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+HOST-SUFFIX,lumion-la.com,Lumion
+HOST-SUFFIX,lumion.com,Lumion
+HOST-SUFFIX,lumion3d.com.my,Lumion
+HOST-SUFFIX,lumion3d.net,Lumion
+HOST-SUFFIX,lumiontech.net,Lumion
+HOST-SUFFIX,mylumion.com,Lumion

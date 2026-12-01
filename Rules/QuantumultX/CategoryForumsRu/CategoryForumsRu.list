@@ -1,0 +1,18 @@
+# NAME: CategoryForumsRu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc
+HOST-SUFFIX,dtf.ru,CategoryForumsRu
+HOST-SUFFIX,joyreactor.cc,CategoryForumsRu
+HOST-SUFFIX,opennet.dev,CategoryForumsRu
+HOST-SUFFIX,opennet.ru,CategoryForumsRu
+HOST-SUFFIX,pikabu.ru,CategoryForumsRu
+HOST-SUFFIX,prodota.ru,CategoryForumsRu
+HOST-SUFFIX,tischenko.su,CategoryForumsRu
+HOST-SUFFIX,vc.ru,CategoryForumsRu
+HOST-SUFFIX,yap.ru,CategoryForumsRu
+HOST-SUFFIX,yapfiles.ru,CategoryForumsRu
+HOST-SUFFIX,yaplakal.com,CategoryForumsRu

@@ -1,0 +1,8 @@
+# NAME: Netflixip
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 863
+# TOTAL: 863
+# SOURCES: acl4ssr
+payload:

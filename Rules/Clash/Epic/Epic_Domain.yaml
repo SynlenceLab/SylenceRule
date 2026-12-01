@@ -1,0 +1,23 @@
+# NAME: Epic
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 15
+# TOTAL: 15
+# SOURCES: acl4ssr, fork
+payload:
+  - '+.battlebreakers.com'
+  - '+.eac-cdn.com'
+  - '+.easy.ac'
+  - '+.easyanticheat.net'
+  - '+.epicgames.com'
+  - '+.epicgames.dev'
+  - '+.fortnite.com'
+  - '+.helpshift.com'
+  - '+.paragon.com'
+  - '+.playparagon.com'
+  - '+.roborecall.com'
+  - '+.shadowcomplex.com'
+  - '+.spyjinx.com'
+  - '+.unrealengine.com'
+  - '+.unrealtournament.com'

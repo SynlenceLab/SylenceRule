@@ -1,0 +1,24 @@
+# NAME: CategoryPaymentIr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 17
+# TOTAL: 17
+# SOURCES: dlc
+HOST-SUFFIX,asanpardakht.com,CategoryPaymentIr
+HOST-SUFFIX,asanpardakht.net,CategoryPaymentIr
+HOST-SUFFIX,behpardakht.com,CategoryPaymentIr
+HOST-SUFFIX,bitbarg.me,CategoryPaymentIr
+HOST-SUFFIX,iranicard.ir,CategoryPaymentIr
+HOST-SUFFIX,mydigipay.com,CategoryPaymentIr
+HOST-SUFFIX,pay.ir,CategoryPaymentIr
+HOST-SUFFIX,payping.ir,CategoryPaymentIr
+HOST-SUFFIX,pec.ir,CategoryPaymentIr
+HOST-SUFFIX,pep.co.ir,CategoryPaymentIr
+HOST-SUFFIX,sadadpsp.ir,CategoryPaymentIr
+HOST-SUFFIX,sep.ir,CategoryPaymentIr
+HOST-SUFFIX,shaparak.ir,CategoryPaymentIr
+HOST-SUFFIX,vandar.app,CategoryPaymentIr
+HOST-SUFFIX,vandar.io,CategoryPaymentIr
+HOST-SUFFIX,weswap.digital,CategoryPaymentIr
+HOST-SUFFIX,zarinpal.com,CategoryPaymentIr

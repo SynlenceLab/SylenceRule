@@ -1,0 +1,27 @@
+# NAME: Kinopub
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 18
+# URL-REGEX: 1
+# TOTAL: 19
+# SOURCES: dlc
+HOST-SUFFIX,ahc.ovh,Kinopub
+HOST-SUFFIX,api.alador.space,Kinopub
+HOST-SUFFIX,cdn-service.space,Kinopub
+HOST-SUFFIX,cdn2cdn.com,Kinopub
+HOST-SUFFIX,cdn2site.com,Kinopub
+HOST-SUFFIX,gfw.ovh,Kinopub
+HOST-SUFFIX,kino.pub,Kinopub
+HOST-SUFFIX,kino.watch,Kinopub
+HOST-SUFFIX,kinopub.online,Kinopub
+HOST-SUFFIX,kpdl.link,Kinopub
+HOST-SUFFIX,m.alador.space,Kinopub
+HOST-SUFFIX,mos-gorsud.co,Kinopub
+HOST-SUFFIX,pushbr.com,Kinopub
+HOST-SUFFIX,smarttvcdn.online,Kinopub
+HOST-SUFFIX,srvkp.com,Kinopub
+HOST-SUFFIX,support-kp.com,Kinopub
+HOST-SUFFIX,teleos.club,Kinopub
+HOST-SUFFIX,tsx.ovh,Kinopub
+URL-REGEX,^https?://[^/:]*(\w+)-static-[0-9]+\.cdntogo\.net(?::\d+)?(?:/|$),Kinopub

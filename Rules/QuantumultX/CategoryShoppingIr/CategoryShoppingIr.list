@@ -1,0 +1,22 @@
+# NAME: CategoryShoppingIr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 15
+# TOTAL: 15
+# SOURCES: dlc
+HOST-SUFFIX,digi-kala.com,CategoryShoppingIr
+HOST-SUFFIX,digikala.com,CategoryShoppingIr
+HOST-SUFFIX,digikalabusiness.com,CategoryShoppingIr
+HOST-SUFFIX,digikalajet.com,CategoryShoppingIr
+HOST-SUFFIX,digistyle.com,CategoryShoppingIr
+HOST-SUFFIX,divar.cloud,CategoryShoppingIr
+HOST-SUFFIX,divar.ir,CategoryShoppingIr
+HOST-SUFFIX,divarcdn.com,CategoryShoppingIr
+HOST-SUFFIX,emalls.ir,CategoryShoppingIr
+HOST-SUFFIX,esam.ir,CategoryShoppingIr
+HOST-SUFFIX,janebi.com,CategoryShoppingIr
+HOST-SUFFIX,janebi.ir,CategoryShoppingIr
+HOST-SUFFIX,sheypoor.com,CategoryShoppingIr
+HOST-SUFFIX,torob.com,CategoryShoppingIr
+HOST-SUFFIX,zanbil.ir,CategoryShoppingIr

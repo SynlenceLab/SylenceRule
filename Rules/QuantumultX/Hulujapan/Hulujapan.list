@@ -1,0 +1,13 @@
+# NAME: Hulujapan
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: acl4ssr
+HOST-SUFFIX,happyon.jp,Hulujapan
+HOST-SUFFIX,hjholdings.jp,Hulujapan
+HOST-SUFFIX,hulu.jp,Hulujapan
+HOST-SUFFIX,prod.hjholdings.tv,Hulujapan
+HOST-SUFFIX,streaks.jp,Hulujapan
+HOST-SUFFIX,yb.uncn.jp,Hulujapan

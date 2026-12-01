@@ -1,0 +1,17 @@
+# NAME: 8btc
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc, fork
+DOMAIN-SUFFIX,8btc.com
+DOMAIN-SUFFIX,8btc.com,8btc
+DOMAIN-SUFFIX,bystack.com
+DOMAIN-SUFFIX,bystack.com,8btc
+DOMAIN-SUFFIX,chainnode.com
+DOMAIN-SUFFIX,chainnode.com,8btc
+DOMAIN-SUFFIX,matpool.com
+DOMAIN-SUFFIX,matpool.com,8btc
+DOMAIN-SUFFIX,matpool.net
+DOMAIN-SUFFIX,matpool.net,8btc

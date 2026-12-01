@@ -1,0 +1,11 @@
+# NAME: Oschina
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+HOST-SUFFIX,gitee.com,Oschina
+HOST-SUFFIX,gitee.io,Oschina
+HOST-SUFFIX,giteeusercontent.com,Oschina
+HOST-SUFFIX,oschina.net,Oschina

@@ -1,9 +1,10 @@
 # NAME: Hupu
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:35
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # HOST-SUFFIX: 12
 # TOTAL: 12
+# SOURCES: dlc, fork
 HOST-SUFFIX,afpchinesesports.com,Hupu
 HOST-SUFFIX,goalhi.cn,Hupu
 HOST-SUFFIX,hellof1.com,Hupu

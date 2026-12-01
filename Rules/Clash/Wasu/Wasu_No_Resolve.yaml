@@ -1,0 +1,14 @@
+# NAME: Wasu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+payload:
+  - DOMAIN-SUFFIX,aichongzoo.cn
+  - DOMAIN-SUFFIX,hzdtv.tv
+  - DOMAIN-SUFFIX,hzman.net
+  - DOMAIN-SUFFIX,wasu.cn
+  - DOMAIN-SUFFIX,wasu.tv
+  - DOMAIN-SUFFIX,wasumedia.cn

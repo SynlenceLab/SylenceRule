@@ -1,0 +1,13 @@
+# NAME: SoundCloud
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 4
+# USER-AGENT: 1
+# TOTAL: 5
+# SOURCES: acl4ssr, dlc, fork
+payload:
+  - '+.p-cdn.us'
+  - '+.sndcdn.com'
+  - '+.soundcloud.cloud'
+  - '+.soundcloud.com'

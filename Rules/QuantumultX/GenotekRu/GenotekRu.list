@@ -1,0 +1,16 @@
+# NAME: GenotekRu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+HOST-SUFFIX,eligens.cl,GenotekRu
+HOST-SUFFIX,eligens.com.br,GenotekRu
+HOST-SUFFIX,eligens.io,GenotekRu
+HOST-SUFFIX,genetic-technologies.am,GenotekRu
+HOST-SUFFIX,genotek.am,GenotekRu
+HOST-SUFFIX,genotek.es,GenotekRu
+HOST-SUFFIX,genotek.eu,GenotekRu
+HOST-SUFFIX,genotek.health,GenotekRu
+HOST-SUFFIX,genotek.ru,GenotekRu

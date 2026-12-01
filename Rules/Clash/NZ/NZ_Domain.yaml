@@ -1,0 +1,9 @@
+# NAME: NZ
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 2109
+# IP-CIDR6: 1916
+# TOTAL: 4025
+# SOURCES: geoip
+payload:

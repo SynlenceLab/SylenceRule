@@ -1,0 +1,19 @@
+# NAME: Wargaming
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc
+HOST-SUFFIX,masteroforion.com,Wargaming
+HOST-SUFFIX,wargaming.com,Wargaming
+HOST-SUFFIX,wargaming.net,Wargaming
+HOST-SUFFIX,wgcdn.co,Wargaming
+HOST-SUFFIX,wgcrowd.io,Wargaming
+HOST-SUFFIX,worldoftanks.com,Wargaming
+HOST-SUFFIX,worldoftanks.eu,Wargaming
+HOST-SUFFIX,worldofwarplanes.com,Wargaming
+HOST-SUFFIX,worldofwarships.asia,Wargaming
+HOST-SUFFIX,worldofwarships.com,Wargaming
+HOST-SUFFIX,wotblitz.com,Wargaming
+HOST-SUFFIX,wowsblitz.com,Wargaming

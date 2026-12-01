@@ -1,0 +1,9 @@
+# NAME: ZM
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 155
+# IP-CIDR6: 93
+# TOTAL: 248
+# SOURCES: geoip
+payload:

@@ -1,0 +1,59 @@
+# NAME: Roblox
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 7
+# HOST-SUFFIX: 44
+# TOTAL: 51
+# SOURCES: dlc
+HOST,d1unuk07s6td74.cloudfront.net,Roblox
+HOST,d348twzf7a8p5.cloudfront.net,Roblox
+HOST,devforum-uploads.s3.dualstack.us-east-2.amazonaws.com,Roblox
+HOST,doy2mn9upadnk.cloudfront.net,Roblox
+HOST,roblox-load-generator-configuration.s3.us-east-2.amazonaws.com,Roblox
+HOST,roblox-poc.global.ssl.fastly.net,Roblox
+HOST,robloxcorp.s.llnwi.net,Roblox
+HOST-SUFFIX,blox.com,Roblox
+HOST-SUFFIX,goblocks.com,Roblox
+HOST-SUFFIX,goblox.com,Roblox
+HOST-SUFFIX,gooblox.com,Roblox
+HOST-SUFFIX,humancoexperience.com,Roblox
+HOST-SUFFIX,rblx.co,Roblox
+HOST-SUFFIX,rblx.com,Roblox
+HOST-SUFFIX,rblx.org,Roblox
+HOST-SUFFIX,rbx.com,Roblox
+HOST-SUFFIX,rbxcdn.com,Roblox
+HOST-SUFFIX,rbxinfra.net,Roblox
+HOST-SUFFIX,rbxlabs.com,Roblox
+HOST-SUFFIX,rbxtrk.com,Roblox
+HOST-SUFFIX,ro-blox.com,Roblox
+HOST-SUFFIX,roadblocks.com,Roblox
+HOST-SUFFIX,roblocks.com,Roblox
+HOST-SUFFIX,roblox-api.arkoselabs.com,Roblox
+HOST-SUFFIX,roblox.ca,Roblox
+HOST-SUFFIX,roblox.cc,Roblox
+HOST-SUFFIX,roblox.cl,Roblox
+HOST-SUFFIX,roblox.co.jp,Roblox
+HOST-SUFFIX,roblox.co.uk,Roblox
+HOST-SUFFIX,roblox.com,Roblox
+HOST-SUFFIX,roblox.de,Roblox
+HOST-SUFFIX,roblox.dk,Roblox
+HOST-SUFFIX,roblox.eu,Roblox
+HOST-SUFFIX,roblox.fr,Roblox
+HOST-SUFFIX,roblox.hu,Roblox
+HOST-SUFFIX,roblox.it,Roblox
+HOST-SUFFIX,roblox.jp,Roblox
+HOST-SUFFIX,roblox.kr,Roblox
+HOST-SUFFIX,roblox.mx,Roblox
+HOST-SUFFIX,roblox.net,Roblox
+HOST-SUFFIX,roblox.org,Roblox
+HOST-SUFFIX,roblox.ph,Roblox
+HOST-SUFFIX,roblox.pt,Roblox
+HOST-SUFFIX,roblox.sk,Roblox
+HOST-SUFFIX,roblox.tv,Roblox
+HOST-SUFFIX,roblox.uk,Roblox
+HOST-SUFFIX,roblox.us,Roblox
+HOST-SUFFIX,roblox.vn,Roblox
+HOST-SUFFIX,robloxlabs.com,Roblox
+HOST-SUFFIX,rowblocks.com,Roblox
+HOST-SUFFIX,rowblox.com,Roblox

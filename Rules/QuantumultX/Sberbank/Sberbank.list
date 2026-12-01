@@ -1,0 +1,22 @@
+# NAME: Sberbank
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 15
+# TOTAL: 15
+# SOURCES: dlc
+HOST-SUFFIX,bps-sberbank.by,Sberbank
+HOST-SUFFIX,cplsb.ru,Sberbank
+HOST-SUFFIX,sber-bank.by,Sberbank
+HOST-SUFFIX,sber.ru,Sberbank
+HOST-SUFFIX,sberbank.com,Sberbank
+HOST-SUFFIX,sberbank.ru,Sberbank
+HOST-SUFFIX,sberspasibo.ru,Sberbank
+HOST-SUFFIX,sbrf.ru,Sberbank
+HOST-SUFFIX,spasibo.digital,Sberbank
+HOST-SUFFIX,spasibo.market,Sberbank
+HOST-SUFFIX,spasibobonus.ru,Sberbank
+HOST-SUFFIX,spasibosb.ru,Sberbank
+HOST-SUFFIX,spasibosberbank.ru,Sberbank
+HOST-SUFFIX,yookassa.ru,Sberbank
+HOST-SUFFIX,yoomoney.ru,Sberbank

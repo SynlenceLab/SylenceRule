@@ -1,0 +1,14 @@
+# NAME: AliyunDrive
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+payload:
+  - '+.alicloudccp.com'
+  - '+.alipan.com'
+  - '+.aliyundrive.cloud'
+  - '+.aliyundrive.com'
+  - '+.aliyundrive.net'
+  - '+.yunpan.aliyun.com'

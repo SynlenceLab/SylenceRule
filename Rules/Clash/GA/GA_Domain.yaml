@@ -1,0 +1,9 @@
+# NAME: GA
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# IP-CIDR: 98
+# IP-CIDR6: 72
+# TOTAL: 170
+# SOURCES: geoip
+payload:

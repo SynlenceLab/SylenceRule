@@ -1,0 +1,10 @@
+# NAME: Dw
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 1
+# HOST-SUFFIX: 1
+# TOTAL: 2
+# SOURCES: dlc
+HOST,deutschewelle.h-cdn.com,Dw
+HOST-SUFFIX,dw.com,Dw

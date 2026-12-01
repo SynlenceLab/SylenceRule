@@ -1,0 +1,12 @@
+# NAME: Classic
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 4
+# TOTAL: 4
+# SOURCES: fork
+payload:
+  - 'asia.battle.net'
+  - 'europe.battle.net'
+  - 'useast.battle.net'
+  - 'uswest.battle.net'

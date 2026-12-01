@@ -1,0 +1,14 @@
+# NAME: Familymart
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+HOST-SUFFIX,famifun.com.tw,Familymart
+HOST-SUFFIX,family.co.jp,Familymart
+HOST-SUFFIX,family.com.tw,Familymart
+HOST-SUFFIX,familymart.com.cn,Familymart
+HOST-SUFFIX,familymart.com.my,Familymart
+HOST-SUFFIX,familymart.com.ph,Familymart
+HOST-SUFFIX,famima.vn,Familymart

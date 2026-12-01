@@ -1,0 +1,37 @@
+# NAME: Sankei
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 30
+# TOTAL: 30
+# SOURCES: dlc
+HOST-SUFFIX,business-i.jp,Sankei
+HOST-SUFFIX,ign.jp,Sankei
+HOST-SUFFIX,innovations-i.com,Sankei
+HOST-SUFFIX,ironna.jp,Sankei
+HOST-SUFFIX,iza.ne.jp,Sankei
+HOST-SUFFIX,japan-forward.com,Sankei
+HOST-SUFFIX,keiba.net,Sankei
+HOST-SUFFIX,knowswho.co.jp,Sankei
+HOST-SUFFIX,metropolitana.tokyo,Sankei
+HOST-SUFFIX,mostly.jp,Sankei
+HOST-SUFFIX,sankei-ad-info.com,Sankei
+HOST-SUFFIX,sankei-ad.net,Sankei
+HOST-SUFFIX,sankei-books.co.jp,Sankei
+HOST-SUFFIX,sankei-call.jp,Sankei
+HOST-SUFFIX,sankei-digital.co.jp,Sankei
+HOST-SUFFIX,sankei-eiga.co.jp,Sankei
+HOST-SUFFIX,sankei-kaihatsu.co.jp,Sankei
+HOST-SUFFIX,sankei-kurashi.com,Sankei
+HOST-SUFFIX,sankei-shougakukai.jp,Sankei
+HOST-SUFFIX,sankei-tours.com,Sankei
+HOST-SUFFIX,sankei.co.jp,Sankei
+HOST-SUFFIX,sankei.com,Sankei
+HOST-SUFFIX,sankei.jp,Sankei
+HOST-SUFFIX,sankeibiz.jp,Sankei
+HOST-SUFFIX,sankeishop.jp,Sankei
+HOST-SUFFIX,sanspo.com,Sankei
+HOST-SUFFIX,seasidestory.tokyo,Sankei
+HOST-SUFFIX,seiron-sankei.com,Sankei
+HOST-SUFFIX,tvnaviweb.jp,Sankei
+HOST-SUFFIX,zakzak.co.jp,Sankei

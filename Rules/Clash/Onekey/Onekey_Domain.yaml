@@ -1,0 +1,13 @@
+# NAME: Onekey
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 3
+# TOTAL: 4
+# SOURCES: dlc
+payload:
+  - 'onekey.zendesk.com'
+  - '+.onekey-asset.com'
+  - '+.onekey.so'
+  - '+.onekeycn.com'

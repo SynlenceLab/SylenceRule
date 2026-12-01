@@ -1,0 +1,19 @@
+# NAME: TCL
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc, fork
+payload:
+  - '+.alcatel-home.com'
+  - '+.alcatelmobile.com'
+  - '+.blackberry.com'
+  - '+.hmeng.cn'
+  - '+.hmeng.net.cn'
+  - '+.leiniao.com'
+  - '+.my7v.com'
+  - '+.tcl.com'
+  - '+.tcl.com.cn'
+  - '+.tclai.top'
+  - '+.tcltech.com'

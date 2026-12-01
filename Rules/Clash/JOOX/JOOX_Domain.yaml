@@ -1,0 +1,15 @@
+# NAME: JOOX
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-KEYWORD: 1
+# DOMAIN-SUFFIX: 3
+# IP-CIDR: 2
+# PROCESS-NAME: 1
+# USER-AGENT: 2
+# TOTAL: 9
+# SOURCES: acl4ssr, fork
+payload:
+  - '+.i-joox.com'
+  - '+.joox.com'
+  - '+.sanook.com'

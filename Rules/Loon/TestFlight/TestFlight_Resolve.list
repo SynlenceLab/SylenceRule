@@ -1,0 +1,11 @@
+# NAME: TestFlight
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN: 2
+# DOMAIN-KEYWORD: 1
+# TOTAL: 3
+# SOURCES: fork
+DOMAIN,beta.apple.com
+DOMAIN,testflight.apple.com
+DOMAIN-KEYWORD,testflight

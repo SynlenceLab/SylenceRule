@@ -1,0 +1,19 @@
+# NAME: CategoryAndroidAppDownload
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST: 1
+# HOST-SUFFIX: 10
+# TOTAL: 11
+# SOURCES: dlc
+HOST,apkmirror.disqus.com,CategoryAndroidAppDownload
+HOST-SUFFIX,apkcombo.com,CategoryAndroidAppDownload
+HOST-SUFFIX,apkmirror.com,CategoryAndroidAppDownload
+HOST-SUFFIX,apkpure.com,CategoryAndroidAppDownload
+HOST-SUFFIX,apkpure.net,CategoryAndroidAppDownload
+HOST-SUFFIX,apkpures.xyz,CategoryAndroidAppDownload
+HOST-SUFFIX,cdnpure.com,CategoryAndroidAppDownload
+HOST-SUFFIX,pureapk.com,CategoryAndroidAppDownload
+HOST-SUFFIX,uptodown.com,CategoryAndroidAppDownload
+HOST-SUFFIX,utdstc.com,CategoryAndroidAppDownload
+HOST-SUFFIX,winudf.com,CategoryAndroidAppDownload

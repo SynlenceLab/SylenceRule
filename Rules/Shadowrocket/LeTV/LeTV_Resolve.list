@@ -1,0 +1,20 @@
+# NAME: LeTV
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: acl4ssr, fork
+DOMAIN-SUFFIX,le.com
+DOMAIN-SUFFIX,lecloud.com
+DOMAIN-SUFFIX,lelecdn.com
+DOMAIN-SUFFIX,lemall.com
+DOMAIN-SUFFIX,letv.com
+DOMAIN-SUFFIX,letv8.com
+DOMAIN-SUFFIX,letvcdn.com
+DOMAIN-SUFFIX,letvcloud.com
+DOMAIN-SUFFIX,letvimg.com
+DOMAIN-SUFFIX,letvlive.com
+DOMAIN-SUFFIX,letvstore.com
+DOMAIN-SUFFIX,sanguowudi.com
+DOMAIN-SUFFIX,videougc.com

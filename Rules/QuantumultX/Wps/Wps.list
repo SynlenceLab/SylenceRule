@@ -1,0 +1,20 @@
+# NAME: Wps
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
+# HOST-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+HOST-SUFFIX,51dzt.com,Wps
+HOST-SUFFIX,docer.com,Wps
+HOST-SUFFIX,iciba.com,Wps
+HOST-SUFFIX,kdocs.cn,Wps
+HOST-SUFFIX,kimxz.com,Wps
+HOST-SUFFIX,papocket.com,Wps
+HOST-SUFFIX,qwps.cn,Wps
+HOST-SUFFIX,wps.cn,Wps
+HOST-SUFFIX,wps.com,Wps
+HOST-SUFFIX,wpscdn.cn,Wps
+HOST-SUFFIX,wpscdn.com,Wps
+HOST-SUFFIX,wpsmail.net,Wps
+HOST-SUFFIX,wpspdf.cn,Wps

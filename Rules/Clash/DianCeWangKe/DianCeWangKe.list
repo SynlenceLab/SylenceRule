@@ -1,9 +1,10 @@
 # NAME: DianCeWangKe
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:33
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-01
 # DOMAIN-SUFFIX: 8
 # TOTAL: 8
+# SOURCES: fork
 DOMAIN-SUFFIX,pgyer.cc
 DOMAIN-SUFFIX,pgyer.com
 DOMAIN-SUFFIX,pgyer.im
