@@ -73,8 +73,7 @@ CANARIES = [
 def read_output_rules(new_dir, service, platform="Shadowrocket"):
     """Parse a service's new <platform> .list into a per-service
     index: the (rtype, value) set, the DOMAIN-SUFFIX value set, and the
-    IP network lists (for containment checks). IP-CIDR6 is written as
-    IP-CIDR in .list files, so both spellings are kept for lookup.
+    IP network lists (for containment checks).
     Returns None when the file is missing (service absent)."""
     path = os.path.join(new_dir, platform, service,
                         f"{service}.list")
@@ -89,8 +88,6 @@ def read_output_rules(new_dir, service, platform="Shadowrocket"):
         rules_set.add((r.rtype, r.value))
         if r.rtype == "DOMAIN-SUFFIX":
             suffixes.add(r.value)
-        if r.rtype == "IP-CIDR6":
-            rules_set.add(("IP-CIDR", r.value))
         if r.rtype in ("IP-CIDR", "IP-CIDR6"):
             try:
                 net = ipaddress.ip_network(r.value, strict=False)
@@ -110,8 +107,6 @@ def rule_covered(rule, out):
         return False
     rules = out["rules"]
     if (rule.rtype, rule.value) in rules:
-        return True
-    if rule.rtype == "IP-CIDR6" and ("IP-CIDR", rule.value) in rules:
         return True
     if rule.rtype in ("IP-CIDR", "IP-CIDR6"):
         try:
