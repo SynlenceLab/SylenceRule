@@ -4,7 +4,8 @@
 
 Automated, deduplicated proxy rulesets with clean &amp; stable links. 静默构建的纯净规则集
 
-> SynlenceRule 是一套为 Shadowrocket、Surge、Loon、QuantumultX、Clash
+> SynlenceRule 是一套为 Shadowrocket、Surge、Loon、QuantumultX、Clash、
+> Stash、Sing-box、Egern
 > 构建的分流规则集：按服务分文件，按平台输出，经过合并去重，每日自动
 > 从活跃上游重建一次，仅在内容发生变化时提交。
 
@@ -142,7 +143,7 @@ rule-providers:
 ## 构建与更新
 
 - 生成器 `tools/generator.py`：Python 3，仅标准库；输入三层（基地 fork、
-  骨架 DLC/geoip、精修源与手工清单），执行 7 项去重/合并；输出 5 个平台
+  骨架 DLC/geoip、精修源与手工清单），执行 7 项去重/合并；输出 8 个平台
   的规则文件、文件头注释与服务索引。文件头 `UPDATED` 为本次生成日期，
   `UPSTREAM` 为该服务的上游数据截止日期（仅来自基地的服务取基地快照
   日期 2026-10-27，其余取本次生成日期）。索引的中文名与图标取自
