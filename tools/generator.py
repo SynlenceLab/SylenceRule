@@ -173,6 +173,11 @@ EXCLUDED_SERVICES = frozenset({
     "Weibo",
     "WildRift",
     "Migu",
+    # ProxyLite (2026-12-01, user decision: no practical significance,
+    # remove it). Its README recipe was "Proxy minus ads, Apple,
+    # Microsoft, Google and unreachable domains"; users can subscribe
+    # to Proxy instead.
+    "ProxyLite",
 })
 
 # Composite services (2026-12-01, user decision: rebuild the >=90%
@@ -263,6 +268,60 @@ def apply_composites(services, stats):
         services[target]["sources"] = sources
         applied.append(target)
     stats["composite_services"] = applied
+    return applied
+
+
+# Difference services (2026-12-01, user decision: rebuild from the
+# fork README's inclusion recipe using our own live sources). A
+# difference target's fork snapshot is skipped; its rules are the
+# parent service's rules minus the union of the listed exclusion
+# services' rules. The parent and the exclusion services are
+# resolved case-insensitively, like composites. The SOURCES header
+# carries the parent's sources plus a "minus <Exclusion>" marker
+# for each exclusion, so the recipe stays visible in the output.
+SERVICE_DIFFERENCES = {
+    # ChinaNoMedia: "从 China 中排除 ChinaMedia 规则" (fork README).
+    # ChinaMedia itself stays fork-only (440 rules); its existing
+    # rule list is used as the exclusion set.
+    "ChinaNoMedia": ("China", ["ChinaMedia"]),
+}
+
+
+def apply_differences(services, stats):
+    """Replace each difference target's rules with its parent
+    service's rules minus its exclusion services' rules (the
+    target's own fork snapshot is dropped). A missing parent keeps
+    the target's fork snapshot; a missing exclusion service is
+    skipped with a warning."""
+    lower_map = {}
+    for key in services:
+        lower_map.setdefault(key.lower(), key)
+    applied = []
+    for target, (parent, exclusions) in sorted(SERVICE_DIFFERENCES.items()):
+        if target not in services:
+            continue
+        actual_parent = lower_map.get(parent.lower())
+        if actual_parent is None or actual_parent not in services:
+            print(f"warning: difference {target}: parent {parent} "
+                  f"missing, keeping its fork snapshot")
+            continue
+        rules = set(services[actual_parent]["rules"])
+        sources = set(services[actual_parent]["sources"])
+        missing = []
+        for exc in exclusions:
+            actual = lower_map.get(exc.lower())
+            if actual is not None and actual in services:
+                rules -= services[actual]["rules"]
+                sources.add(f"minus {actual}")
+            else:
+                missing.append(exc)
+        if missing:
+            print(f"warning: difference {target}: missing exclusions "
+                  f"{missing}, using the rest")
+        services[target]["rules"] = rules
+        services[target]["sources"] = sources
+        applied.append(target)
+    stats["difference_services"] = applied
     return applied
 
 SERVICE_ALIASES = {
@@ -1673,6 +1732,9 @@ def build(services, out_dir, platforms, date, stats, only=None,
     # Composite services: replace each target's fork snapshot with
     # the union of its live component services' rules.
     apply_composites(services, stats)
+    # Difference services: replace each target's fork snapshot with
+    # its parent service's rules minus its exclusion services' rules.
+    apply_differences(services, stats)
     # Op 7: fold sub-services fully contained in their parent.
     folded = op_fold_sub_rules(services)
     stats["folded_sub_services"] = folded
