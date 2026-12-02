@@ -8,7 +8,7 @@ Pipeline (follows blackmatrix7's method, with live inputs):
       + skeleton (ddranic rulegen output: geosite/<platform>/*.list,
                   geoip/<platform>/*.list -- flat per-category lists)
       + refinement sources (ACL4SSR, Loyalsoldier, SukkaW, QuixoticHeart,
-                  anti-AD, gfwlist -- per-service lists)
+                  LM-Firefly, iab0x00, ddgksf2013, fmz200, gfwlist)
       + handmade source/ lists
         -> normalize into one rule model
         -> union per service
@@ -29,9 +29,9 @@ Output layout (per service, per platform):
     Rules/Clash/<Service>/<Service>.yaml           (classical, resolve)
     Rules/Clash/<Service>/<Service>_No_Resolve.yaml
     Rules/Clash/<Service>/<Service>_Domain.yaml    (domain behaviour)
-    Rules/Clash/<Service>/<Service>_Domain.txt     (bare domains)
+    Rules/Clash/<Service>/<Service>_Domain.txt     (domain-set text, +.suffix)
     Rules/Stash/<Service>/<Service>.yaml           (classical + USER-AGENT)
-    Rules/SingBox/<Service>/<Service>.json         (sing-box rule-set v5)
+    Rules/SingBox/<Service>/<Service>.json         (sing-box rule-set v1)
     Rules/Egern/<Service>/<Service>.yaml           (egern rule-set YAML)
     Rules/state.json                               (integrity manifest)
 
@@ -42,8 +42,9 @@ Conventions verified against blackmatrix7's files (2026-12-01):
 - .list files write IPv6 CIDRs as `IP-CIDR` (no IP-CIDR6 type);
   Surge/Loon/Clash/QX split IP-CIDR and IP-CIDR6.
 - Surge merges multiple IP-ASN into one trailing
-  `OR,((IP-ASN,1,no-resolve),(IP-ASN,2,no-resolve),...)` line.
-- PROCESS-NAME appears only in Surge and Clash output.
+  `OR,((IP-ASN,1,no-resolve),(IP-ASN,2,no-resolve),...)` line (replacing
+  the individual IP-ASN lines instead of duplicating them).
+- PROCESS-NAME appears only in Surge, Clash, Stash and SingBox output.
 - Header counts are alphabetical by type name; TOTAL counts the rule
   lines of the service (not the header).
 - A service's `_Domain` files carry bare domains without type info;
@@ -64,6 +65,7 @@ import os
 import re
 import sys
 from dataclasses import dataclass
+from urllib.parse import quote as _url_quote
 
 AUTHOR = "SynlenceLab"
 REPO = "https://github.com/SynlenceLab/SynlenceRule"
@@ -152,15 +154,24 @@ PLATFORM_TYPES = {
 EXCLUDED_SERVICES = frozenset({
     "AdGuardSDNSFilter",
     "Adguard",
+    "Adblock",
+    "Adblockplus",
     "Advertising",
     "AdvertisingLite",
     "AdvertisingMiTV",
     "AdvertisingTest",
     "BlockHttpDNS",
+    "CategoryAds",
+    "CategoryAdsAll",
+    "CategoryAdsAndTelemetry",
+    "CategoryAdsIr",
+    "CategoryHttpdnsCn",
+    "CategoryTelemetry",
     "EasyPrivacy",
     "Hijacking",
     "MIUIPrivacy",
     "Privacy",
+    "RejectNeedToRemove",
     "ZhihuAds",
     # Fine-grained sub-services with no reliable dedicated source
     # (2026-12-01, user decision: drop them, keep the parent service
@@ -188,6 +199,7 @@ EXCLUDED_SERVICES = frozenset({
     "DmcaSensitive",
     "VideoCrack",
 })
+EXCLUDED_SERVICES_LOWER = frozenset(s.lower() for s in EXCLUDED_SERVICES)
 
 # Composite services (2026-12-01, user decision: rebuild the >=90%
 # fork-only services from live sources, accepting the bloat where a
@@ -207,7 +219,6 @@ SERVICE_COMPOSITES = {
     "CHT": ["Hinet", "Litv"],
     "ChinaMax": ["China", "CN"],
     "ChinaMaxNoIP": ["China"],
-    "ChinaMaxNoMedia": ["China", "CN"],
     "ChinaTest": ["China"],
     "ChunYou": ["4399"],
     "Cryptocurrency": ["Crypto"],
@@ -234,6 +245,13 @@ SERVICE_COMPOSITES = {
     "YiChe": ["Bitauto"],
     "ZhongGuoShiHua": ["Sinopec"],
     "iQIYIIntl": ["Iqiyi", "Iqiyihmt"],
+}
+
+# Rule types stripped from specific services after composite/difference
+# expansion (e.g. ChinaMaxNoIP must carry zero IP/ASN rules even when
+# China itself includes a handful of IP-CIDR entries).
+SERVICE_STRIP_TYPES = {
+    "ChinaMaxNoIP": frozenset({"IP-CIDR", "IP-CIDR6", "IP-ASN"}),
 }
 
 
@@ -293,6 +311,9 @@ SERVICE_DIFFERENCES = {
     # ChinaMedia itself stays fork-only (440 rules); its existing
     # rule list is used as the exclusion set.
     "ChinaNoMedia": ("China", ["ChinaMedia"]),
+    # ChinaMaxNoMedia: ChinaMax (China + CN) minus ChinaMedia.
+    # Runs after apply_composites so ChinaMax already has China + CN.
+    "ChinaMaxNoMedia": ("ChinaMax", ["ChinaMedia"]),
 }
 
 
@@ -319,18 +340,41 @@ def _rules_covered_by_suffixes(rules, suffixes):
     return covered
 
 
+def _rules_covered_by_cidrs(rules, exclusion_rules):
+    """Return the subset of IP-CIDR / IP-CIDR6 rules in `rules` that are
+    equal to or subnets of any CIDR in `exclusion_rules`."""
+    exc_nets = {4: [], 6: []}
+    for r in exclusion_rules:
+        if r.rtype in ("IP-CIDR", "IP-CIDR6"):
+            try:
+                net = ipaddress.ip_network(r.value, strict=False)
+                exc_nets[net.version].append(net)
+            except ValueError:
+                continue
+    if not exc_nets[4] and not exc_nets[6]:
+        return set()
+    covered = set()
+    for rule in rules:
+        if rule.rtype not in ("IP-CIDR", "IP-CIDR6"):
+            continue
+        try:
+            net = ipaddress.ip_network(rule.value, strict=False)
+        except ValueError:
+            continue
+        if any(net.subnet_of(en) for en in exc_nets[net.version]):
+            covered.add(rule)
+    return covered
+
+
 def apply_differences(services, stats):
     """Replace each difference target's rules with its parent
     service's rules minus its exclusion services' rules (the
     target's own fork snapshot is dropped). A missing parent keeps
     the target's fork snapshot; a missing exclusion service is
-    skipped with a warning. The subtraction is suffix-aware: a
-    DOMAIN-SUFFIX exclusion also removes any parent rule whose
-    domain falls under that suffix (child suffixes, exact domains,
-    wildcards). Without this, removing a parent suffix (e.g.
-    youku.com) leaves its child suffixes (e.g.
-    statis.api.3g.youku.com) in the result, which the fork's
-    ChinaNoMedia does not contain."""
+    skipped with a warning. The subtraction is suffix-aware and
+    CIDR-subnet-aware: a DOMAIN-SUFFIX exclusion also removes any
+    parent rule whose domain falls under that suffix, and an IP-CIDR
+    exclusion removes any parent CIDR contained within it."""
     lower_map = {}
     for key in services:
         lower_map.setdefault(key.lower(), key)
@@ -357,17 +401,41 @@ def apply_differences(services, stats):
         if missing:
             print(f"warning: difference {target}: missing exclusions "
                   f"{missing}, using the rest")
-        # Exact set subtraction, then suffix-aware subtraction.
+        # Exact set subtraction, then suffix-aware and CIDR-aware subtraction.
         rules -= exclusion_rules
         suffixes = {r.value for r in exclusion_rules
                     if r.rtype == "DOMAIN-SUFFIX"}
         if suffixes:
             rules -= _rules_covered_by_suffixes(rules, suffixes)
+        rules -= _rules_covered_by_cidrs(rules, exclusion_rules)
         services[target]["rules"] = rules
         services[target]["sources"] = sources
         applied.append(target)
     stats["difference_services"] = applied
     return applied
+
+
+def apply_strip_types(services, stats):
+    """Strip configured rule types from specific services (e.g. remove
+    all IP/ASN rules from ChinaMaxNoIP)."""
+    lower_map = {}
+    for key in services:
+        lower_map.setdefault(key.lower(), key)
+    stripped = {}
+    for target, bad_types in sorted(SERVICE_STRIP_TYPES.items()):
+        actual = lower_map.get(target.lower())
+        if actual is None or actual not in services:
+            continue
+        before = len(services[actual]["rules"])
+        services[actual]["rules"] = {
+            r for r in services[actual]["rules"]
+            if r.rtype not in bad_types
+        }
+        removed = before - len(services[actual]["rules"])
+        if removed:
+            stripped[actual] = removed
+    stats["stripped_type_rules"] = stripped
+    return stripped
 
 SERVICE_ALIASES = {
     "cn": "China",
@@ -465,6 +533,15 @@ def _norm_cidr(value):
     return rtype, str(net)
 
 
+_ILLEGAL_DOMAIN_CHARS = frozenset(",/:*?@[]\\|^=!;\"'()")
+
+
+def _strip_inline_comment(value):
+    """Remove a trailing inline comment (` #...` or `\t#...`) from
+    non-regex / non-UA rule values."""
+    return re.sub(r"\s+#.*$", "", value).strip()
+
+
 def make_rule(rtype, value):
     """Build a Rule, normalising the value. Returns None if invalid."""
     if value is None:
@@ -472,14 +549,32 @@ def make_rule(rtype, value):
     value = str(value).strip()
     if not value:
         return None
-    if rtype in ("DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD",
-                 "DOMAIN-WILDCARD"):
-        value = _norm_domain(value)
-        if not value or " " in value:
+    if rtype not in ("URL-REGEX", "USER-AGENT"):
+        value = _strip_inline_comment(value)
+        if not value:
             return None
-        # A wildcard keeps its leading "*." for the value; the domain part
-        # is normalised the same way.
-        if rtype == "DOMAIN-WILDCARD" and not value.startswith("*."):
+    if rtype in ("DOMAIN", "DOMAIN-SUFFIX"):
+        value = _norm_domain(value)
+        if (not value
+                or any(c.isspace() or c in _ILLEGAL_DOMAIN_CHARS
+                       for c in value)
+                or value.startswith("-") or value.endswith("-")
+                or ".." in value):
+            return None
+        return Rule(rtype, value)
+    if rtype == "DOMAIN-KEYWORD":
+        value = value.strip().lower()
+        if not value or any(c.isspace() for c in value) or "," in value:
+            return None
+        return Rule(rtype, value)
+    if rtype == "DOMAIN-WILDCARD":
+        value = _norm_domain(value)
+        if not value or any(c.isspace() for c in value) or "," in value:
+            return None
+        # Only prepend "*." when the value carries no wildcard character
+        # at all; preserve patterns like `*mask*.apple-dns.net` or
+        # `amazon.*` verbatim instead of mangling them into `*.*mask*...`.
+        if "*" not in value and "?" not in value:
             value = "*." + value
         return Rule(rtype, value)
     if rtype in ("IP-CIDR", "IP-CIDR6"):
@@ -496,10 +591,10 @@ def make_rule(rtype, value):
             return None
         return Rule(rtype2, norm)
     if rtype == "IP-ASN":
-        digits = re.sub(r"\D", "", value)
-        if not digits:
+        m = re.match(r"^(?:AS)?(\d+)$", value.strip(), re.I)
+        if not m:
             return None
-        return Rule("IP-ASN", digits)
+        return Rule("IP-ASN", m.group(1))
     if rtype in ("USER-AGENT", "PROCESS-NAME"):
         return Rule(rtype, value)
     if rtype == "URL-REGEX":
@@ -577,28 +672,35 @@ QX_TYPE_MAP = {
     "USER-AGENT": "USER-AGENT",
 }
 
-# A QuantumultX trailing policy name is a bare word (the service name).
-_POLICY_RE = re.compile(r"^[A-Za-z][A-Za-z0-9 _\-]*$")
+# Rule types whose value can never legitimately contain a comma.
+# Taking the token before the second comma automatically strips both
+# `,no-resolve` and any trailing `,PolicyName` (or `,Policy,no-resolve`).
+_SINGLE_FIELD_TYPES = frozenset({
+    "DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD",
+    "IP-CIDR", "IP-CIDR6", "IP-ASN",
+})
+
+# A QuantumultX trailing policy name (for URL-REGEX / USER-AGENT lines
+# whose pattern itself may contain commas). Allows leading digits
+# (115, 12306, 360, ...), CJK characters, and safe punctuation used in
+# service names (e.g. Tld!cn, Kugou&kuwo).
+_POLICY_RE = re.compile(
+    r"^[A-Za-z0-9\u4e00-\u9fff][A-Za-z0-9\u4e00-\u9fff _\-&!.]*$")
 
 
 def _split_list_line(line):
-    """Split a `TYPE,value[,no-resolve]` line. Returns (type, value).
-    The value is everything after the first comma, so commas inside a
-    URL-REGEX pattern (or a USER-AGENT string) are preserved. A trailing
-    `,no-resolve` is stripped for IP rule types only."""
+    """Split a `TYPE,value[,...]` line. Returns (type, value).
+    For single-field types (domains, CIDRs, ASN), takes only the field
+    between the first and second comma so `,no-resolve` and any trailing
+    policy name are stripped cleanly. For URL-REGEX / USER-AGENT /
+    PROCESS-NAME, preserves everything after the first comma."""
     if "," not in line:
         return None, None
     rtype, value = line.split(",", 1)
     rtype = rtype.strip().upper()
     value = value.strip()
-    if rtype in ("IP-CIDR", "IP-CIDR6", "IP-ASN"):
-        # Strip a trailing ",no-resolve". Loon-style files write it
-        # with a space after the comma (", no-resolve").
-        low = value.lower()
-        if low.endswith(",no-resolve"):
-            value = value[:-len(",no-resolve")].rstrip()
-        elif low.endswith(", no-resolve"):
-            value = value[:-len(", no-resolve")].rstrip()
+    if rtype in _SINGLE_FIELD_TYPES:
+        value = value.split(",", 1)[0].strip()
     return rtype, value
 
 
@@ -615,14 +717,17 @@ def parse_list_text(text, source, stats):
             # Section header (e.g. [MITM]) -- not a rule.
             stats["skipped"] += 1
             continue
-        if line.upper().startswith("OR,("):
+        upper = line.upper()
+        if upper.startswith("OR,("):
             # Surge merged ASN line: OR,((IP-ASN,1,...),(IP-ASN,2,...))
-            for asn in re.findall(r"IP-ASN,(\d+)", line):
+            for asn in re.findall(r"IP-ASN,(\d+)", line, re.I):
                 rule = make_rule("IP-ASN", asn)
                 if rule:
                     rules.add(rule)
             continue
-        if line.upper().startswith(("OR(", "AND(", "FINAL")):
+        if (upper.startswith(("OR(", "AND(", "AND,(", "NOT(", "NOT,(",
+                              "FINAL,", "MATCH,"))
+                or upper in ("FINAL", "MATCH")):
             stats["skipped"] += 1
             continue
         rtype, value = _split_list_line(line)
@@ -657,10 +762,9 @@ def parse_list_text(text, source, stats):
 
 def parse_qx_text(text, source, stats):
     """Parse a QuantumultX .list file: HOST/HOST-SUFFIX/... lines with a
-    trailing policy name (e.g. `HOST-SUFFIX,example.com,Telegram`).
-    The value is the middle field(s): a URL-REGEX pattern may contain
-    commas, so the trailing policy (a bare word) is stripped and the
-    remaining middle fields are rejoined."""
+    trailing policy name (e.g. `HOST-SUFFIX,example.com,Telegram` or
+    `IP-CIDR,1.2.3.0/24,Telegram,no-resolve`). Single-field types always
+    take parts[1]; URL-REGEX / USER-AGENT strip a trailing policy token."""
     rules = set()
     for raw in text.splitlines():
         line = raw.strip()
@@ -674,17 +778,30 @@ def parse_qx_text(text, source, stats):
         if qtype not in QX_TYPE_MAP:
             stats["skipped"] += 1
             continue
-        if len(parts) >= 3 and _POLICY_RE.match(parts[-1]):
+        rtype = QX_TYPE_MAP[qtype]
+        if rtype in _SINGLE_FIELD_TYPES:
+            value = parts[1]
+        elif len(parts) >= 3 and _POLICY_RE.match(parts[-1]):
             value = ",".join(parts[1:-1])
         else:
             value = ",".join(parts[1:])
-        rtype = QX_TYPE_MAP[qtype]
         rule = make_rule(rtype, value)
         if rule:
             rules.add(rule)
         else:
             stats["skipped"] += 1
     return rules
+
+
+def _unquote_yaml_item(raw_item):
+    """Strip outer YAML quotes (and any unquoted trailing `# comment`)
+    from a `- ...` list item value."""
+    s = raw_item.strip()
+    if len(s) >= 2 and s[0] == "'" and s[-1] == "'":
+        return s[1:-1]
+    if len(s) >= 2 and s[0] == '"' and s[-1] == '"':
+        return s[1:-1].replace('\\"', '"').replace("\\\\", "\\")
+    return _strip_inline_comment(s).strip("'\"")
 
 
 def parse_clash_yaml_text(text, source, stats):
@@ -696,10 +813,11 @@ def parse_clash_yaml_text(text, source, stats):
     lines = []
     for raw in text.splitlines():
         line = raw.strip()
-        if not line or line.startswith("#") or line == "payload:":
+        if not line or line.startswith("#") or line == "payload:" \
+                or line == "payload: []":
             continue
         if line.startswith("- "):
-            lines.append(line[2:].strip().strip("'\""))
+            lines.append(_unquote_yaml_item(line[2:]))
     if not lines:
         return set()
     classical = any(
@@ -720,12 +838,15 @@ def parse_clash_yaml_text(text, source, stats):
                 stats["skipped"] += 1
         else:
             # Domain behaviour: 'example.com' -> DOMAIN,
-            # '+.example.com' -> DOMAIN-SUFFIX.
+            # '+.example.com' / '.example.com' -> DOMAIN-SUFFIX,
+            # wildcard patterns -> DOMAIN-WILDCARD.
             value = ln.strip().strip("'\"")
             if value.startswith("+."):
                 rule = make_rule("DOMAIN-SUFFIX", value[2:])
             elif value.startswith("."):
                 rule = make_rule("DOMAIN-SUFFIX", value[1:])
+            elif "*" in value or "?" in value:
+                rule = make_rule("DOMAIN-WILDCARD", value)
             else:
                 rule = make_rule("DOMAIN", value)
             if rule:
@@ -812,8 +933,8 @@ def parse_dlc_text(text, source, stats):
 
 def parse_gfwlist_text(text, source, stats):
     """Parse a GFWList file (base64-encoded, AutoProxy format).
-    `||domain` -> suffix, `|http://domain` -> suffix, plain domain ->
-    suffix, `@@` exceptions and `/regex/` lines are skipped."""
+    `||domain` -> suffix, `|http://domain` -> suffix, `.domain` / plain
+    domain -> suffix, `@@` exceptions and `/regex/` lines are skipped."""
     try:
         decoded = base64.b64decode(text).decode("utf-8", "replace")
     except Exception:
@@ -830,13 +951,14 @@ def parse_gfwlist_text(text, source, stats):
             stats["skipped_regex"] += 1
             continue
         if line.startswith("||"):
-            value = line[2:].split("/")[0].split("^")[0]
+            value = line[2:].split("/")[0].split("^")[0].split(":")[0]
             rule = make_rule("DOMAIN-SUFFIX", value)
         elif line.startswith("|"):
             value = re.sub(r"^https?://", "", line[1:]).split("/")[0]
+            value = value.split("^")[0].split(":")[0]
             rule = make_rule("DOMAIN-SUFFIX", value)
-        elif re.match(r"^[A-Za-z0-9][A-Za-z0-9.\-]*$", line):
-            rule = make_rule("DOMAIN-SUFFIX", line)
+        elif re.match(r"^\.?[A-Za-z0-9][A-Za-z0-9.\-]*$", line):
+            rule = make_rule("DOMAIN-SUFFIX", line.lstrip("."))
         else:
             stats["skipped"] += 1
             continue
@@ -849,9 +971,10 @@ def parse_gfwlist_text(text, source, stats):
 
 def parse_domainset_text(text, source, stats):
     """Parse a Surge DOMAIN-SET / RULE-SET text file (Loyalsoldier .txt,
-    SukkaW .conf). Lines are bare domains (`.example.com` or
-    `example.com`, both treated as suffix per Surge DOMAIN-SET semantics)
-    or `TYPE,value` rule lines."""
+    SukkaW .conf). Per Surge DOMAIN-SET semantics, `.example.com` matches
+    the domain and its subdomains (DOMAIN-SUFFIX), while bare `example.com`
+    matches the exact domain (DOMAIN). Typed `TYPE,value` lines are also
+    accepted; unknown typed lines are skipped instead of falling through."""
     rules = set()
     for raw in text.splitlines():
         line = raw.strip()
@@ -869,13 +992,15 @@ def parse_domainset_text(text, source, stats):
                     rules.add(rule)
                 else:
                     stats["skipped"] += 1
-                continue
-            if rtype in ("URL-REGEX", "DOMAIN-REGEX"):
+            elif rtype in ("URL-REGEX", "DOMAIN-REGEX"):
                 stats["skipped_regex"] += 1
-                continue
-        # Bare domain: leading dot or not, both are suffix matches.
-        value = line.lstrip(".")
-        rule = make_rule("DOMAIN-SUFFIX", value)
+            else:
+                stats["skipped"] += 1
+            continue
+        if line.startswith("."):
+            rule = make_rule("DOMAIN-SUFFIX", line.lstrip("."))
+        else:
+            rule = make_rule("DOMAIN", line)
         if rule:
             rules.add(rule)
         else:
@@ -938,12 +1063,17 @@ def parse_ip_text(text, source, stats):
 
 def sniff_format(path, text):
     """Decide which parser to use for a file, from its name and a
-    content sample."""
+    content sample of the first 20 non-empty, non-comment lines."""
     name = os.path.basename(path).lower()
-    head = "\n".join(
-        ln for ln in text.splitlines()[:20]
-        if ln.strip() and not ln.strip().startswith("#")
-    )
+    sample_lines = []
+    for ln in text.splitlines():
+        s = ln.strip()
+        if not s or s.startswith("#") or s.startswith("//"):
+            continue
+        sample_lines.append(s)
+        if len(sample_lines) >= 20:
+            break
+    head = "\n".join(sample_lines)
     if name.startswith("gfwlist") or "[autoproxy" in text[:200].lower():
         return "gfwlist"
     if "_ip" in name:
@@ -953,7 +1083,8 @@ def sniff_format(path, text):
         return "clash_yaml"
     if "||" in head and "^" in head:
         return "filter_list"
-    if re.search(r"^HOST(-SUFFIX|-KEYWORD|-WILDCARD)?,", head, re.M):
+    if re.search(r"^(HOST(-SUFFIX|-KEYWORD|-WILDCARD)?|IP6-CIDR),",
+                 head, re.M):
         return "qx"
     if re.search(r"^(full|domain|keyword|regexp|include):", head, re.M):
         return "dlc"
@@ -983,11 +1114,11 @@ _PARSERS = {
 }
 
 
-def parse_file(path, source, stats):
-    """Parse one file, auto-detecting its format."""
+def parse_file(path, source, stats, fmt_hint=None):
+    """Parse one file, auto-detecting its format unless fmt_hint is given."""
     with open(path, "r", encoding="utf-8", errors="replace") as fh:
         text = fh.read()
-    fmt = sniff_format(path, text)
+    fmt = fmt_hint if fmt_hint in _PARSERS else sniff_format(path, text)
     return _PARSERS[fmt](text, source, stats), fmt
 
 
@@ -995,7 +1126,7 @@ def parse_file(path, source, stats):
 # blackmatrix7's 7 dedup/merge operations.
 # Op 1 (remove duplicates) is inherent: rules live in sets.
 # Op 6 (merge IP-ASN into one Surge OR line) happens at emit time.
-# Op 7 (fold sub-rules) runs over the whole service map, not per service.
+# Op 7 (fold sub-rules) runs over the whole service map after Ops 1-5.
 # ---------------------------------------------------------------------------
 
 
@@ -1006,7 +1137,8 @@ def _parent_suffixes(domain):
 
 
 def op_drop_domain_covered_by_suffix(rules):
-    """Op 2: drop a DOMAIN if a DOMAIN-SUFFIX covers it."""
+    """Op 2: drop a DOMAIN (or pure `*.domain` DOMAIN-WILDCARD) if a
+    DOMAIN-SUFFIX covers it."""
     suffixes = {r.value for r in rules if r.rtype == "DOMAIN-SUFFIX"}
     if not suffixes:
         return rules, 0
@@ -1016,6 +1148,15 @@ def op_drop_domain_covered_by_suffix(rules):
         if rule.rtype == "DOMAIN":
             if rule.value in suffixes or any(
                     p in suffixes for p in _parent_suffixes(rule.value)):
+                removed += 1
+                continue
+        elif (rule.rtype == "DOMAIN-WILDCARD"
+              and rule.value.startswith("*.")
+              and "*" not in rule.value[2:]
+              and "?" not in rule.value[2:]):
+            dom = rule.value[2:]
+            if dom in suffixes or any(
+                    p in suffixes for p in _parent_suffixes(dom)):
                 removed += 1
                 continue
         kept.add(rule)
@@ -1144,21 +1285,71 @@ QX_TYPE_NAMES = {
 }
 
 
+_YAML_KEYWORDS = frozenset({
+    "true", "false", "yes", "no", "on", "off", "null", "~", "y", "n",
+})
+_YAML_LEADING_HAZARDS = frozenset("%-*?&![{'\"@`|>=")
+
+
+def _needs_yaml_quote(value):
+    """Return True if a plain YAML scalar could be rejected or mistyped
+    by strict YAML 1.1/1.2 parsers."""
+    if not value:
+        return True
+    if value.lower() in _YAML_KEYWORDS:
+        return True
+    if value[0] in _YAML_LEADING_HAZARDS:
+        return True
+    if (": " in value or value.endswith(":") or " #" in value
+            or any(c in value for c in ("*", "?", "\\", '"', "'",
+                                        "[", "]", "{", "}"))):
+        return True
+    return False
+
+
+def _yaml_quote(value):
+    return '"' + value.replace("\\", "\\\\").replace('"', '\\"') + '"'
+
+
+def _normalize_clash_rules(rules, supported):
+    """Filter rules for Clash/Stash and convert pure `*.domain` wildcards
+    into DOMAIN-SUFFIX before header counting and emission. Wildcards
+    with inner/trailing `*` or `?` stay DOMAIN-WILDCARD (supported by
+    Mihomo and Stash) rather than becoming invalid DOMAIN-SUFFIX entries."""
+    out = set()
+    for r in rules:
+        if r.rtype not in supported:
+            continue
+        if (r.rtype == "DOMAIN-WILDCARD"
+                and r.value.startswith("*.")
+                and "*" not in r.value[2:]
+                and "?" not in r.value[2:]):
+            out.add(Rule("DOMAIN-SUFFIX", r.value[2:]))
+        else:
+            out.add(r)
+    return out
+
+
 def _header_counts(rules, platform):
     """Per-type counts for a file header, alphabetical by the platform's
-    type names. .list merges IP-CIDR6 into the IP-CIDR count."""
+    type names. Shadowrocket merges IP-CIDR6 into IP-CIDR; Surge merges
+    multiple IP-ASN into one OR rule (replacing individual IP-ASN lines)."""
     counts = collections.Counter()
+    surge_merge_asn = (
+        platform == "Surge"
+        and sum(1 for r in rules if r.rtype == "IP-ASN") > 1
+    )
     for rule in rules:
+        if surge_merge_asn and rule.rtype == "IP-ASN":
+            continue
         if platform == "Shadowrocket" and rule.rtype == "IP-CIDR6":
             counts["IP-CIDR"] += 1
         elif platform == "QuantumultX":
             counts[QX_TYPE_NAMES[rule.rtype]] += 1
         else:
             counts[rule.rtype] += 1
-    if platform == "Surge":
-        asns = [r for r in rules if r.rtype == "IP-ASN"]
-        if len(asns) > 1:
-            counts["OR"] += 1
+    if surge_merge_asn:
+        counts["OR"] += 1
     return counts
 
 
@@ -1210,16 +1401,22 @@ def emit_list(rules, service, platform, resolve, date, sources,
     """Emit a .list file for Shadowrocket, Surge, Loon or Clash.
     `resolve=False` is the default (IP lines carry ,no-resolve)."""
     supported = PLATFORM_TYPES[platform]
-    usable = {r for r in rules if r.rtype in supported}
+    if platform == "Clash":
+        usable = _normalize_clash_rules(rules, supported)
+    else:
+        usable = {r for r in rules if r.rtype in supported}
     order = PLATFORM_ORDER[platform]
     lines = _header(service, usable, sources, date, platform, upstream_date,
                     icon_url)
     asns = sorted(
         (r for r in usable if r.rtype == "IP-ASN"),
         key=lambda r: int(r.value))
+    surge_merge_asn = platform == "Surge" and len(asns) > 1
     for rule in sort_rules(usable, order):
+        if surge_merge_asn and rule.rtype == "IP-ASN":
+            continue
         lines.append(_list_line(rule, platform, resolve))
-    if platform == "Surge" and len(asns) > 1:
+    if surge_merge_asn:
         inner = ",".join(
             f"(IP-ASN,{a.value}{_ip_suffix(resolve)})" for a in asns)
         lines.append(f"OR,({inner})")
@@ -1241,16 +1438,28 @@ def emit_qx(rules, service, date, sources, upstream_date=None,
     return lines
 
 
+def _format_yaml_payload_line(text):
+    """Format one Clash/Stash classical payload line, quoting only when
+    needed to remain valid YAML."""
+    if (": " in text or text.endswith(":") or " #" in text
+            or text[0] in _YAML_LEADING_HAZARDS):
+        return f"  - {_yaml_quote(text)}"
+    return f"  - {text}"
+
+
 def emit_clash_yaml(rules, service, resolve, date, sources, behaviour,
                     upstream_date=None, icon_url=None):
     """Emit a Clash yaml payload.
     behaviour 'classical': all rules as `  - TYPE,value` lines.
-    behaviour 'domain': only DOMAIN / DOMAIN-SUFFIX as bare domains."""
+    behaviour 'domain': only DOMAIN / DOMAIN-SUFFIX as domain-set items."""
     if behaviour == "domain":
         usable = {r for r in rules
                   if r.rtype in ("DOMAIN", "DOMAIN-SUFFIX")}
-        lines = _header(service, rules, sources, date, "Clash",
+        lines = _header(service, usable, sources, date, "Clash",
                         upstream_date, icon_url)
+        if not usable:
+            lines.append("payload: []")
+            return lines
         lines.append("payload:")
         for rule in sort_rules(usable, PLATFORM_ORDER["Clash"]):
             if rule.rtype == "DOMAIN":
@@ -1258,31 +1467,32 @@ def emit_clash_yaml(rules, service, resolve, date, sources, behaviour,
             else:
                 lines.append(f"  - '+.{rule.value}'")
         return lines
-    supported = PLATFORM_TYPES["Clash"]
-    usable = {r for r in rules if r.rtype in supported}
+    usable = _normalize_clash_rules(rules, PLATFORM_TYPES["Clash"])
     order = PLATFORM_ORDER["Clash"]
     lines = _header(service, usable, sources, date, "Clash", upstream_date,
                     icon_url)
+    if not usable:
+        lines.append("payload: []")
+        return lines
     lines.append("payload:")
     for rule in sort_rules(usable, order):
-        if rule.rtype == "DOMAIN-WILDCARD":
-            # Clash has no wildcard type; `*.domain` is a suffix.
-            lines.append(f"  - DOMAIN-SUFFIX,{rule.value[2:]}")
-            continue
         if rule.rtype in ("IP-CIDR", "IP-CIDR6", "IP-ASN"):
-            lines.append(
-                f"  - {rule.rtype},{rule.value}{_ip_suffix(resolve)}")
-            continue
-        lines.append(f"  - {rule.rtype},{rule.value}")
+            item = f"{rule.rtype},{rule.value}{_ip_suffix(resolve)}"
+        else:
+            item = f"{rule.rtype},{rule.value}"
+        lines.append(_format_yaml_payload_line(item))
     return lines
 
 
 def emit_clash_domain_txt(rules, service):
-    """Bare-domain text file for Clash DOMAIN-SET use."""
-    usable = sorted(
-        {r.value for r in rules if r.rtype == "DOMAIN-SUFFIX"}
-        | {r.value for r in rules if r.rtype == "DOMAIN"})
-    return list(usable)
+    """Text-format domain rule-set for Clash/Mihomo (`behavior: domain`,
+    `format: text`): `+.domain` for DOMAIN-SUFFIX, bare `domain` for
+    exact DOMAIN."""
+    items = (
+        {f"+.{r.value}" for r in rules if r.rtype == "DOMAIN-SUFFIX"}
+        | {r.value for r in rules if r.rtype == "DOMAIN"}
+    )
+    return sorted(items)
 
 
 def emit_stash(rules, service, resolve, date, sources,
@@ -1290,31 +1500,29 @@ def emit_stash(rules, service, resolve, date, sources,
     """Emit a Stash yaml payload. Identical to Clash classical, except
     USER-AGENT rules are kept (MultiClientProxyCore emits Clash without
     USER-AGENT and Stash with it)."""
-    supported = PLATFORM_TYPES["Stash"]
-    usable = {r for r in rules if r.rtype in supported}
+    usable = _normalize_clash_rules(rules, PLATFORM_TYPES["Stash"])
     order = PLATFORM_ORDER["Stash"]
     lines = _header(service, usable, sources, date, "Stash", upstream_date,
                     icon_url)
+    if not usable:
+        lines.append("payload: []")
+        return lines
     lines.append("payload:")
     for rule in sort_rules(usable, order):
-        if rule.rtype == "DOMAIN-WILDCARD":
-            # Stash, like Clash, has no wildcard type; `*.domain` is a
-            # suffix.
-            lines.append(f"  - DOMAIN-SUFFIX,{rule.value[2:]}")
-            continue
         if rule.rtype in ("IP-CIDR", "IP-CIDR6", "IP-ASN"):
-            lines.append(
-                f"  - {rule.rtype},{rule.value}{_ip_suffix(resolve)}")
-            continue
-        lines.append(f"  - {rule.rtype},{rule.value}")
+            item = f"{rule.rtype},{rule.value}{_ip_suffix(resolve)}"
+        else:
+            item = f"{rule.rtype},{rule.value}"
+        lines.append(_format_yaml_payload_line(item))
     return lines
 
 
 def emit_singbox_json(rules, service):
-    """Emit a sing-box rule-set JSON (version 5, source format).
-    Mirrors MultiClientProxyCore's emitter: DOMAIN-WILDCARD, URL-REGEX
-    and IP-ASN are dropped (not expressible in a sing-box rule set);
-    IP-CIDR and IP-CIDR6 merge into one sorted `ip_cidr` array."""
+    """Emit a sing-box rule-set JSON (version 1, source format, compatible
+    with all sing-box >= 1.8.0 cores since only v1 fields are used).
+    DOMAIN-WILDCARD, URL-REGEX and IP-ASN are dropped (not expressible in
+    a sing-box rule set); IP-CIDR and IP-CIDR6 merge into one sorted
+    `ip_cidr` array. When no supported rules exist, emit `rules: []`."""
     supported = PLATFORM_TYPES["SingBox"]
     usable = {r for r in rules if r.rtype in supported}
     rule = {}
@@ -1331,8 +1539,8 @@ def emit_singbox_json(rules, service):
     procs = sorted({r.value for r in usable if r.rtype == "PROCESS-NAME"})
     if procs:
         rule["process_name"] = procs
-    text = json.dumps({"version": 5, "rules": [rule]}, indent=2,
-                      ensure_ascii=False)
+    payload = {"version": 1, "rules": [rule] if rule else []}
+    text = json.dumps(payload, indent=2, ensure_ascii=False)
     # Return lines (not a single string): _write joins the list with
     # newlines, so a bare string would be split character by character.
     return text.split("\n")
@@ -1352,10 +1560,14 @@ EGERN_SETS = (("DOMAIN", "domain_set"),
 
 def _egern_quote(value, set_name):
     """YAML-quote a value when the set or the value needs it (IPv6
-    colons, regexes and wildcards)."""
-    if (set_name in ("ip_cidr6_set", "url_regex_set")
-            or "*" in value):
-        return '"' + value.replace("\\", "\\\\").replace('"', '\\"') + '"'
+    colons, regexes, wildcards, UAs, YAML keywords, or leading hazards
+    like `%` and `-`). ASNs stay plain integers."""
+    if set_name == "asn_set":
+        return value
+    if (set_name in ("ip_cidr6_set", "url_regex_set",
+                     "user_agent_set", "domain_wildcard_set")
+            or _needs_yaml_quote(value)):
+        return _yaml_quote(value)
     return value
 
 
@@ -1363,13 +1575,13 @@ def emit_egern(rules, service, date, sources,
                upstream_date=None, icon_url=None):
     """Emit an Egern rule-set YAML. Mirrors MultiClientProxyCore's
     emitter; PROCESS-NAME is dropped (not supported by Egern rule
-    sets). `no_resolve: true` is written when the service has IP
-    rules."""
+    sets). `no_resolve: true` is written when the service has IP or
+    ASN rules."""
     supported = PLATFORM_TYPES["Egern"]
     usable = {r for r in rules if r.rtype in supported}
     lines = _header(service, usable, sources, date, "Egern", upstream_date,
                     icon_url)
-    if any(r.rtype in ("IP-CIDR", "IP-CIDR6") for r in usable):
+    if any(r.rtype in ("IP-CIDR", "IP-CIDR6", "IP-ASN") for r in usable):
         lines.append("no_resolve: true")
     for rtype, set_name in EGERN_SETS:
         vals = sorted({r.value for r in usable if r.rtype == rtype})
@@ -1458,9 +1670,17 @@ def load_base(services, base_dir, stats):
             # Pass 1: typed files.
             exact_domains = set()
             collected = set()
+            is_qx_dir = platform.lower() == "quantumultx"
             for fpath in typed:
+                fname_base = os.path.basename(fpath)
+                fmt_hint = (
+                    "qx" if (is_qx_dir and fname_base.endswith(".list")
+                             and "_IP" not in fname_base)
+                    else None
+                )
                 try:
-                    rules, _fmt = parse_file(fpath, "fork", stats)
+                    rules, _fmt = parse_file(fpath, "fork", stats,
+                                             fmt_hint=fmt_hint)
                 except Exception as exc:  # noqa: BLE001 - keep going
                     stats["load_errors"] += 1
                     print(f"warning: cannot parse {fpath}: {exc}",
@@ -1553,16 +1773,21 @@ def load_skeleton(services, skeleton_dir, stats):
 def load_refine(services, refine_dir, stats):
     """Load refinement sources. Each file's service comes from its
     filename (via REFINE_FILENAME_MAP or normalisation); the source
-    label is the immediate parent directory name."""
+    label is the top-level subdirectory directly under refine_dir (so
+    nested source layouts like refine/lmfirefly/<category>/*.list keep
+    source='lmfirefly' without filename collisions)."""
     if not refine_dir or not os.path.isdir(refine_dir):
         return
-    for root, _dirs, files in os.walk(refine_dir):
+    for root, dirs, files in os.walk(refine_dir):
+        dirs.sort()
+        rel = os.path.relpath(root, refine_dir)
+        source = (rel.split(os.sep)[0] if rel != "."
+                  else os.path.basename(refine_dir.rstrip(os.sep)))
         for fname in sorted(files):
             fpath = os.path.join(root, fname)
             service = service_from_filename(fname)
             if not service:
                 continue
-            source = os.path.basename(root)
             try:
                 rules, _fmt = parse_file(fpath, source, stats)
             except Exception as exc:  # noqa: BLE001
@@ -1609,14 +1834,15 @@ def _write(path, lines):
         fh.write("\n")
 
 
-def _emit_state_json(out_dir, date):
+def _emit_state_json(out_dir, date, old_dir=None):
     """Write state.json: an integrity manifest of every file this build
-    wrote (path, size, SHA-256), borrowing MultiClientProxyCore's
-    state.json idea so a downloaded file can be checked against the
-    build that produced it. The manifest itself is not listed.
+    wrote (path, size, SHA-256), deterministically sorted by path.
+    If old_dir/state.json exists and has the exact same file manifest,
+    reuse its generated_at date so an unchanged build produces zero diff.
     Returns the number of files written (1)."""
     entries = []
-    for root, _dirs, files in os.walk(out_dir):
+    for root, dirs, files in os.walk(out_dir):
+        dirs.sort()
         for fname in sorted(files):
             if fname == "state.json":
                 continue
@@ -1631,45 +1857,77 @@ def _emit_state_json(out_dir, date):
                 "size": os.path.getsize(fpath),
                 "sha256": digest.hexdigest(),
             })
+    entries.sort(key=lambda e: e["path"])
+    state_date = date
+    if old_dir:
+        old_state_path = os.path.join(old_dir, "state.json")
+        if os.path.isfile(old_state_path):
+            try:
+                with open(old_state_path, encoding="utf-8") as fh:
+                    old_state = json.load(fh)
+                if (old_state.get("version") == 1
+                        and old_state.get("files") == entries
+                        and old_state.get("generated_at")):
+                    state_date = old_state["generated_at"]
+            except Exception:  # noqa: BLE001
+                pass
     state = {
         "version": 1,
-        "generated_at": date,
+        "generated_at": state_date,
         "files": entries,
     }
     with open(os.path.join(out_dir, "state.json"), "w",
-              encoding="utf-8") as fh:
+              encoding="utf-8", newline="\n") as fh:
         json.dump(state, fh, ensure_ascii=False, indent=2)
         fh.write("\n")
     return 1
 
 
-def _emit_rules_index(out_dir, platforms, entries, date, meta=None):
-    """Write the service index. GitHub truncates the rendered view of a
-    single very large Markdown file (the 2,137-service table is about
-    600 KB with relative links, and far larger with Raw URLs), so the
-    index is split by first letter: Rules/README.md is a hub that
-    links to one Rules/index-<letter>.md file per letter, each small
-    enough to render completely. Each letter file is the same
-    four-column table (icon, service, Chinese name, rule files): the
-    five platform links share one cell, so the table fits the display
-    width without a horizontal scrollbar. A separate column per
-    platform made the table wider than the viewport, and GitHub puts
-    the horizontal scrollbar at the very bottom of the table, hiding
-    the right-hand columns. Links are full Raw URLs
-    (raw.githubusercontent.com), not relative paths, so a link can be
-    copied straight into a proxy client as a rule-set subscription.
-    `meta` maps lowercase service name -> {"chinese_name", "icon_url"}
-    (from MagicRule's index); services without metadata get empty
-    icon / Chinese-name cells."""
+def _strip_index_date(text):
+    """Mask the `更新于 YYYY-MM-DD` date stamp in index markdown files."""
+    return re.sub(r"更新于 \d{4}-\d{2}-\d{2}", "更新于 <DATE>", text)
+
+
+def _read_old_index_date(old_dir):
+    if not old_dir:
+        return None
+    readme = os.path.join(old_dir, "README.md")
+    if not os.path.isfile(readme):
+        return None
+    try:
+        text = open(readme, encoding="utf-8", errors="replace").read()
+    except OSError:
+        return None
+    m = re.search(r"更新于 (\d{4}-\d{2}-\d{2})", text)
+    return m.group(1) if m else None
+
+
+def _emit_rules_index(out_dir, platforms, entries, date, meta=None,
+                      old_dir=None, preserve_date=False):
+    """Write the service index (Rules/README.md + Rules/index-<letter>.md).
+    Service names in Raw URLs are percent-encoded so names containing `!`
+    or `&` (e.g. `Tld!cn`, `Kugou&kuwo`) remain valid links.
+    Returns the actual number of index files written."""
+    def _enc(n):
+        return _url_quote(n, safe="")
+
     primary = {
-        "Shadowrocket": ("Shadowrocket", lambda n: f"Shadowrocket/{n}/{n}.list"),
-        "Surge": ("Surge", lambda n: f"Surge/{n}/{n}.list"),
-        "Loon": ("Loon", lambda n: f"Loon/{n}/{n}.list"),
-        "QuantumultX": ("QX", lambda n: f"QuantumultX/{n}/{n}.list"),
-        "Clash": ("Clash", lambda n: f"Clash/{n}/{n}.yaml"),
-        "Stash": ("Stash", lambda n: f"Stash/{n}/{n}.yaml"),
-        "SingBox": ("SingBox", lambda n: f"SingBox/{n}/{n}.json"),
-        "Egern": ("Egern", lambda n: f"Egern/{n}/{n}.yaml"),
+        "Shadowrocket": ("Shadowrocket",
+                         lambda n: f"Shadowrocket/{_enc(n)}/{_enc(n)}.list"),
+        "Surge": ("Surge",
+                  lambda n: f"Surge/{_enc(n)}/{_enc(n)}.list"),
+        "Loon": ("Loon",
+                 lambda n: f"Loon/{_enc(n)}/{_enc(n)}.list"),
+        "QuantumultX": ("QX",
+                        lambda n: f"QuantumultX/{_enc(n)}/{_enc(n)}.list"),
+        "Clash": ("Clash",
+                  lambda n: f"Clash/{_enc(n)}/{_enc(n)}.yaml"),
+        "Stash": ("Stash",
+                  lambda n: f"Stash/{_enc(n)}/{_enc(n)}.yaml"),
+        "SingBox": ("SingBox",
+                    lambda n: f"SingBox/{_enc(n)}/{_enc(n)}.json"),
+        "Egern": ("Egern",
+                  lambda n: f"Egern/{_enc(n)}/{_enc(n)}.yaml"),
     }
     meta = meta or {}
 
@@ -1697,42 +1955,70 @@ def _emit_rules_index(out_dir, platforms, entries, date, meta=None):
     for name in entries:
         grouped.setdefault(letter_of(name), []).append(name)
     letters = sorted(grouped)
-    hub = [
-        "# 规则集索引",
-        "",
-        f"共 {len(entries)} 个服务，更新于 {date}。各平台目录在 GitHub 网页上"
-        "只显示前 1,000 条，索引按首字母分表，链接为 Raw 地址，复制后可直接"
-        "粘贴到代理软件中订阅对应平台的规则文件。",
-        "",
-    ]
-    for letter in letters:
-        count = len(grouped[letter])
-        label = "0-9" if letter == "0" else letter
-        hub.append(f"- [{label}](index-{letter}.md)（{count} 个服务）")
-    hub.append("")
-    _write(os.path.join(out_dir, "README.md"), hub)
-    for idx, letter in enumerate(letters):
-        names = grouped[letter]
-        label = "0-9" if letter == "0" else letter
-        lines = [
-            f"# 规则集索引 · {label}",
+
+    def _render_index_files(use_date):
+        files_map = {}
+        hub = [
+            "# 规则集索引",
             "",
-            f"共 {len(names)} 个服务，更新于 {date}。链接为 Raw 地址，复制后"
-            "可直接粘贴到代理软件中订阅对应平台的规则文件。",
+            f"共 {len(entries)} 个服务，更新于 {use_date}。各平台目录在 GitHub 网页上"
+            "只显示前 1,000 条，索引按首字母分表，链接为 Raw 地址，复制后可直接"
+            "粘贴到代理软件中订阅对应平台的规则文件。",
             "",
-            "| 图标 | 服务 | 中文名 | 规则文件 |",
-            "| :---: | --- | --- | --- |",
         ]
-        lines.extend(table_rows(names))
-        lines.append("")
-        if idx + 1 < len(letters):
-            next_letter = letters[idx + 1]
-            next_label = "0-9" if next_letter == "0" else next_letter
-            lines.append(f"下一页：[{next_label}](index-{next_letter}.md)")
-        else:
-            lines.append("下一页：[总索引](README.md)")
-        lines.append("")
-        _write(os.path.join(out_dir, f"index-{letter}.md"), lines)
+        for letter in letters:
+            count = len(grouped[letter])
+            label = "0-9" if letter == "0" else letter
+            hub.append(f"- [{label}](index-{letter}.md)（{count} 个服务）")
+        hub.append("")
+        files_map["README.md"] = hub
+        for idx, letter in enumerate(letters):
+            names = grouped[letter]
+            label = "0-9" if letter == "0" else letter
+            lines = [
+                f"# 规则集索引 · {label}",
+                "",
+                f"共 {len(names)} 个服务，更新于 {use_date}。链接为 Raw 地址，复制后"
+                "可直接粘贴到代理软件中订阅对应平台的规则文件。",
+                "",
+                "| 图标 | 服务 | 中文名 | 规则文件 |",
+                "| :---: | --- | --- | --- |",
+            ]
+            lines.extend(table_rows(names))
+            lines.append("")
+            if idx + 1 < len(letters):
+                next_letter = letters[idx + 1]
+                next_label = "0-9" if next_letter == "0" else next_letter
+                lines.append(f"下一页：[{next_label}](index-{next_letter}.md)")
+            else:
+                lines.append("下一页：[总索引](README.md)")
+            lines.append("")
+            files_map[f"index-{letter}.md"] = lines
+        return files_map
+
+    index_date = date
+    files_map = _render_index_files(index_date)
+    if preserve_date and old_dir:
+        old_idx_date = _read_old_index_date(old_dir)
+        if old_idx_date and old_idx_date != index_date:
+            all_match = True
+            for rel, lines in files_map.items():
+                old_p = os.path.join(old_dir, rel)
+                if not os.path.isfile(old_p):
+                    all_match = False
+                    break
+                old_txt = open(old_p, encoding="utf-8", errors="replace").read()
+                new_txt = "\n".join(lines) + "\n"
+                if _strip_index_date(old_txt) != _strip_index_date(new_txt):
+                    all_match = False
+                    break
+            if all_match:
+                index_date = old_idx_date
+                files_map = _render_index_files(index_date)
+
+    for rel, lines in files_map.items():
+        _write(os.path.join(out_dir, rel), lines)
+    return len(files_map)
 
 
 def load_meta(path):
@@ -1760,18 +2046,122 @@ def load_meta(path):
         return {}
 
 
+def _strip_date_headers(text):
+    """Strip `# UPDATED:` and `# UPSTREAM:` header lines so two renders
+    of the same service can be compared on content alone."""
+    return "\n".join(
+        ln for ln in text.splitlines()
+        if not ln.startswith(("# UPDATED:", "# UPSTREAM:"))
+    )
+
+
+def _read_old_service_dates(old_dir, name, platforms):
+    """Read (UPDATED, UPSTREAM) from an existing service file in old_dir."""
+    if not old_dir:
+        return None, None
+    candidates = []
+    for plat in platforms:
+        if plat in ("Shadowrocket", "Surge", "Loon", "QuantumultX"):
+            candidates.append(os.path.join(old_dir, plat, name, f"{name}.list"))
+        elif plat in ("Clash", "Stash", "Egern"):
+            candidates.append(os.path.join(old_dir, plat, name, f"{name}.yaml"))
+    for path in candidates:
+        if not os.path.isfile(path):
+            continue
+        upd = ups = None
+        try:
+            with open(path, encoding="utf-8", errors="replace") as fh:
+                for line in fh:
+                    if not line.startswith("#"):
+                        break
+                    if line.startswith("# UPDATED:"):
+                        upd = line.split(":", 1)[1].strip()
+                    elif line.startswith("# UPSTREAM:"):
+                        ups = line.split(":", 1)[1].strip()
+        except OSError:
+            continue
+        if upd:
+            return upd, ups
+    return None, None
+
+
+def _render_service_files(name, rules, platforms, date, sources,
+                          upstream_date, icon_url):
+    """Render all platform files for one service into {rel_path: lines}."""
+    rendered = {}
+    for platform in platforms:
+        pdir = os.path.join(platform, name)
+        if platform in ("Shadowrocket", "Surge", "Loon"):
+            rendered[os.path.join(pdir, f"{name}.list")] = emit_list(
+                rules, name, platform, False, date, sources,
+                upstream_date, icon_url)
+            rendered[os.path.join(pdir, f"{name}_Resolve.list")] = emit_list(
+                rules, name, platform, True, date, sources,
+                upstream_date, icon_url)
+        elif platform == "QuantumultX":
+            rendered[os.path.join(pdir, f"{name}.list")] = emit_qx(
+                rules, name, date, sources, upstream_date, icon_url)
+        elif platform == "Clash":
+            rendered[os.path.join(pdir, f"{name}.list")] = emit_list(
+                rules, name, "Clash", False, date, sources,
+                upstream_date, icon_url)
+            rendered[os.path.join(pdir, f"{name}.yaml")] = emit_clash_yaml(
+                rules, name, True, date, sources, "classical",
+                upstream_date, icon_url)
+            rendered[os.path.join(pdir, f"{name}_No_Resolve.yaml")] = (
+                emit_clash_yaml(rules, name, False, date, sources,
+                                "classical", upstream_date, icon_url))
+            rendered[os.path.join(pdir, f"{name}_Domain.yaml")] = (
+                emit_clash_yaml(rules, name, True, date, sources,
+                                "domain", upstream_date, icon_url))
+            rendered[os.path.join(pdir, f"{name}_Domain.txt")] = (
+                emit_clash_domain_txt(rules, name))
+        elif platform == "Stash":
+            rendered[os.path.join(pdir, f"{name}.yaml")] = emit_stash(
+                rules, name, True, date, sources, upstream_date, icon_url)
+        elif platform == "SingBox":
+            rendered[os.path.join(pdir, f"{name}.json")] = emit_singbox_json(
+                rules, name)
+        elif platform == "Egern":
+            rendered[os.path.join(pdir, f"{name}.yaml")] = emit_egern(
+                rules, name, date, sources, upstream_date, icon_url)
+    return rendered
+
+
+def _service_unchanged_in_old(old_dir, rendered):
+    """Return True if every rendered file exists in old_dir and matches
+    byte-for-byte once `# UPDATED:` and `# UPSTREAM:` lines are masked."""
+    if not old_dir:
+        return False
+    for rel, lines in rendered.items():
+        old_path = os.path.join(old_dir, rel)
+        if not os.path.isfile(old_path):
+            return False
+        try:
+            old_text = open(old_path, encoding="utf-8", errors="replace").read()
+        except OSError:
+            return False
+        new_text = "\n".join(lines) + "\n"
+        if _strip_date_headers(old_text) != _strip_date_headers(new_text):
+            return False
+    return True
+
+
 def build(services, out_dir, platforms, date, stats, only=None,
-          base_date=None, meta=None):
+          base_date=None, meta=None, old_dir=None):
     """Dedup, fold sub-rules and emit every service for every platform.
     Returns (services_built, files_written, per_service_report).
     `base_date` is the frozen fork snapshot date; a service whose rules
     come only from the fork gets UPSTREAM=base_date, otherwise
-    UPSTREAM=date (a live source contributed)."""
-    # Drop excluded services (ad-blocking) before anything else, so
-    # they are neither emitted nor listed in the index, and do not
-    # take part in sub-service folding.
+    UPSTREAM=date (a live source contributed). When `old_dir` is given,
+    services whose rendered content is unchanged (ignoring date headers)
+    keep their previous UPDATED/UPSTREAM dates so unchanged runs produce
+    zero git diff."""
+    # Drop excluded services (case-insensitive) before anything else, so
+    # they are neither emitted nor listed in the index, and do not take
+    # part in composite/difference or sub-service folding.
     for name in list(services):
-        if name in EXCLUDED_SERVICES:
+        if name.lower() in EXCLUDED_SERVICES_LOWER:
             del services[name]
     stats["excluded_services"] = sorted(EXCLUDED_SERVICES)
     # Composite services: replace each target's fork snapshot with
@@ -1780,16 +2170,12 @@ def build(services, out_dir, platforms, date, stats, only=None,
     # Difference services: replace each target's fork snapshot with
     # its parent service's rules minus its exclusion services' rules.
     apply_differences(services, stats)
-    # Op 7: fold sub-services fully contained in their parent.
-    folded = op_fold_sub_rules(services)
-    stats["folded_sub_services"] = folded
+    # Strip disallowed rule types from services such as ChinaMaxNoIP.
+    apply_strip_types(services, stats)
+    # Run Ops 1-5 dedup BEFORE Op 7 sub-service folding so subset checks
+    # compare cleaned, canonical rule sets.
     report = {}
-    files_written = 0
-    built = 0
-    built_services = []
     for name in sorted(services):
-        if only and name not in only:
-            continue
         svc = services[name]
         rules, op_counts, before = dedup_service(svc["rules"])
         svc["rules"] = rules
@@ -1799,6 +2185,22 @@ def build(services, out_dir, platforms, date, stats, only=None,
             "ops": op_counts,
             "sources": sorted(svc["sources"]),
         }
+    # Op 7: fold sub-services fully contained in their parent.
+    folded = op_fold_sub_rules(services)
+    for name in folded:
+        report.pop(name, None)
+    stats["folded_sub_services"] = folded
+
+    files_written = 0
+    built = 0
+    built_services = []
+    unchanged_services = 0
+    any_service_changed = False
+    for name in sorted(services):
+        if only and name not in only:
+            continue
+        svc = services[name]
+        rules = svc["rules"]
         if not rules:
             continue
         built += 1
@@ -1806,62 +2208,28 @@ def build(services, out_dir, platforms, date, stats, only=None,
         upstream_date = (base_date if svc["sources"] == {"fork"}
                          else date)
         icon_url = (meta or {}).get(name.lower(), {}).get("icon_url")
-        for platform in platforms:
-            pdir = os.path.join(out_dir, platform, name)
-            if platform in ("Shadowrocket", "Surge", "Loon"):
-                _write(os.path.join(pdir, f"{name}.list"),
-                       emit_list(rules, name, platform, False, date,
-                                 svc["sources"], upstream_date, icon_url))
-                files_written += 1
-                _write(os.path.join(pdir, f"{name}_Resolve.list"),
-                       emit_list(rules, name, platform, True, date,
-                                 svc["sources"], upstream_date, icon_url))
-                files_written += 1
-            elif platform == "QuantumultX":
-                _write(os.path.join(pdir, f"{name}.list"),
-                       emit_qx(rules, name, date, svc["sources"],
-                               upstream_date, icon_url))
-                files_written += 1
-            elif platform == "Clash":
-                _write(os.path.join(pdir, f"{name}.list"),
-                       emit_list(rules, name, "Clash", False, date,
-                                 svc["sources"], upstream_date, icon_url))
-                files_written += 1
-                _write(os.path.join(pdir, f"{name}.yaml"),
-                       emit_clash_yaml(rules, name, True, date,
-                                       svc["sources"], "classical",
-                                       upstream_date, icon_url))
-                files_written += 1
-                _write(os.path.join(pdir, f"{name}_No_Resolve.yaml"),
-                       emit_clash_yaml(rules, name, False, date,
-                                       svc["sources"], "classical",
-                                       upstream_date, icon_url))
-                files_written += 1
-                _write(os.path.join(pdir, f"{name}_Domain.yaml"),
-                       emit_clash_yaml(rules, name, True, date,
-                                       svc["sources"], "domain",
-                                       upstream_date, icon_url))
-                files_written += 1
-                _write(os.path.join(pdir, f"{name}_Domain.txt"),
-                       emit_clash_domain_txt(rules, name))
-                files_written += 1
-            elif platform == "Stash":
-                _write(os.path.join(pdir, f"{name}.yaml"),
-                       emit_stash(rules, name, True, date,
-                                  svc["sources"], upstream_date, icon_url))
-                files_written += 1
-            elif platform == "SingBox":
-                _write(os.path.join(pdir, f"{name}.json"),
-                       emit_singbox_json(rules, name))
-                files_written += 1
-            elif platform == "Egern":
-                _write(os.path.join(pdir, f"{name}.yaml"),
-                       emit_egern(rules, name, date,
-                                  svc["sources"], upstream_date, icon_url))
-                files_written += 1
-    _emit_rules_index(out_dir, platforms, built_services, date, meta)
-    files_written += 1
-    files_written += _emit_state_json(out_dir, date)
+        rendered = _render_service_files(
+            name, rules, platforms, date, svc["sources"],
+            upstream_date, icon_url)
+        if old_dir and _service_unchanged_in_old(old_dir, rendered):
+            old_upd, old_ups = _read_old_service_dates(
+                old_dir, name, platforms)
+            if old_upd:
+                rendered = _render_service_files(
+                    name, rules, platforms, old_upd, svc["sources"],
+                    old_ups or upstream_date, icon_url)
+            unchanged_services += 1
+        else:
+            any_service_changed = True
+        for rel, lines in rendered.items():
+            _write(os.path.join(out_dir, rel), lines)
+            files_written += 1
+
+    stats["unchanged_services"] = unchanged_services
+    files_written += _emit_rules_index(
+        out_dir, platforms, built_services, date, meta,
+        old_dir=old_dir, preserve_date=(not any_service_changed))
+    files_written += _emit_state_json(out_dir, date, old_dir=old_dir)
     return built, files_written, report
 
 
@@ -1884,6 +2252,10 @@ def main(argv=None):
                         help="Handmade source/ lists dir.")
     parser.add_argument("--out-dir", required=True,
                         help="Output Rules/ directory.")
+    parser.add_argument("--old-dir", default=None,
+                        help="Previous Rules/ directory; when given, unchanged "
+                             "services keep their prior UPDATED/UPSTREAM dates "
+                             "so no-op rebuilds produce zero git diff.")
     parser.add_argument("--platforms", default=",".join(PLATFORMS),
                         help="Comma-separated platforms to emit.")
     parser.add_argument("--date", default=None,
@@ -1942,8 +2314,10 @@ def main(argv=None):
 
     built, files_written, report = build(
         services, args.out_dir, platforms, date, stats, only,
-        base_date=args.base_date, meta=load_meta(args.meta_file))
-    print(f"services built: {built}")
+        base_date=args.base_date, meta=load_meta(args.meta_file),
+        old_dir=args.old_dir)
+    print(f"services built: {built} "
+          f"(unchanged preserved: {stats.get('unchanged_services', 0)})")
     print(f"files written: {files_written}")
     if stats.get("folded_sub_services"):
         print(f"sub-services folded (op 7): "

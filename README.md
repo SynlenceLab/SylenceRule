@@ -1,4 +1,4 @@
-![SylenceRule](https://socialify.git.ci/SynlenceLab/SylenceRule/image?custom_description=SynlenceLab&description=1&font=Rokkitt&logo=https://raw.githubusercontent.com/SynlenceLab/SylenceRule/refs/heads/Build/Data/IMG/LOGO-Trans.png&name=1&pattern=Circuit+Board&theme=Dark)
+![SynlenceRule](https://socialify.git.ci/SynlenceLab/SynlenceRule/image?custom_description=SynlenceLab&description=1&font=Rokkitt&logo=https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/refs/heads/Build/Data/IMG/LOGO-Trans.png&name=1&pattern=Circuit+Board&theme=Dark)
 
 # SynlenceRule
 
@@ -7,7 +7,7 @@ Automated, deduplicated proxy rulesets with clean &amp; stable links. 静默构�
 > SynlenceRule 是一套为 Shadowrocket、Surge、Loon、QuantumultX、Clash、
 > Stash、Sing-box、Egern
 > 构建的分流规则集：按服务分文件，按平台输出，经过合并去重，每日自动
-> 从活跃上游重建一次，仅在内容发生变化时提交。
+> 从活跃上游重建一次，仅在规则内容实际发生变化时更新日期并提交。
 
 ---
 
@@ -25,9 +25,9 @@ Automated, deduplicated proxy rulesets with clean &amp; stable links. 静默构�
 
 ## 服务索引
 
-全部 2,133 个服务见 [服务索引](Rules/README.md)，含图标、中文名与各平台
-规则文件链接。打开 Rules/ 目录时索引自动显示在下方；GitHub 网页单目录
-只显示前 1,000 条，索引列出全部服务。
+全部服务见 [服务索引](Rules/README.md)，含图标、中文名与各平台规则文件
+链接。打开 `Rules/` 目录时索引自动显示在下方；GitHub 网页单目录只显示
+前 1,000 条，索引按首字母分表列出全部服务。
 
 ---
 
@@ -40,9 +40,9 @@ Automated, deduplicated proxy rulesets with clean &amp; stable links. 静默构�
 https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/<平台>/<服务>/<服务>.<后缀>
 ```
 
-`_Resolve` 变体：默认 `.list` 的 IP 规则带 `,no-resolve`（按 IP 段直接匹配，
-不触发 DNS 解析）；`_Resolve` 变体去掉 `,no-resolve`，由引擎解析后再匹配。
-Clash 相反：默认 `.yaml` 解析，`_No_Resolve.yaml` 不解析。
+`_Resolve` 变体：默认 `.list` 的 IP/ASN 规则带 `,no-resolve`（按 IP 段
+直接匹配，不触发 DNS 解析）；`_Resolve` 变体去掉 `,no-resolve`，由引擎
+解析后再匹配。Clash 相反：默认 `.yaml` 解析，`_No_Resolve.yaml` 不解析。
 
 ### Shadowrocket / Loon
 
@@ -55,8 +55,8 @@ https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrock
 ```
 
 常用组合：`China.list`（直连国内）+ `Proxy.list`（代理其余）+
-`GFW.list`（代理被墙站点）+ `Advertising.list`（去广告）。需要本地解析
-的场景改用同名 `_Resolve.list`。Loon 引用 `Rules/Loon/` 下的同名文件。
+`GFW.list`（代理被墙站点）。需要本地解析的场景改用同名 `_Resolve.list`。
+Loon 引用 `Rules/Loon/` 下的同名文件。
 
 ### Surge
 
@@ -67,8 +67,8 @@ RULE-SET,https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/S
 RULE-SET,https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Surge/China/China.list,DIRECT
 ```
 
-Surge 文件末尾附有一行 `OR(...)` 的 ASN 规则，用于匹配该服务所属的
-自治域编号（ASN）IP 段。
+当某服务包含多条 `IP-ASN` 规则时，Surge 文件会将其合并为末尾的一条
+`OR,((IP-ASN,...))` 规则，避免重复匹配。
 
 ### QuantumultX
 
@@ -78,11 +78,12 @@ Surge 文件末尾附有一行 `OR(...)` 的 ASN 规则，用于匹配该服务�
 https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/QuantumultX/Telegram/Telegram.list
 ```
 
-### Clash
+### Clash / Mihomo
 
 任选其一：经典规则集（`classical`）引用 `Rules/Clash/<Service>/<Service>.yaml`；
-域名规则集引用 `Rules/Clash/<Service>/<Service>_Domain.yaml`（仅域名）或
-`Rules/Clash/<Service>/<Service>_Domain.txt`（纯域名文本）。
+域名规则集（`behavior: domain`）引用 `Rules/Clash/<Service>/<Service>_Domain.yaml`
+（YAML 格式）或 `Rules/Clash/<Service>/<Service>_Domain.txt`（`format: text`，
+后缀带 `+.` 前缀，精确域名为裸域名）。
 
 ```yaml
 rule-providers:
@@ -94,24 +95,72 @@ rule-providers:
     interval: 86400
 ```
 
+### Stash
+
+Stash 引用 `Rules/Stash/<Service>/<Service>.yaml`（与 Clash `classical`
+相同，额外保留 `USER-AGENT` 规则）：
+
+```yaml
+rule-providers:
+  Telegram:
+    behavior: classical
+    url: "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Stash/Telegram/Telegram.yaml"
+    interval: 86400
+```
+
+### Sing-box
+
+Sing-box 引用 `Rules/SingBox/<Service>/<Service>.json`（source 格式，
+`version: 1`，兼容 sing-box 1.8+ 全版本）：
+
+```json
+{
+  "route": {
+    "rule_set": [
+      {
+        "tag": "telegram",
+        "type": "remote",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/SingBox/Telegram/Telegram.json"
+      }
+    ]
+  }
+}
+```
+
+### Egern
+
+Egern 引用 `Rules/Egern/<Service>/<Service>.yaml`（集合格式 YAML，含
+IP/ASN 规则时自动设置 `no_resolve: true`）：
+
+```yaml
+rules:
+  - rule_set:
+      match: "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Egern/Telegram/Telegram.yaml"
+      policy: Proxy
+```
+
 ---
 
 ## 规则集规模
 
-| 平台 | 文件数 | 说明 |
-| --- | --- | --- |
-| Shadowrocket | 4,266 | 每个服务 `<Service>.list` 与 `<Service>_Resolve.list` |
-| Surge | 4,266 | 与 Shadowrocket 相同，另附 ASN 行 |
-| Loon | 4,266 | 与 Shadowrocket 相同 |
-| QuantumultX | 2,133 | 每个服务一个 `<Service>.list` |
-| Clash | 10,665 | 每个服务 `.list`、`.yaml`、`_No_Resolve.yaml`、`_Domain.yaml`、`_Domain.txt` |
-| Stash | 2,133 | 每个服务一个 `<Service>.yaml`（与 Clash classical 相同，含 USER-AGENT） |
-| Sing-box | 2,133 | 每个服务一个 `<Service>.json`（version 5） |
-| Egern | 2,133 | 每个服务一个 `<Service>.yaml`（集合格式） |
-| **合计** | **32,024** | **2,133 个服务，含服务索引 28 个与 `state.json` 1 个** |
+各平台为全部活跃服务（约 2,120+ 个，具体见 [Rules/README.md](Rules/README.md)）
+生成如下文件布局：
 
-2,133 个服务由约 670 个精修规则与 v2fly domain-list-community 的
-1,558 个分类、geoip 的国家分类合并去重后组成。
+| 平台 | 每服务文件数 | 说明 |
+| --- | --- | --- |
+| Shadowrocket | 2 | `<Service>.list` 与 `<Service>_Resolve.list` |
+| Surge | 2 | 与 Shadowrocket 相同，多 ASN 合并为单条 `OR` 规则，含 `PROCESS-NAME` |
+| Loon | 2 | 与 Shadowrocket 相同 |
+| QuantumultX | 1 | `<Service>.list` |
+| Clash | 5 | `.list`、`.yaml`、`_No_Resolve.yaml`、`_Domain.yaml`、`_Domain.txt` |
+| Stash | 1 | `<Service>.yaml`（与 Clash classical 相同，含 `USER-AGENT`） |
+| Sing-box | 1 | `<Service>.json`（source 格式，`version: 1`） |
+| Egern | 1 | `<Service>.yaml`（集合格式 YAML） |
+| **公共索引与清单** | **29** | **`Rules/README.md`、27 个 `index-*.md` 与 `state.json`** |
+
+规则集由约 670 个精修服务与 `v2fly/domain-list-community` 分类、`v2fly/geoip`
+国家 IP 段合并去重组成（已排除全部广告/追踪类规则集）。
 
 ---
 
@@ -124,13 +173,13 @@ rule-providers:
 | 来源 | 用途 | 许可证 |
 | --- | --- | --- |
 | `SynlenceLab/ios_rule_script`（自有 fork，基地） | 规则集基地：约 670 个服务的完整结构与精修规则 | GPL-2.0 |
-| `v2fly/domain-list-community`（经 ddranic `rulegen` 转 `.list`） | 规模骨架：1,558 个分类 | MIT |
-| `v2fly/geoip`（经 ddranic `rulegen` 转 `.list`） | 国家 IP 段骨架（`CN` 等新服务） | CC-BY-SA-4.0 |
-| `ACL4SSR/ACL4SSR` | 每服务精修叠加（159 个 `.list`） | CC-BY-SA-4.0 |
+| `v2fly/domain-list-community`（经 ddranic `rulegen` 转 `.list`） | 规模骨架分类 | MIT |
+| `v2fly/geoip`（经 ddranic `rulegen` 转 `.list`） | 国家 IP 段骨架（`CN` 等服务） | CC-BY-SA-4.0 |
+| `ACL4SSR/ACL4SSR` | 每服务精修叠加 | CC-BY-SA-4.0 |
 | `SukkaW/ruleset.skk.moe` | 域名集精修叠加 | AGPL-3.0 |
-| `Loyalsoldier/surge-rules` | GFW / Proxy / Reject / Direct 精修叠加 | GPL-3.0 |
+| `Loyalsoldier/surge-rules` | GFW / Proxy / Direct 精修叠加 | GPL-3.0 |
 | `QuixoticHeart/rule-set` | Telegram、Apple 等服务精修叠加 | GPL-3.0 |
-| `LM-Firefly/Rules` | 320 个服务精修叠加（Domestic-Services、Global-Services 等） | 未声明 |
+| `LM-Firefly/Rules` | 服务精修叠加（Domestic-Services、Global-Services 等） | 未声明 |
 | `iab0x00/ProxyRules` | AI 服务精修叠加（`AI.txt`） | 未声明 |
 | `ddgksf2013.top` | AI 服务精修叠加（`Ai.yaml`） | 未声明 |
 | `fmz200/wool_scripts` | AI 服务精修叠加（Loon `AI.list`） | 未声明 |
@@ -150,16 +199,17 @@ rule-providers:
 
 - 生成器 `tools/generator.py`：Python 3，仅标准库；输入三层（基地 fork、
   骨架 DLC/geoip、精修源与手工清单），执行 7 项去重/合并；输出 8 个平台
-  的规则文件、文件头注释与服务索引。文件头 `UPDATED` 为本次生成日期，
-  `UPSTREAM` 为该服务的上游数据截止日期（仅来自基地的服务取基地快照
-  日期 2026-10-27，其余取本次生成日期）。索引的中文名与图标取自
-  MagicRule 公开索引，仅作展示元数据，规则本身不取自 MagicRule。
-- 交叉验证 `tools/verify.py`：生成后、替换前，把新规则集与活跃上游逐
-  项核对（上游覆盖率、与上次构建对比、关键域名抽查）；不通过即停止，
-  不替换、不提交。基地 fork 已归档，不参与验证。
+  的规则文件、文件头注释、按首字母分表的服务索引与 `state.json` 校验清单。
+  构建时比对上一版产物（`--old-dir`）：内容未变化的服务保留原有
+  `UPDATED` / `UPSTREAM` 日期，确保无实际规则变化时零 diff、不产生提交。
+  索引的中文名与图标取自 MagicRule 公开索引（失败时回退至 `tools/meta.json`），
+  仅作展示元数据，规则本身不取自 MagicRule。
+- 交叉验证 `tools/verify.py`：生成后、替换前，执行 4 项核对——活跃上游
+  覆盖率、与上次构建的回归对比、关键域名抽查、以及全 8 平台语法/头部/
+  YAML/JSON/复合规则不变式校验；任一项不通过即停止，不替换、不提交。
 - 工作流 `.github/workflows/build-rules.yml`：每天 04:00 UTC 定时 +
-  手动触发；构建在 `/tmp/Rules-new` 暂存，成功后方替换 `Rules/`；仅在
-  有变化时提交，无变化不产生提交。
+  手动触发；锁定 `rulegen` 提交 SHA，构建在 `/tmp/Rules-new` 暂存，验证
+  通过后方替换 `Rules/` 并仅暂存 `Rules/` 提交。
 
 ---
 
@@ -167,8 +217,9 @@ rule-providers:
 
 **规则文件每天都会变吗？**
 
-并非每日都会变化。仅在上游来源或手工清单发生变化时，构建产生新提交；
-无变化的日期不产生提交，Raw 链接内容保持不变。
+并非每日都会变化。每个服务只有在自身规则内容实际发生变化时才会刷新
+日期并更新文件；若当天所有上游来源与手工清单均无实质变化，则不产生
+任何提交，Raw 链接内容保持不变。
 
 **某个服务缺失或规则有误怎么办？**
 

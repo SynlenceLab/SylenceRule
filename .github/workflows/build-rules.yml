@@ -6,24 +6,15 @@
 #   on 2026-11-28 and is read-only.
 # Updates: v2fly domain-list-community + geoip (via ddranic rulegen),
 #   ACL4SSR, Loyalsoldier surge-rules, SukkaW rulesets, QuixoticHeart
-#   rule-set, privacy-protection-tools anti-AD, gfwlist, and the
-#   handmade source/ lists in this repository.
-#
-# IMPORTANT: when this workflow goes live, delete
-# .github/workflows/sync-upstream.yml from main. That workflow re-syncs
-# the archived blackmatrix7 rules and would overwrite the rebuilt
-# ruleset with the frozen final snapshot.
+#   rule-set, LM-Firefly Rules, iab0x00 / ddgksf2013 / fmz200 AI lists,
+#   gfwlist, and the handmade source/ lists in this repository.
 #
 # The generator lives in tools/generator.py and is stdlib-only Python 3.
 # The handmade lists live in source/ (one file per service).
 # The built ruleset is staged in /tmp/Rules-new and rsynced into
 # Rules/, so a failed build never leaves a half-written Rules/ behind.
-# Nothing is committed when the output is unchanged.
-# Two best-effort inputs feed the generator: the fork's latest commit
-# date (--base-date, the UPSTREAM date for base-only services) and
-# service metadata from MagicRule's public index (--meta-file: Chinese
-# names + icon URLs for the Rules/README.md table; rules never come
-# from MagicRule).
+# Passing --old-dir preserves UPDATED/UPSTREAM dates for unchanged
+# services so no-op runs produce zero git diff and skip committing.
 
 name: Build rules from live sources
 
@@ -42,6 +33,10 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      RULEGEN_COMMIT: "5dbab7423b520231d2685174c804af9808eb8a9f"
     steps:
       - name: Check out SynlenceRule main branch
         uses: actions/checkout@v4
@@ -64,20 +59,20 @@ jobs:
           go-version: stable
 
       - name: Download dlc.dat and geoip.dat
-        # Stable source: v2fly's own releases (Loyalsoldier's builds are
-        # a fallback with the same file names).
         run: |
-          curl -fsSL -o dlc.dat https://github.com/v2fly/domain-list-community/releases/latest/download/dlc.dat
-          curl -fsSL -o geoip.dat https://github.com/v2fly/geoip/releases/latest/download/geoip.dat
+          curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
+            -o dlc.dat https://github.com/v2fly/domain-list-community/releases/latest/download/dlc.dat
+          curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
+            -o geoip.dat https://github.com/v2fly/geoip/releases/latest/download/geoip.dat
           ls -l dlc.dat geoip.dat
 
-      - name: Build rulegen
-        # ddranic/ios-proxy-rules cmd/rulegen converts dlc.dat + geoip.dat
-        # into flat per-category .list files (the skeleton). It is only a
-        # skeleton: the Python generator in tools/generator.py supplies
-        # the dedup/merge, headers, per-service layout and variants.
+      - name: Build rulegen (pinned commit)
         run: |
-          git clone --depth 1 https://github.com/ddranic/ios-proxy-rules.git rulegen-src
+          mkdir -p rulegen-src
+          git -C rulegen-src init -q
+          git -C rulegen-src remote add origin https://github.com/ddranic/ios-proxy-rules.git
+          git -C rulegen-src fetch --depth 1 origin "$RULEGEN_COMMIT"
+          git -C rulegen-src checkout -q FETCH_HEAD
           cd rulegen-src
           go build -o /tmp/rulegen ./cmd/rulegen
 
@@ -92,68 +87,78 @@ jobs:
                    refine/quixoticheart refine/gfwlist \
                    refine/iab0x00 refine/ddgksf2013 refine/fmz200 \
                    refine/lmfirefly
+
           # ACL4SSR per-service lists (Clash/Ruleset/*.list)
           git clone --depth 1 --filter=blob:none --sparse \
             https://github.com/ACL4SSR/ACL4SSR.git acl4ssr-src
           cd acl4ssr-src && git sparse-checkout set Clash/Ruleset && cd ..
           cp acl4ssr-src/Clash/Ruleset/*.list refine/acl4ssr/
-          # Loyalsoldier surge-rules (release branch, .txt files)
-          curl -fsSL -o refine/loyalsoldier/gfw.txt \
-            https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/gfw.txt
-          curl -fsSL -o refine/loyalsoldier/proxy.txt \
-            https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/proxy.txt
-          curl -fsSL -o refine/loyalsoldier/reject.txt \
-            https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/reject.txt
-          curl -fsSL -o refine/loyalsoldier/direct.txt \
-            https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/direct.txt
+
+          # Loyalsoldier surge-rules (release branch, .txt files; reject.txt
+          # is omitted because ad-blocking services are excluded by design)
+          for name in gfw proxy direct; do
+            curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
+              -o "refine/loyalsoldier/${name}.txt" \
+              "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/${name}.txt"
+          done
+
           # SukkaW rulesets (mirror repo, List/domainset/*.conf)
           git clone --depth 1 --filter=blob:none --sparse \
             https://github.com/SukkaLab/ruleset.skk.moe.git sukkaw-src
           cd sukkaw-src && git sparse-checkout set List/domainset && cd ..
           cp sukkaw-src/List/domainset/*.conf refine/sukkaw/
+
           # QuixoticHeart rule-set (custom/*.list, QuantumultX-ready)
           git clone --depth 1 --filter=blob:none --sparse \
             https://github.com/QuixoticHeart/rule-set.git qx-src
           cd qx-src && git sparse-checkout set custom && cd ..
           cp qx-src/custom/*.list refine/quixoticheart/
+
           # gfwlist (base64)
-          curl -fsSL -o refine/gfwlist/gfwlist.txt \
+          curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
+            -o refine/gfwlist/gfwlist.txt \
             https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt
-          # iab0x00 AI rules (Shadowrocket .list, feeds the AI service)
-          curl -fsSL -o refine/iab0x00/AI.txt \
-            https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/AI.txt
-          # ddgksf2013 AI rules (Clash YAML payload, feeds the AI service)
-          curl -fsSL -o refine/ddgksf2013/Ai.yaml \
-            https://ddgksf2013.top/filter/Ai.yaml
-          # fmz200 AI rules (Loon .list, feeds the AI service)
-          curl -fsSL -o refine/fmz200/AI.list \
-            https://raw.githubusercontent.com/fmz200/wool_scripts/refs/heads/main/Loon/rule/AI.list
-          # LM-Firefly per-service lists (Domestic/Global Services, Game,
-          # Apple, Special) — a live source for many fork-only services.
-          # Resilient fetch (borrowed from MultiClientProxyCore's
-          # per-rule fallback idea): if the clone fails, continue
-          # without LM-Firefly instead of aborting the whole build;
-          # verification still guards against significant data loss.
+
+          # AI refinement sources (best-effort with retry/timeout so a
+          # single third-party outage does not abort the whole build;
+          # verify.py still guards against real coverage/regression drops)
+          curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
+            -o refine/iab0x00/AI.txt \
+            https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/AI.txt \
+            || { rm -f refine/iab0x00/AI.txt; echo "warning: iab0x00 fetch failed"; }
+
+          curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
+            -o refine/ddgksf2013/Ai.yaml \
+            https://ddgksf2013.top/filter/Ai.yaml \
+            || { rm -f refine/ddgksf2013/Ai.yaml; echo "warning: ddgksf2013 fetch failed"; }
+
+          curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
+            -o refine/fmz200/AI.list \
+            https://raw.githubusercontent.com/fmz200/wool_scripts/refs/heads/main/Loon/rule/AI.list \
+            || { rm -f refine/fmz200/AI.list; echo "warning: fmz200 fetch failed"; }
+
+          # LM-Firefly per-service lists: preserve category subdirectories
+          # under refine/lmfirefly/ so identically named files across
+          # categories never overwrite each other.
           if git clone --depth 1 --filter=blob:none --sparse \
             https://github.com/LM-Firefly/Rules.git lmfirefly-src 2>/dev/null; then
             (cd lmfirefly-src && git sparse-checkout set Domestic-Services Global-Services Game Apple Special)
-            cp lmfirefly-src/Domestic-Services/*.list lmfirefly-src/Global-Services/*.list lmfirefly-src/Game/*.list lmfirefly-src/Apple/*.list lmfirefly-src/Special/*.list refine/lmfirefly/
+            for dir in Domestic-Services Global-Services Game Apple Special; do
+              if [ -d "lmfirefly-src/$dir" ]; then
+                mkdir -p "refine/lmfirefly/$dir"
+                cp "lmfirefly-src/$dir"/*.list "refine/lmfirefly/$dir/" 2>/dev/null || true
+              fi
+            done
           else
             echo "warning: LM-Firefly clone failed, continuing without it"
           fi
 
       - name: Prepare base date and service metadata
-        # UPSTREAM date: the fork's latest commit date (the frozen base
-        # snapshot). Metadata: Chinese names + icon URLs. Try the live
-        # MagicRule index first; if that fetch fails (it returned 404
-        # from a runner on 2026-12-01), fall back to the metadata
-        # snapshot committed in this repo (tools/meta.json). Rules
-        # never come from MagicRule, only display metadata.
         run: |
           BASE_DATE=$(git -C base log -1 --format=%cs)
           echo "BASE_DATE=$BASE_DATE" >> "$GITHUB_ENV"
           META_ARGS="--meta-file synlencerule/tools/meta.json"
-          if curl -fsSL --max-time 60 -o magicrule-index.json \
+          if curl -fsSL --retry 2 --retry-delay 3 --max-time 60 -o magicrule-index.json \
               https://magicrule.pages.dev/data/index/Shadowrocket.json; then
             python3 -c "import json; d=json.load(open('magicrule-index.json')); meta={r['name'].lower(): {'chinese_name': r.get('chinese_name') or '', 'icon_url': r.get('icon_url') or ''} for r in d.get('rules', [])}; json.dump(meta, open('meta.json','w'), ensure_ascii=False); print('metadata services:', len(meta))"
             META_ARGS="--meta-file meta.json"
@@ -170,18 +175,11 @@ jobs:
             --refine-dir refine \
             --source-dir synlencerule/source \
             --out-dir /tmp/Rules-new \
+            --old-dir synlencerule/Rules \
             --base-date "$BASE_DATE" \
             $META_ARGS
 
-      - name: Cross-verify against live upstreams
-        # tools/verify.py checks the rebuilt ruleset against the LIVE
-        # upstreams only (skeleton/DLC+geoip, each refine source,
-        # handmade source/): per-source coverage, regression vs the
-        # previous build, and canary domains. The fork base is frozen
-        # and serves only as the foundation files, so it is never a
-        # verification reference. A non-zero exit stops the job here:
-        # nothing is rsynced and nothing is committed, and the failed
-        # run is the warning.
+      - name: Cross-verify against live upstreams and all 8 platforms
         run: |
           python3 synlencerule/tools/verify.py \
             --new-dir /tmp/Rules-new \
@@ -191,10 +189,6 @@ jobs:
             --source-dir synlencerule/source
 
       - name: Validate the rebuilt ruleset
-        # Guard against a broken upstream fetch producing an empty or
-        # near-empty ruleset. The fork base alone has ~670 services and
-        # ~5,400 generated files per platform; the thresholds below are
-        # far under that, so they only catch a real failure.
         run: |
           SERVICES=$(ls /tmp/Rules-new/Shadowrocket | wc -l)
           FILES=$(find /tmp/Rules-new -type f | wc -l)
@@ -202,25 +196,21 @@ jobs:
           test "$SERVICES" -ge 100
           test "$FILES" -ge 1000
 
-      - name: Replace main/Rules with the rebuilt ruleset
+      - name: Sync main and replace Rules/
         run: |
+          git -C synlencerule fetch origin main
+          git -C synlencerule rebase origin/main
           rsync -a --delete /tmp/Rules-new/ synlencerule/Rules/
 
       - name: Commit and push only if changed
-        # Same pattern as the old sync-upstream.yml: stage everything,
-        # and skip the commit entirely when nothing changed.
-        # Pull --rebase first: a push to main during the run (for
-        # example a README edit) would otherwise reject this push as
-        # non-fast-forward, as happened on 2026-12-01 (run 46554392331).
         run: |
           cd synlencerule
           git config user.name "SynlenceLab"
           git config user.email "synlencelab@gmail.com"
-          git add -A
+          git add -A Rules/
           if git diff --cached --quiet; then
             echo "No changes to rules."
             exit 0
           fi
           git commit -m "Rebuild rules from live sources"
-          git pull --rebase origin main
           git push origin main
