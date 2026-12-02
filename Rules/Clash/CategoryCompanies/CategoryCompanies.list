@@ -4,8 +4,8 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN: 53
-# DOMAIN-SUFFIX: 7502
-# TOTAL: 7555
+# DOMAIN-SUFFIX: 7503
+# TOTAL: 7556
 # SOURCES: dlc
 DOMAIN,adobeereg.com
 DOMAIN,apps5.oingo.com
@@ -6719,6 +6719,7 @@ DOMAIN-SUFFIX,vezet.ru
 DOMAIN-SUFFIX,vfabric.net
 DOMAIN-SUFFIX,vfsforgit.com
 DOMAIN-SUFFIX,vfsforgit.org
+DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,videobreakdown.com
 DOMAIN-SUFFIX,videochampion.com
 DOMAIN-SUFFIX,videoindexer.ai

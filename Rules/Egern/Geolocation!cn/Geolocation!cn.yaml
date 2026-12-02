@@ -4,9 +4,9 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN: 137
-# DOMAIN-SUFFIX: 24087
+# DOMAIN-SUFFIX: 24088
 # URL-REGEX: 158
-# TOTAL: 24382
+# TOTAL: 24383
 # SOURCES: dlc
 domain_set:
   - 1password.drift.click
@@ -21678,6 +21678,7 @@ domain_suffix_set:
   - viber.co
   - viber.com
   - viber.me
+  - vibes.ai
   - video-jav.net
   - video-one.com
   - video.fc2.com

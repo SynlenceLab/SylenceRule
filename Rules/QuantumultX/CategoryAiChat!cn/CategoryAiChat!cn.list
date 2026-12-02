@@ -4,9 +4,9 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # HOST: 37
-# HOST-SUFFIX: 182
+# HOST-SUFFIX: 186
 # URL-REGEX: 1
-# TOTAL: 220
+# TOTAL: 224
 # SOURCES: dlc
 HOST,ai.google.dev,CategoryAiChat!cn
 HOST,alkalicore-pa.clients6.google.com,CategoryAiChat!cn
@@ -46,9 +46,11 @@ HOST,production-openaicom-storage.azureedge.net,CategoryAiChat!cn
 HOST,servd-anthropic-website.b-cdn.net,CategoryAiChat!cn
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,CategoryAiChat!cn
 HOST-SUFFIX,agentclientprotocol.com,CategoryAiChat!cn
+HOST-SUFFIX,ai.meta.com,CategoryAiChat!cn
 HOST-SUFFIX,ai.studio,CategoryAiChat!cn
 HOST-SUFFIX,aicode.googleapis.com,CategoryAiChat!cn
 HOST-SUFFIX,aida.googleapis.com,CategoryAiChat!cn
+HOST-SUFFIX,aidemos.meta.com,CategoryAiChat!cn
 HOST-SUFFIX,aisandbox-pa.googleapis.com,CategoryAiChat!cn
 HOST-SUFFIX,aistudio.google.com,CategoryAiChat!cn
 HOST-SUFFIX,ant.dev,CategoryAiChat!cn
@@ -161,6 +163,7 @@ HOST-SUFFIX,labs.google.com,CategoryAiChat!cn
 HOST-SUFFIX,labstailwind.pa.googleapis.com,CategoryAiChat!cn
 HOST-SUFFIX,langchain.com,CategoryAiChat!cn
 HOST-SUFFIX,liveperson.net,CategoryAiChat!cn
+HOST-SUFFIX,llama.com,CategoryAiChat!cn
 HOST-SUFFIX,lmstudio.ai,CategoryAiChat!cn
 HOST-SUFFIX,lovart.ai,CategoryAiChat!cn
 HOST-SUFFIX,lpsnmedia.net,CategoryAiChat!cn
@@ -221,6 +224,7 @@ HOST-SUFFIX,trae.ai,CategoryAiChat!cn
 HOST-SUFFIX,tripo3d.ai,CategoryAiChat!cn
 HOST-SUFFIX,turn.livekit.cloud,CategoryAiChat!cn
 HOST-SUFFIX,typesafe.ai,CategoryAiChat!cn
+HOST-SUFFIX,vibes.ai,CategoryAiChat!cn
 HOST-SUFFIX,windsurf.build,CategoryAiChat!cn
 HOST-SUFFIX,windsurf.com,CategoryAiChat!cn
 HOST-SUFFIX,x.ai,CategoryAiChat!cn

@@ -4,9 +4,9 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # HOST: 53
-# HOST-SUFFIX: 7502
+# HOST-SUFFIX: 7503
 # URL-REGEX: 6
-# TOTAL: 7561
+# TOTAL: 7562
 # SOURCES: dlc
 HOST,adobeereg.com,CategoryCompanies
 HOST,apps5.oingo.com,CategoryCompanies
@@ -6720,6 +6720,7 @@ HOST-SUFFIX,vezet.ru,CategoryCompanies
 HOST-SUFFIX,vfabric.net,CategoryCompanies
 HOST-SUFFIX,vfsforgit.com,CategoryCompanies
 HOST-SUFFIX,vfsforgit.org,CategoryCompanies
+HOST-SUFFIX,vibes.ai,CategoryCompanies
 HOST-SUFFIX,videobreakdown.com,CategoryCompanies
 HOST-SUFFIX,videochampion.com,CategoryCompanies
 HOST-SUFFIX,videoindexer.ai,CategoryCompanies

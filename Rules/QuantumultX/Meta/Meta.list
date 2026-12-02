@@ -4,8 +4,8 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # HOST: 1
-# HOST-SUFFIX: 550
-# TOTAL: 551
+# HOST-SUFFIX: 551
+# TOTAL: 552
 # SOURCES: dlc
 HOST,fbcdn-a.akamaihd.net,Meta
 HOST-SUFFIX,aboutfacebook.com,Meta
@@ -533,6 +533,7 @@ HOST-SUFFIX,theinstagramhack.com,Meta
 HOST-SUFFIX,threads.com,Meta
 HOST-SUFFIX,threads.net,Meta
 HOST-SUFFIX,toplayerserver.com,Meta
+HOST-SUFFIX,vibes.ai,Meta
 HOST-SUFFIX,viewpointsfromfacebook.com,Meta
 HOST-SUFFIX,wa.me,Meta
 HOST-SUFFIX,web-instagram.net,Meta

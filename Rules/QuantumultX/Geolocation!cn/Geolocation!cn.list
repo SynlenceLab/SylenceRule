@@ -4,9 +4,9 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # HOST: 137
-# HOST-SUFFIX: 24087
+# HOST-SUFFIX: 24088
 # URL-REGEX: 158
-# TOTAL: 24382
+# TOTAL: 24383
 # SOURCES: dlc
 HOST,1password.drift.click,Geolocation!cn
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,Geolocation!cn
@@ -21676,6 +21676,7 @@ HOST-SUFFIX,viacomcbspressexpress.com,Geolocation!cn
 HOST-SUFFIX,viber.co,Geolocation!cn
 HOST-SUFFIX,viber.com,Geolocation!cn
 HOST-SUFFIX,viber.me,Geolocation!cn
+HOST-SUFFIX,vibes.ai,Geolocation!cn
 HOST-SUFFIX,video-jav.net,Geolocation!cn
 HOST-SUFFIX,video-one.com,Geolocation!cn
 HOST-SUFFIX,video.fc2.com,Geolocation!cn

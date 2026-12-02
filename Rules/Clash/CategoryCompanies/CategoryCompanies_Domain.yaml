@@ -4,8 +4,8 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN: 53
-# DOMAIN-SUFFIX: 7502
-# TOTAL: 7555
+# DOMAIN-SUFFIX: 7503
+# TOTAL: 7556
 # SOURCES: dlc
 payload:
   - 'adobeereg.com'
@@ -6720,6 +6720,7 @@ payload:
   - '+.vfabric.net'
   - '+.vfsforgit.com'
   - '+.vfsforgit.org'
+  - '+.vibes.ai'
   - '+.videobreakdown.com'
   - '+.videochampion.com'
   - '+.videoindexer.ai'

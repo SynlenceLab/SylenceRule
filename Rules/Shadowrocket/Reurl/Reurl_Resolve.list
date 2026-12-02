@@ -1,9 +1,0 @@
-# NAME: Reurl
-# AUTHOR: SynlenceLab
-# REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
-# DOMAIN-SUFFIX: 1
-# TOTAL: 1
-# SOURCES: dlc
-DOMAIN-SUFFIX,reurl.cc

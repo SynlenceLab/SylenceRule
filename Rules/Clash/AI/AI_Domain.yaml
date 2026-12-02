@@ -4,8 +4,8 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN: 50
-# DOMAIN-SUFFIX: 199
-# TOTAL: 249
+# DOMAIN-SUFFIX: 202
+# TOTAL: 252
 # SOURCES: acl4ssr, dlc, fmz200, fork, handmade
 payload:
   - 'ai.google.dev'
@@ -61,9 +61,11 @@ payload:
   - '+.agentclientprotocol.com'
   - '+.ai.azure.com'
   - '+.ai.com'
+  - '+.ai.meta.com'
   - '+.ai.studio'
   - '+.aicode.googleapis.com'
   - '+.aida.googleapis.com'
+  - '+.aidemos.meta.com'
   - '+.aisandbox-pa.googleapis.com'
   - '+.aistudio.google.com'
   - '+.ant.dev'
@@ -250,6 +252,7 @@ payload:
   - '+.tripo3d.ai'
   - '+.turn.livekit.cloud'
   - '+.typesafe.ai'
+  - '+.vibes.ai'
   - '+.windsurf.build'
   - '+.windsurf.com'
   - '+.x.ai'

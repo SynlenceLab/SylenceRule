@@ -4,8 +4,8 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN: 137
-# DOMAIN-SUFFIX: 24087
-# TOTAL: 24224
+# DOMAIN-SUFFIX: 24088
+# TOTAL: 24225
 # SOURCES: dlc
 payload:
   - '1password.drift.click'
@@ -21676,6 +21676,7 @@ payload:
   - '+.viber.co'
   - '+.viber.com'
   - '+.viber.me'
+  - '+.vibes.ai'
   - '+.video-jav.net'
   - '+.video-one.com'
   - '+.video.fc2.com'

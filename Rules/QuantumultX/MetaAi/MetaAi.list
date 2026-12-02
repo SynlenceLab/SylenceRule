@@ -1,0 +1,16 @@
+# NAME: MetaAi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
+# HOST-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+HOST-SUFFIX,ai.meta.com,MetaAi
+HOST-SUFFIX,aidemos.meta.com,MetaAi
+HOST-SUFFIX,llama.com,MetaAi
+HOST-SUFFIX,meta.ai,MetaAi
+HOST-SUFFIX,metaaiusercontent.com,MetaAi
+HOST-SUFFIX,metaaivm.com,MetaAi
+HOST-SUFFIX,muse.ai,MetaAi
+HOST-SUFFIX,vibes.ai,MetaAi

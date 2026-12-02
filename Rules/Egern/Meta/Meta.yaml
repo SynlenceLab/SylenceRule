@@ -4,8 +4,8 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 550
-# TOTAL: 551
+# DOMAIN-SUFFIX: 551
+# TOTAL: 552
 # SOURCES: dlc
 domain_set:
   - fbcdn-a.akamaihd.net
@@ -535,6 +535,7 @@ domain_suffix_set:
   - threads.com
   - threads.net
   - toplayerserver.com
+  - vibes.ai
   - viewpointsfromfacebook.com
   - wa.me
   - web-instagram.net

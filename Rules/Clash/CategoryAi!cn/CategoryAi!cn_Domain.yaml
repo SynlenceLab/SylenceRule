@@ -4,8 +4,8 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN: 37
-# DOMAIN-SUFFIX: 182
-# TOTAL: 219
+# DOMAIN-SUFFIX: 186
+# TOTAL: 223
 # SOURCES: dlc
 payload:
   - 'ai.google.dev'
@@ -46,9 +46,11 @@ payload:
   - 'servd-anthropic-website.b-cdn.net'
   - 'webchannel-alkalimakersuite-pa.clients6.google.com'
   - '+.agentclientprotocol.com'
+  - '+.ai.meta.com'
   - '+.ai.studio'
   - '+.aicode.googleapis.com'
   - '+.aida.googleapis.com'
+  - '+.aidemos.meta.com'
   - '+.aisandbox-pa.googleapis.com'
   - '+.aistudio.google.com'
   - '+.ant.dev'
@@ -161,6 +163,7 @@ payload:
   - '+.labstailwind.pa.googleapis.com'
   - '+.langchain.com'
   - '+.liveperson.net'
+  - '+.llama.com'
   - '+.lmstudio.ai'
   - '+.lovart.ai'
   - '+.lpsnmedia.net'
@@ -221,6 +224,7 @@ payload:
   - '+.tripo3d.ai'
   - '+.turn.livekit.cloud'
   - '+.typesafe.ai'
+  - '+.vibes.ai'
   - '+.windsurf.build'
   - '+.windsurf.com'
   - '+.x.ai'

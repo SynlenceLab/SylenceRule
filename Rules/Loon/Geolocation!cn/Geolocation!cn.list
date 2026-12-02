@@ -4,9 +4,9 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN: 137
-# DOMAIN-SUFFIX: 24087
+# DOMAIN-SUFFIX: 24088
 # URL-REGEX: 158
-# TOTAL: 24382
+# TOTAL: 24383
 # SOURCES: dlc
 DOMAIN,1password.drift.click
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
@@ -21676,6 +21676,7 @@ DOMAIN-SUFFIX,viacomcbspressexpress.com
 DOMAIN-SUFFIX,viber.co
 DOMAIN-SUFFIX,viber.com
 DOMAIN-SUFFIX,viber.me
+DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,video-jav.net
 DOMAIN-SUFFIX,video-one.com
 DOMAIN-SUFFIX,video.fc2.com

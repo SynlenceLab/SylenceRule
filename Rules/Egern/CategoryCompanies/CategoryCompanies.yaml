@@ -4,9 +4,9 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN: 53
-# DOMAIN-SUFFIX: 7502
+# DOMAIN-SUFFIX: 7503
 # URL-REGEX: 6
-# TOTAL: 7561
+# TOTAL: 7562
 # SOURCES: dlc
 domain_set:
   - adobeereg.com
@@ -6722,6 +6722,7 @@ domain_suffix_set:
   - vfabric.net
   - vfsforgit.com
   - vfsforgit.org
+  - vibes.ai
   - videobreakdown.com
   - videochampion.com
   - videoindexer.ai

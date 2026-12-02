@@ -4,8 +4,8 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 550
-# TOTAL: 551
+# DOMAIN-SUFFIX: 551
+# TOTAL: 552
 # SOURCES: dlc
 payload:
   - DOMAIN,fbcdn-a.akamaihd.net
@@ -534,6 +534,7 @@ payload:
   - DOMAIN-SUFFIX,threads.com
   - DOMAIN-SUFFIX,threads.net
   - DOMAIN-SUFFIX,toplayerserver.com
+  - DOMAIN-SUFFIX,vibes.ai
   - DOMAIN-SUFFIX,viewpointsfromfacebook.com
   - DOMAIN-SUFFIX,wa.me
   - DOMAIN-SUFFIX,web-instagram.net

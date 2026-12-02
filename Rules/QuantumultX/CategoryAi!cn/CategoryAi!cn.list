@@ -4,9 +4,9 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # HOST: 37
-# HOST-SUFFIX: 182
+# HOST-SUFFIX: 186
 # URL-REGEX: 1
-# TOTAL: 220
+# TOTAL: 224
 # SOURCES: dlc
 HOST,ai.google.dev,CategoryAi!cn
 HOST,alkalicore-pa.clients6.google.com,CategoryAi!cn
@@ -46,9 +46,11 @@ HOST,production-openaicom-storage.azureedge.net,CategoryAi!cn
 HOST,servd-anthropic-website.b-cdn.net,CategoryAi!cn
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,CategoryAi!cn
 HOST-SUFFIX,agentclientprotocol.com,CategoryAi!cn
+HOST-SUFFIX,ai.meta.com,CategoryAi!cn
 HOST-SUFFIX,ai.studio,CategoryAi!cn
 HOST-SUFFIX,aicode.googleapis.com,CategoryAi!cn
 HOST-SUFFIX,aida.googleapis.com,CategoryAi!cn
+HOST-SUFFIX,aidemos.meta.com,CategoryAi!cn
 HOST-SUFFIX,aisandbox-pa.googleapis.com,CategoryAi!cn
 HOST-SUFFIX,aistudio.google.com,CategoryAi!cn
 HOST-SUFFIX,ant.dev,CategoryAi!cn
@@ -161,6 +163,7 @@ HOST-SUFFIX,labs.google.com,CategoryAi!cn
 HOST-SUFFIX,labstailwind.pa.googleapis.com,CategoryAi!cn
 HOST-SUFFIX,langchain.com,CategoryAi!cn
 HOST-SUFFIX,liveperson.net,CategoryAi!cn
+HOST-SUFFIX,llama.com,CategoryAi!cn
 HOST-SUFFIX,lmstudio.ai,CategoryAi!cn
 HOST-SUFFIX,lovart.ai,CategoryAi!cn
 HOST-SUFFIX,lpsnmedia.net,CategoryAi!cn
@@ -221,6 +224,7 @@ HOST-SUFFIX,trae.ai,CategoryAi!cn
 HOST-SUFFIX,tripo3d.ai,CategoryAi!cn
 HOST-SUFFIX,turn.livekit.cloud,CategoryAi!cn
 HOST-SUFFIX,typesafe.ai,CategoryAi!cn
+HOST-SUFFIX,vibes.ai,CategoryAi!cn
 HOST-SUFFIX,windsurf.build,CategoryAi!cn
 HOST-SUFFIX,windsurf.com,CategoryAi!cn
 HOST-SUFFIX,x.ai,CategoryAi!cn
