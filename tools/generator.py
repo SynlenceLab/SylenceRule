@@ -7,7 +7,7 @@ Pipeline (follows blackmatrix7's method, with live inputs):
     base (user's fork SynlenceLab/ios_rule_script, rule/ dir)
       + skeleton (ddranic rulegen output: geosite/<platform>/*.list,
                   geoip/<platform>/*.list -- flat per-category lists)
-      + refinement sources (ACL4SSR, Loyalsoldier, SukkaW, QuixoticHeart,
+      + refinement sources (ACL4SSR, Loyalsoldier, QuixoticHeart,
                   LM-Firefly, iab0x00, ddgksf2013, fmz200, gfwlist)
       + handmade source/ lists
         -> normalize into one rule model
@@ -121,11 +121,12 @@ PLATFORM_ORDER = {
     "Stash": ["DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD",
               "DOMAIN-WILDCARD", "IP-CIDR", "IP-CIDR6", "PROCESS-NAME",
               "IP-ASN", "USER-AGENT"],
-    # Sing-box rule-set v5 JSON: only the fields below are emitted
-    # (DOMAIN-WILDCARD, URL-REGEX and IP-ASN are dropped, matching
-    # MultiClientProxyCore's emitter).
+    # Sing-box rule-set v1 JSON: only the fields below are emitted
+    # (URL-REGEX and IP-ASN are dropped, matching
+    # MultiClientProxyCore's emitter; DOMAIN-WILDCARD converts to
+    # `domain_regex`, see wildcard_to_domain_regex).
     "SingBox": ["DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD",
-                "IP-CIDR", "IP-CIDR6", "PROCESS-NAME"],
+                "DOMAIN-WILDCARD", "IP-CIDR", "IP-CIDR6", "PROCESS-NAME"],
     # Egern rule-set YAML sets, in MultiClientProxyCore's order.
     "Egern": ["DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD",
               "DOMAIN-WILDCARD", "IP-CIDR", "IP-CIDR6", "IP-ASN",
@@ -152,7 +153,7 @@ PLATFORM_TYPES = {
     "Stash": {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD",
               "IP-CIDR", "IP-CIDR6", "IP-ASN", "PROCESS-NAME", "USER-AGENT"},
     "SingBox": {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD",
-                "IP-CIDR", "IP-CIDR6", "PROCESS-NAME"},
+                "DOMAIN-WILDCARD", "IP-CIDR", "IP-CIDR6", "PROCESS-NAME"},
     "Egern": {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD",
               "IP-CIDR", "IP-CIDR6", "IP-ASN", "URL-REGEX", "USER-AGENT"},
 }
@@ -217,6 +218,10 @@ EXCLUDED_SERVICES = frozenset({
     "DirectNeedToRemove",
     "Test",
     "ChinaTest",
+    # 0x0 (2026-12-03, user decision: remove the service; 0x0.st is
+    # unreachable, HTTP 500, and the service has a single rule
+    # DOMAIN-SUFFIX,0x0.st from DLC only).
+    "0x0",
 })
 EXCLUDED_SERVICES_LOWER = frozenset(s.lower() for s in EXCLUDED_SERVICES)
 
@@ -790,28 +795,6 @@ def _norm_cidr(value):
 # so Clash `+.example.com` prefixes can never leak into DOMAIN values).
 _ILLEGAL_DOMAIN_CHARS = frozenset(",/:*?@[]\\|^=!;\"'()+~<>`${}%&#")
 
-# SukkaW anti-scraping watermark placeholder domains embedded in
-# ruleset.skk.moe files (e.g. `7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe`,
-# `this_ruleset_is_made_by_sukkaw.ruleset.skk.moe`). Real `*.skk.moe`
-# endpoints (`cdn.skk.moe`, `ruleset.skk.moe`, `latency-test.skk.moe`)
-# do not match and are preserved.
-_WATERMARK_MARKERS = (
-    "7h15",
-    "7h1s",
-    "th1s_rule",
-    "this_ruleset_is_made_by",
-)
-
-
-def _is_watermark_domain(value):
-    if value == "skk.moe":
-        return True
-    return (
-        value.endswith(".skk.moe")
-        and any(m in value for m in _WATERMARK_MARKERS)
-    )
-
-
 def _strip_inline_comment(value):
     """Remove a trailing inline comment (` #...` or `\t#...`) from
     non-regex / non-UA rule values."""
@@ -835,8 +818,7 @@ def make_rule(rtype, value):
                 or any(c.isspace() or c in _ILLEGAL_DOMAIN_CHARS
                        for c in value)
                 or value.startswith("-") or value.endswith("-")
-                or ".." in value
-                or _is_watermark_domain(value)):
+                or ".." in value):
             return None
         return Rule(rtype, value)
     if rtype == "DOMAIN-KEYWORD":
@@ -1275,7 +1257,7 @@ def parse_gfwlist_text(text, source, stats):
 
 def parse_domainset_text(text, source, stats):
     """Parse a Surge DOMAIN-SET / RULE-SET text file (Loyalsoldier .txt,
-    SukkaW .conf). Per Surge DOMAIN-SET semantics, `.example.com` matches
+    Surge .conf). Per Surge DOMAIN-SET semantics, `.example.com` matches
     the domain and its subdomains (DOMAIN-SUFFIX), while bare `example.com`
     matches the exact domain (DOMAIN). Typed `TYPE,value` lines are also
     accepted; unknown typed lines are skipped instead of falling through."""
@@ -1403,7 +1385,7 @@ def sniff_format(path, text):
         return "bare_domain"
     if name.endswith((".txt", ".conf")) and re.search(
             r"^(\+\.|\.|[A-Za-z0-9_])", head, re.M):
-        # Loyalsoldier / SukkaW / Clash text domain-set files.
+        # Loyalsoldier / Clash text domain-set files.
         if "," in head and re.search(
                 r"^(DOMAIN|DOMAIN-SUFFIX|IP-CIDR)", head, re.M):
             return "list"
@@ -1819,12 +1801,38 @@ def emit_stash(rules, service, resolve, date, sources,
     return lines
 
 
+def wildcard_to_domain_regex(pattern):
+    """Convert a DOMAIN-WILDCARD glob to an anchored sing-box
+    `domain_regex` (B3-02). Generic glob -> regex: `*` matches any
+    character sequence (`.*`), `?` matches exactly one character (`.`),
+    every other character is regex-escaped; the result is anchored
+    `^...$` because sing-box matches domain_regex unanchored.
+    Covers all forms present in the current build, not just the three
+    originally listed: TLD wildcards (`apple.*`), infix wildcards
+    (`*-content.icloud.com.cn`), single-character wildcards
+    (`dc?livedazn.akamaized.net`), prefix wildcards (`init*.push.apple.com`,
+    `aboutamazon*`, `netflixdnstest*.com`), mid-label wildcards
+    (`appleworldwidedeveloper.*.net`, `apple.com.*`) and multi-wildcard
+    patterns (`youtube.*.*`)."""
+    out = []
+    for ch in pattern:
+        if ch == "*":
+            out.append(".*")
+        elif ch == "?":
+            out.append(".")
+        else:
+            out.append(re.escape(ch))
+    return "^" + "".join(out) + "$"
+
+
 def emit_singbox_json(rules, service):
     """Emit a sing-box rule-set JSON (version 1, source format, compatible
     with all sing-box >= 1.8.0 cores since only v1 fields are used).
-    DOMAIN-WILDCARD, URL-REGEX and IP-ASN are dropped (not expressible in
-    a sing-box rule set); IP-CIDR and IP-CIDR6 merge into one sorted
-    `ip_cidr` array. When no supported rules exist, emit `rules: []`."""
+    DOMAIN-WILDCARD converts to `domain_regex` (see
+    wildcard_to_domain_regex); URL-REGEX and IP-ASN are dropped (not
+    expressible in a sing-box rule set); IP-CIDR and IP-CIDR6 merge into
+    one sorted `ip_cidr` array. When no supported rules exist, emit
+    `rules: []`."""
     supported = PLATFORM_TYPES["SingBox"]
     usable = {r for r in rules if r.rtype in supported}
     rule = {}
@@ -1834,6 +1842,11 @@ def emit_singbox_json(rules, service):
         vals = sorted({r.value for r in usable if r.rtype == rtype})
         if vals:
             rule[key] = vals
+    wildcards = sorted({r.value for r in usable
+                        if r.rtype == "DOMAIN-WILDCARD"})
+    if wildcards:
+        rule["domain_regex"] = [wildcard_to_domain_regex(w)
+                                for w in wildcards]
     ips = sorted({r.value for r in usable
                   if r.rtype in ("IP-CIDR", "IP-CIDR6")})
     if ips:
