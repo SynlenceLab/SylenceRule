@@ -1,11 +1,11 @@
 # NAME: CategoryCompanies
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
 # DOMAIN: 53
-# DOMAIN-SUFFIX: 7501
-# TOTAL: 7554
+# DOMAIN-SUFFIX: 7502
+# TOTAL: 7555
 # SOURCES: dlc
 DOMAIN,adobeereg.com
 DOMAIN,apps5.oingo.com
@@ -7343,6 +7343,7 @@ DOMAIN-SUFFIX,yastatic.net
 DOMAIN-SUFFIX,yb-payment.ru
 DOMAIN-SUFFIX,yccdn.ru
 DOMAIN-SUFFIX,yclients.com
+DOMAIN-SUFFIX,yclients.ru
 DOMAIN-SUFFIX,ydb.tech
 DOMAIN-SUFFIX,yho.com
 DOMAIN-SUFFIX,yimg.com

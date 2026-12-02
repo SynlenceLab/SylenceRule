@@ -1,14 +1,14 @@
 # NAME: ChinaNoMedia
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
 # DOMAIN-KEYWORD: 5
-# DOMAIN-SUFFIX: 110391
+# DOMAIN-SUFFIX: 110402
 # DOMAIN-WILDCARD: 1
 # IP-CIDR: 11
 # IP-CIDR6: 4
-# TOTAL: 110412
+# TOTAL: 110423
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, minus ChinaMedia, quixoticheart
 payload:
   - DOMAIN-SUFFIX,0.zone
@@ -8560,6 +8560,7 @@ payload:
   - DOMAIN-SUFFIX,95xiu.com
   - DOMAIN-SUFFIX,95ye.com
   - DOMAIN-SUFFIX,95yijing.com
+  - DOMAIN-SUFFIX,95ykf.com
   - DOMAIN-SUFFIX,960123.com
   - DOMAIN-SUFFIX,960638.com
   - DOMAIN-SUFFIX,96090090.com
@@ -20917,6 +20918,7 @@ payload:
   - DOMAIN-SUFFIX,chinahosesupply.com
   - DOMAIN-SUFFIX,chinahotelgz.com
   - DOMAIN-SUFFIX,chinahpa.org
+  - DOMAIN-SUFFIX,chinahpsy.com
   - DOMAIN-SUFFIX,chinahqjjw.com
   - DOMAIN-SUFFIX,chinahr.com
   - DOMAIN-SUFFIX,chinahrt.com
@@ -36368,6 +36370,7 @@ payload:
   - DOMAIN-SUFFIX,gdolai.com
   - DOMAIN-SUFFIX,gdou.com
   - DOMAIN-SUFFIX,gdpace.com
+  - DOMAIN-SUFFIX,gdpass.com
   - DOMAIN-SUFFIX,gdpcdz.com
   - DOMAIN-SUFFIX,gdpdd.com
   - DOMAIN-SUFFIX,gdpengquan.com
@@ -41414,6 +41417,7 @@ payload:
   - DOMAIN-SUFFIX,gzmpc.com
   - DOMAIN-SUFFIX,gzmri.com
   - DOMAIN-SUFFIX,gzmstech.com
+  - DOMAIN-SUFFIX,gzmtr.cc
   - DOMAIN-SUFFIX,gzmtr.com
   - DOMAIN-SUFFIX,gzmtrticket.com
   - DOMAIN-SUFFIX,gzmylike.com
@@ -63950,6 +63954,7 @@ payload:
   - DOMAIN-SUFFIX,meiyujt.net
   - DOMAIN-SUFFIX,meiyuko.com
   - DOMAIN-SUFFIX,meiyuwang.com
+  - DOMAIN-SUFFIX,meizgd.com
   - DOMAIN-SUFFIX,meizhan.com
   - DOMAIN-SUFFIX,meizhandian.com
   - DOMAIN-SUFFIX,meizhanggui.cc
@@ -73468,7 +73473,9 @@ payload:
   - DOMAIN-SUFFIX,qifeng-safety.com
   - DOMAIN-SUFFIX,qifeng.com
   - DOMAIN-SUFFIX,qifenxiao.com
+  - DOMAIN-SUFFIX,qifu.com
   - DOMAIN-SUFFIX,qifu.me
+  - DOMAIN-SUFFIX,qifu.tech
   - DOMAIN-SUFFIX,qifuip.com
   - DOMAIN-SUFFIX,qigonggate.com
   - DOMAIN-SUFFIX,qigongworld.net
@@ -79902,6 +79909,7 @@ payload:
   - DOMAIN-SUFFIX,shenzhenjgw.com
   - DOMAIN-SUFFIX,shenzhenlianhua.com
   - DOMAIN-SUFFIX,shenzhenmakerfaire.com
+  - DOMAIN-SUFFIX,shenzhenmc.com
   - DOMAIN-SUFFIX,shenzhenshouxin.com
   - DOMAIN-SUFFIX,shenzhenshuixie.com
   - DOMAIN-SUFFIX,shenzhentong.com
@@ -83672,6 +83680,7 @@ payload:
   - DOMAIN-SUFFIX,styles-sys.com
   - DOMAIN-SUFFIX,stzc.com
   - DOMAIN-SUFFIX,stztz.com
+  - DOMAIN-SUFFIX,stzy.com
   - DOMAIN-SUFFIX,stzzx.com
   - DOMAIN-SUFFIX,su-jiao.com
   - DOMAIN-SUFFIX,su-long.com
@@ -91559,6 +91568,7 @@ payload:
   - DOMAIN-SUFFIX,viczz.com
   - DOMAIN-SUFFIX,vid12060hl.com
   - DOMAIN-SUFFIX,viday.org
+  - DOMAIN-SUFFIX,vidda.tv
   - DOMAIN-SUFFIX,videaba.com
   - DOMAIN-SUFFIX,videasoft.com
   - DOMAIN-SUFFIX,video-study.com
@@ -103898,6 +103908,7 @@ payload:
   - DOMAIN-SUFFIX,yoyokko.com
   - DOMAIN-SUFFIX,yoyoogo.com
   - DOMAIN-SUFFIX,yoyosc.com
+  - DOMAIN-SUFFIX,yoyoticket.com
   - DOMAIN-SUFFIX,yoyotown.com
   - DOMAIN-SUFFIX,yoyou.com
   - DOMAIN-SUFFIX,yoytang.com

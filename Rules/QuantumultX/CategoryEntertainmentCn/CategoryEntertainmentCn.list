@@ -1,12 +1,12 @@
 # NAME: CategoryEntertainmentCn
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
 # HOST: 12
-# HOST-SUFFIX: 859
+# HOST-SUFFIX: 876
 # URL-REGEX: 1
-# TOTAL: 872
+# TOTAL: 889
 # SOURCES: dlc
 HOST,ads3-normal-hl.zijieapi.com,CategoryEntertainmentCn
 HOST,ads3-normal.zijieapi.com,CategoryEntertainmentCn
@@ -21,6 +21,7 @@ HOST,p6-novel.byteimg.com,CategoryEntertainmentCn
 HOST,p9-ad-sign.byteimg.com,CategoryEntertainmentCn
 HOST,ykimg.alicdn.com,CategoryEntertainmentCn
 HOST-SUFFIX,11222.cn,CategoryEntertainmentCn
+HOST-SUFFIX,123u.com,CategoryEntertainmentCn
 HOST-SUFFIX,13a.com,CategoryEntertainmentCn
 HOST-SUFFIX,17173.com,CategoryEntertainmentCn
 HOST-SUFFIX,17173cdn.com,CategoryEntertainmentCn
@@ -83,6 +84,7 @@ HOST-SUFFIX,71acg.com,CategoryEntertainmentCn
 HOST-SUFFIX,71acg.net,CategoryEntertainmentCn
 HOST-SUFFIX,71edge.com,CategoryEntertainmentCn
 HOST-SUFFIX,7k7k.com,CategoryEntertainmentCn
+HOST-SUFFIX,7road.com,CategoryEntertainmentCn
 HOST-SUFFIX,91q.com,CategoryEntertainmentCn
 HOST-SUFFIX,97ting.com,CategoryEntertainmentCn
 HOST-SUFFIX,9game.cn,CategoryEntertainmentCn
@@ -213,6 +215,7 @@ HOST-SUFFIX,chattext.cn,CategoryEntertainmentCn
 HOST-SUFFIX,chatwrite.net,CategoryEntertainmentCn
 HOST-SUFFIX,chatxiaoxiang.com,CategoryEntertainmentCn
 HOST-SUFFIX,chatyuewen.cn,CategoryEntertainmentCn
+HOST-SUFFIX,chinahpsy.com,CategoryEntertainmentCn
 HOST-SUFFIX,chuapp.com,CategoryEntertainmentCn
 HOST-SUFFIX,chunithm.wahlap.com,CategoryEntertainmentCn
 HOST-SUFFIX,cibn.cc,CategoryEntertainmentCn
@@ -365,6 +368,7 @@ HOST-SUFFIX,gamemei.com,CategoryEntertainmentCn
 HOST-SUFFIX,gameres.com,CategoryEntertainmentCn
 HOST-SUFFIX,gamersky.com,CategoryEntertainmentCn
 HOST-SUFFIX,gamewower.com,CategoryEntertainmentCn
+HOST-SUFFIX,gaoshouyou.com,CategoryEntertainmentCn
 HOST-SUFFIX,gcloudcs.com,CategoryEntertainmentCn
 HOST-SUFFIX,gcloudcstest.com,CategoryEntertainmentCn
 HOST-SUFFIX,gcloudcstestonly.com,CategoryEntertainmentCn
@@ -411,6 +415,7 @@ HOST-SUFFIX,hongshu.com,CategoryEntertainmentCn
 HOST-SUFFIX,hongxiu.com,CategoryEntertainmentCn
 HOST-SUFFIX,hotread.com,CategoryEntertainmentCn
 HOST-SUFFIX,huajiao.com,CategoryEntertainmentCn
+HOST-SUFFIX,huanle.com,CategoryEntertainmentCn
 HOST-SUFFIX,huasheng.cn,CategoryEntertainmentCn
 HOST-SUFFIX,hunaniptv.com,CategoryEntertainmentCn
 HOST-SUFFIX,hunantv.com,CategoryEntertainmentCn
@@ -479,6 +484,8 @@ HOST-SUFFIX,jiaoyimao.com,CategoryEntertainmentCn
 HOST-SUFFIX,jiuyue919.com,CategoryEntertainmentCn
 HOST-SUFFIX,jjwxc.net,CategoryEntertainmentCn
 HOST-SUFFIX,juequling.com,CategoryEntertainmentCn
+HOST-SUFFIX,juwan.com,CategoryEntertainmentCn
+HOST-SUFFIX,juxia.com,CategoryEntertainmentCn
 HOST-SUFFIX,jvcsmart.cn,CategoryEntertainmentCn
 HOST-SUFFIX,jvcsmart.com.cn,CategoryEntertainmentCn
 HOST-SUFFIX,kajicam.com,CategoryEntertainmentCn
@@ -494,6 +501,7 @@ HOST-SUFFIX,ksapisrv.com,CategoryEntertainmentCn
 HOST-SUFFIX,kskwai.com,CategoryEntertainmentCn
 HOST-SUFFIX,kspkg.com,CategoryEntertainmentCn
 HOST-SUFFIX,ktv.com,CategoryEntertainmentCn
+HOST-SUFFIX,ku25.com,CategoryEntertainmentCn
 HOST-SUFFIX,ku6.com,CategoryEntertainmentCn
 HOST-SUFFIX,ku6cdn.com,CategoryEntertainmentCn
 HOST-SUFFIX,ku6img.com,CategoryEntertainmentCn
@@ -549,12 +557,14 @@ HOST-SUFFIX,letv.com,CategoryEntertainmentCn
 HOST-SUFFIX,letvcdn.com,CategoryEntertainmentCn
 HOST-SUFFIX,letvimg.com,CategoryEntertainmentCn
 HOST-SUFFIX,leyuansu.com,CategoryEntertainmentCn
+HOST-SUFFIX,lezi.com,CategoryEntertainmentCn
 HOST-SUFFIX,lifexue.com,CategoryEntertainmentCn
 HOST-SUFFIX,lingxigames.com,CategoryEntertainmentCn
 HOST-SUFFIX,lizhi.fm,CategoryEntertainmentCn
 HOST-SUFFIX,lizhifm.com,CategoryEntertainmentCn
 HOST-SUFFIX,lizhiinc.com,CategoryEntertainmentCn
 HOST-SUFFIX,longtugame.com,CategoryEntertainmentCn
+HOST-SUFFIX,lovengame.com,CategoryEntertainmentCn
 HOST-SUFFIX,lrts.me,CategoryEntertainmentCn
 HOST-SUFFIX,lsplayer.com,CategoryEntertainmentCn
 HOST-SUFFIX,ludosuperstar.cn,CategoryEntertainmentCn
@@ -691,6 +701,8 @@ HOST-SUFFIX,rongshuxia.com,CategoryEntertainmentCn
 HOST-SUFFIX,rrmj.plus,CategoryEntertainmentCn
 HOST-SUFFIX,rrsp.app,CategoryEntertainmentCn
 HOST-SUFFIX,rrsp.com.cn,CategoryEntertainmentCn
+HOST-SUFFIX,ruyi.cn,CategoryEntertainmentCn
+HOST-SUFFIX,sanguosha.cn,CategoryEntertainmentCn
 HOST-SUFFIX,sanguosha.com,CategoryEntertainmentCn
 HOST-SUFFIX,sao.cn,CategoryEntertainmentCn
 HOST-SUFFIX,saolife.com,CategoryEntertainmentCn
@@ -705,6 +717,7 @@ HOST-SUFFIX,seasungames.com,CategoryEntertainmentCn
 HOST-SUFFIX,seasunwbl.com,CategoryEntertainmentCn
 HOST-SUFFIX,sfacg.com,CategoryEntertainmentCn
 HOST-SUFFIX,sgamer.com,CategoryEntertainmentCn
+HOST-SUFFIX,shengfm.cn,CategoryEntertainmentCn
 HOST-SUFFIX,shengqugames.com,CategoryEntertainmentCn
 HOST-SUFFIX,shoutanjjj.com,CategoryEntertainmentCn
 HOST-SUFFIX,showstart.com,CategoryEntertainmentCn
@@ -781,6 +794,7 @@ HOST-SUFFIX,vrzwk.net,CategoryEntertainmentCn
 HOST-SUFFIX,vrzwk.top,CategoryEntertainmentCn
 HOST-SUFFIX,vsread.com,CategoryEntertainmentCn
 HOST-SUFFIX,wahlap.net,CategoryEntertainmentCn
+HOST-SUFFIX,wan.com,CategoryEntertainmentCn
 HOST-SUFFIX,wanmei.com,CategoryEntertainmentCn
 HOST-SUFFIX,wanwan4399.com,CategoryEntertainmentCn
 HOST-SUFFIX,wasu.cn,CategoryEntertainmentCn
@@ -844,6 +858,7 @@ HOST-SUFFIX,yiyouliao.com,CategoryEntertainmentCn
 HOST-SUFFIX,yjwujian.cn,CategoryEntertainmentCn
 HOST-SUFFIX,ykimg.com,CategoryEntertainmentCn
 HOST-SUFFIX,yo9.com,CategoryEntertainmentCn
+HOST-SUFFIX,yokagames.com,CategoryEntertainmentCn
 HOST-SUFFIX,yokaverse.com,CategoryEntertainmentCn
 HOST-SUFFIX,youba.com,CategoryEntertainmentCn
 HOST-SUFFIX,youku.com,CategoryEntertainmentCn
@@ -878,5 +893,7 @@ HOST-SUFFIX,zhuoyou.com,CategoryEntertainmentCn
 HOST-SUFFIX,zhuoyuegame.com,CategoryEntertainmentCn
 HOST-SUFFIX,zjshulong.com,CategoryEntertainmentCn
 HOST-SUFFIX,zongheng.com,CategoryEntertainmentCn
+HOST-SUFFIX,zt-g.com,CategoryEntertainmentCn
+HOST-SUFFIX,ztgame.com,CategoryEntertainmentCn
 HOST-SUFFIX,zx.com,CategoryEntertainmentCn
 URL-REGEX,^https?://.+-mihayo\.akamaized\.net(?::\d+)?(?:/|$),CategoryEntertainmentCn

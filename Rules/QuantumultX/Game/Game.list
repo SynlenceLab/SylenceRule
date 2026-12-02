@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/bb/56/84bb560c-395e-de01-128e-8bd5c1e6806b/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
 # HOST: 96
-# HOST-SUFFIX: 1079
+# HOST-SUFFIX: 1092
 # URL-REGEX: 4
-# TOTAL: 1179
+# TOTAL: 1192
 # SOURCES: dlc
 HOST,a.ppy.sh,Game
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,Game
@@ -106,6 +106,7 @@ HOST,videos-rockstargames-com.akamaized.net,Game
 HOST,wb-agora-hydra-file-storage-k1.s3.amazonaws.com,Game
 HOST,xz.pphimalayanrt.com,Game
 HOST-SUFFIX,100classicbooks.com,Game
+HOST-SUFFIX,123u.com,Game
 HOST-SUFFIX,17173.com,Game
 HOST-SUFFIX,17173cdn.com,Game
 HOST-SUFFIX,17roco.com,Game
@@ -161,6 +162,7 @@ HOST-SUFFIX,66rpg.com,Game
 HOST-SUFFIX,71acg.com,Game
 HOST-SUFFIX,71acg.net,Game
 HOST-SUFFIX,7k7k.com,Game
+HOST-SUFFIX,7road.com,Game
 HOST-SUFFIX,9game.cn,Game
 HOST-SUFFIX,9xgame.com,Game
 HOST-SUFFIX,abdf002.com,Game
@@ -474,6 +476,7 @@ HOST-SUFFIX,honkaistarrail.com,Game
 HOST-SUFFIX,hoyo.link,Game
 HOST-SUFFIX,hoyolab.com,Game
 HOST-SUFFIX,hoyoverse.com,Game
+HOST-SUFFIX,huanle.com,Game
 HOST-SUFFIX,humancoexperience.com,Game
 HOST-SUFFIX,humblebundle.com,Game
 HOST-SUFFIX,hutpromos.com,Game
@@ -499,6 +502,7 @@ HOST-SUFFIX,jiaoyimao.com,Game
 HOST-SUFFIX,joinsquad.com,Game
 HOST-SUFFIX,joyjoy.net,Game
 HOST-SUFFIX,juequling.com,Game
+HOST-SUFFIX,juwan.com,Game
 HOST-SUFFIX,kgisystems.com,Game
 HOST-SUFFIX,king.com,Game
 HOST-SUFFIX,kirbysepicyarn.com,Game
@@ -518,6 +522,7 @@ HOST-SUFFIX,konamiopen.jp,Game
 HOST-SUFFIX,konamisportsclub.jp,Game
 HOST-SUFFIX,konamistyle.jp,Game
 HOST-SUFFIX,kraftonde.com,Game
+HOST-SUFFIX,ku25.com,Game
 HOST-SUFFIX,kurobbs.com,Game
 HOST-SUFFIX,kurogame.com,Game
 HOST-SUFFIX,kurogame.xyz,Game
@@ -545,6 +550,7 @@ HOST-SUFFIX,ledu.com,Game
 HOST-SUFFIX,legendofzelda.cn,Game
 HOST-SUFFIX,legendofzelda.com.cn,Game
 HOST-SUFFIX,leyuansu.com,Game
+HOST-SUFFIX,lezi.com,Game
 HOST-SUFFIX,limbuscompany.global,Game
 HOST-SUFFIX,limbuscompanyapi.com,Game
 HOST-SUFFIX,limbuscompanycdn.org,Game
@@ -560,6 +566,7 @@ HOST-SUFFIX,lolstatic.com,Game
 HOST-SUFFIX,lolusercontent.com,Game
 HOST-SUFFIX,longtugame.com,Game
 HOST-SUFFIX,lordofultima.com,Game
+HOST-SUFFIX,lovengame.com,Game
 HOST-SUFFIX,loverslab.com,Game
 HOST-SUFFIX,lowiro.com,Game
 HOST-SUFFIX,lpl.com.cn,Game
@@ -873,7 +880,9 @@ HOST-SUFFIX,rsg.ms,Game
 HOST-SUFFIX,rsg.sc,Game
 HOST-SUFFIX,rstatic.net,Game
 HOST-SUFFIX,ruinedking.com,Game
+HOST-SUFFIX,ruyi.cn,Game
 HOST-SUFFIX,s.team,Game
+HOST-SUFFIX,sanguosha.cn,Game
 HOST-SUFFIX,sanguosha.com,Game
 HOST-SUFFIX,sccreator.cn,Game
 HOST-SUFFIX,sccreators.cn,Game
@@ -1065,6 +1074,7 @@ HOST-SUFFIX,vrzwk.com,Game
 HOST-SUFFIX,vrzwk.net,Game
 HOST-SUFFIX,vrzwk.top,Game
 HOST-SUFFIX,wahlap.net,Game
+HOST-SUFFIX,wan.com,Game
 HOST-SUFFIX,wanmei.com,Game
 HOST-SUFFIX,wanwan4399.com,Game
 HOST-SUFFIX,wargaming.com,Game
@@ -1157,6 +1167,7 @@ HOST-SUFFIX,ylands.com,Game
 HOST-SUFFIX,ynoproject.net,Game
 HOST-SUFFIX,yo-star.com,Game
 HOST-SUFFIX,yogify.com,Game
+HOST-SUFFIX,yokagames.com,Game
 HOST-SUFFIX,yokaverse.com,Game
 HOST-SUFFIX,yoshisnewisland.com,Game
 HOST-SUFFIX,yostar-pictures.co.jp,Game
@@ -1180,6 +1191,8 @@ HOST-SUFFIX,zenlesszonezero.com,Game
 HOST-SUFFIX,zhuoyou.com,Game
 HOST-SUFFIX,zhuoyuegame.com,Game
 HOST-SUFFIX,zjshulong.com,Game
+HOST-SUFFIX,zt-g.com,Game
+HOST-SUFFIX,ztgame.com,Game
 HOST-SUFFIX,zx.com,Game
 HOST-SUFFIX,zynga.com,Game
 HOST-SUFFIX,zyngaplayersupport.com,Game

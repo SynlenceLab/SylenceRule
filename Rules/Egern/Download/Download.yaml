@@ -1,12 +1,12 @@
 # NAME: Download
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
 # DOMAIN-KEYWORD: 5
-# DOMAIN-SUFFIX: 1966
+# DOMAIN-SUFFIX: 1967
 # URL-REGEX: 7
-# TOTAL: 1978
+# TOTAL: 1979
 # SOURCES: acl4ssr, fork, lmfirefly, sukkaw
 domain_suffix_set:
   - 1fichier.com
@@ -386,6 +386,7 @@ domain_suffix_set:
   - download.clashverge.dev
   - download.cnet.com
   - download.cpuid.com
+  - download.cue.im
   - download.cypress.io
   - download.delta.chat
   - download.dlsite.com

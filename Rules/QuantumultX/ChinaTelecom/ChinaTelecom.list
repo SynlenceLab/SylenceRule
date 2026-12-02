@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/e7/85/d8e785a9-0eaa-1ac2-012a-1ab8fb3da96b/AppIcon-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
-# HOST-SUFFIX: 92
-# TOTAL: 92
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
+# HOST-SUFFIX: 93
+# TOTAL: 93
 # SOURCES: dlc, fork, lmfirefly
 HOST-SUFFIX,01058511989.com,ChinaTelecom
 HOST-SUFFIX,10000.gd.cn,ChinaTelecom
@@ -93,6 +93,7 @@ HOST-SUFFIX,mnc011.mcc460.pub.3gppnetwork.org,ChinaTelecom
 HOST-SUFFIX,play.cn,ChinaTelecom
 HOST-SUFFIX,pzclub.cn,ChinaTelecom
 HOST-SUFFIX,szny189.com,ChinaTelecom
+HOST-SUFFIX,teleai.com.cn,ChinaTelecom
 HOST-SUFFIX,tv189.com,ChinaTelecom
 HOST-SUFFIX,vnet.cn,ChinaTelecom
 HOST-SUFFIX,wuyou189.cn,ChinaTelecom

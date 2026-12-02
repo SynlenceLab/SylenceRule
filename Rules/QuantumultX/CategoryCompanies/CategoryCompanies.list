@@ -1,12 +1,12 @@
 # NAME: CategoryCompanies
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
 # HOST: 53
-# HOST-SUFFIX: 7501
+# HOST-SUFFIX: 7502
 # URL-REGEX: 6
-# TOTAL: 7560
+# TOTAL: 7561
 # SOURCES: dlc
 HOST,adobeereg.com,CategoryCompanies
 HOST,apps5.oingo.com,CategoryCompanies
@@ -7344,6 +7344,7 @@ HOST-SUFFIX,yastatic.net,CategoryCompanies
 HOST-SUFFIX,yb-payment.ru,CategoryCompanies
 HOST-SUFFIX,yccdn.ru,CategoryCompanies
 HOST-SUFFIX,yclients.com,CategoryCompanies
+HOST-SUFFIX,yclients.ru,CategoryCompanies
 HOST-SUFFIX,ydb.tech,CategoryCompanies
 HOST-SUFFIX,yho.com,CategoryCompanies
 HOST-SUFFIX,yimg.com,CategoryCompanies

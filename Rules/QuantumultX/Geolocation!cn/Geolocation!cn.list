@@ -1,12 +1,12 @@
 # NAME: Geolocation!cn
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
 # HOST: 137
-# HOST-SUFFIX: 24086
+# HOST-SUFFIX: 24087
 # URL-REGEX: 158
-# TOTAL: 24381
+# TOTAL: 24382
 # SOURCES: dlc
 HOST,1password.drift.click,Geolocation!cn
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,Geolocation!cn
@@ -23716,6 +23716,7 @@ HOST-SUFFIX,yazhouse8.com,Geolocation!cn
 HOST-SUFFIX,yb-payment.ru,Geolocation!cn
 HOST-SUFFIX,yccdn.ru,Geolocation!cn
 HOST-SUFFIX,yclients.com,Geolocation!cn
+HOST-SUFFIX,yclients.ru,Geolocation!cn
 HOST-SUFFIX,ycombinator.com,Geolocation!cn
 HOST-SUFFIX,ydb.tech,Geolocation!cn
 HOST-SUFFIX,ydn.com.tw,Geolocation!cn

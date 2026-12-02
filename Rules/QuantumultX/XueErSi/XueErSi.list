@@ -2,19 +2,22 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/5d/07/605d0783-abec-a77b-afeb-cbc0c4a2e71c/AppIcon-1x_U007emarketing-0-6-0-85-220-0.png/512x512bb.jpg
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
-# HOST-SUFFIX: 12
-# TOTAL: 12
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
+# HOST-SUFFIX: 15
+# TOTAL: 15
 # SOURCES: dlc, fork, lmfirefly
 HOST-SUFFIX,100tal.com,XueErSi
 HOST-SUFFIX,aoshu.com,XueErSi
 HOST-SUFFIX,eduu.com,XueErSi
 HOST-SUFFIX,eduuu.com,XueErSi
 HOST-SUFFIX,gaokao.com,XueErSi
+HOST-SUFFIX,kmf.com,XueErSi
+HOST-SUFFIX,muchong.com,XueErSi
 HOST-SUFFIX,speiyou.com,XueErSi
 HOST-SUFFIX,tal.com,XueErSi
 HOST-SUFFIX,xesimg.com,XueErSi
+HOST-SUFFIX,xmcimg.com,XueErSi
 HOST-SUFFIX,xueersi.com,XueErSi
 HOST-SUFFIX,youjiao.com,XueErSi
 HOST-SUFFIX,zhongkao.com,XueErSi

@@ -1,11 +1,11 @@
 # NAME: CategoryMediaCn
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 442
-# TOTAL: 443
+# DOMAIN-SUFFIX: 445
+# TOTAL: 446
 # SOURCES: dlc
 domain_set:
   - ctdsb.clouddiffuse.xyz
@@ -61,6 +61,7 @@ domain_suffix_set:
   - cctime.com
   - cctv.cn
   - cctv.com
+  - cctv.com.cn
   - cctv4g.com
   - cctvlib.cn
   - cctvlib.com.cn
@@ -100,6 +101,7 @@ domain_suffix_set:
   - citv.net.cn
   - ckxx.net
   - cls.cn
+  - cmgadx.com
   - cneo.com.cn
   - cnfol.com
   - cnfolimg.com
@@ -434,6 +436,7 @@ domain_suffix_set:
   - ynet.com
   - ynet.com.cn
   - youth.cn
+  - yspapp.cn
   - yundzh.com
   - yunnan.cn
   - yzwb.net

@@ -1,10 +1,10 @@
 # NAME: CategoryLogisticsCn
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
-# HOST-SUFFIX: 157
-# TOTAL: 157
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
+# HOST-SUFFIX: 159
+# TOTAL: 159
 # SOURCES: dlc
 HOST-SUFFIX,56laile.com,CategoryLogisticsCn
 HOST-SUFFIX,56xiniao.com,CategoryLogisticsCn
@@ -75,6 +75,7 @@ HOST-SUFFIX,mamayz.cn,CategoryLogisticsCn
 HOST-SUFFIX,mamayz.com,CategoryLogisticsCn
 HOST-SUFFIX,mlzt.com.cn,CategoryLogisticsCn
 HOST-SUFFIX,mumbuy365.com,CategoryLogisticsCn
+HOST-SUFFIX,mykuaidi.com,CategoryLogisticsCn
 HOST-SUFFIX,nellit.cn,CategoryLogisticsCn
 HOST-SUFFIX,nellit.com.cn,CategoryLogisticsCn
 HOST-SUFFIX,nellit.info,CategoryLogisticsCn
@@ -111,6 +112,7 @@ HOST-SUFFIX,tianxiajiameng.cn,CategoryLogisticsCn
 HOST-SUFFIX,tianxiajiameng.com,CategoryLogisticsCn
 HOST-SUFFIX,tnettms.com,CategoryLogisticsCn
 HOST-SUFFIX,tuxi.com,CategoryLogisticsCn
+HOST-SUFFIX,uce.cn,CategoryLogisticsCn
 HOST-SUFFIX,udalogistic.cn,CategoryLogisticsCn
 HOST-SUFFIX,udalogistic.com,CategoryLogisticsCn
 HOST-SUFFIX,upfos.cn,CategoryLogisticsCn

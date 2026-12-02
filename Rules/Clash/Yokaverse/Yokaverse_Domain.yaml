@@ -1,16 +1,18 @@
 # NAME: Yokaverse
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 7
-# TOTAL: 7
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
 # SOURCES: dlc
 payload:
   - '+.dobest.com'
   - '+.langrenclub.com'
+  - '+.sanguosha.cn'
   - '+.sanguosha.com'
   - '+.xhlsgs.com'
   - '+.xinwuji.com'
+  - '+.yokagames.com'
   - '+.yokaverse.com'
   - '+.zhuoyou.com'

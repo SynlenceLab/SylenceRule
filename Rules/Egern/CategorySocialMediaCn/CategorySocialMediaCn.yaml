@@ -1,10 +1,10 @@
 # NAME: CategorySocialMediaCn
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 88
-# TOTAL: 88
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
+# DOMAIN-SUFFIX: 91
+# TOTAL: 91
 # SOURCES: dlc
 domain_suffix_set:
   - 97973.com
@@ -33,6 +33,7 @@ domain_suffix_set:
   - jiayuan.com
   - jike.city
   - jikecdn.com
+  - jyimg.com
   - krcom.cn
   - laiyagushi.com
   - maimai.cn
@@ -49,6 +50,7 @@ domain_suffix_set:
   - rnote.com
   - ruguoapp.com
   - shihuo.cn
+  - shihuocdn.cn
   - sina
   - sina.cn
   - sina.com
@@ -71,6 +73,7 @@ domain_suffix_set:
   - uneed.com
   - uneedx.com
   - videoself.cn
+  - vipbaihe.com
   - vzuu.com
   - wbimg.cn
   - wbimg.com

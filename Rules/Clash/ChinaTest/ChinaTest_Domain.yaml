@@ -1,16 +1,16 @@
 # NAME: ChinaTest
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
 # DOMAIN-KEYWORD: 5
-# DOMAIN-SUFFIX: 110512
+# DOMAIN-SUFFIX: 110523
 # DOMAIN-WILDCARD: 1
 # IP-CIDR: 11
 # IP-CIDR6: 4
 # URL-REGEX: 3
 # USER-AGENT: 31
-# TOTAL: 110567
+# TOTAL: 110578
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, quixoticheart
 payload:
   - '+.0.zone'
@@ -8567,6 +8567,7 @@ payload:
   - '+.95xiu.com'
   - '+.95ye.com'
   - '+.95yijing.com'
+  - '+.95ykf.com'
   - '+.960123.com'
   - '+.960638.com'
   - '+.96090090.com'
@@ -20965,6 +20966,7 @@ payload:
   - '+.chinahosesupply.com'
   - '+.chinahotelgz.com'
   - '+.chinahpa.org'
+  - '+.chinahpsy.com'
   - '+.chinahqjjw.com'
   - '+.chinahr.com'
   - '+.chinahrt.com'
@@ -36422,6 +36424,7 @@ payload:
   - '+.gdolai.com'
   - '+.gdou.com'
   - '+.gdpace.com'
+  - '+.gdpass.com'
   - '+.gdpcdz.com'
   - '+.gdpdd.com'
   - '+.gdpengquan.com'
@@ -41469,6 +41472,7 @@ payload:
   - '+.gzmpc.com'
   - '+.gzmri.com'
   - '+.gzmstech.com'
+  - '+.gzmtr.cc'
   - '+.gzmtr.com'
   - '+.gzmtrticket.com'
   - '+.gzmylike.com'
@@ -64033,6 +64037,7 @@ payload:
   - '+.meiyujt.net'
   - '+.meiyuko.com'
   - '+.meiyuwang.com'
+  - '+.meizgd.com'
   - '+.meizhan.com'
   - '+.meizhandian.com'
   - '+.meizhanggui.cc'
@@ -73562,7 +73567,9 @@ payload:
   - '+.qifeng-safety.com'
   - '+.qifeng.com'
   - '+.qifenxiao.com'
+  - '+.qifu.com'
   - '+.qifu.me'
+  - '+.qifu.tech'
   - '+.qifuip.com'
   - '+.qigonggate.com'
   - '+.qigongworld.net'
@@ -80000,6 +80007,7 @@ payload:
   - '+.shenzhenjgw.com'
   - '+.shenzhenlianhua.com'
   - '+.shenzhenmakerfaire.com'
+  - '+.shenzhenmc.com'
   - '+.shenzhenshouxin.com'
   - '+.shenzhenshuixie.com'
   - '+.shenzhentong.com'
@@ -83774,6 +83782,7 @@ payload:
   - '+.styles-sys.com'
   - '+.stzc.com'
   - '+.stztz.com'
+  - '+.stzy.com'
   - '+.stzzx.com'
   - '+.su-jiao.com'
   - '+.su-long.com'
@@ -91666,6 +91675,7 @@ payload:
   - '+.viczz.com'
   - '+.vid12060hl.com'
   - '+.viday.org'
+  - '+.vidda.tv'
   - '+.videaba.com'
   - '+.videasoft.com'
   - '+.video-study.com'
@@ -104014,6 +104024,7 @@ payload:
   - '+.yoyokko.com'
   - '+.yoyoogo.com'
   - '+.yoyosc.com'
+  - '+.yoyoticket.com'
   - '+.yoyotown.com'
   - '+.yoyou.com'
   - '+.yoytang.com'

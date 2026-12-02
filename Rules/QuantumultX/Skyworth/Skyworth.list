@@ -1,0 +1,15 @@
+# NAME: Skyworth
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
+# HOST-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+HOST-SUFFIX,coocaa.com,Skyworth
+HOST-SUFFIX,coocaatv.com,Skyworth
+HOST-SUFFIX,skyworth.com,Skyworth
+HOST-SUFFIX,skyworthbox.com,Skyworth
+HOST-SUFFIX,skyworthdigital.com,Skyworth
+HOST-SUFFIX,skyworthiot.com,Skyworth
+HOST-SUFFIX,xiaopaitech.com,Skyworth

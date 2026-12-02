@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/7d/4f/cc7d4fae-0e97-0440-e006-b423117ca9c6/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 19
-# TOTAL: 19
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
+# DOMAIN-SUFFIX: 20
+# TOTAL: 20
 # SOURCES: dlc
 payload:
   - DOMAIN-SUFFIX,11183.com.cn
@@ -27,3 +27,4 @@ payload:
   - DOMAIN-SUFFIX,psbc.com
   - DOMAIN-SUFFIX,ule.com
   - DOMAIN-SUFFIX,ulecdn.com
+  - DOMAIN-SUFFIX,youcash.com

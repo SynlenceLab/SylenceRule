@@ -1,12 +1,12 @@
 # NAME: CategoryCompanies
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
 # DOMAIN: 53
-# DOMAIN-SUFFIX: 7501
+# DOMAIN-SUFFIX: 7502
 # URL-REGEX: 6
-# TOTAL: 7560
+# TOTAL: 7561
 # SOURCES: dlc
 domain_set:
   - adobeereg.com
@@ -7346,6 +7346,7 @@ domain_suffix_set:
   - yb-payment.ru
   - yccdn.ru
   - yclients.com
+  - yclients.ru
   - ydb.tech
   - yho.com
   - yimg.com

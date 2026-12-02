@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/33/6c/8d336c7f-00b0-c18e-6f13-f0c6ff828b21/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 12
-# TOTAL: 12
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
 # SOURCES: dlc, fork, lmfirefly
 payload:
   - '+.afpchinesesports.com'
@@ -19,4 +19,5 @@ payload:
   - '+.hupucdn.com'
   - '+.hupujrs.com'
   - '+.shihuo.cn'
+  - '+.shihuocdn.cn'
   - '+.vwanjia.com'

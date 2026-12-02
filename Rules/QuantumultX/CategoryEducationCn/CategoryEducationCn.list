@@ -1,11 +1,11 @@
 # NAME: CategoryEducationCn
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
 # HOST: 1
-# HOST-SUFFIX: 198
-# TOTAL: 199
+# HOST-SUFFIX: 210
+# TOTAL: 211
 # SOURCES: dlc
 HOST,study.163.com,CategoryEducationCn
 HOST-SUFFIX,100tal.com,CategoryEducationCn
@@ -13,6 +13,8 @@ HOST-SUFFIX,17zuoye.cn,CategoryEducationCn
 HOST-SUFFIX,17zuoye.com,CategoryEducationCn
 HOST-SUFFIX,17zuoye.net,CategoryEducationCn
 HOST-SUFFIX,21cnjy.com,CategoryEducationCn
+HOST-SUFFIX,53inside.com,CategoryEducationCn
+HOST-SUFFIX,53zaixian.com,CategoryEducationCn
 HOST-SUFFIX,91yunxiao.com,CategoryEducationCn
 HOST-SUFFIX,aiyunxiao.com,CategoryEducationCn
 HOST-SUFFIX,aoshu.com,CategoryEducationCn
@@ -23,6 +25,8 @@ HOST-SUFFIX,baicizhan.org,CategoryEducationCn
 HOST-SUFFIX,banmaaike.com,CategoryEducationCn
 HOST-SUFFIX,banxiaoer.com,CategoryEducationCn
 HOST-SUFFIX,banxiaoer.net,CategoryEducationCn
+HOST-SUFFIX,baoxuexi.cn,CategoryEducationCn
+HOST-SUFFIX,baoxuexiedu.com,CategoryEducationCn
 HOST-SUFFIX,baydn.com,CategoryEducationCn
 HOST-SUFFIX,bczcdn.com,CategoryEducationCn
 HOST-SUFFIX,bczeducation.cn,CategoryEducationCn
@@ -56,6 +60,7 @@ HOST-SUFFIX,dgjy.net,CategoryEducationCn
 HOST-SUFFIX,dict.cn,CategoryEducationCn
 HOST-SUFFIX,diyifanwen.com,CategoryEducationCn
 HOST-SUFFIX,duifene.com,CategoryEducationCn
+HOST-SUFFIX,dxsbb.com,CategoryEducationCn
 HOST-SUFFIX,edu.cn,CategoryEducationCn
 HOST-SUFFIX,eduei.com,CategoryEducationCn
 HOST-SUFFIX,eduu.com,CategoryEducationCn
@@ -83,6 +88,7 @@ HOST-SUFFIX,gfbzb.net,CategoryEducationCn
 HOST-SUFFIX,gk100.com,CategoryEducationCn
 HOST-SUFFIX,guojibk.com,CategoryEducationCn
 HOST-SUFFIX,gzasc.com,CategoryEducationCn
+HOST-SUFFIX,hanyuguoxue.com,CategoryEducationCn
 HOST-SUFFIX,haofenshu.com,CategoryEducationCn
 HOST-SUFFIX,hep.com.cn,CategoryEducationCn
 HOST-SUFFIX,hjapi.com,CategoryEducationCn
@@ -104,6 +110,7 @@ HOST-SUFFIX,jyeoo.net,CategoryEducationCn
 HOST-SUFFIX,jzagile.com,CategoryEducationCn
 HOST-SUFFIX,keboyunxiao.com,CategoryEducationCn
 HOST-SUFFIX,ketangpai.com,CategoryEducationCn
+HOST-SUFFIX,kmf.com,CategoryEducationCn
 HOST-SUFFIX,koocdn.com,CategoryEducationCn
 HOST-SUFFIX,koolearn.com,CategoryEducationCn
 HOST-SUFFIX,koopass.com,CategoryEducationCn
@@ -112,6 +119,7 @@ HOST-SUFFIX,liulishuo.com,CategoryEducationCn
 HOST-SUFFIX,llsapp.com,CategoryEducationCn
 HOST-SUFFIX,llscdn.com,CategoryEducationCn
 HOST-SUFFIX,llsserver.com,CategoryEducationCn
+HOST-SUFFIX,lxzwedu.com,CategoryEducationCn
 HOST-SUFFIX,magedu.com,CategoryEducationCn
 HOST-SUFFIX,maimemo.com,CategoryEducationCn
 HOST-SUFFIX,maimemostatus.com,CategoryEducationCn
@@ -120,6 +128,7 @@ HOST-SUFFIX,mddclass.com,CategoryEducationCn
 HOST-SUFFIX,modex.com.cn,CategoryEducationCn
 HOST-SUFFIX,mojidict.com,CategoryEducationCn
 HOST-SUFFIX,mooc.cn,CategoryEducationCn
+HOST-SUFFIX,muchong.com,CategoryEducationCn
 HOST-SUFFIX,mypep.cn,CategoryEducationCn
 HOST-SUFFIX,nattest-china.com,CategoryEducationCn
 HOST-SUFFIX,ncss.cn,CategoryEducationCn
@@ -150,7 +159,9 @@ HOST-SUFFIX,shanbay.com,CategoryEducationCn
 HOST-SUFFIX,shareintelli.com,CategoryEducationCn
 HOST-SUFFIX,sksight.com,CategoryEducationCn
 HOST-SUFFIX,smartedu.cn,CategoryEducationCn
+HOST-SUFFIX,sparke.cn,CategoryEducationCn
 HOST-SUFFIX,speiyou.com,CategoryEducationCn
+HOST-SUFFIX,stzy.com,CategoryEducationCn
 HOST-SUFFIX,sydw8.com,CategoryEducationCn
 HOST-SUFFIX,szu.app,CategoryEducationCn
 HOST-SUFFIX,szu.moe,CategoryEducationCn
@@ -169,6 +180,7 @@ HOST-SUFFIX,xiguacity.cn,CategoryEducationCn
 HOST-SUFFIX,xir.cn,CategoryEducationCn
 HOST-SUFFIX,xiyouyingyu.com,CategoryEducationCn
 HOST-SUFFIX,xkw.com,CategoryEducationCn
+HOST-SUFFIX,xmcimg.com,CategoryEducationCn
 HOST-SUFFIX,xueersi.com,CategoryEducationCn
 HOST-SUFFIX,xuetangx.com,CategoryEducationCn
 HOST-SUFFIX,ybccode.com,CategoryEducationCn

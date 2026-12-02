@@ -1,12 +1,12 @@
 # NAME: Download
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
 # HOST-KEYWORD: 5
-# HOST-SUFFIX: 1966
+# HOST-SUFFIX: 1967
 # URL-REGEX: 7
-# TOTAL: 1978
+# TOTAL: 1979
 # SOURCES: acl4ssr, fork, lmfirefly, sukkaw
 HOST-SUFFIX,1fichier.com,Download
 HOST-SUFFIX,1fichier.info,Download
@@ -385,6 +385,7 @@ HOST-SUFFIX,download.cdp.bethesda.net,Download
 HOST-SUFFIX,download.clashverge.dev,Download
 HOST-SUFFIX,download.cnet.com,Download
 HOST-SUFFIX,download.cpuid.com,Download
+HOST-SUFFIX,download.cue.im,Download
 HOST-SUFFIX,download.cypress.io,Download
 HOST-SUFFIX,download.delta.chat,Download
 HOST-SUFFIX,download.dlsite.com,Download

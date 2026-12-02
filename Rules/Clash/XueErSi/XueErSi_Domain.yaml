@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/5d/07/605d0783-abec-a77b-afeb-cbc0c4a2e71c/AppIcon-1x_U007emarketing-0-6-0-85-220-0.png/512x512bb.jpg
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 12
-# TOTAL: 12
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
+# DOMAIN-SUFFIX: 15
+# TOTAL: 15
 # SOURCES: dlc, fork, lmfirefly
 payload:
   - '+.100tal.com'
@@ -13,9 +13,12 @@ payload:
   - '+.eduu.com'
   - '+.eduuu.com'
   - '+.gaokao.com'
+  - '+.kmf.com'
+  - '+.muchong.com'
   - '+.speiyou.com'
   - '+.tal.com'
   - '+.xesimg.com'
+  - '+.xmcimg.com'
   - '+.xueersi.com'
   - '+.youjiao.com'
   - '+.zhongkao.com'

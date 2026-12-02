@@ -1,10 +1,10 @@
 # NAME: CategorySocialMediaCn
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
-# HOST-SUFFIX: 88
-# TOTAL: 88
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
+# HOST-SUFFIX: 91
+# TOTAL: 91
 # SOURCES: dlc
 HOST-SUFFIX,97973.com,CategorySocialMediaCn
 HOST-SUFFIX,askdiandian.com,CategorySocialMediaCn
@@ -32,6 +32,7 @@ HOST-SUFFIX,izuiyou.com,CategorySocialMediaCn
 HOST-SUFFIX,jiayuan.com,CategorySocialMediaCn
 HOST-SUFFIX,jike.city,CategorySocialMediaCn
 HOST-SUFFIX,jikecdn.com,CategorySocialMediaCn
+HOST-SUFFIX,jyimg.com,CategorySocialMediaCn
 HOST-SUFFIX,krcom.cn,CategorySocialMediaCn
 HOST-SUFFIX,laiyagushi.com,CategorySocialMediaCn
 HOST-SUFFIX,maimai.cn,CategorySocialMediaCn
@@ -48,6 +49,7 @@ HOST-SUFFIX,redelight.cn,CategorySocialMediaCn
 HOST-SUFFIX,rnote.com,CategorySocialMediaCn
 HOST-SUFFIX,ruguoapp.com,CategorySocialMediaCn
 HOST-SUFFIX,shihuo.cn,CategorySocialMediaCn
+HOST-SUFFIX,shihuocdn.cn,CategorySocialMediaCn
 HOST-SUFFIX,sina,CategorySocialMediaCn
 HOST-SUFFIX,sina.cn,CategorySocialMediaCn
 HOST-SUFFIX,sina.com,CategorySocialMediaCn
@@ -70,6 +72,7 @@ HOST-SUFFIX,uboxs.com,CategorySocialMediaCn
 HOST-SUFFIX,uneed.com,CategorySocialMediaCn
 HOST-SUFFIX,uneedx.com,CategorySocialMediaCn
 HOST-SUFFIX,videoself.cn,CategorySocialMediaCn
+HOST-SUFFIX,vipbaihe.com,CategorySocialMediaCn
 HOST-SUFFIX,vzuu.com,CategorySocialMediaCn
 HOST-SUFFIX,wbimg.cn,CategorySocialMediaCn
 HOST-SUFFIX,wbimg.com,CategorySocialMediaCn

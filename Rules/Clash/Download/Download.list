@@ -1,12 +1,12 @@
 # NAME: Download
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
 # DOMAIN-KEYWORD: 5
-# DOMAIN-SUFFIX: 1966
+# DOMAIN-SUFFIX: 1967
 # PROCESS-NAME: 30
-# TOTAL: 2001
+# TOTAL: 2002
 # SOURCES: acl4ssr, fork, lmfirefly, sukkaw
 DOMAIN-SUFFIX,1fichier.com
 DOMAIN-SUFFIX,1fichier.info
@@ -385,6 +385,7 @@ DOMAIN-SUFFIX,download.cdp.bethesda.net
 DOMAIN-SUFFIX,download.clashverge.dev
 DOMAIN-SUFFIX,download.cnet.com
 DOMAIN-SUFFIX,download.cpuid.com
+DOMAIN-SUFFIX,download.cue.im
 DOMAIN-SUFFIX,download.cypress.io
 DOMAIN-SUFFIX,download.delta.chat
 DOMAIN-SUFFIX,download.dlsite.com

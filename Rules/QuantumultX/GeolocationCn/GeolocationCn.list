@@ -1,12 +1,12 @@
 # NAME: GeolocationCn
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
 # HOST: 14
-# HOST-SUFFIX: 8012
+# HOST-SUFFIX: 8105
 # URL-REGEX: 3
-# TOTAL: 8029
+# TOTAL: 8122
 # SOURCES: dlc
 HOST,account-cn.alibabacloud.com,GeolocationCn
 HOST,api.alibabacloud.com,GeolocationCn
@@ -180,6 +180,7 @@ HOST-SUFFIX,300hu.com,GeolocationCn
 HOST-SUFFIX,310win.com,GeolocationCn
 HOST-SUFFIX,315che.com,GeolocationCn
 HOST-SUFFIX,315dian.com,GeolocationCn
+HOST-SUFFIX,315jiage.cn,GeolocationCn
 HOST-SUFFIX,321fenx.com,GeolocationCn
 HOST-SUFFIX,3234.com,GeolocationCn
 HOST-SUFFIX,32r.com,GeolocationCn
@@ -208,6 +209,7 @@ HOST-SUFFIX,360buyimg.com,GeolocationCn
 HOST-SUFFIX,360buyinternational.com,GeolocationCn
 HOST-SUFFIX,360chou.com,GeolocationCn
 HOST-SUFFIX,360daikuan.com,GeolocationCn
+HOST-SUFFIX,360dlcdn.com,GeolocationCn
 HOST-SUFFIX,360doc.com,GeolocationCn
 HOST-SUFFIX,360huzhubao.com,GeolocationCn
 HOST-SUFFIX,360jie.com,GeolocationCn
@@ -222,6 +224,7 @@ HOST-SUFFIX,360qhcdn.com,GeolocationCn
 HOST-SUFFIX,360safe.com,GeolocationCn
 HOST-SUFFIX,360scdn.com,GeolocationCn
 HOST-SUFFIX,360shouji.com,GeolocationCn
+HOST-SUFFIX,360shuke.com,GeolocationCn
 HOST-SUFFIX,360sjyh.cn,GeolocationCn
 HOST-SUFFIX,360so.com,GeolocationCn
 HOST-SUFFIX,360sou.cn,GeolocationCn
@@ -350,7 +353,9 @@ HOST-SUFFIX,52pojie.cn,GeolocationCn
 HOST-SUFFIX,52ppt.com,GeolocationCn
 HOST-SUFFIX,52youzai.com,GeolocationCn
 HOST-SUFFIX,52z.com,GeolocationCn
+HOST-SUFFIX,53inside.com,GeolocationCn
 HOST-SUFFIX,53kf.com,GeolocationCn
+HOST-SUFFIX,53zaixian.com,GeolocationCn
 HOST-SUFFIX,55.com,GeolocationCn
 HOST-SUFFIX,55555.ink,GeolocationCn
 HOST-SUFFIX,5566ua.com,GeolocationCn
@@ -421,6 +426,7 @@ HOST-SUFFIX,7k7k.com,GeolocationCn
 HOST-SUFFIX,7moor-fs1.com,GeolocationCn
 HOST-SUFFIX,7moor.com,GeolocationCn
 HOST-SUFFIX,7po.com,GeolocationCn
+HOST-SUFFIX,7road.com,GeolocationCn
 HOST-SUFFIX,7sef.com,GeolocationCn
 HOST-SUFFIX,7x24cc.com,GeolocationCn
 HOST-SUFFIX,7xdown.com,GeolocationCn
@@ -473,6 +479,7 @@ HOST-SUFFIX,95588.com,GeolocationCn
 HOST-SUFFIX,95588.com.cn,GeolocationCn
 HOST-SUFFIX,95598.cn,GeolocationCn
 HOST-SUFFIX,95598pay.com,GeolocationCn
+HOST-SUFFIX,95ykf.com,GeolocationCn
 HOST-SUFFIX,962.net,GeolocationCn
 HOST-SUFFIX,9718.com,GeolocationCn
 HOST-SUFFIX,97973.com,GeolocationCn
@@ -947,6 +954,8 @@ HOST-SUFFIX,baofeng.com,GeolocationCn
 HOST-SUFFIX,baofeng.net,GeolocationCn
 HOST-SUFFIX,baomitu.com,GeolocationCn
 HOST-SUFFIX,baoxianshichang.com,GeolocationCn
+HOST-SUFFIX,baoxuexi.cn,GeolocationCn
+HOST-SUFFIX,baoxuexiedu.com,GeolocationCn
 HOST-SUFFIX,baozou.com,GeolocationCn
 HOST-SUFFIX,baozoumanhua.com,GeolocationCn
 HOST-SUFFIX,baseopendev.com,GeolocationCn
@@ -1117,6 +1126,7 @@ HOST-SUFFIX,bjctyiptv.cn,GeolocationCn
 HOST-SUFFIX,bjd.com.cn,GeolocationCn
 HOST-SUFFIX,bjinfobank.com,GeolocationCn
 HOST-SUFFIX,bjnews.com.cn,GeolocationCn
+HOST-SUFFIX,bjsubway.com,GeolocationCn
 HOST-SUFFIX,bjyouth.net,GeolocationCn
 HOST-SUFFIX,bkapigw.com,GeolocationCn
 HOST-SUFFIX,bkapps.com,GeolocationCn
@@ -1378,6 +1388,7 @@ HOST-SUFFIX,capitalonline.net,GeolocationCn
 HOST-SUFFIX,cardbaobao.com,GeolocationCn
 HOST-SUFFIX,carnoc.com,GeolocationCn
 HOST-SUFFIX,cas.cn,GeolocationCn
+HOST-SUFFIX,casarte.com,GeolocationCn
 HOST-SUFFIX,cbern.com.cn,GeolocationCn
 HOST-SUFFIX,cbinews.com,GeolocationCn
 HOST-SUFFIX,cbjq.com,GeolocationCn
@@ -1409,6 +1420,7 @@ HOST-SUFFIX,cctalk.com,GeolocationCn
 HOST-SUFFIX,cctime.com,GeolocationCn
 HOST-SUFFIX,cctv.cn,GeolocationCn
 HOST-SUFFIX,cctv.com,GeolocationCn
+HOST-SUFFIX,cctv.com.cn,GeolocationCn
 HOST-SUFFIX,cctv4g.com,GeolocationCn
 HOST-SUFFIX,cctvlib.cn,GeolocationCn
 HOST-SUFFIX,cctvlib.com.cn,GeolocationCn
@@ -1613,6 +1625,7 @@ HOST-SUFFIX,changdunovel.com,GeolocationCn
 HOST-SUFFIX,changxie.com,GeolocationCn
 HOST-SUFFIX,changyan.com,GeolocationCn
 HOST-SUFFIX,changyou.com,GeolocationCn
+HOST-SUFFIX,chanpay.com,GeolocationCn
 HOST-SUFFIX,chaojituzi.net,GeolocationCn
 HOST-SUFFIX,chaonei.com,GeolocationCn
 HOST-SUFFIX,chaoxing.cc,GeolocationCn
@@ -1685,6 +1698,7 @@ HOST-SUFFIX,chinaepg.cn,GeolocationCn
 HOST-SUFFIX,chinaexpressair.com,GeolocationCn
 HOST-SUFFIX,chinafix.com,GeolocationCn
 HOST-SUFFIX,chinafph.com,GeolocationCn
+HOST-SUFFIX,chinahpsy.com,GeolocationCn
 HOST-SUFFIX,chinahr.com,GeolocationCn
 HOST-SUFFIX,chinahtz.com,GeolocationCn
 HOST-SUFFIX,chinakaoyan.com,GeolocationCn
@@ -1878,6 +1892,7 @@ HOST-SUFFIX,cloudnanan.com,GeolocationCn
 HOST-SUFFIX,cloudnanjing.com,GeolocationCn
 HOST-SUFFIX,cloudnanning.com,GeolocationCn
 HOST-SUFFIX,cloudnantong.com,GeolocationCn
+HOST-SUFFIX,cloudpnr.com,GeolocationCn
 HOST-SUFFIX,cloudquanzhou.com,GeolocationCn
 HOST-SUFFIX,cloudsanya.com,GeolocationCn
 HOST-SUFFIX,cloudshanghai.com,GeolocationCn
@@ -1921,11 +1936,13 @@ HOST-SUFFIX,cmcc-cs.cn,GeolocationCn
 HOST-SUFFIX,cmcm.com,GeolocationCn
 HOST-SUFFIX,cmcmcdn.com,GeolocationCn
 HOST-SUFFIX,cmdcxls.com,GeolocationCn
+HOST-SUFFIX,cmecloud.cn,GeolocationCn
 HOST-SUFFIX,cmf.biz,GeolocationCn
 HOST-SUFFIX,cmf.ltd,GeolocationCn
 HOST-SUFFIX,cmfchina.com,GeolocationCn
 HOST-SUFFIX,cmft.com.cn,GeolocationCn
 HOST-SUFFIX,cmfunds.cn,GeolocationCn
+HOST-SUFFIX,cmgadx.com,GeolocationCn
 HOST-SUFFIX,cmicapm.com,GeolocationCn
 HOST-SUFFIX,cmicrwx.cn,GeolocationCn
 HOST-SUFFIX,cmicvip.cn,GeolocationCn
@@ -2014,6 +2031,8 @@ HOST-SUFFIX,comsenz.com,GeolocationCn
 HOST-SUFFIX,conac.cn,GeolocationCn
 HOST-SUFFIX,cone-x.com,GeolocationCn
 HOST-SUFFIX,contentchina.com,GeolocationCn
+HOST-SUFFIX,coocaa.com,GeolocationCn
+HOST-SUFFIX,coocaatv.com,GeolocationCn
 HOST-SUFFIX,cookicut.com,GeolocationCn
 HOST-SUFFIX,coolab.top,GeolocationCn
 HOST-SUFFIX,coolapk.com,GeolocationCn
@@ -2076,6 +2095,7 @@ HOST-SUFFIX,crscm.com,GeolocationCn
 HOST-SUFFIX,crsky.com,GeolocationCn
 HOST-SUFFIX,cryuantafund.com,GeolocationCn
 HOST-SUFFIX,cs.com.cn,GeolocationCn
+HOST-SUFFIX,csair.cn,GeolocationCn
 HOST-SUFFIX,csair.com,GeolocationCn
 HOST-SUFFIX,csbew.com,GeolocationCn
 HOST-SUFFIX,csc108.com,GeolocationCn
@@ -2136,6 +2156,7 @@ HOST-SUFFIX,ctripgslb.net,GeolocationCn
 HOST-SUFFIX,ctripteam.com,GeolocationCn
 HOST-SUFFIX,ctsbw.com,GeolocationCn
 HOST-SUFFIX,ctsec.com,GeolocationCn
+HOST-SUFFIX,cttic.cn,GeolocationCn
 HOST-SUFFIX,ctvpost.com,GeolocationCn
 HOST-SUFFIX,ctwcdn.cn,GeolocationCn
 HOST-SUFFIX,ctxcdn.cn,GeolocationCn
@@ -2227,6 +2248,7 @@ HOST-SUFFIX,datawindexmarket.com,GeolocationCn
 HOST-SUFFIX,datayi.cn,GeolocationCn
 HOST-SUFFIX,daton.com.cn,GeolocationCn
 HOST-SUFFIX,dayainfo.com,GeolocationCn
+HOST-SUFFIX,dayi.org.cn,GeolocationCn
 HOST-SUFFIX,dayin8.com,GeolocationCn
 HOST-SUFFIX,dayoo.com,GeolocationCn
 HOST-SUFFIX,daytx.cn,GeolocationCn
@@ -2287,6 +2309,8 @@ HOST-SUFFIX,deepin.org.cn,GeolocationCn
 HOST-SUFFIX,deepinos.org,GeolocationCn
 HOST-SUFFIX,deepseek.com,GeolocationCn
 HOST-SUFFIX,deepseeksvc.com,GeolocationCn
+HOST-SUFFIX,deli-tools.com,GeolocationCn
+HOST-SUFFIX,delicloud.com,GeolocationCn
 HOST-SUFFIX,dengguobi.com,GeolocationCn
 HOST-SUFFIX,deppon.com,GeolocationCn
 HOST-SUFFIX,deppon.com.cn,GeolocationCn
@@ -2320,6 +2344,7 @@ HOST-SUFFIX,dgjy.net,GeolocationCn
 HOST-SUFFIX,dgphospital.com,GeolocationCn
 HOST-SUFFIX,dgtle.com,GeolocationCn
 HOST-SUFFIX,dgzq.com.cn,GeolocationCn
+HOST-SUFFIX,dhrest.com,GeolocationCn
 HOST-SUFFIX,dhsvc.cn,GeolocationCn
 HOST-SUFFIX,dianchacha.com,GeolocationCn
 HOST-SUFFIX,diandao.org,GeolocationCn
@@ -2548,6 +2573,7 @@ HOST-SUFFIX,dxmpay.com,GeolocationCn
 HOST-SUFFIX,dxmstatic.com,GeolocationCn
 HOST-SUFFIX,dxmyqh.com,GeolocationCn
 HOST-SUFFIX,dxpmedia.com,GeolocationCn
+HOST-SUFFIX,dxsbb.com,GeolocationCn
 HOST-SUFFIX,dxy.cn,GeolocationCn
 HOST-SUFFIX,dxy.com,GeolocationCn
 HOST-SUFFIX,dxycdn.com,GeolocationCn
@@ -2600,6 +2626,7 @@ HOST-SUFFIX,ecombdapi.com,GeolocationCn
 HOST-SUFFIX,ecombdimg.com,GeolocationCn
 HOST-SUFFIX,ecombdstatic.com,GeolocationCn
 HOST-SUFFIX,ecombdvod.com,GeolocationCn
+HOST-SUFFIX,ecpan.cn,GeolocationCn
 HOST-SUFFIX,ecsg.com.cn,GeolocationCn
 HOST-SUFFIX,ectencent.cn,GeolocationCn
 HOST-SUFFIX,ectencent.com.cn,GeolocationCn
@@ -2620,6 +2647,8 @@ HOST-SUFFIX,eduei.com,GeolocationCn
 HOST-SUFFIX,eduu.com,GeolocationCn
 HOST-SUFFIX,eduuu.com,GeolocationCn
 HOST-SUFFIX,eduyun.cn,GeolocationCn
+HOST-SUFFIX,eebbk.com,GeolocationCn
+HOST-SUFFIX,eebbk.net,GeolocationCn
 HOST-SUFFIX,eefcdn.com,GeolocationCn
 HOST-SUFFIX,eefocus.com,GeolocationCn
 HOST-SUFFIX,eeo.com.cn,GeolocationCn
@@ -2676,6 +2705,7 @@ HOST-SUFFIX,ets100.com,GeolocationCn
 HOST-SUFFIX,eufycn.com,GeolocationCn
 HOST-SUFFIX,eufymake.com.cn,GeolocationCn
 HOST-SUFFIX,everbright.com,GeolocationCn
+HOST-SUFFIX,everisker.com,GeolocationCn
 HOST-SUFFIX,evolife.cn,GeolocationCn
 HOST-SUFFIX,ewdcloud.com,GeolocationCn
 HOST-SUFFIX,eword.cn,GeolocationCn
@@ -3013,6 +3043,7 @@ HOST-SUFFIX,gcores.com,GeolocationCn
 HOST-SUFFIX,gdctyiptv.cn,GeolocationCn
 HOST-SUFFIX,gdjdxy.com,GeolocationCn
 HOST-SUFFIX,gdliontech.com,GeolocationCn
+HOST-SUFFIX,gdpass.com,GeolocationCn
 HOST-SUFFIX,gdrc.com,GeolocationCn
 HOST-SUFFIX,gdtimg.com,GeolocationCn
 HOST-SUFFIX,geekbang.org,GeolocationCn
@@ -3215,6 +3246,10 @@ HOST-SUFFIX,gzcqs.com,GeolocationCn
 HOST-SUFFIX,gzctyiptv.cn,GeolocationCn
 HOST-SUFFIX,gzjkoa.com,GeolocationCn
 HOST-SUFFIX,gzlzfm.com,GeolocationCn
+HOST-SUFFIX,gzmtr.cc,GeolocationCn
+HOST-SUFFIX,gzmtr.cn,GeolocationCn
+HOST-SUFFIX,gzmtr.com,GeolocationCn
+HOST-SUFFIX,gzmtrticket.com,GeolocationCn
 HOST-SUFFIX,gztv.com,GeolocationCn
 HOST-SUFFIX,gzurl.cn,GeolocationCn
 HOST-SUFFIX,gzwanju.com,GeolocationCn
@@ -3232,6 +3267,7 @@ HOST-SUFFIX,haidilao.com,GeolocationCn
 HOST-SUFFIX,haidubooks.com,GeolocationCn
 HOST-SUFFIX,haier.com,GeolocationCn
 HOST-SUFFIX,haier.net,GeolocationCn
+HOST-SUFFIX,haiercash.com,GeolocationCn
 HOST-SUFFIX,haiersmarthomes.com,GeolocationCn
 HOST-SUFFIX,hailuoai.com,GeolocationCn
 HOST-SUFFIX,haimian.com,GeolocationCn
@@ -3247,6 +3283,7 @@ HOST-SUFFIX,hangzhouyq.com,GeolocationCn
 HOST-SUFFIX,hanqiuming888.com,GeolocationCn
 HOST-SUFFIX,hanyi.com,GeolocationCn
 HOST-SUFFIX,hanyi.com.cn,GeolocationCn
+HOST-SUFFIX,hanyuguoxue.com,GeolocationCn
 HOST-SUFFIX,hao123.com,GeolocationCn
 HOST-SUFFIX,hao123img.com,GeolocationCn
 HOST-SUFFIX,hao222.com,GeolocationCn
@@ -3454,8 +3491,10 @@ HOST-SUFFIX,huafengaw.com,GeolocationCn
 HOST-SUFFIX,huajiao.com,GeolocationCn
 HOST-SUFFIX,huajingsec.com,GeolocationCn
 HOST-SUFFIX,huajinsc.cn,GeolocationCn
+HOST-SUFFIX,hualingdq.com.cn,GeolocationCn
 HOST-SUFFIX,hualv.com,GeolocationCn
 HOST-SUFFIX,huangyuhui.net,GeolocationCn
+HOST-SUFFIX,huanle.com,GeolocationCn
 HOST-SUFFIX,huanleguang.com,GeolocationCn
 HOST-SUFFIX,huanqiu.com,GeolocationCn
 HOST-SUFFIX,huanqiucdn.cn,GeolocationCn
@@ -3506,6 +3545,7 @@ HOST-SUFFIX,huazhu.com,GeolocationCn
 HOST-SUFFIX,huazhucorp.com,GeolocationCn
 HOST-SUFFIX,hubeidaily.net,GeolocationCn
 HOST-SUFFIX,hugecore.net,GeolocationCn
+HOST-SUFFIX,huifu.com,GeolocationCn
 HOST-SUFFIX,huijiaoyun.com,GeolocationCn
 HOST-SUFFIX,huijistatic.com,GeolocationCn
 HOST-SUFFIX,huijiwiki.com,GeolocationCn
@@ -4110,6 +4150,7 @@ HOST-SUFFIX,jsehealth.com,GeolocationCn
 HOST-SUFFIX,jsfund.cn,GeolocationCn
 HOST-SUFFIX,jsj.top,GeolocationCn
 HOST-SUFFIX,jslife.net,GeolocationCn
+HOST-SUFFIX,jslink.com,GeolocationCn
 HOST-SUFFIX,jsrdgg.com,GeolocationCn
 HOST-SUFFIX,jsterp.cn,GeolocationCn
 HOST-SUFFIX,jstti.com,GeolocationCn
@@ -4274,6 +4315,7 @@ HOST-SUFFIX,kma1g.cn,GeolocationCn
 HOST-SUFFIX,kmcb-cn-east-3.cn,GeolocationCn
 HOST-SUFFIX,kmcb-cn-north-4.cn,GeolocationCn
 HOST-SUFFIX,kmeila.com,GeolocationCn
+HOST-SUFFIX,kmf.com,GeolocationCn
 HOST-SUFFIX,kmop-cn-east-3.cn,GeolocationCn
 HOST-SUFFIX,kmop-cn-north-4.cn,GeolocationCn
 HOST-SUFFIX,knet.cn,GeolocationCn
@@ -4309,6 +4351,7 @@ HOST-SUFFIX,ksyun.com,GeolocationCn
 HOST-SUFFIX,ksyuncdn.com,GeolocationCn
 HOST-SUFFIX,ksyungslb.com,GeolocationCn
 HOST-SUFFIX,ktv.com,GeolocationCn
+HOST-SUFFIX,ku25.com,GeolocationCn
 HOST-SUFFIX,ku6.com,GeolocationCn
 HOST-SUFFIX,ku6cdn.com,GeolocationCn
 HOST-SUFFIX,ku6img.com,GeolocationCn
@@ -4480,6 +4523,7 @@ HOST-SUFFIX,ld246.com,GeolocationCn
 HOST-SUFFIX,ldmnq.com,GeolocationCn
 HOST-SUFFIX,le.com,GeolocationCn
 HOST-SUFFIX,le5vb.cn,GeolocationCn
+HOST-SUFFIX,leader.com.cn,GeolocationCn
 HOST-SUFFIX,leangoo.com,GeolocationCn
 HOST-SUFFIX,leanote.com,GeolocationCn
 HOST-SUFFIX,learnywhere.cn,GeolocationCn
@@ -4538,6 +4582,7 @@ HOST-SUFFIX,letv.com,GeolocationCn
 HOST-SUFFIX,letvcdn.com,GeolocationCn
 HOST-SUFFIX,letvimg.com,GeolocationCn
 HOST-SUFFIX,leyuansu.com,GeolocationCn
+HOST-SUFFIX,lezi.com,GeolocationCn
 HOST-SUFFIX,lf126.net,GeolocationCn
 HOST-SUFFIX,lf127.net,GeolocationCn
 HOST-SUFFIX,lg3000.top,GeolocationCn
@@ -4576,6 +4621,7 @@ HOST-SUFFIX,lingkou.com,GeolocationCn
 HOST-SUFFIX,lingkou.xyz,GeolocationCn
 HOST-SUFFIX,linglong.space,GeolocationCn
 HOST-SUFFIX,linglonglife.com,GeolocationCn
+HOST-SUFFIX,lingnanpass.com,GeolocationCn
 HOST-SUFFIX,lingshoujia.com,GeolocationCn
 HOST-SUFFIX,lingxigames.com,GeolocationCn
 HOST-SUFFIX,lingxing.com,GeolocationCn
@@ -4591,6 +4637,7 @@ HOST-SUFFIX,liqucn.com,GeolocationCn
 HOST-SUFFIX,listenai.com,GeolocationCn
 HOST-SUFFIX,litessl.cn,GeolocationCn
 HOST-SUFFIX,litessl.com,GeolocationCn
+HOST-SUFFIX,littleswan.com,GeolocationCn
 HOST-SUFFIX,liulanqi.net,GeolocationCn
 HOST-SUFFIX,liulishuo.com,GeolocationCn
 HOST-SUFFIX,liunn.com,GeolocationCn
@@ -4630,6 +4677,7 @@ HOST-SUFFIX,loongair.cn,GeolocationCn
 HOST-SUFFIX,lorhf.com,GeolocationCn
 HOST-SUFFIX,lotpc.com,GeolocationCn
 HOST-SUFFIX,loupan.com,GeolocationCn
+HOST-SUFFIX,lovengame.com,GeolocationCn
 HOST-SUFFIX,lovestu.com,GeolocationCn
 HOST-SUFFIX,loveutips.com,GeolocationCn
 HOST-SUFFIX,lppz.com,GeolocationCn
@@ -4675,6 +4723,7 @@ HOST-SUFFIX,lxjiasu.com,GeolocationCn
 HOST-SUFFIX,lxway.com,GeolocationCn
 HOST-SUFFIX,lxzjjt.cn,GeolocationCn
 HOST-SUFFIX,lxzjjt.com,GeolocationCn
+HOST-SUFFIX,lxzwedu.com,GeolocationCn
 HOST-SUFFIX,ly.com,GeolocationCn
 HOST-SUFFIX,lydaas.cn,GeolocationCn
 HOST-SUFFIX,lydaas.com,GeolocationCn
@@ -4799,6 +4848,8 @@ HOST-SUFFIX,meipai.com,GeolocationCn
 HOST-SUFFIX,meipian.cn,GeolocationCn
 HOST-SUFFIX,meipian.me,GeolocationCn
 HOST-SUFFIX,meiqia.com,GeolocationCn
+HOST-SUFFIX,meiqiacloud.com,GeolocationCn
+HOST-SUFFIX,meiqiausercontent.com,GeolocationCn
 HOST-SUFFIX,meishichina.com,GeolocationCn
 HOST-SUFFIX,meishitx.com,GeolocationCn
 HOST-SUFFIX,meitu.com,GeolocationCn
@@ -4809,6 +4860,7 @@ HOST-SUFFIX,meitustat.com,GeolocationCn
 HOST-SUFFIX,meituxiuxiu.com,GeolocationCn
 HOST-SUFFIX,meiwulist.com,GeolocationCn
 HOST-SUFFIX,meiyan.com,GeolocationCn
+HOST-SUFFIX,meizgd.com,GeolocationCn
 HOST-SUFFIX,meizu.cn,GeolocationCn
 HOST-SUFFIX,meizu.com,GeolocationCn
 HOST-SUFFIX,meloong.com,GeolocationCn
@@ -4984,6 +5036,8 @@ HOST-SUFFIX,mtime.com,GeolocationCn
 HOST-SUFFIX,mting.info,GeolocationCn
 HOST-SUFFIX,mtyun.com,GeolocationCn
 HOST-SUFFIX,mucang.cn,GeolocationCn
+HOST-SUFFIX,mucfc.com,GeolocationCn
+HOST-SUFFIX,muchong.com,GeolocationCn
 HOST-SUFFIX,mugeda.com,GeolocationCn
 HOST-SUFFIX,mukewang.com,GeolocationCn
 HOST-SUFFIX,multilingual-volc.com,GeolocationCn
@@ -5007,6 +5061,7 @@ HOST-SUFFIX,myalicdn.com,GeolocationCn
 HOST-SUFFIX,myapp.com,GeolocationCn
 HOST-SUFFIX,mybank.cn,GeolocationCn
 HOST-SUFFIX,mychinaunicom.com,GeolocationCn
+HOST-SUFFIX,mydigit.cn,GeolocationCn
 HOST-SUFFIX,mydown.com,GeolocationCn
 HOST-SUFFIX,mydrivers.com,GeolocationCn
 HOST-SUFFIX,myelasticsearch.com,GeolocationCn
@@ -5068,6 +5123,7 @@ HOST-SUFFIX,narwaltech.com,GeolocationCn
 HOST-SUFFIX,natfrp.com,GeolocationCn
 HOST-SUFFIX,nattest-china.com,GeolocationCn
 HOST-SUFFIX,nbd.com.cn,GeolocationCn
+HOST-SUFFIX,nbdeli.cn,GeolocationCn
 HOST-SUFFIX,nbdeli.com,GeolocationCn
 HOST-SUFFIX,nbmzyl.com,GeolocationCn
 HOST-SUFFIX,nbmzyy.com,GeolocationCn
@@ -5199,6 +5255,7 @@ HOST-SUFFIX,officese.com,GeolocationCn
 HOST-SUFFIX,ofweek.com,GeolocationCn
 HOST-SUFFIX,oi-wiki.com,GeolocationCn
 HOST-SUFFIX,oicq88.com,GeolocationCn
+HOST-SUFFIX,okii.com,GeolocationCn
 HOST-SUFFIX,okjike.com,GeolocationCn
 HOST-SUFFIX,okjk.co,GeolocationCn
 HOST-SUFFIX,okooo.com,GeolocationCn
@@ -5322,6 +5379,7 @@ HOST-SUFFIX,pangolin-sdk-toutiao.com,GeolocationCn
 HOST-SUFFIX,pangolin-sdk-toutiao1.com,GeolocationCn
 HOST-SUFFIX,panplayable-toutiao-b.com,GeolocationCn
 HOST-SUFFIX,panplayable-toutiao.com,GeolocationCn
+HOST-SUFFIX,pantum.cn,GeolocationCn
 HOST-SUFFIX,paopaoche.net,GeolocationCn
 HOST-SUFFIX,papegames.cn,GeolocationCn
 HOST-SUFFIX,papegames.com,GeolocationCn
@@ -5550,6 +5608,8 @@ HOST-SUFFIX,qichamao.com,GeolocationCn
 HOST-SUFFIX,qidian.com,GeolocationCn
 HOST-SUFFIX,qie.tv,GeolocationCn
 HOST-SUFFIX,qifeiye.com,GeolocationCn
+HOST-SUFFIX,qifu.com,GeolocationCn
+HOST-SUFFIX,qifu.tech,GeolocationCn
 HOST-SUFFIX,qihoo.com,GeolocationCn
 HOST-SUFFIX,qihoo.net,GeolocationCn
 HOST-SUFFIX,qihuapi.cn,GeolocationCn
@@ -5711,6 +5771,7 @@ HOST-SUFFIX,rmbgame.net,GeolocationCn
 HOST-SUFFIX,rmwxgame.com,GeolocationCn
 HOST-SUFFIX,rnote.com,GeolocationCn
 HOST-SUFFIX,ro.com,GeolocationCn
+HOST-SUFFIX,robam.com,GeolocationCn
 HOST-SUFFIX,roblox.cn,GeolocationCn
 HOST-SUFFIX,robloxdev.cn,GeolocationCn
 HOST-SUFFIX,robomaster.com,GeolocationCn
@@ -5724,6 +5785,7 @@ HOST-SUFFIX,rongdeji.cn,GeolocationCn
 HOST-SUFFIX,rongechain.com,GeolocationCn
 HOST-SUFFIX,ronghub.com,GeolocationCn
 HOST-SUFFIX,rongshuxia.com,GeolocationCn
+HOST-SUFFIX,ronshen.com.cn,GeolocationCn
 HOST-SUFFIX,roomeet.cn,GeolocationCn
 HOST-SUFFIX,route53.cn,GeolocationCn
 HOST-SUFFIX,routewize.com,GeolocationCn
@@ -5750,6 +5812,7 @@ HOST-SUFFIX,runningcheese.com,GeolocationCn
 HOST-SUFFIX,runoob.com,GeolocationCn
 HOST-SUFFIX,ruseer.com,GeolocationCn
 HOST-SUFFIX,ruubypay.com,GeolocationCn
+HOST-SUFFIX,ruyi.cn,GeolocationCn
 HOST-SUFFIX,rwkv.cn,GeolocationCn
 HOST-SUFFIX,rwkv.com,GeolocationCn
 HOST-SUFFIX,rzrc114.com,GeolocationCn
@@ -5767,6 +5830,7 @@ HOST-SUFFIX,saicmobility.com,GeolocationCn
 HOST-SUFFIX,samasty.com,GeolocationCn
 HOST-SUFFIX,sandai.net,GeolocationCn
 HOST-SUFFIX,sangfor.com.cn,GeolocationCn
+HOST-SUFFIX,sanguosha.cn,GeolocationCn
 HOST-SUFFIX,sanguosha.com,GeolocationCn
 HOST-SUFFIX,sankuai.com,GeolocationCn
 HOST-SUFFIX,sanweihou.com,GeolocationCn
@@ -5830,6 +5894,7 @@ HOST-SUFFIX,seeedstudio.com.cn,GeolocationCn
 HOST-SUFFIX,seewo.com,GeolocationCn
 HOST-SUFFIX,segmentfault.com,GeolocationCn
 HOST-SUFFIX,segwayrobotics.com,GeolocationCn
+HOST-SUFFIX,sekorm.com,GeolocationCn
 HOST-SUFFIX,senachina.com,GeolocationCn
 HOST-SUFFIX,sencdn.com,GeolocationCn
 HOST-SUFFIX,seniverse.com,GeolocationCn
@@ -5888,6 +5953,7 @@ HOST-SUFFIX,shellpub.com,GeolocationCn
 HOST-SUFFIX,shelter-china.com,GeolocationCn
 HOST-SUFFIX,shelterdome.net,GeolocationCn
 HOST-SUFFIX,shengdaosoft.com,GeolocationCn
+HOST-SUFFIX,shengfm.cn,GeolocationCn
 HOST-SUFFIX,shengpay.com,GeolocationCn
 HOST-SUFFIX,shengqugames.com,GeolocationCn
 HOST-SUFFIX,shengwang.cn,GeolocationCn
@@ -5896,6 +5962,7 @@ HOST-SUFFIX,shengyizhuanjia.com,GeolocationCn
 HOST-SUFFIX,shenjing.com,GeolocationCn
 HOST-SUFFIX,shenmayouxi.com,GeolocationCn
 HOST-SUFFIX,shenzhenair.com,GeolocationCn
+HOST-SUFFIX,shenzhenmc.com,GeolocationCn
 HOST-SUFFIX,shenzhentong.com,GeolocationCn
 HOST-SUFFIX,sheui.com,GeolocationCn
 HOST-SUFFIX,shfft.com,GeolocationCn
@@ -5905,6 +5972,7 @@ HOST-SUFFIX,shidianbaike.com,GeolocationCn
 HOST-SUFFIX,shidianguji.com,GeolocationCn
 HOST-SUFFIX,shifen.com,GeolocationCn
 HOST-SUFFIX,shihuo.cn,GeolocationCn
+HOST-SUFFIX,shihuocdn.cn,GeolocationCn
 HOST-SUFFIX,shijiexia.com,GeolocationCn
 HOST-SUFFIX,shimo.im,GeolocationCn
 HOST-SUFFIX,shimonote.com,GeolocationCn
@@ -5921,6 +5989,7 @@ HOST-SUFFIX,shobserver.com,GeolocationCn
 HOST-SUFFIX,shopoppo.cn,GeolocationCn
 HOST-SUFFIX,shopoppo.com.cn,GeolocationCn
 HOST-SUFFIX,shoppingads.cn,GeolocationCn
+HOST-SUFFIX,shoprobam.com,GeolocationCn
 HOST-SUFFIX,shopss.com,GeolocationCn
 HOST-SUFFIX,shouji,GeolocationCn
 HOST-SUFFIX,shoujihuifu.com,GeolocationCn
@@ -5992,7 +6061,9 @@ HOST-SUFFIX,skydweller.cn,GeolocationCn
 HOST-SUFFIX,skypixel.com,GeolocationCn
 HOST-SUFFIX,skysea.com,GeolocationCn
 HOST-SUFFIX,skyworth.com,GeolocationCn
+HOST-SUFFIX,skyworthbox.com,GeolocationCn
 HOST-SUFFIX,skyworthdigital.com,GeolocationCn
+HOST-SUFFIX,skyworthiot.com,GeolocationCn
 HOST-SUFFIX,skywt.cn,GeolocationCn
 HOST-SUFFIX,sl916.com,GeolocationCn
 HOST-SUFFIX,slbauto.com,GeolocationCn
@@ -6065,6 +6136,7 @@ HOST-SUFFIX,southchip.com,GeolocationCn
 HOST-SUFFIX,southcn.com,GeolocationCn
 HOST-SUFFIX,southmoney.com,GeolocationCn
 HOST-SUFFIX,sparenode.com,GeolocationCn
+HOST-SUFFIX,sparke.cn,GeolocationCn
 HOST-SUFFIX,sparkletour.com,GeolocationCn
 HOST-SUFFIX,spcdntip.com,GeolocationCn
 HOST-SUFFIX,spcdntipbak.com,GeolocationCn
@@ -6125,6 +6197,7 @@ HOST-SUFFIX,stockstar.com,GeolocationCn
 HOST-SUFFIX,stointl.com,GeolocationCn
 HOST-SUFFIX,stosolution.com,GeolocationCn
 HOST-SUFFIX,study360.com.cn,GeolocationCn
+HOST-SUFFIX,stzy.com,GeolocationCn
 HOST-SUFFIX,suanya.cn,GeolocationCn
 HOST-SUFFIX,suanya.com,GeolocationCn
 HOST-SUFFIX,sui.com,GeolocationCn
@@ -6182,6 +6255,7 @@ HOST-SUFFIX,szhdy.com,GeolocationCn
 HOST-SUFFIX,szhk.com,GeolocationCn
 HOST-SUFFIX,szjlc.cn,GeolocationCn
 HOST-SUFFIX,szlcsc.com,GeolocationCn
+HOST-SUFFIX,szmc.net,GeolocationCn
 HOST-SUFFIX,sznews.com,GeolocationCn
 HOST-SUFFIX,szpgm.com,GeolocationCn
 HOST-SUFFIX,szse.cn,GeolocationCn
@@ -6335,6 +6409,7 @@ HOST-SUFFIX,teemo.cn,GeolocationCn
 HOST-SUFFIX,tefscloud.com,GeolocationCn
 HOST-SUFFIX,tefscloud.net,GeolocationCn
 HOST-SUFFIX,tekkenthree.com,GeolocationCn
+HOST-SUFFIX,teleai.com.cn,GeolocationCn
 HOST-SUFFIX,teleows.com,GeolocationCn
 HOST-SUFFIX,telunsu.net,GeolocationCn
 HOST-SUFFIX,tenant-zone-dev.com,GeolocationCn
@@ -6670,6 +6745,7 @@ HOST-SUFFIX,uc-engine.cn,GeolocationCn
 HOST-SUFFIX,uc.cn,GeolocationCn
 HOST-SUFFIX,uc123.com,GeolocationCn
 HOST-SUFFIX,ucbug.com,GeolocationCn
+HOST-SUFFIX,uce.cn,GeolocationCn
 HOST-SUFFIX,ucfly.com,GeolocationCn
 HOST-SUFFIX,ucg.cn,GeolocationCn
 HOST-SUFFIX,ucgslb.cn,GeolocationCn
@@ -6736,7 +6812,9 @@ HOST-SUFFIX,umengcloud.com,GeolocationCn
 HOST-SUFFIX,umetrip.com,GeolocationCn
 HOST-SUFFIX,umetrip.com.cn,GeolocationCn
 HOST-SUFFIX,umetrip.net.cn,GeolocationCn
+HOST-SUFFIX,umfintech.com,GeolocationCn
 HOST-SUFFIX,umiwi.com,GeolocationCn
+HOST-SUFFIX,umpay.com,GeolocationCn
 HOST-SUFFIX,umsns.com,GeolocationCn
 HOST-SUFFIX,umtrack.com,GeolocationCn
 HOST-SUFFIX,unaming.cn,GeolocationCn
@@ -6856,12 +6934,14 @@ HOST-SUFFIX,vgtime.com,GeolocationCn
 HOST-SUFFIX,vhengdata.com,GeolocationCn
 HOST-SUFFIX,viayoo.com,GeolocationCn
 HOST-SUFFIX,vic18.com,GeolocationCn
+HOST-SUFFIX,vidda.tv,GeolocationCn
 HOST-SUFFIX,videocc.net,GeolocationCn
 HOST-SUFFIX,videojj.com,GeolocationCn
 HOST-SUFFIX,videoself.cn,GeolocationCn
 HOST-SUFFIX,videoxiaoyouxi.com,GeolocationCn
 HOST-SUFFIX,vijos.org,GeolocationCn
 HOST-SUFFIX,vip.com,GeolocationCn
+HOST-SUFFIX,vipbaihe.com,GeolocationCn
 HOST-SUFFIX,vipbcw.com,GeolocationCn
 HOST-SUFFIX,vipdlt.com,GeolocationCn
 HOST-SUFFIX,vipexam.org,GeolocationCn
@@ -7049,6 +7129,7 @@ HOST-SUFFIX,wali.com,GeolocationCn
 HOST-SUFFIX,wallstcn.com,GeolocationCn
 HOST-SUFFIX,wallstreetcn.com,GeolocationCn
 HOST-SUFFIX,wamawama.com,GeolocationCn
+HOST-SUFFIX,wan.com,GeolocationCn
 HOST-SUFFIX,wandoujia.com,GeolocationCn
 HOST-SUFFIX,wanfangdata.com.cn,GeolocationCn
 HOST-SUFFIX,wangniuwms.com,GeolocationCn
@@ -7111,6 +7192,7 @@ HOST-SUFFIX,weicaifu.com,GeolocationCn
 HOST-SUFFIX,weidian.com,GeolocationCn
 HOST-SUFFIX,weilaicaijing.com,GeolocationCn
 HOST-SUFFIX,weilaiyunxiao.com,GeolocationCn
+HOST-SUFFIX,weiling.cn,GeolocationCn
 HOST-SUFFIX,weimob.com,GeolocationCn
 HOST-SUFFIX,weimobdc.com,GeolocationCn
 HOST-SUFFIX,weiphone.net,GeolocationCn
@@ -7126,6 +7208,7 @@ HOST-SUFFIX,welltrend-edu.com,GeolocationCn
 HOST-SUFFIX,wenjuan.com,GeolocationCn
 HOST-SUFFIX,wenkeju.com,GeolocationCn
 HOST-SUFFIX,wenkub.com,GeolocationCn
+HOST-SUFFIX,wenming.cn,GeolocationCn
 HOST-SUFFIX,wenmingban.com,GeolocationCn
 HOST-SUFFIX,wenpai.org,GeolocationCn
 HOST-SUFFIX,wenshushu.cn,GeolocationCn
@@ -7306,6 +7389,7 @@ HOST-SUFFIX,xdrtc.com,GeolocationCn
 HOST-SUFFIX,xdtool.com,GeolocationCn
 HOST-SUFFIX,xdwan.com,GeolocationCn
 HOST-SUFFIX,xedge.cc,GeolocationCn
+HOST-SUFFIX,xeknow.com,GeolocationCn
 HOST-SUFFIX,xesimg.com,GeolocationCn
 HOST-SUFFIX,xf-fund.com,GeolocationCn
 HOST-SUFFIX,xfdown.com,GeolocationCn
@@ -7341,6 +7425,7 @@ HOST-SUFFIX,xiaochuankeji.cn,GeolocationCn
 HOST-SUFFIX,xiaochuanyun.com,GeolocationCn
 HOST-SUFFIX,xiaodutv.com,GeolocationCn
 HOST-SUFFIX,xiaoe-tech.com,GeolocationCn
+HOST-SUFFIX,xiaoeknow.com,GeolocationCn
 HOST-SUFFIX,xiaogouh5.com,GeolocationCn
 HOST-SUFFIX,xiaohe.cn,GeolocationCn
 HOST-SUFFIX,xiaoheihe.cn,GeolocationCn
@@ -7381,6 +7466,7 @@ HOST-SUFFIX,xiaomisa.org,GeolocationCn
 HOST-SUFFIX,xiaomiwear.com,GeolocationCn
 HOST-SUFFIX,xiaomixiaoai.com,GeolocationCn
 HOST-SUFFIX,xiaomiyoupin.com,GeolocationCn
+HOST-SUFFIX,xiaopaitech.com,GeolocationCn
 HOST-SUFFIX,xiaopeng.com,GeolocationCn
 HOST-SUFFIX,xiaoting.com,GeolocationCn
 HOST-SUFFIX,xiaoxiaapi.com,GeolocationCn
@@ -7447,6 +7533,7 @@ HOST-SUFFIX,xkb.com.cn,GeolocationCn
 HOST-SUFFIX,xkw.com,GeolocationCn
 HOST-SUFFIX,xlcx.cn,GeolocationCn
 HOST-SUFFIX,xmcdn.com,GeolocationCn
+HOST-SUFFIX,xmcimg.com,GeolocationCn
 HOST-SUFFIX,xmhouse.com,GeolocationCn
 HOST-SUFFIX,xmoj.tech,GeolocationCn
 HOST-SUFFIX,xn--8y0a063a,GeolocationCn
@@ -7622,6 +7709,7 @@ HOST-SUFFIX,ynjtyiptv.cn,GeolocationCn
 HOST-SUFFIX,ynsj001.com,GeolocationCn
 HOST-SUFFIX,yo9.com,GeolocationCn
 HOST-SUFFIX,yocajr.com,GeolocationCn
+HOST-SUFFIX,yokagames.com,GeolocationCn
 HOST-SUFFIX,yokaverse.com,GeolocationCn
 HOST-SUFFIX,yoma.cn,GeolocationCn
 HOST-SUFFIX,yonyou.com,GeolocationCn
@@ -7631,6 +7719,7 @@ HOST-SUFFIX,yoojia.com,GeolocationCn
 HOST-SUFFIX,youba.com,GeolocationCn
 HOST-SUFFIX,youbianku.com,GeolocationCn
 HOST-SUFFIX,youboy.com,GeolocationCn
+HOST-SUFFIX,youcash.com,GeolocationCn
 HOST-SUFFIX,youdao.com,GeolocationCn
 HOST-SUFFIX,youdaoads.com,GeolocationCn
 HOST-SUFFIX,youhua.com,GeolocationCn
@@ -7662,6 +7751,7 @@ HOST-SUFFIX,youzhiyouxing.com,GeolocationCn
 HOST-SUFFIX,youzu.com,GeolocationCn
 HOST-SUFFIX,yowhale.com,GeolocationCn
 HOST-SUFFIX,yoyojie.com,GeolocationCn
+HOST-SUFFIX,yoyoticket.com,GeolocationCn
 HOST-SUFFIX,yoyou.com,GeolocationCn
 HOST-SUFFIX,ypppt.com,GeolocationCn
 HOST-SUFFIX,yqb.com,GeolocationCn
@@ -7672,6 +7762,7 @@ HOST-SUFFIX,ys7.com,GeolocationCn
 HOST-SUFFIX,ysepay.com,GeolocationCn
 HOST-SUFFIX,ysjf.com,GeolocationCn
 HOST-SUFFIX,yslyhr.com,GeolocationCn
+HOST-SUFFIX,yspapp.cn,GeolocationCn
 HOST-SUFFIX,yst.com.cn,GeolocationCn
 HOST-SUFFIX,ystbds.com,GeolocationCn
 HOST-SUFFIX,ysten.com,GeolocationCn
@@ -7980,11 +8071,13 @@ HOST-SUFFIX,zsxq.com,GeolocationCn
 HOST-SUFFIX,zsyyb.cn,GeolocationCn
 HOST-SUFFIX,zszq.com,GeolocationCn
 HOST-SUFFIX,zt-express.com,GeolocationCn
+HOST-SUFFIX,zt-g.com,GeolocationCn
 HOST-SUFFIX,zte.com.cn,GeolocationCn
 HOST-SUFFIX,ztedevices.com,GeolocationCn
 HOST-SUFFIX,ztemall.com,GeolocationCn
 HOST-SUFFIX,ztems.com,GeolocationCn
 HOST-SUFFIX,ztfsec.com,GeolocationCn
+HOST-SUFFIX,ztgame.com,GeolocationCn
 HOST-SUFFIX,ztna-dingtalk.com,GeolocationCn
 HOST-SUFFIX,zto.cn,GeolocationCn
 HOST-SUFFIX,zto.com,GeolocationCn

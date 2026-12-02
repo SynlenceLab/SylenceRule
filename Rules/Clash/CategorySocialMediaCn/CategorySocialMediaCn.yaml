@@ -1,10 +1,10 @@
 # NAME: CategorySocialMediaCn
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 88
-# TOTAL: 88
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
+# DOMAIN-SUFFIX: 91
+# TOTAL: 91
 # SOURCES: dlc
 payload:
   - DOMAIN-SUFFIX,97973.com
@@ -33,6 +33,7 @@ payload:
   - DOMAIN-SUFFIX,jiayuan.com
   - DOMAIN-SUFFIX,jike.city
   - DOMAIN-SUFFIX,jikecdn.com
+  - DOMAIN-SUFFIX,jyimg.com
   - DOMAIN-SUFFIX,krcom.cn
   - DOMAIN-SUFFIX,laiyagushi.com
   - DOMAIN-SUFFIX,maimai.cn
@@ -49,6 +50,7 @@ payload:
   - DOMAIN-SUFFIX,rnote.com
   - DOMAIN-SUFFIX,ruguoapp.com
   - DOMAIN-SUFFIX,shihuo.cn
+  - DOMAIN-SUFFIX,shihuocdn.cn
   - DOMAIN-SUFFIX,sina
   - DOMAIN-SUFFIX,sina.cn
   - DOMAIN-SUFFIX,sina.com
@@ -71,6 +73,7 @@ payload:
   - DOMAIN-SUFFIX,uneed.com
   - DOMAIN-SUFFIX,uneedx.com
   - DOMAIN-SUFFIX,videoself.cn
+  - DOMAIN-SUFFIX,vipbaihe.com
   - DOMAIN-SUFFIX,vzuu.com
   - DOMAIN-SUFFIX,wbimg.cn
   - DOMAIN-SUFFIX,wbimg.com

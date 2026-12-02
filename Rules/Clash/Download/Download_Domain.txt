@@ -375,6 +375,7 @@ download.cdp.bethesda.net
 download.clashverge.dev
 download.cnet.com
 download.cpuid.com
+download.cue.im
 download.cypress.io
 download.delta.chat
 download.dlsite.com

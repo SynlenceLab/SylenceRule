@@ -1,12 +1,12 @@
 # NAME: CategoryGames
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
 # HOST: 96
-# HOST-SUFFIX: 1079
+# HOST-SUFFIX: 1092
 # URL-REGEX: 4
-# TOTAL: 1179
+# TOTAL: 1192
 # SOURCES: dlc
 HOST,a.ppy.sh,CategoryGames
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,CategoryGames
@@ -105,6 +105,7 @@ HOST,videos-rockstargames-com.akamaized.net,CategoryGames
 HOST,wb-agora-hydra-file-storage-k1.s3.amazonaws.com,CategoryGames
 HOST,xz.pphimalayanrt.com,CategoryGames
 HOST-SUFFIX,100classicbooks.com,CategoryGames
+HOST-SUFFIX,123u.com,CategoryGames
 HOST-SUFFIX,17173.com,CategoryGames
 HOST-SUFFIX,17173cdn.com,CategoryGames
 HOST-SUFFIX,17roco.com,CategoryGames
@@ -160,6 +161,7 @@ HOST-SUFFIX,66rpg.com,CategoryGames
 HOST-SUFFIX,71acg.com,CategoryGames
 HOST-SUFFIX,71acg.net,CategoryGames
 HOST-SUFFIX,7k7k.com,CategoryGames
+HOST-SUFFIX,7road.com,CategoryGames
 HOST-SUFFIX,9game.cn,CategoryGames
 HOST-SUFFIX,9xgame.com,CategoryGames
 HOST-SUFFIX,abdf002.com,CategoryGames
@@ -473,6 +475,7 @@ HOST-SUFFIX,honkaistarrail.com,CategoryGames
 HOST-SUFFIX,hoyo.link,CategoryGames
 HOST-SUFFIX,hoyolab.com,CategoryGames
 HOST-SUFFIX,hoyoverse.com,CategoryGames
+HOST-SUFFIX,huanle.com,CategoryGames
 HOST-SUFFIX,humancoexperience.com,CategoryGames
 HOST-SUFFIX,humblebundle.com,CategoryGames
 HOST-SUFFIX,hutpromos.com,CategoryGames
@@ -498,6 +501,7 @@ HOST-SUFFIX,jiaoyimao.com,CategoryGames
 HOST-SUFFIX,joinsquad.com,CategoryGames
 HOST-SUFFIX,joyjoy.net,CategoryGames
 HOST-SUFFIX,juequling.com,CategoryGames
+HOST-SUFFIX,juwan.com,CategoryGames
 HOST-SUFFIX,kgisystems.com,CategoryGames
 HOST-SUFFIX,king.com,CategoryGames
 HOST-SUFFIX,kirbysepicyarn.com,CategoryGames
@@ -517,6 +521,7 @@ HOST-SUFFIX,konamiopen.jp,CategoryGames
 HOST-SUFFIX,konamisportsclub.jp,CategoryGames
 HOST-SUFFIX,konamistyle.jp,CategoryGames
 HOST-SUFFIX,kraftonde.com,CategoryGames
+HOST-SUFFIX,ku25.com,CategoryGames
 HOST-SUFFIX,kurobbs.com,CategoryGames
 HOST-SUFFIX,kurogame.com,CategoryGames
 HOST-SUFFIX,kurogame.xyz,CategoryGames
@@ -544,6 +549,7 @@ HOST-SUFFIX,ledu.com,CategoryGames
 HOST-SUFFIX,legendofzelda.cn,CategoryGames
 HOST-SUFFIX,legendofzelda.com.cn,CategoryGames
 HOST-SUFFIX,leyuansu.com,CategoryGames
+HOST-SUFFIX,lezi.com,CategoryGames
 HOST-SUFFIX,limbuscompany.global,CategoryGames
 HOST-SUFFIX,limbuscompanyapi.com,CategoryGames
 HOST-SUFFIX,limbuscompanycdn.org,CategoryGames
@@ -559,6 +565,7 @@ HOST-SUFFIX,lolstatic.com,CategoryGames
 HOST-SUFFIX,lolusercontent.com,CategoryGames
 HOST-SUFFIX,longtugame.com,CategoryGames
 HOST-SUFFIX,lordofultima.com,CategoryGames
+HOST-SUFFIX,lovengame.com,CategoryGames
 HOST-SUFFIX,loverslab.com,CategoryGames
 HOST-SUFFIX,lowiro.com,CategoryGames
 HOST-SUFFIX,lpl.com.cn,CategoryGames
@@ -872,7 +879,9 @@ HOST-SUFFIX,rsg.ms,CategoryGames
 HOST-SUFFIX,rsg.sc,CategoryGames
 HOST-SUFFIX,rstatic.net,CategoryGames
 HOST-SUFFIX,ruinedking.com,CategoryGames
+HOST-SUFFIX,ruyi.cn,CategoryGames
 HOST-SUFFIX,s.team,CategoryGames
+HOST-SUFFIX,sanguosha.cn,CategoryGames
 HOST-SUFFIX,sanguosha.com,CategoryGames
 HOST-SUFFIX,sccreator.cn,CategoryGames
 HOST-SUFFIX,sccreators.cn,CategoryGames
@@ -1064,6 +1073,7 @@ HOST-SUFFIX,vrzwk.com,CategoryGames
 HOST-SUFFIX,vrzwk.net,CategoryGames
 HOST-SUFFIX,vrzwk.top,CategoryGames
 HOST-SUFFIX,wahlap.net,CategoryGames
+HOST-SUFFIX,wan.com,CategoryGames
 HOST-SUFFIX,wanmei.com,CategoryGames
 HOST-SUFFIX,wanwan4399.com,CategoryGames
 HOST-SUFFIX,wargaming.com,CategoryGames
@@ -1156,6 +1166,7 @@ HOST-SUFFIX,ylands.com,CategoryGames
 HOST-SUFFIX,ynoproject.net,CategoryGames
 HOST-SUFFIX,yo-star.com,CategoryGames
 HOST-SUFFIX,yogify.com,CategoryGames
+HOST-SUFFIX,yokagames.com,CategoryGames
 HOST-SUFFIX,yokaverse.com,CategoryGames
 HOST-SUFFIX,yoshisnewisland.com,CategoryGames
 HOST-SUFFIX,yostar-pictures.co.jp,CategoryGames
@@ -1179,6 +1190,8 @@ HOST-SUFFIX,zenlesszonezero.com,CategoryGames
 HOST-SUFFIX,zhuoyou.com,CategoryGames
 HOST-SUFFIX,zhuoyuegame.com,CategoryGames
 HOST-SUFFIX,zjshulong.com,CategoryGames
+HOST-SUFFIX,zt-g.com,CategoryGames
+HOST-SUFFIX,ztgame.com,CategoryGames
 HOST-SUFFIX,zx.com,CategoryGames
 HOST-SUFFIX,zynga.com,CategoryGames
 HOST-SUFFIX,zyngaplayersupport.com,CategoryGames

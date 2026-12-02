@@ -1,11 +1,11 @@
 # NAME: CategoryEducationCn
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 198
-# TOTAL: 199
+# DOMAIN-SUFFIX: 210
+# TOTAL: 211
 # SOURCES: dlc
 payload:
   - 'study.163.com'
@@ -14,6 +14,8 @@ payload:
   - '+.17zuoye.com'
   - '+.17zuoye.net'
   - '+.21cnjy.com'
+  - '+.53inside.com'
+  - '+.53zaixian.com'
   - '+.91yunxiao.com'
   - '+.aiyunxiao.com'
   - '+.aoshu.com'
@@ -24,6 +26,8 @@ payload:
   - '+.banmaaike.com'
   - '+.banxiaoer.com'
   - '+.banxiaoer.net'
+  - '+.baoxuexi.cn'
+  - '+.baoxuexiedu.com'
   - '+.baydn.com'
   - '+.bczcdn.com'
   - '+.bczeducation.cn'
@@ -57,6 +61,7 @@ payload:
   - '+.dict.cn'
   - '+.diyifanwen.com'
   - '+.duifene.com'
+  - '+.dxsbb.com'
   - '+.edu.cn'
   - '+.eduei.com'
   - '+.eduu.com'
@@ -84,6 +89,7 @@ payload:
   - '+.gk100.com'
   - '+.guojibk.com'
   - '+.gzasc.com'
+  - '+.hanyuguoxue.com'
   - '+.haofenshu.com'
   - '+.hep.com.cn'
   - '+.hjapi.com'
@@ -105,6 +111,7 @@ payload:
   - '+.jzagile.com'
   - '+.keboyunxiao.com'
   - '+.ketangpai.com'
+  - '+.kmf.com'
   - '+.koocdn.com'
   - '+.koolearn.com'
   - '+.koopass.com'
@@ -113,6 +120,7 @@ payload:
   - '+.llsapp.com'
   - '+.llscdn.com'
   - '+.llsserver.com'
+  - '+.lxzwedu.com'
   - '+.magedu.com'
   - '+.maimemo.com'
   - '+.maimemostatus.com'
@@ -121,6 +129,7 @@ payload:
   - '+.modex.com.cn'
   - '+.mojidict.com'
   - '+.mooc.cn'
+  - '+.muchong.com'
   - '+.mypep.cn'
   - '+.nattest-china.com'
   - '+.ncss.cn'
@@ -151,7 +160,9 @@ payload:
   - '+.shareintelli.com'
   - '+.sksight.com'
   - '+.smartedu.cn'
+  - '+.sparke.cn'
   - '+.speiyou.com'
+  - '+.stzy.com'
   - '+.sydw8.com'
   - '+.szu.app'
   - '+.szu.moe'
@@ -170,6 +181,7 @@ payload:
   - '+.xir.cn'
   - '+.xiyouyingyu.com'
   - '+.xkw.com'
+  - '+.xmcimg.com'
   - '+.xueersi.com'
   - '+.xuetangx.com'
   - '+.ybccode.com'

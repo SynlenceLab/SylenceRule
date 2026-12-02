@@ -1,15 +1,16 @@
 # NAME: CategoryGamesCn
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
 # HOST: 2
-# HOST-SUFFIX: 296
+# HOST-SUFFIX: 309
 # URL-REGEX: 1
-# TOTAL: 299
+# TOTAL: 312
 # SOURCES: dlc
 HOST,end-api.shallow.ink,CategoryGamesCn
 HOST,end.shallow.ink,CategoryGamesCn
+HOST-SUFFIX,123u.com,CategoryGamesCn
 HOST-SUFFIX,17173.com,CategoryGamesCn
 HOST-SUFFIX,17173cdn.com,CategoryGamesCn
 HOST-SUFFIX,17roco.com,CategoryGamesCn
@@ -57,6 +58,7 @@ HOST-SUFFIX,66rpg.com,CategoryGamesCn
 HOST-SUFFIX,71acg.com,CategoryGamesCn
 HOST-SUFFIX,71acg.net,CategoryGamesCn
 HOST-SUFFIX,7k7k.com,CategoryGamesCn
+HOST-SUFFIX,7road.com,CategoryGamesCn
 HOST-SUFFIX,9game.cn,CategoryGamesCn
 HOST-SUFFIX,9xgame.com,CategoryGamesCn
 HOST-SUFFIX,abdf002.com,CategoryGamesCn
@@ -131,6 +133,7 @@ HOST-SUFFIX,heroesports.com,CategoryGamesCn
 HOST-SUFFIX,herogame.com,CategoryGamesCn
 HOST-SUFFIX,hgto.cc,CategoryGamesCn
 HOST-SUFFIX,hkgcloudcs.com,CategoryGamesCn
+HOST-SUFFIX,huanle.com,CategoryGamesCn
 HOST-SUFFIX,hycdn.cn,CategoryGamesCn
 HOST-SUFFIX,hycdn.com,CategoryGamesCn
 HOST-SUFFIX,hypergryph.cn,CategoryGamesCn
@@ -145,6 +148,8 @@ HOST-SUFFIX,img4399.com,CategoryGamesCn
 HOST-SUFFIX,jiaoyimao.cn,CategoryGamesCn
 HOST-SUFFIX,jiaoyimao.com,CategoryGamesCn
 HOST-SUFFIX,juequling.com,CategoryGamesCn
+HOST-SUFFIX,juwan.com,CategoryGamesCn
+HOST-SUFFIX,ku25.com,CategoryGamesCn
 HOST-SUFFIX,kurobbs.com,CategoryGamesCn
 HOST-SUFFIX,kurogame.com,CategoryGamesCn
 HOST-SUFFIX,kurogame.xyz,CategoryGamesCn
@@ -155,8 +160,10 @@ HOST-SUFFIX,langrenclub.com,CategoryGamesCn
 HOST-SUFFIX,laohu.com,CategoryGamesCn
 HOST-SUFFIX,ledu.com,CategoryGamesCn
 HOST-SUFFIX,leyuansu.com,CategoryGamesCn
+HOST-SUFFIX,lezi.com,CategoryGamesCn
 HOST-SUFFIX,lingxigames.com,CategoryGamesCn
 HOST-SUFFIX,longtugame.com,CategoryGamesCn
+HOST-SUFFIX,lovengame.com,CategoryGamesCn
 HOST-SUFFIX,ludosuperstar.cn,CategoryGamesCn
 HOST-SUFFIX,ludoworld.net,CategoryGamesCn
 HOST-SUFFIX,mahjongai.net,CategoryGamesCn
@@ -210,6 +217,8 @@ HOST-SUFFIX,roblox.cn,CategoryGamesCn
 HOST-SUFFIX,roblox.qq.com,CategoryGamesCn
 HOST-SUFFIX,robloxdev.cn,CategoryGamesCn
 HOST-SUFFIX,roco.qq.com,CategoryGamesCn
+HOST-SUFFIX,ruyi.cn,CategoryGamesCn
+HOST-SUFFIX,sanguosha.cn,CategoryGamesCn
 HOST-SUFFIX,sanguosha.com,CategoryGamesCn
 HOST-SUFFIX,sccreator.cn,CategoryGamesCn
 HOST-SUFFIX,sccreators.cn,CategoryGamesCn
@@ -260,6 +269,7 @@ HOST-SUFFIX,vrzwk.com,CategoryGamesCn
 HOST-SUFFIX,vrzwk.net,CategoryGamesCn
 HOST-SUFFIX,vrzwk.top,CategoryGamesCn
 HOST-SUFFIX,wahlap.net,CategoryGamesCn
+HOST-SUFFIX,wan.com,CategoryGamesCn
 HOST-SUFFIX,wanmei.com,CategoryGamesCn
 HOST-SUFFIX,wanwan4399.com,CategoryGamesCn
 HOST-SUFFIX,wcbygame.com,CategoryGamesCn
@@ -290,6 +300,7 @@ HOST-SUFFIX,yeyoucdn.com,CategoryGamesCn
 HOST-SUFFIX,ygduoyi.com,CategoryGamesCn
 HOST-SUFFIX,yingxiong.com,CategoryGamesCn
 HOST-SUFFIX,yjwujian.cn,CategoryGamesCn
+HOST-SUFFIX,yokagames.com,CategoryGamesCn
 HOST-SUFFIX,yokaverse.com,CategoryGamesCn
 HOST-SUFFIX,youba.com,CategoryGamesCn
 HOST-SUFFIX,yuanshen.com,CategoryGamesCn
@@ -305,5 +316,7 @@ HOST-SUFFIX,zcjbgame.com,CategoryGamesCn
 HOST-SUFFIX,zhuoyou.com,CategoryGamesCn
 HOST-SUFFIX,zhuoyuegame.com,CategoryGamesCn
 HOST-SUFFIX,zjshulong.com,CategoryGamesCn
+HOST-SUFFIX,zt-g.com,CategoryGamesCn
+HOST-SUFFIX,ztgame.com,CategoryGamesCn
 HOST-SUFFIX,zx.com,CategoryGamesCn
 URL-REGEX,^https?://.+-mihayo\.akamaized\.net(?::\d+)?(?:/|$),CategoryGamesCn

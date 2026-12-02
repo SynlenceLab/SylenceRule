@@ -1,10 +1,10 @@
 # NAME: Qihoo360
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
-# HOST-SUFFIX: 109
-# TOTAL: 109
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
+# HOST-SUFFIX: 113
+# TOTAL: 113
 # SOURCES: dlc, lmfirefly
 HOST-SUFFIX,360-api.cn,Qihoo360
 HOST-SUFFIX,360-g.cn,Qihoo360
@@ -16,6 +16,7 @@ HOST-SUFFIX,360.com,Qihoo360
 HOST-SUFFIX,360.net,Qihoo360
 HOST-SUFFIX,360chou.com,Qihoo360
 HOST-SUFFIX,360daikuan.com,Qihoo360
+HOST-SUFFIX,360dlcdn.com,Qihoo360
 HOST-SUFFIX,360doc.com,Qihoo360
 HOST-SUFFIX,360huzhubao.com,Qihoo360
 HOST-SUFFIX,360jie.com,Qihoo360
@@ -29,6 +30,7 @@ HOST-SUFFIX,360qhcdn.com,Qihoo360
 HOST-SUFFIX,360safe.com,Qihoo360
 HOST-SUFFIX,360scdn.com,Qihoo360
 HOST-SUFFIX,360shouji.com,Qihoo360
+HOST-SUFFIX,360shuke.com,Qihoo360
 HOST-SUFFIX,360sjyh.cn,Qihoo360
 HOST-SUFFIX,360so.com,Qihoo360
 HOST-SUFFIX,360sou.cn,Qihoo360
@@ -78,6 +80,8 @@ HOST-SUFFIX,qhres.com,Qihoo360
 HOST-SUFFIX,qhres2.com,Qihoo360
 HOST-SUFFIX,qhstatic.com,Qihoo360
 HOST-SUFFIX,qhupdate.com,Qihoo360
+HOST-SUFFIX,qifu.com,Qihoo360
+HOST-SUFFIX,qifu.tech,Qihoo360
 HOST-SUFFIX,qihoo.com,Qihoo360
 HOST-SUFFIX,qihoo.net,Qihoo360
 HOST-SUFFIX,qihuapi.cn,Qihoo360

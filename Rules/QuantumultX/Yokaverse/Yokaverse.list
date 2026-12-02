@@ -1,15 +1,17 @@
 # NAME: Yokaverse
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
-# HOST-SUFFIX: 7
-# TOTAL: 7
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
+# HOST-SUFFIX: 9
+# TOTAL: 9
 # SOURCES: dlc
 HOST-SUFFIX,dobest.com,Yokaverse
 HOST-SUFFIX,langrenclub.com,Yokaverse
+HOST-SUFFIX,sanguosha.cn,Yokaverse
 HOST-SUFFIX,sanguosha.com,Yokaverse
 HOST-SUFFIX,xhlsgs.com,Yokaverse
 HOST-SUFFIX,xinwuji.com,Yokaverse
+HOST-SUFFIX,yokagames.com,Yokaverse
 HOST-SUFFIX,yokaverse.com,Yokaverse
 HOST-SUFFIX,zhuoyou.com,Yokaverse

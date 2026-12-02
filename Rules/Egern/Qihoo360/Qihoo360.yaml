@@ -1,10 +1,10 @@
 # NAME: Qihoo360
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 109
-# TOTAL: 109
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
+# DOMAIN-SUFFIX: 113
+# TOTAL: 113
 # SOURCES: dlc, lmfirefly
 domain_suffix_set:
   - 360-api.cn
@@ -17,6 +17,7 @@ domain_suffix_set:
   - 360.net
   - 360chou.com
   - 360daikuan.com
+  - 360dlcdn.com
   - 360doc.com
   - 360huzhubao.com
   - 360jie.com
@@ -30,6 +31,7 @@ domain_suffix_set:
   - 360safe.com
   - 360scdn.com
   - 360shouji.com
+  - 360shuke.com
   - 360sjyh.cn
   - 360so.com
   - 360sou.cn
@@ -79,6 +81,8 @@ domain_suffix_set:
   - qhres2.com
   - qhstatic.com
   - qhupdate.com
+  - qifu.com
+  - qifu.tech
   - qihoo.com
   - qihoo.net
   - qihuapi.cn

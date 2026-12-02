@@ -1,10 +1,10 @@
 # NAME: CategoryLogisticsCn
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 157
-# TOTAL: 157
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
+# DOMAIN-SUFFIX: 159
+# TOTAL: 159
 # SOURCES: dlc
 payload:
   - '+.56laile.com'
@@ -76,6 +76,7 @@ payload:
   - '+.mamayz.com'
   - '+.mlzt.com.cn'
   - '+.mumbuy365.com'
+  - '+.mykuaidi.com'
   - '+.nellit.cn'
   - '+.nellit.com.cn'
   - '+.nellit.info'
@@ -112,6 +113,7 @@ payload:
   - '+.tianxiajiameng.com'
   - '+.tnettms.com'
   - '+.tuxi.com'
+  - '+.uce.cn'
   - '+.udalogistic.cn'
   - '+.udalogistic.com'
   - '+.upfos.cn'

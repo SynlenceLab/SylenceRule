@@ -2,13 +2,16 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/15/91/bd1591cc-be6e-5341-df3b-c268806cebf6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
-# HOST-SUFFIX: 10
-# TOTAL: 10
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
+# HOST-SUFFIX: 13
+# TOTAL: 13
 # SOURCES: dlc
+HOST-SUFFIX,hualingdq.com.cn,Midea
 HOST-SUFFIX,irsnp.com,Midea
+HOST-SUFFIX,littleswan.com,Midea
 HOST-SUFFIX,mdcdn.cn,Midea
+HOST-SUFFIX,meizgd.com,Midea
 HOST-SUFFIX,midea.cn,Midea
 HOST-SUFFIX,midea.com,Midea
 HOST-SUFFIX,midea.com.cn,Midea

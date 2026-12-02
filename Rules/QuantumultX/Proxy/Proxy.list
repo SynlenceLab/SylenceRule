@@ -1,15 +1,15 @@
 # NAME: Proxy
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
 # HOST: 5
 # HOST-KEYWORD: 22
-# HOST-SUFFIX: 29192
+# HOST-SUFFIX: 29193
 # IP-CIDR: 96
 # IP6-CIDR: 4
 # USER-AGENT: 8
-# TOTAL: 29327
+# TOTAL: 29328
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 HOST,board.zash.run.place,Proxy
 HOST,ip-scan.adspower.net,Proxy
@@ -1471,6 +1471,7 @@ HOST-SUFFIX,alibabacloud.com.hk,Proxy
 HOST-SUFFIX,alibabacloud.com.my,Proxy
 HOST-SUFFIX,alibabacloud.com.sg,Proxy
 HOST-SUFFIX,alibabacloud.com.tw,Proxy
+HOST-SUFFIX,alibabacloudsso.com,Proxy
 HOST-SUFFIX,alicejapan.co.jp,Proxy
 HOST-SUFFIX,alicloud.com,Proxy
 HOST-SUFFIX,aliengu.com,Proxy

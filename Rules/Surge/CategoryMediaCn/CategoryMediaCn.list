@@ -1,11 +1,11 @@
 # NAME: CategoryMediaCn
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 442
-# TOTAL: 443
+# DOMAIN-SUFFIX: 445
+# TOTAL: 446
 # SOURCES: dlc
 DOMAIN,ctdsb.clouddiffuse.xyz
 DOMAIN-SUFFIX,0033.cn
@@ -59,6 +59,7 @@ DOMAIN-SUFFIX,ccreports.com.cn
 DOMAIN-SUFFIX,cctime.com
 DOMAIN-SUFFIX,cctv.cn
 DOMAIN-SUFFIX,cctv.com
+DOMAIN-SUFFIX,cctv.com.cn
 DOMAIN-SUFFIX,cctv4g.com
 DOMAIN-SUFFIX,cctvlib.cn
 DOMAIN-SUFFIX,cctvlib.com.cn
@@ -98,6 +99,7 @@ DOMAIN-SUFFIX,cih-index.com
 DOMAIN-SUFFIX,citv.net.cn
 DOMAIN-SUFFIX,ckxx.net
 DOMAIN-SUFFIX,cls.cn
+DOMAIN-SUFFIX,cmgadx.com
 DOMAIN-SUFFIX,cneo.com.cn
 DOMAIN-SUFFIX,cnfol.com
 DOMAIN-SUFFIX,cnfolimg.com
@@ -432,6 +434,7 @@ DOMAIN-SUFFIX,ynet.cn
 DOMAIN-SUFFIX,ynet.com
 DOMAIN-SUFFIX,ynet.com.cn
 DOMAIN-SUFFIX,youth.cn
+DOMAIN-SUFFIX,yspapp.cn
 DOMAIN-SUFFIX,yundzh.com
 DOMAIN-SUFFIX,yunnan.cn
 DOMAIN-SUFFIX,yzwb.net

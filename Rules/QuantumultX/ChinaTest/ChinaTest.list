@@ -1,16 +1,16 @@
 # NAME: ChinaTest
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
 # HOST-KEYWORD: 5
-# HOST-SUFFIX: 110512
+# HOST-SUFFIX: 110523
 # HOST-WILDCARD: 1
 # IP-CIDR: 11
 # IP6-CIDR: 4
 # URL-REGEX: 3
 # USER-AGENT: 31
-# TOTAL: 110567
+# TOTAL: 110578
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, quixoticheart
 HOST-SUFFIX,0.zone,ChinaTest
 HOST-SUFFIX,00.net,ChinaTest
@@ -8566,6 +8566,7 @@ HOST-SUFFIX,95shubao.info,ChinaTest
 HOST-SUFFIX,95xiu.com,ChinaTest
 HOST-SUFFIX,95ye.com,ChinaTest
 HOST-SUFFIX,95yijing.com,ChinaTest
+HOST-SUFFIX,95ykf.com,ChinaTest
 HOST-SUFFIX,960123.com,ChinaTest
 HOST-SUFFIX,960638.com,ChinaTest
 HOST-SUFFIX,96090090.com,ChinaTest
@@ -20964,6 +20965,7 @@ HOST-SUFFIX,chinahorse.org,ChinaTest
 HOST-SUFFIX,chinahosesupply.com,ChinaTest
 HOST-SUFFIX,chinahotelgz.com,ChinaTest
 HOST-SUFFIX,chinahpa.org,ChinaTest
+HOST-SUFFIX,chinahpsy.com,ChinaTest
 HOST-SUFFIX,chinahqjjw.com,ChinaTest
 HOST-SUFFIX,chinahr.com,ChinaTest
 HOST-SUFFIX,chinahrt.com,ChinaTest
@@ -36421,6 +36423,7 @@ HOST-SUFFIX,gdokpackaging.com,ChinaTest
 HOST-SUFFIX,gdolai.com,ChinaTest
 HOST-SUFFIX,gdou.com,ChinaTest
 HOST-SUFFIX,gdpace.com,ChinaTest
+HOST-SUFFIX,gdpass.com,ChinaTest
 HOST-SUFFIX,gdpcdz.com,ChinaTest
 HOST-SUFFIX,gdpdd.com,ChinaTest
 HOST-SUFFIX,gdpengquan.com,ChinaTest
@@ -41468,6 +41471,7 @@ HOST-SUFFIX,gzmould.com,ChinaTest
 HOST-SUFFIX,gzmpc.com,ChinaTest
 HOST-SUFFIX,gzmri.com,ChinaTest
 HOST-SUFFIX,gzmstech.com,ChinaTest
+HOST-SUFFIX,gzmtr.cc,ChinaTest
 HOST-SUFFIX,gzmtr.com,ChinaTest
 HOST-SUFFIX,gzmtrticket.com,ChinaTest
 HOST-SUFFIX,gzmylike.com,ChinaTest
@@ -64032,6 +64036,7 @@ HOST-SUFFIX,meiyue.com,ChinaTest
 HOST-SUFFIX,meiyujt.net,ChinaTest
 HOST-SUFFIX,meiyuko.com,ChinaTest
 HOST-SUFFIX,meiyuwang.com,ChinaTest
+HOST-SUFFIX,meizgd.com,ChinaTest
 HOST-SUFFIX,meizhan.com,ChinaTest
 HOST-SUFFIX,meizhandian.com,ChinaTest
 HOST-SUFFIX,meizhanggui.cc,ChinaTest
@@ -73561,7 +73566,9 @@ HOST-SUFFIX,qifeizn.com,ChinaTest
 HOST-SUFFIX,qifeng-safety.com,ChinaTest
 HOST-SUFFIX,qifeng.com,ChinaTest
 HOST-SUFFIX,qifenxiao.com,ChinaTest
+HOST-SUFFIX,qifu.com,ChinaTest
 HOST-SUFFIX,qifu.me,ChinaTest
+HOST-SUFFIX,qifu.tech,ChinaTest
 HOST-SUFFIX,qifuip.com,ChinaTest
 HOST-SUFFIX,qigonggate.com,ChinaTest
 HOST-SUFFIX,qigongworld.net,ChinaTest
@@ -79999,6 +80006,7 @@ HOST-SUFFIX,shenzheninvestment.com,ChinaTest
 HOST-SUFFIX,shenzhenjgw.com,ChinaTest
 HOST-SUFFIX,shenzhenlianhua.com,ChinaTest
 HOST-SUFFIX,shenzhenmakerfaire.com,ChinaTest
+HOST-SUFFIX,shenzhenmc.com,ChinaTest
 HOST-SUFFIX,shenzhenshouxin.com,ChinaTest
 HOST-SUFFIX,shenzhenshuixie.com,ChinaTest
 HOST-SUFFIX,shenzhentong.com,ChinaTest
@@ -83773,6 +83781,7 @@ HOST-SUFFIX,stylechina.com,ChinaTest
 HOST-SUFFIX,styles-sys.com,ChinaTest
 HOST-SUFFIX,stzc.com,ChinaTest
 HOST-SUFFIX,stztz.com,ChinaTest
+HOST-SUFFIX,stzy.com,ChinaTest
 HOST-SUFFIX,stzzx.com,ChinaTest
 HOST-SUFFIX,su-jiao.com,ChinaTest
 HOST-SUFFIX,su-long.com,ChinaTest
@@ -91665,6 +91674,7 @@ HOST-SUFFIX,victorybio.com,ChinaTest
 HOST-SUFFIX,viczz.com,ChinaTest
 HOST-SUFFIX,vid12060hl.com,ChinaTest
 HOST-SUFFIX,viday.org,ChinaTest
+HOST-SUFFIX,vidda.tv,ChinaTest
 HOST-SUFFIX,videaba.com,ChinaTest
 HOST-SUFFIX,videasoft.com,ChinaTest
 HOST-SUFFIX,video-study.com,ChinaTest
@@ -104013,6 +104023,7 @@ HOST-SUFFIX,yoyojlb.com,ChinaTest
 HOST-SUFFIX,yoyokko.com,ChinaTest
 HOST-SUFFIX,yoyoogo.com,ChinaTest
 HOST-SUFFIX,yoyosc.com,ChinaTest
+HOST-SUFFIX,yoyoticket.com,ChinaTest
 HOST-SUFFIX,yoyotown.com,ChinaTest
 HOST-SUFFIX,yoyou.com,ChinaTest
 HOST-SUFFIX,yoytang.com,ChinaTest

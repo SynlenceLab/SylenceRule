@@ -1,12 +1,12 @@
 # NAME: CategoryGames
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
 # DOMAIN: 96
-# DOMAIN-SUFFIX: 1079
+# DOMAIN-SUFFIX: 1092
 # URL-REGEX: 4
-# TOTAL: 1179
+# TOTAL: 1192
 # SOURCES: dlc
 domain_set:
   - a.ppy.sh
@@ -107,6 +107,7 @@ domain_set:
   - xz.pphimalayanrt.com
 domain_suffix_set:
   - 100classicbooks.com
+  - 123u.com
   - 17173.com
   - 17173cdn.com
   - 17roco.com
@@ -162,6 +163,7 @@ domain_suffix_set:
   - 71acg.com
   - 71acg.net
   - 7k7k.com
+  - 7road.com
   - 9game.cn
   - 9xgame.com
   - abdf002.com
@@ -475,6 +477,7 @@ domain_suffix_set:
   - hoyo.link
   - hoyolab.com
   - hoyoverse.com
+  - huanle.com
   - humancoexperience.com
   - humblebundle.com
   - hutpromos.com
@@ -500,6 +503,7 @@ domain_suffix_set:
   - joinsquad.com
   - joyjoy.net
   - juequling.com
+  - juwan.com
   - kgisystems.com
   - king.com
   - kirbysepicyarn.com
@@ -519,6 +523,7 @@ domain_suffix_set:
   - konamisportsclub.jp
   - konamistyle.jp
   - kraftonde.com
+  - ku25.com
   - kurobbs.com
   - kurogame.com
   - kurogame.xyz
@@ -546,6 +551,7 @@ domain_suffix_set:
   - legendofzelda.cn
   - legendofzelda.com.cn
   - leyuansu.com
+  - lezi.com
   - limbuscompany.global
   - limbuscompanyapi.com
   - limbuscompanycdn.org
@@ -561,6 +567,7 @@ domain_suffix_set:
   - lolusercontent.com
   - longtugame.com
   - lordofultima.com
+  - lovengame.com
   - loverslab.com
   - lowiro.com
   - lpl.com.cn
@@ -874,7 +881,9 @@ domain_suffix_set:
   - rsg.sc
   - rstatic.net
   - ruinedking.com
+  - ruyi.cn
   - s.team
+  - sanguosha.cn
   - sanguosha.com
   - sccreator.cn
   - sccreators.cn
@@ -1066,6 +1075,7 @@ domain_suffix_set:
   - vrzwk.net
   - vrzwk.top
   - wahlap.net
+  - wan.com
   - wanmei.com
   - wanwan4399.com
   - wargaming.com
@@ -1158,6 +1168,7 @@ domain_suffix_set:
   - ynoproject.net
   - yo-star.com
   - yogify.com
+  - yokagames.com
   - yokaverse.com
   - yoshisnewisland.com
   - yostar-pictures.co.jp
@@ -1181,6 +1192,8 @@ domain_suffix_set:
   - zhuoyou.com
   - zhuoyuegame.com
   - zjshulong.com
+  - zt-g.com
+  - ztgame.com
   - zx.com
   - zynga.com
   - zyngaplayersupport.com

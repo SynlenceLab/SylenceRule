@@ -1,12 +1,12 @@
 # NAME: Geolocation!cn
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
 # DOMAIN: 137
-# DOMAIN-SUFFIX: 24086
+# DOMAIN-SUFFIX: 24087
 # URL-REGEX: 158
-# TOTAL: 24381
+# TOTAL: 24382
 # SOURCES: dlc
 payload:
   - '1password.drift.click'
@@ -23717,6 +23717,7 @@ payload:
   - '+.yb-payment.ru'
   - '+.yccdn.ru'
   - '+.yclients.com'
+  - '+.yclients.ru'
   - '+.ycombinator.com'
   - '+.ydb.tech'
   - '+.ydn.com.tw'

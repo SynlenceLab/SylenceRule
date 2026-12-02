@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/e7/85/d8e785a9-0eaa-1ac2-012a-1ab8fb3da96b/AppIcon-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 92
-# TOTAL: 92
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
+# DOMAIN-SUFFIX: 93
+# TOTAL: 93
 # SOURCES: dlc, fork, lmfirefly
 payload:
   - DOMAIN-SUFFIX,01058511989.com
@@ -94,6 +94,7 @@ payload:
   - DOMAIN-SUFFIX,play.cn
   - DOMAIN-SUFFIX,pzclub.cn
   - DOMAIN-SUFFIX,szny189.com
+  - DOMAIN-SUFFIX,teleai.com.cn
   - DOMAIN-SUFFIX,tv189.com
   - DOMAIN-SUFFIX,vnet.cn
   - DOMAIN-SUFFIX,wuyou189.cn

@@ -156,6 +156,7 @@
 310win.com
 315che.com
 315dian.com
+315jiage.cn
 321fenx.com
 3234.com
 32r.com
@@ -184,6 +185,7 @@
 360buyinternational.com
 360chou.com
 360daikuan.com
+360dlcdn.com
 360doc.com
 360huzhubao.com
 360jie.com
@@ -198,6 +200,7 @@
 360safe.com
 360scdn.com
 360shouji.com
+360shuke.com
 360sjyh.cn
 360so.com
 360sou.cn
@@ -326,7 +329,9 @@
 52ppt.com
 52youzai.com
 52z.com
+53inside.com
 53kf.com
+53zaixian.com
 55.com
 55555.ink
 5566ua.com
@@ -397,6 +402,7 @@
 7moor-fs1.com
 7moor.com
 7po.com
+7road.com
 7sef.com
 7x24cc.com
 7xdown.com
@@ -449,6 +455,7 @@
 95588.com.cn
 95598.cn
 95598pay.com
+95ykf.com
 962.net
 9718.com
 97973.com
@@ -927,6 +934,8 @@ baofeng.com
 baofeng.net
 baomitu.com
 baoxianshichang.com
+baoxuexi.cn
+baoxuexiedu.com
 baozou.com
 baozoumanhua.com
 baseopendev.com
@@ -1097,6 +1106,7 @@ bjctyiptv.cn
 bjd.com.cn
 bjinfobank.com
 bjnews.com.cn
+bjsubway.com
 bjyouth.net
 bkapigw.com
 bkapps.com
@@ -1358,6 +1368,7 @@ capitalonline.net
 cardbaobao.com
 carnoc.com
 cas.cn
+casarte.com
 cbern.com.cn
 cbinews.com
 cbjq.com
@@ -1389,6 +1400,7 @@ cctalk.com
 cctime.com
 cctv.cn
 cctv.com
+cctv.com.cn
 cctv4g.com
 cctvlib.cn
 cctvlib.com.cn
@@ -1593,6 +1605,7 @@ changdunovel.com
 changxie.com
 changyan.com
 changyou.com
+chanpay.com
 chaojituzi.net
 chaonei.com
 chaoxing.cc
@@ -1665,6 +1678,7 @@ chinaepg.cn
 chinaexpressair.com
 chinafix.com
 chinafph.com
+chinahpsy.com
 chinahr.com
 chinahtz.com
 chinakaoyan.com
@@ -1858,6 +1872,7 @@ cloudnanan.com
 cloudnanjing.com
 cloudnanning.com
 cloudnantong.com
+cloudpnr.com
 cloudquanzhou.com
 cloudsanya.com
 cloudshanghai.com
@@ -1901,11 +1916,13 @@ cmcc-cs.cn
 cmcm.com
 cmcmcdn.com
 cmdcxls.com
+cmecloud.cn
 cmf.biz
 cmf.ltd
 cmfchina.com
 cmft.com.cn
 cmfunds.cn
+cmgadx.com
 cmicapm.com
 cmicrwx.cn
 cmicvip.cn
@@ -1995,6 +2012,8 @@ comsenz.com
 conac.cn
 cone-x.com
 contentchina.com
+coocaa.com
+coocaatv.com
 cookicut.com
 coolab.top
 coolapk.com
@@ -2057,6 +2076,7 @@ crscm.com
 crsky.com
 cryuantafund.com
 cs.com.cn
+csair.cn
 csair.com
 csbew.com
 csc108.com
@@ -2118,6 +2138,7 @@ ctripgslb.net
 ctripteam.com
 ctsbw.com
 ctsec.com
+cttic.cn
 ctvpost.com
 ctwcdn.cn
 ctxcdn.cn
@@ -2209,6 +2230,7 @@ datawindexmarket.com
 datayi.cn
 daton.com.cn
 dayainfo.com
+dayi.org.cn
 dayin8.com
 dayoo.com
 daytx.cn
@@ -2269,6 +2291,8 @@ deepin.org.cn
 deepinos.org
 deepseek.com
 deepseeksvc.com
+deli-tools.com
+delicloud.com
 dengguobi.com
 deppon.com
 deppon.com.cn
@@ -2302,6 +2326,7 @@ dgjy.net
 dgphospital.com
 dgtle.com
 dgzq.com.cn
+dhrest.com
 dhsvc.cn
 dianchacha.com
 diandao.org
@@ -2530,6 +2555,7 @@ dxmpay.com
 dxmstatic.com
 dxmyqh.com
 dxpmedia.com
+dxsbb.com
 dxy.cn
 dxy.com
 dxycdn.com
@@ -2582,6 +2608,7 @@ ecombdapi.com
 ecombdimg.com
 ecombdstatic.com
 ecombdvod.com
+ecpan.cn
 ecsg.com.cn
 ectencent.cn
 ectencent.com.cn
@@ -2602,6 +2629,8 @@ eduei.com
 eduu.com
 eduuu.com
 eduyun.cn
+eebbk.com
+eebbk.net
 eefcdn.com
 eefocus.com
 eeo.com.cn
@@ -2660,6 +2689,7 @@ ets100.com
 eufycn.com
 eufymake.com.cn
 everbright.com
+everisker.com
 evolife.cn
 ewdcloud.com
 eword.cn
@@ -2997,6 +3027,7 @@ gcores.com
 gdctyiptv.cn
 gdjdxy.com
 gdliontech.com
+gdpass.com
 gdrc.com
 gdtimg.com
 geekbang.org
@@ -3199,6 +3230,10 @@ gzcqs.com
 gzctyiptv.cn
 gzjkoa.com
 gzlzfm.com
+gzmtr.cc
+gzmtr.cn
+gzmtr.com
+gzmtrticket.com
 gztv.com
 gzurl.cn
 gzwanju.com
@@ -3216,6 +3251,7 @@ haidilao.com
 haidubooks.com
 haier.com
 haier.net
+haiercash.com
 haiersmarthomes.com
 hailuoai.com
 haimian.com
@@ -3231,6 +3267,7 @@ hangzhouyq.com
 hanqiuming888.com
 hanyi.com
 hanyi.com.cn
+hanyuguoxue.com
 hao123.com
 hao123img.com
 hao222.com
@@ -3438,8 +3475,10 @@ huafengaw.com
 huajiao.com
 huajingsec.com
 huajinsc.cn
+hualingdq.com.cn
 hualv.com
 huangyuhui.net
+huanle.com
 huanleguang.com
 huanqiu.com
 huanqiucdn.cn
@@ -3490,6 +3529,7 @@ huazhu.com
 huazhucorp.com
 hubeidaily.net
 hugecore.net
+huifu.com
 huijiaoyun.com
 huijistatic.com
 huijiwiki.com
@@ -4095,6 +4135,7 @@ jsehealth.com
 jsfund.cn
 jsj.top
 jslife.net
+jslink.com
 jsrdgg.com
 jsterp.cn
 jstti.com
@@ -4259,6 +4300,7 @@ kma1g.cn
 kmcb-cn-east-3.cn
 kmcb-cn-north-4.cn
 kmeila.com
+kmf.com
 kmop-cn-east-3.cn
 kmop-cn-north-4.cn
 knet.cn
@@ -4294,6 +4336,7 @@ ksyun.com
 ksyuncdn.com
 ksyungslb.com
 ktv.com
+ku25.com
 ku6.com
 ku6cdn.com
 ku6img.com
@@ -4465,6 +4508,7 @@ ld246.com
 ldmnq.com
 le.com
 le5vb.cn
+leader.com.cn
 leangoo.com
 leanote.com
 learnywhere.cn
@@ -4523,6 +4567,7 @@ letv.com
 letvcdn.com
 letvimg.com
 leyuansu.com
+lezi.com
 lf126.net
 lf127.net
 lg3000.top
@@ -4561,6 +4606,7 @@ lingkou.com
 lingkou.xyz
 linglong.space
 linglonglife.com
+lingnanpass.com
 lingshoujia.com
 lingxigames.com
 lingxing.com
@@ -4576,6 +4622,7 @@ liqucn.com
 listenai.com
 litessl.cn
 litessl.com
+littleswan.com
 liulanqi.net
 liulishuo.com
 liunn.com
@@ -4615,6 +4662,7 @@ loongair.cn
 lorhf.com
 lotpc.com
 loupan.com
+lovengame.com
 lovestu.com
 loveutips.com
 lppz.com
@@ -4660,6 +4708,7 @@ lxjiasu.com
 lxway.com
 lxzjjt.cn
 lxzjjt.com
+lxzwedu.com
 ly.com
 lydaas.cn
 lydaas.com
@@ -4784,6 +4833,8 @@ meipai.com
 meipian.cn
 meipian.me
 meiqia.com
+meiqiacloud.com
+meiqiausercontent.com
 meishichina.com
 meishitx.com
 meitu.com
@@ -4794,6 +4845,7 @@ meitustat.com
 meituxiuxiu.com
 meiwulist.com
 meiyan.com
+meizgd.com
 meizu.cn
 meizu.com
 meloong.com
@@ -4969,6 +5021,8 @@ mtime.com
 mting.info
 mtyun.com
 mucang.cn
+mucfc.com
+muchong.com
 mugeda.com
 mukewang.com
 multilingual-volc.com
@@ -4992,6 +5046,7 @@ myalicdn.com
 myapp.com
 mybank.cn
 mychinaunicom.com
+mydigit.cn
 mydown.com
 mydrivers.com
 myelasticsearch.com
@@ -5053,6 +5108,7 @@ narwaltech.com
 natfrp.com
 nattest-china.com
 nbd.com.cn
+nbdeli.cn
 nbdeli.com
 nbmzyl.com
 nbmzyy.com
@@ -5184,6 +5240,7 @@ officese.com
 ofweek.com
 oi-wiki.com
 oicq88.com
+okii.com
 okjike.com
 okjk.co
 okooo.com
@@ -5307,6 +5364,7 @@ pangolin-sdk-toutiao.com
 pangolin-sdk-toutiao1.com
 panplayable-toutiao-b.com
 panplayable-toutiao.com
+pantum.cn
 paopaoche.net
 papegames.cn
 papegames.com
@@ -5535,6 +5593,8 @@ qichamao.com
 qidian.com
 qie.tv
 qifeiye.com
+qifu.com
+qifu.tech
 qihoo.com
 qihoo.net
 qihuapi.cn
@@ -5696,6 +5756,7 @@ rmbgame.net
 rmwxgame.com
 rnote.com
 ro.com
+robam.com
 roblox.cn
 robloxdev.cn
 robomaster.com
@@ -5709,6 +5770,7 @@ rongdeji.cn
 rongechain.com
 ronghub.com
 rongshuxia.com
+ronshen.com.cn
 roomeet.cn
 route53.cn
 routewize.com
@@ -5735,6 +5797,7 @@ runningcheese.com
 runoob.com
 ruseer.com
 ruubypay.com
+ruyi.cn
 rwkv.cn
 rwkv.com
 rzrc114.com
@@ -5752,6 +5815,7 @@ saicmobility.com
 samasty.com
 sandai.net
 sangfor.com.cn
+sanguosha.cn
 sanguosha.com
 sankuai.com
 sanweihou.com
@@ -5815,6 +5879,7 @@ seeedstudio.com.cn
 seewo.com
 segmentfault.com
 segwayrobotics.com
+sekorm.com
 senachina.com
 sencdn.com
 seniverse.com
@@ -5873,6 +5938,7 @@ shellpub.com
 shelter-china.com
 shelterdome.net
 shengdaosoft.com
+shengfm.cn
 shengpay.com
 shengqugames.com
 shengwang.cn
@@ -5881,6 +5947,7 @@ shengyizhuanjia.com
 shenjing.com
 shenmayouxi.com
 shenzhenair.com
+shenzhenmc.com
 shenzhentong.com
 sheui.com
 shfft.com
@@ -5890,6 +5957,7 @@ shidianbaike.com
 shidianguji.com
 shifen.com
 shihuo.cn
+shihuocdn.cn
 shijiexia.com
 shimo.im
 shimonote.com
@@ -5906,6 +5974,7 @@ shobserver.com
 shopoppo.cn
 shopoppo.com.cn
 shoppingads.cn
+shoprobam.com
 shopss.com
 shouji
 shoujihuifu.com
@@ -5977,7 +6046,9 @@ skydweller.cn
 skypixel.com
 skysea.com
 skyworth.com
+skyworthbox.com
 skyworthdigital.com
+skyworthiot.com
 skywt.cn
 sl916.com
 slbauto.com
@@ -6050,6 +6121,7 @@ southchip.com
 southcn.com
 southmoney.com
 sparenode.com
+sparke.cn
 sparkletour.com
 spcdntip.com
 spcdntipbak.com
@@ -6112,6 +6184,7 @@ stointl.com
 storage.moegirl.org.cn
 stosolution.com
 study360.com.cn
+stzy.com
 suanya.cn
 suanya.com
 sui.com
@@ -6169,6 +6242,7 @@ szhdy.com
 szhk.com
 szjlc.cn
 szlcsc.com
+szmc.net
 sznews.com
 szpgm.com
 szse.cn
@@ -6322,6 +6396,7 @@ teemo.cn
 tefscloud.com
 tefscloud.net
 tekkenthree.com
+teleai.com.cn
 teleows.com
 telunsu.net
 tenant-zone-dev.com
@@ -6659,6 +6734,7 @@ uc-engine.cn
 uc.cn
 uc123.com
 ucbug.com
+uce.cn
 ucfly.com
 ucg.cn
 ucgslb.cn
@@ -6725,7 +6801,9 @@ umengcloud.com
 umetrip.com
 umetrip.com.cn
 umetrip.net.cn
+umfintech.com
 umiwi.com
+umpay.com
 umsns.com
 umtrack.com
 unaming.cn
@@ -6845,12 +6923,14 @@ vgtime.com
 vhengdata.com
 viayoo.com
 vic18.com
+vidda.tv
 videocc.net
 videojj.com
 videoself.cn
 videoxiaoyouxi.com
 vijos.org
 vip.com
+vipbaihe.com
 vipbcw.com
 vipdlt.com
 vipexam.org
@@ -7038,6 +7118,7 @@ wali.com
 wallstcn.com
 wallstreetcn.com
 wamawama.com
+wan.com
 wandoujia.com
 wanfangdata.com.cn
 wangniuwms.com
@@ -7100,6 +7181,7 @@ weicaifu.com
 weidian.com
 weilaicaijing.com
 weilaiyunxiao.com
+weiling.cn
 weimob.com
 weimobdc.com
 weiphone.net
@@ -7115,6 +7197,7 @@ welltrend-edu.com
 wenjuan.com
 wenkeju.com
 wenkub.com
+wenming.cn
 wenmingban.com
 wenpai.org
 wenshushu.cn
@@ -7295,6 +7378,7 @@ xdrtc.com
 xdtool.com
 xdwan.com
 xedge.cc
+xeknow.com
 xesimg.com
 xf-fund.com
 xfdown.com
@@ -7330,6 +7414,7 @@ xiaochuankeji.cn
 xiaochuanyun.com
 xiaodutv.com
 xiaoe-tech.com
+xiaoeknow.com
 xiaogouh5.com
 xiaohe.cn
 xiaoheihe.cn
@@ -7370,6 +7455,7 @@ xiaomisa.org
 xiaomiwear.com
 xiaomixiaoai.com
 xiaomiyoupin.com
+xiaopaitech.com
 xiaopeng.com
 xiaoting.com
 xiaoxiaapi.com
@@ -7436,6 +7522,7 @@ xkb.com.cn
 xkw.com
 xlcx.cn
 xmcdn.com
+xmcimg.com
 xmhouse.com
 xmoj.tech
 xn--8y0a063a
@@ -7612,6 +7699,7 @@ ynjtyiptv.cn
 ynsj001.com
 yo9.com
 yocajr.com
+yokagames.com
 yokaverse.com
 yoma.cn
 yonyou.com
@@ -7621,6 +7709,7 @@ yoojia.com
 youba.com
 youbianku.com
 youboy.com
+youcash.com
 youdao.com
 youdaoads.com
 youhua.com
@@ -7652,6 +7741,7 @@ youzhiyouxing.com
 youzu.com
 yowhale.com
 yoyojie.com
+yoyoticket.com
 yoyou.com
 ypppt.com
 yqb.com
@@ -7662,6 +7752,7 @@ ys7.com
 ysepay.com
 ysjf.com
 yslyhr.com
+yspapp.cn
 yst.com.cn
 ystbds.com
 ysten.com
@@ -7970,11 +8061,13 @@ zsxq.com
 zsyyb.cn
 zszq.com
 zt-express.com
+zt-g.com
 zte.com.cn
 ztedevices.com
 ztemall.com
 ztems.com
 ztfsec.com
+ztgame.com
 ztna-dingtalk.com
 zto.cn
 zto.com

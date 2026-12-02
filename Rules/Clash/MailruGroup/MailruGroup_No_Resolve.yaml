@@ -1,10 +1,10 @@
 # NAME: MailruGroup
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 234
-# TOTAL: 234
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
+# DOMAIN-SUFFIX: 235
+# TOTAL: 235
 # SOURCES: dlc
 payload:
   - DOMAIN-SUFFIX,adsadvisor.io
@@ -239,5 +239,6 @@ payload:
   - DOMAIN-SUFFIX,xn--e1aigb.xn--p1ai
   - DOMAIN-SUFFIX,yaklass.ru
   - DOMAIN-SUFFIX,yclients.com
+  - DOMAIN-SUFFIX,yclients.ru
   - DOMAIN-SUFFIX,youla.io
   - DOMAIN-SUFFIX,youla.ru

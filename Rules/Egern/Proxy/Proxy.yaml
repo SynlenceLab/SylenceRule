@@ -1,15 +1,15 @@
 # NAME: Proxy
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
 # DOMAIN: 5
 # DOMAIN-KEYWORD: 22
-# DOMAIN-SUFFIX: 29192
+# DOMAIN-SUFFIX: 29193
 # IP-CIDR: 96
 # IP-CIDR6: 4
 # USER-AGENT: 8
-# TOTAL: 29327
+# TOTAL: 29328
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 no_resolve: true
 domain_set:
@@ -1474,6 +1474,7 @@ domain_suffix_set:
   - alibabacloud.com.my
   - alibabacloud.com.sg
   - alibabacloud.com.tw
+  - alibabacloudsso.com
   - alicejapan.co.jp
   - alicloud.com
   - aliengu.com

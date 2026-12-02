@@ -1,10 +1,10 @@
 # NAME: Mailru
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
-# HOST-SUFFIX: 234
-# TOTAL: 234
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
+# HOST-SUFFIX: 235
+# TOTAL: 235
 # SOURCES: dlc, fork
 HOST-SUFFIX,adsadvisor.io,Mailru
 HOST-SUFFIX,algoritmika.org,Mailru
@@ -238,5 +238,6 @@ HOST-SUFFIX,xn--80asgb.xn--p1ai,Mailru
 HOST-SUFFIX,xn--e1aigb.xn--p1ai,Mailru
 HOST-SUFFIX,yaklass.ru,Mailru
 HOST-SUFFIX,yclients.com,Mailru
+HOST-SUFFIX,yclients.ru,Mailru
 HOST-SUFFIX,youla.io,Mailru
 HOST-SUFFIX,youla.ru,Mailru
