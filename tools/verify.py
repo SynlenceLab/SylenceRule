@@ -43,6 +43,15 @@ COVERAGE_THRESHOLD = 0.90   # per-source sampled coverage must reach this
 DROP_THRESHOLD = 0.50       # a service losing more than this fails
 SERVICE_DROP_THRESHOLD = 0.05  # total services dropping more fails
 GROWTH_THRESHOLD = 0.15    # a core service growing more than this fails
+
+# One-time exemption for the intentional SukkaW removal (2026-12-03,
+# accepted loss of 10,214 rules): the four services whose rules were
+# mostly SukkaW-only. Fires only on the rebuild where the old build
+# still lists sukkaw and the new one does not; any later drop in these
+# services fails normally.
+SUKKAW_REMOVAL_EXEMPT_SERVICES = frozenset({
+    "CDN", "Download", "Speedtest", "Gamedownload",
+})
 CORE_SERVICES = frozenset({
     "China", "Apple", "Google", "Microsoft", "Telegram", "OpenAI",
     "Netflix", "YouTube", "Spotify", "GitHub",
@@ -57,7 +66,6 @@ SAMPLE_MAX = 3000           # per-service sample cap
 REQUIRED_REFINE_SOURCES = frozenset({
     "acl4ssr",
     "loyalsoldier",
-    "sukkaw",
     "quixoticheart",
     "gfwlist",
 })
@@ -560,6 +568,20 @@ def check_regression(new_dir, old_dir):
                     f"(-{(old_total - new_total) / old_total:.0%}, "
                     f"geoip excluded by design)")
                 continue
+            # One-time exemption for the intentional SukkaW removal
+            # (2026-12-03, accepted loss of 10,214 rules: CDN -99.94%,
+            # Download -99.29%, Speedtest -98.02%, Gamedownload -63.64%).
+            # Self-limiting: fires only when the old build still lists
+            # sukkaw and the new one does not, and only for these four
+            # services. A later drop in any of them fails normally.
+            if (service in SUKKAW_REMOVAL_EXEMPT_SERVICES
+                    and "sukkaw" in old_sources
+                    and "sukkaw" not in new_sources):
+                report.append(
+                    f"  {service}: {old_total} -> {new_total} "
+                    f"(-{(old_total - new_total) / old_total:.0%}, "
+                    f"sukkaw removed by design 2026-12-03)")
+                continue
             # Self-limiting one-time exemption for de-bloated composites
             # (AppleFirmware/AppleHardware detached from Apple's sukkaw
             # union; iQIYIIntl detached from mainland Iqiyi's dlc union).
@@ -704,7 +726,7 @@ def check_platform_integrity(new_dir):
                 if rule_cnt == 0:
                     empty_shell_files.append(f"{plat}/{svc}/{svc}.list")
 
-        # 1. Shadowrocket domain & watermark sanity
+        # 1. Shadowrocket domain sanity
         sr_path = os.path.join(sr_dir, svc, f"{svc}.list")
         if os.path.isfile(sr_path):
             with open(sr_path, encoding="utf-8", errors="replace") as fh:
@@ -718,9 +740,8 @@ def check_platform_integrity(new_dir):
                         if "," in val:
                             bad_domain_lines.append((svc, ln))
                         elif (rtype in ("DOMAIN", "DOMAIN-SUFFIX")
-                              and (any(c in gen._ILLEGAL_DOMAIN_CHARS
-                                       or c.isspace() for c in val)
-                                   or gen._is_watermark_domain(val))):
+                              and any(c in gen._ILLEGAL_DOMAIN_CHARS
+                                      or c.isspace() for c in val)):
                             bad_domain_lines.append((svc, ln))
 
         # 2. Surge OR vs individual IP-ASN duplication
@@ -824,6 +845,17 @@ def check_platform_integrity(new_dir):
                     empty_shell_files.append(f"SingBox/{svc}/{svc}.json")
                 elif any(not isinstance(r, dict) or not r for r in rules_arr):
                     bad_singbox.append((svc, "empty or invalid rule object"))
+                else:
+                    # B3-02: every domain_regex (converted from
+                    # DOMAIN-WILDCARD) must compile; the CI .srs compile
+                    # step would also catch this, but fail here first.
+                    for r in rules_arr:
+                        for pat in r.get("domain_regex", []):
+                            try:
+                                re.compile(pat)
+                            except re.error as exc:
+                                bad_singbox.append(
+                                    (svc, f"bad domain_regex {pat!r}: {exc}"))
             except Exception as exc:  # noqa: BLE001
                 bad_singbox.append((svc, f"invalid json: {exc}"))
 
@@ -940,7 +972,7 @@ def check_platform_integrity(new_dir):
     checks = [
         ("empty shell files", empty_shell_files),
         ("dead index links", dead_index_links),
-        ("malformed/watermark domain lines", bad_domain_lines),
+        ("malformed domain lines", bad_domain_lines),
         ("Surge duplicated IP-ASN+OR", bad_surge_or),
         ("QuantumultX !=3-field HOST lines", bad_qx_lines),
         ("Clash YAML issues", bad_clash_yaml),
