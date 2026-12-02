@@ -4,10 +4,10 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/37/6e/44376e71-00c8-9fac-3b7b-6c1b8c691577/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN: 3408
+# DOMAIN: 3405
 # DOMAIN-KEYWORD: 6
 # DOMAIN-SUFFIX: 167
-# TOTAL: 3581
+# TOTAL: 3578
 # SOURCES: dlc, fork, quixoticheart, sukkaw
 payload:
   - DOMAIN,1010.hkspeedtest.com
@@ -17,10 +17,6 @@ payload:
   - DOMAIN,40gspeedtest.mnsi.net
   - DOMAIN,77.testdebit.info
   - DOMAIN,7facile.brsserver.com.br
-  - DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
-  - DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
-  - DOMAIN,7h15_ru1353t_1s_m4d3_by_5ukk4w.skk.moe
-  - DOMAIN,7h1s_rul35et_i5_mad3_by_5ukk4w-ruleset.skk.moe
   - DOMAIN,7starinternet.com
   - DOMAIN,a-speedtest.brasildigital.net.br
   - DOMAIN,ab-jlh-ookla01.air-band.net
@@ -39,6 +35,7 @@ payload:
   - DOMAIN,alzenspeedtest.duckdns.org
   - DOMAIN,ams-eq6-tptest1.31173.se
   - DOMAIN,ams-speedtest.isp.htb.systems
+  - DOMAIN,ams.speedtest.flavius.cloud
   - DOMAIN,ams.speedtest.rustbanned.net
   - DOMAIN,amsspeed.sharktech.net
   - DOMAIN,amsterdam.getstreamhosting.com
@@ -621,6 +618,7 @@ payload:
   - DOMAIN,purtel70.purtel.com
   - DOMAIN,puteaux3.d2m.c2d.liveservices.fr
   - DOMAIN,qld-speedtest.spirit.com.au
+  - DOMAIN,qoeookla-albq-01.sys.comcast.net
   - DOMAIN,qoeookla-mimi-01.sys.comcast.net
   - DOMAIN,qoeookla-ncst-01.sys.comcast.net
   - DOMAIN,qoeookla-rmnd-01.sys.comcast.net
@@ -1909,6 +1907,7 @@ payload:
   - DOMAIN,speedtest.lekloud.net
   - DOMAIN,speedtest.lhr1.uk.as61049.net
   - DOMAIN,speedtest.lightsource1.com
+  - DOMAIN,speedtest.lilypawdigital.net
   - DOMAIN,speedtest.limericknetworks.com
   - DOMAIN,speedtest.link.bm
   - DOMAIN,speedtest.linkamos.com.br
@@ -3288,8 +3287,6 @@ payload:
   - DOMAIN,testvelocidadten.orange.es
   - DOMAIN,testvelocidadval.orange.es
   - DOMAIN,testvelocidadvld.orange.es
-  - DOMAIN,th1s_rule5et_1s_m4d3_by_5ukk4w_ruleset.skk.moe
-  - DOMAIN,this_ruleset_is_made_by_sukkaw.ruleset.skk.moe
   - DOMAIN,tmas-ga-st.highlinefast.com
   - DOMAIN,tn-speedtest.homeplus.net.tw
   - DOMAIN,tn1.chtm.hinet.net

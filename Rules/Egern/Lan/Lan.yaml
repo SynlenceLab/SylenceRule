@@ -5,12 +5,9 @@
 # UPSTREAM: 2026-12-02
 # DOMAIN: 14
 # DOMAIN-SUFFIX: 118
-# IP-CIDR: 14
-# IP-CIDR6: 4
 # URL-REGEX: 1
-# TOTAL: 151
-# SOURCES: dlc, geoip
-no_resolve: true
+# TOTAL: 133
+# SOURCES: dlc
 domain_set:
   - asusrouter.com
   - instant.arubanetworks.com
@@ -145,25 +142,5 @@ domain_suffix_set:
   - tplinkwifi.net
   - ts.net
   - zte.home
-ip_cidr_set:
-  - 0.0.0.0/8
-  - 10.0.0.0/8
-  - 100.64.0.0/10
-  - 127.0.0.0/8
-  - 169.254.0.0/16
-  - 172.16.0.0/12
-  - 192.0.0.0/24
-  - 192.0.2.0/24
-  - 192.168.0.0/16
-  - 192.88.99.0/24
-  - 198.18.0.0/15
-  - 198.51.100.0/24
-  - 203.0.113.0/24
-  - 224.0.0.0/3
-ip_cidr6_set:
-  - "::/127"
-  - "fc00::/7"
-  - "fe80::/10"
-  - "ff00::/8"
 url_regex_set:
   - "^https?://[a-z]([a-z0-9-]{0,61}[a-z0-9])?(?::\\d+)?(?:/|$)"

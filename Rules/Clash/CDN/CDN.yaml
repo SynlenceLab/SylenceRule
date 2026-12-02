@@ -3,15 +3,14 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN: 3465
+# DOMAIN: 3464
 # DOMAIN-SUFFIX: 1237
-# TOTAL: 4702
+# TOTAL: 4701
 # SOURCES: quixoticheart, sukkaw
 payload:
   - DOMAIN,0x0.st
   - DOMAIN,3dna.nationbuilder.com
   - DOMAIN,4gtvimg2.4gtv.tv
-  - DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - DOMAIN,a-cdn.anthropic.com
   - DOMAIN,a-tiles.locationiq.com
   - DOMAIN,a.deviantart.net

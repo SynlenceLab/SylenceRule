@@ -4,9 +4,9 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/37/6e/44376e71-00c8-9fac-3b7b-6c1b8c691577/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN: 3408
+# DOMAIN: 3405
 # DOMAIN-SUFFIX: 167
-# TOTAL: 3575
+# TOTAL: 3572
 # SOURCES: dlc, fork, quixoticheart, sukkaw
 payload:
   - '1010.hkspeedtest.com'
@@ -16,10 +16,6 @@ payload:
   - '40gspeedtest.mnsi.net'
   - '77.testdebit.info'
   - '7facile.brsserver.com.br'
-  - '7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe'
-  - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'
-  - '7h15_ru1353t_1s_m4d3_by_5ukk4w.skk.moe'
-  - '7h1s_rul35et_i5_mad3_by_5ukk4w-ruleset.skk.moe'
   - '7starinternet.com'
   - 'a-speedtest.brasildigital.net.br'
   - 'ab-jlh-ookla01.air-band.net'
@@ -38,6 +34,7 @@ payload:
   - 'alzenspeedtest.duckdns.org'
   - 'ams-eq6-tptest1.31173.se'
   - 'ams-speedtest.isp.htb.systems'
+  - 'ams.speedtest.flavius.cloud'
   - 'ams.speedtest.rustbanned.net'
   - 'amsspeed.sharktech.net'
   - 'amsterdam.getstreamhosting.com'
@@ -620,6 +617,7 @@ payload:
   - 'purtel70.purtel.com'
   - 'puteaux3.d2m.c2d.liveservices.fr'
   - 'qld-speedtest.spirit.com.au'
+  - 'qoeookla-albq-01.sys.comcast.net'
   - 'qoeookla-mimi-01.sys.comcast.net'
   - 'qoeookla-ncst-01.sys.comcast.net'
   - 'qoeookla-rmnd-01.sys.comcast.net'
@@ -1908,6 +1906,7 @@ payload:
   - 'speedtest.lekloud.net'
   - 'speedtest.lhr1.uk.as61049.net'
   - 'speedtest.lightsource1.com'
+  - 'speedtest.lilypawdigital.net'
   - 'speedtest.limericknetworks.com'
   - 'speedtest.link.bm'
   - 'speedtest.linkamos.com.br'
@@ -3287,8 +3286,6 @@ payload:
   - 'testvelocidadten.orange.es'
   - 'testvelocidadval.orange.es'
   - 'testvelocidadvld.orange.es'
-  - 'th1s_rule5et_1s_m4d3_by_5ukk4w_ruleset.skk.moe'
-  - 'this_ruleset_is_made_by_sukkaw.ruleset.skk.moe'
   - 'tmas-ga-st.highlinefast.com'
   - 'tn-speedtest.homeplus.net.tw'
   - 'tn1.chtm.hinet.net'

@@ -4,14 +4,14 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # HOST: 309
-# HOST-KEYWORD: 6
-# HOST-SUFFIX: 110143
+# HOST-KEYWORD: 5
+# HOST-SUFFIX: 110142
 # HOST-WILDCARD: 1
 # IP-CIDR: 11
 # IP6-CIDR: 4
 # URL-REGEX: 3
 # USER-AGENT: 27
-# TOTAL: 110504
+# TOTAL: 110502
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, minus ChinaMedia, quixoticheart
 HOST,2mdn-cn.net,ChinaNoMedia
 HOST,2mdn.net,ChinaNoMedia
@@ -2725,6 +2725,7 @@ HOST-SUFFIX,1dcdp4.com,ChinaNoMedia
 HOST-SUFFIX,1der-ad.com,ChinaNoMedia
 HOST-SUFFIX,1diaocha.com,ChinaNoMedia
 HOST-SUFFIX,1diary.me,ChinaNoMedia
+HOST-SUFFIX,1drv.ms,ChinaNoMedia
 HOST-SUFFIX,1e44f70c510272.beer,ChinaNoMedia
 HOST-SUFFIX,1e9d98e731024.beer,ChinaNoMedia
 HOST-SUFFIX,1ed3277798d157ac.com,ChinaNoMedia
@@ -9947,6 +9948,7 @@ HOST-SUFFIX,adwintech.com,ChinaNoMedia
 HOST-SUFFIX,adwke.com,ChinaNoMedia
 HOST-SUFFIX,adwo.com,ChinaNoMedia
 HOST-SUFFIX,adwork.net,ChinaNoMedia
+HOST-SUFFIX,adx.ms,ChinaNoMedia
 HOST-SUFFIX,adx.pw,ChinaNoMedia
 HOST-SUFFIX,adxflow.com,ChinaNoMedia
 HOST-SUFFIX,adxhi.com,ChinaNoMedia
@@ -10975,6 +10977,7 @@ HOST-SUFFIX,ak0.tw,ChinaNoMedia
 HOST-SUFFIX,ak005.com,ChinaNoMedia
 HOST-SUFFIX,ak1ak1.com,ChinaNoMedia
 HOST-SUFFIX,ak47ids.com,ChinaNoMedia
+HOST-SUFFIX,aka.ms,ChinaNoMedia
 HOST-SUFFIX,aka700.com,ChinaNoMedia
 HOST-SUFFIX,aka700.net,ChinaNoMedia
 HOST-SUFFIX,aka815.net,ChinaNoMedia
@@ -57119,7 +57122,6 @@ HOST-SUFFIX,kiloai.com,ChinaNoMedia
 HOST-SUFFIX,kimberley-technology.com,ChinaNoMedia
 HOST-SUFFIX,kimderlite.com,ChinaNoMedia
 HOST-SUFFIX,kimi-bot.com,ChinaNoMedia
-HOST-SUFFIX,kimi.ai,ChinaNoMedia
 HOST-SUFFIX,kimi.com,ChinaNoMedia
 HOST-SUFFIX,kimi.link,ChinaNoMedia
 HOST-SUFFIX,kimi.pub,ChinaNoMedia
@@ -64912,7 +64914,6 @@ HOST-SUFFIX,minigui.org,ChinaNoMedia
 HOST-SUFFIX,minihaowan.com,ChinaNoMedia
 HOST-SUFFIX,minimaituan.com,ChinaNoMedia
 HOST-SUFFIX,minimax.chat,ChinaNoMedia
-HOST-SUFFIX,minimax.io,ChinaNoMedia
 HOST-SUFFIX,minimaxi.com,ChinaNoMedia
 HOST-SUFFIX,mining120.com,ChinaNoMedia
 HOST-SUFFIX,mininglamp.com,ChinaNoMedia
@@ -65622,7 +65623,6 @@ HOST-SUFFIX,moonjer.com,ChinaNoMedia
 HOST-SUFFIX,moonlian.com,ChinaNoMedia
 HOST-SUFFIX,moonsec.com,ChinaNoMedia
 HOST-SUFFIX,moonsees.com,ChinaNoMedia
-HOST-SUFFIX,moonshot.ai,ChinaNoMedia
 HOST-SUFFIX,moonstatistics.com,ChinaNoMedia
 HOST-SUFFIX,moonton.com,ChinaNoMedia
 HOST-SUFFIX,moontonapp.com,ChinaNoMedia
@@ -65882,7 +65882,6 @@ HOST-SUFFIX,mrxwlb.com,ChinaNoMedia
 HOST-SUFFIX,mryunwei.com,ChinaNoMedia
 HOST-SUFFIX,mryys.com,ChinaNoMedia
 HOST-SUFFIX,mrzhenggang.com,ChinaNoMedia
-HOST-SUFFIX,ms,ChinaNoMedia
 HOST-SUFFIX,ms08067.com,ChinaNoMedia
 HOST-SUFFIX,ms211.com,ChinaNoMedia
 HOST-SUFFIX,ms315.com,ChinaNoMedia
@@ -74312,7 +74311,6 @@ HOST-SUFFIX,qnydns.net,ChinaNoMedia
 HOST-SUFFIX,qnzrmyy.com,ChinaNoMedia
 HOST-SUFFIX,qnzyy.com,ChinaNoMedia
 HOST-SUFFIX,qoder.ai,ChinaNoMedia
-HOST-SUFFIX,qoder.com,ChinaNoMedia
 HOST-SUFFIX,qoder.sh,ChinaNoMedia
 HOST-SUFFIX,qolai.com,ChinaNoMedia
 HOST-SUFFIX,qooboo.com,ChinaNoMedia
@@ -79042,6 +79040,7 @@ HOST-SUFFIX,sfuati.com,ChinaNoMedia
 HOST-SUFFIX,sfund.com,ChinaNoMedia
 HOST-SUFFIX,sfvip1.com,ChinaNoMedia
 HOST-SUFFIX,sfwl.co,ChinaNoMedia
+HOST-SUFFIX,sfx.ms,ChinaNoMedia
 HOST-SUFFIX,sfy-gmc.com,ChinaNoMedia
 HOST-SUFFIX,sfyb.com,ChinaNoMedia
 HOST-SUFFIX,sfybee.com,ChinaNoMedia
@@ -110468,7 +110467,6 @@ HOST-SUFFIX,zzzzzz.me,ChinaNoMedia
 HOST-KEYWORD,.tmall.com,ChinaNoMedia
 HOST-KEYWORD,alicdn,ChinaNoMedia
 HOST-KEYWORD,aliyun,ChinaNoMedia
-HOST-KEYWORD,beplay,ChinaNoMedia
 HOST-KEYWORD,microsoft,ChinaNoMedia
 HOST-KEYWORD,officecdn,ChinaNoMedia
 URL-REGEX,^https?://.+-mihayo\.akamaized\.net(?::\d+)?(?:/|$),ChinaNoMedia

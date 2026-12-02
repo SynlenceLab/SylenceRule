@@ -4,12 +4,12 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN: 309
-# DOMAIN-KEYWORD: 6
-# DOMAIN-SUFFIX: 110264
+# DOMAIN-KEYWORD: 5
+# DOMAIN-SUFFIX: 110263
 # DOMAIN-WILDCARD: 1
 # URL-REGEX: 3
 # USER-AGENT: 31
-# TOTAL: 110614
+# TOTAL: 110612
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, quixoticheart
 domain_set:
   - 2mdn-cn.net
@@ -2725,6 +2725,7 @@ domain_suffix_set:
   - 1der-ad.com
   - 1diaocha.com
   - 1diary.me
+  - 1drv.ms
   - 1e44f70c510272.beer
   - 1e9d98e731024.beer
   - 1ed3277798d157ac.com
@@ -9956,6 +9957,7 @@ domain_suffix_set:
   - adwke.com
   - adwo.com
   - adwork.net
+  - adx.ms
   - adx.pw
   - adxflow.com
   - adxhi.com
@@ -10989,6 +10991,7 @@ domain_suffix_set:
   - ak005.com
   - ak1ak1.com
   - ak47ids.com
+  - aka.ms
   - aka700.com
   - aka700.net
   - aka815.net
@@ -57191,7 +57194,6 @@ domain_suffix_set:
   - kimberley-technology.com
   - kimderlite.com
   - kimi-bot.com
-  - kimi.ai
   - kimi.com
   - kimi.link
   - kimi.pub
@@ -64996,7 +64998,6 @@ domain_suffix_set:
   - minihaowan.com
   - minimaituan.com
   - minimax.chat
-  - minimax.io
   - minimaxi.com
   - mining120.com
   - mininglamp.com
@@ -65707,7 +65708,6 @@ domain_suffix_set:
   - moonlian.com
   - moonsec.com
   - moonsees.com
-  - moonshot.ai
   - moonstatistics.com
   - moonton.com
   - moontonapp.com
@@ -65967,7 +65967,6 @@ domain_suffix_set:
   - mryunwei.com
   - mryys.com
   - mrzhenggang.com
-  - ms
   - ms08067.com
   - ms211.com
   - ms315.com
@@ -74406,7 +74405,6 @@ domain_suffix_set:
   - qnzrmyy.com
   - qnzyy.com
   - qoder.ai
-  - qoder.com
   - qoder.sh
   - qolai.com
   - qooboo.com
@@ -79138,6 +79136,7 @@ domain_suffix_set:
   - sfund.com
   - sfvip1.com
   - sfwl.co
+  - sfx.ms
   - sfy-gmc.com
   - sfyb.com
   - sfybee.com
@@ -110590,7 +110589,6 @@ domain_keyword_set:
   - .tmall.com
   - alicdn
   - aliyun
-  - beplay
   - microsoft
   - officecdn
 domain_wildcard_set:

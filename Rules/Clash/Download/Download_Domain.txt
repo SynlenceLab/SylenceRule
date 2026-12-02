@@ -536,7 +536,6 @@
 +.wup.eshop.nintendo.net
 +.wup.shop.nintendo.net
 +.yarnpkg.com
-7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 addins.deepl.com
 alpha-gnu-org.ip-connect.vn.ua
 alpha.gnu.org

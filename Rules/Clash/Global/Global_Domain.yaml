@@ -3,10 +3,12 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-10-27
-# DOMAIN-SUFFIX: 29553
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 29552
 # TOTAL: 29553
 # SOURCES: fork
 payload:
+  - 'lab.skk.moe'
   - '+.000webhost.com'
   - '+.01.org'
   - '+.02weqj32.com'
@@ -23157,7 +23159,6 @@ payload:
   - '+.skillshare.com'
   - '+.skimtube.com'
   - '+.skinstrip.net'
-  - '+.skk.moe'
   - '+.skokka.com'
   - '+.sksarab.top'
   - '+.skunkgirl.cc'

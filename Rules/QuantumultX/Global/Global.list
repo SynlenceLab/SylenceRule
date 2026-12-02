@@ -3,13 +3,15 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-10-27
+# HOST: 1
 # HOST-KEYWORD: 34
-# HOST-SUFFIX: 29553
+# HOST-SUFFIX: 29552
 # IP-CIDR: 115
 # IP6-CIDR: 4
 # USER-AGENT: 46
 # TOTAL: 29752
 # SOURCES: fork
+HOST,lab.skk.moe,Global
 HOST-SUFFIX,000webhost.com,Global
 HOST-SUFFIX,01.org,Global
 HOST-SUFFIX,02weqj32.com,Global
@@ -23160,7 +23162,6 @@ HOST-SUFFIX,skills.sh,Global
 HOST-SUFFIX,skillshare.com,Global
 HOST-SUFFIX,skimtube.com,Global
 HOST-SUFFIX,skinstrip.net,Global
-HOST-SUFFIX,skk.moe,Global
 HOST-SUFFIX,skokka.com,Global
 HOST-SUFFIX,sksarab.top,Global
 HOST-SUFFIX,skunkgirl.cc,Global

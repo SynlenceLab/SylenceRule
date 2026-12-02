@@ -3,7 +3,6 @@
   "rules": [
     {
       "domain": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "notary-submissions-prod.s3-accelerate.amazonaws.com",
         "notary-submissions-prod.s3.us-west-2.amazonaws.com"
       ],

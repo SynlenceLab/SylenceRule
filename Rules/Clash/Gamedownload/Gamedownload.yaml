@@ -3,12 +3,11 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN: 40
+# DOMAIN: 39
 # DOMAIN-SUFFIX: 16
-# TOTAL: 56
+# TOTAL: 55
 # SOURCES: acl4ssr, sukkaw
 payload:
-  - DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - DOMAIN,assets1.xboxlive.com
   - DOMAIN,assets2.xboxlive.com
   - DOMAIN,blizzard.gcdn.cloudn.co.kr

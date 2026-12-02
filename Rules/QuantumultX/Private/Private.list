@@ -5,11 +5,9 @@
 # UPSTREAM: 2026-12-02
 # HOST: 14
 # HOST-SUFFIX: 118
-# IP-CIDR: 14
-# IP6-CIDR: 4
 # URL-REGEX: 1
-# TOTAL: 151
-# SOURCES: dlc, geoip
+# TOTAL: 133
+# SOURCES: dlc
 HOST,asusrouter.com,Private
 HOST,instant.arubanetworks.com,Private
 HOST,local.adguard.org,Private
@@ -143,21 +141,3 @@ HOST-SUFFIX,tplinkwifi.net,Private
 HOST-SUFFIX,ts.net,Private
 HOST-SUFFIX,zte.home,Private
 URL-REGEX,^https?://[a-z]([a-z0-9-]{0,61}[a-z0-9])?(?::\d+)?(?:/|$),Private
-IP-CIDR,0.0.0.0/8,Private
-IP-CIDR,10.0.0.0/8,Private
-IP-CIDR,100.64.0.0/10,Private
-IP-CIDR,127.0.0.0/8,Private
-IP-CIDR,169.254.0.0/16,Private
-IP-CIDR,172.16.0.0/12,Private
-IP-CIDR,192.0.0.0/24,Private
-IP-CIDR,192.0.2.0/24,Private
-IP-CIDR,192.88.99.0/24,Private
-IP-CIDR,192.168.0.0/16,Private
-IP-CIDR,198.18.0.0/15,Private
-IP-CIDR,198.51.100.0/24,Private
-IP-CIDR,203.0.113.0/24,Private
-IP-CIDR,224.0.0.0/3,Private
-IP6-CIDR,::/127,Private
-IP6-CIDR,fc00::/7,Private
-IP6-CIDR,fe80::/10,Private
-IP6-CIDR,ff00::/8,Private

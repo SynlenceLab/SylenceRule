@@ -4,14 +4,14 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN: 309
-# DOMAIN-KEYWORD: 6
-# DOMAIN-SUFFIX: 110143
+# DOMAIN-KEYWORD: 5
+# DOMAIN-SUFFIX: 110142
 # DOMAIN-WILDCARD: 1
 # IP-CIDR: 8165
 # IP-CIDR6: 7032
 # URL-REGEX: 3
 # USER-AGENT: 27
-# TOTAL: 125686
+# TOTAL: 125684
 # SOURCES: acl4ssr, dlc, fork, geoip, handmade, loyalsoldier, minus ChinaMedia, quixoticheart
 DOMAIN,2mdn-cn.net
 DOMAIN,2mdn.net
@@ -2725,6 +2725,7 @@ DOMAIN-SUFFIX,1dcdp4.com
 DOMAIN-SUFFIX,1der-ad.com
 DOMAIN-SUFFIX,1diaocha.com
 DOMAIN-SUFFIX,1diary.me
+DOMAIN-SUFFIX,1drv.ms
 DOMAIN-SUFFIX,1e44f70c510272.beer
 DOMAIN-SUFFIX,1e9d98e731024.beer
 DOMAIN-SUFFIX,1ed3277798d157ac.com
@@ -9947,6 +9948,7 @@ DOMAIN-SUFFIX,adwintech.com
 DOMAIN-SUFFIX,adwke.com
 DOMAIN-SUFFIX,adwo.com
 DOMAIN-SUFFIX,adwork.net
+DOMAIN-SUFFIX,adx.ms
 DOMAIN-SUFFIX,adx.pw
 DOMAIN-SUFFIX,adxflow.com
 DOMAIN-SUFFIX,adxhi.com
@@ -10975,6 +10977,7 @@ DOMAIN-SUFFIX,ak0.tw
 DOMAIN-SUFFIX,ak005.com
 DOMAIN-SUFFIX,ak1ak1.com
 DOMAIN-SUFFIX,ak47ids.com
+DOMAIN-SUFFIX,aka.ms
 DOMAIN-SUFFIX,aka700.com
 DOMAIN-SUFFIX,aka700.net
 DOMAIN-SUFFIX,aka815.net
@@ -57119,7 +57122,6 @@ DOMAIN-SUFFIX,kiloai.com
 DOMAIN-SUFFIX,kimberley-technology.com
 DOMAIN-SUFFIX,kimderlite.com
 DOMAIN-SUFFIX,kimi-bot.com
-DOMAIN-SUFFIX,kimi.ai
 DOMAIN-SUFFIX,kimi.com
 DOMAIN-SUFFIX,kimi.link
 DOMAIN-SUFFIX,kimi.pub
@@ -64912,7 +64914,6 @@ DOMAIN-SUFFIX,minigui.org
 DOMAIN-SUFFIX,minihaowan.com
 DOMAIN-SUFFIX,minimaituan.com
 DOMAIN-SUFFIX,minimax.chat
-DOMAIN-SUFFIX,minimax.io
 DOMAIN-SUFFIX,minimaxi.com
 DOMAIN-SUFFIX,mining120.com
 DOMAIN-SUFFIX,mininglamp.com
@@ -65622,7 +65623,6 @@ DOMAIN-SUFFIX,moonjer.com
 DOMAIN-SUFFIX,moonlian.com
 DOMAIN-SUFFIX,moonsec.com
 DOMAIN-SUFFIX,moonsees.com
-DOMAIN-SUFFIX,moonshot.ai
 DOMAIN-SUFFIX,moonstatistics.com
 DOMAIN-SUFFIX,moonton.com
 DOMAIN-SUFFIX,moontonapp.com
@@ -65882,7 +65882,6 @@ DOMAIN-SUFFIX,mrxwlb.com
 DOMAIN-SUFFIX,mryunwei.com
 DOMAIN-SUFFIX,mryys.com
 DOMAIN-SUFFIX,mrzhenggang.com
-DOMAIN-SUFFIX,ms
 DOMAIN-SUFFIX,ms08067.com
 DOMAIN-SUFFIX,ms211.com
 DOMAIN-SUFFIX,ms315.com
@@ -74312,7 +74311,6 @@ DOMAIN-SUFFIX,qnydns.net
 DOMAIN-SUFFIX,qnzrmyy.com
 DOMAIN-SUFFIX,qnzyy.com
 DOMAIN-SUFFIX,qoder.ai
-DOMAIN-SUFFIX,qoder.com
 DOMAIN-SUFFIX,qoder.sh
 DOMAIN-SUFFIX,qolai.com
 DOMAIN-SUFFIX,qooboo.com
@@ -79042,6 +79040,7 @@ DOMAIN-SUFFIX,sfuati.com
 DOMAIN-SUFFIX,sfund.com
 DOMAIN-SUFFIX,sfvip1.com
 DOMAIN-SUFFIX,sfwl.co
+DOMAIN-SUFFIX,sfx.ms
 DOMAIN-SUFFIX,sfy-gmc.com
 DOMAIN-SUFFIX,sfyb.com
 DOMAIN-SUFFIX,sfybee.com
@@ -110468,7 +110467,6 @@ DOMAIN-SUFFIX,zzzzzz.me
 DOMAIN-KEYWORD,.tmall.com
 DOMAIN-KEYWORD,alicdn
 DOMAIN-KEYWORD,aliyun
-DOMAIN-KEYWORD,beplay
 DOMAIN-KEYWORD,microsoft
 DOMAIN-KEYWORD,officecdn
 URL-REGEX,^https?://.+-mihayo\.akamaized\.net(?::\d+)?(?:/|$)

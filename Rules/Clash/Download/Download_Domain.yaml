@@ -3,12 +3,11 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN: 1435
+# DOMAIN: 1434
 # DOMAIN-SUFFIX: 538
-# TOTAL: 1973
+# TOTAL: 1972
 # SOURCES: acl4ssr, fork, lmfirefly, sukkaw
 payload:
-  - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'
   - 'addins.deepl.com'
   - 'alpha-gnu-org.ip-connect.vn.ua'
   - 'alpha.gnu.org'

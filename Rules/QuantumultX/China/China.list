@@ -4,14 +4,14 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # HOST: 309
-# HOST-KEYWORD: 6
-# HOST-SUFFIX: 110264
+# HOST-KEYWORD: 5
+# HOST-SUFFIX: 110263
 # HOST-WILDCARD: 1
 # IP-CIDR: 11
 # IP6-CIDR: 4
 # URL-REGEX: 3
 # USER-AGENT: 31
-# TOTAL: 110629
+# TOTAL: 110627
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, quixoticheart
 HOST,2mdn-cn.net,China
 HOST,2mdn.net,China
@@ -2725,6 +2725,7 @@ HOST-SUFFIX,1dcdp4.com,China
 HOST-SUFFIX,1der-ad.com,China
 HOST-SUFFIX,1diaocha.com,China
 HOST-SUFFIX,1diary.me,China
+HOST-SUFFIX,1drv.ms,China
 HOST-SUFFIX,1e44f70c510272.beer,China
 HOST-SUFFIX,1e9d98e731024.beer,China
 HOST-SUFFIX,1ed3277798d157ac.com,China
@@ -9956,6 +9957,7 @@ HOST-SUFFIX,adwintech.com,China
 HOST-SUFFIX,adwke.com,China
 HOST-SUFFIX,adwo.com,China
 HOST-SUFFIX,adwork.net,China
+HOST-SUFFIX,adx.ms,China
 HOST-SUFFIX,adx.pw,China
 HOST-SUFFIX,adxflow.com,China
 HOST-SUFFIX,adxhi.com,China
@@ -10989,6 +10991,7 @@ HOST-SUFFIX,ak0.tw,China
 HOST-SUFFIX,ak005.com,China
 HOST-SUFFIX,ak1ak1.com,China
 HOST-SUFFIX,ak47ids.com,China
+HOST-SUFFIX,aka.ms,China
 HOST-SUFFIX,aka700.com,China
 HOST-SUFFIX,aka700.net,China
 HOST-SUFFIX,aka815.net,China
@@ -57191,7 +57194,6 @@ HOST-SUFFIX,kiloai.com,China
 HOST-SUFFIX,kimberley-technology.com,China
 HOST-SUFFIX,kimderlite.com,China
 HOST-SUFFIX,kimi-bot.com,China
-HOST-SUFFIX,kimi.ai,China
 HOST-SUFFIX,kimi.com,China
 HOST-SUFFIX,kimi.link,China
 HOST-SUFFIX,kimi.pub,China
@@ -64996,7 +64998,6 @@ HOST-SUFFIX,minigui.org,China
 HOST-SUFFIX,minihaowan.com,China
 HOST-SUFFIX,minimaituan.com,China
 HOST-SUFFIX,minimax.chat,China
-HOST-SUFFIX,minimax.io,China
 HOST-SUFFIX,minimaxi.com,China
 HOST-SUFFIX,mining120.com,China
 HOST-SUFFIX,mininglamp.com,China
@@ -65707,7 +65708,6 @@ HOST-SUFFIX,moonjer.com,China
 HOST-SUFFIX,moonlian.com,China
 HOST-SUFFIX,moonsec.com,China
 HOST-SUFFIX,moonsees.com,China
-HOST-SUFFIX,moonshot.ai,China
 HOST-SUFFIX,moonstatistics.com,China
 HOST-SUFFIX,moonton.com,China
 HOST-SUFFIX,moontonapp.com,China
@@ -65967,7 +65967,6 @@ HOST-SUFFIX,mrxwlb.com,China
 HOST-SUFFIX,mryunwei.com,China
 HOST-SUFFIX,mryys.com,China
 HOST-SUFFIX,mrzhenggang.com,China
-HOST-SUFFIX,ms,China
 HOST-SUFFIX,ms08067.com,China
 HOST-SUFFIX,ms211.com,China
 HOST-SUFFIX,ms315.com,China
@@ -74406,7 +74405,6 @@ HOST-SUFFIX,qnydns.net,China
 HOST-SUFFIX,qnzrmyy.com,China
 HOST-SUFFIX,qnzyy.com,China
 HOST-SUFFIX,qoder.ai,China
-HOST-SUFFIX,qoder.com,China
 HOST-SUFFIX,qoder.sh,China
 HOST-SUFFIX,qolai.com,China
 HOST-SUFFIX,qooboo.com,China
@@ -79138,6 +79136,7 @@ HOST-SUFFIX,sfuati.com,China
 HOST-SUFFIX,sfund.com,China
 HOST-SUFFIX,sfvip1.com,China
 HOST-SUFFIX,sfwl.co,China
+HOST-SUFFIX,sfx.ms,China
 HOST-SUFFIX,sfy-gmc.com,China
 HOST-SUFFIX,sfyb.com,China
 HOST-SUFFIX,sfybee.com,China
@@ -110589,7 +110588,6 @@ HOST-SUFFIX,zzzzzz.me,China
 HOST-KEYWORD,.tmall.com,China
 HOST-KEYWORD,alicdn,China
 HOST-KEYWORD,aliyun,China
-HOST-KEYWORD,beplay,China
 HOST-KEYWORD,microsoft,China
 HOST-KEYWORD,officecdn,China
 URL-REGEX,^https?://.+-mihayo\.akamaized\.net(?::\d+)?(?:/|$),China

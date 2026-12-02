@@ -3,8 +3,9 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-10-27
+# DOMAIN: 1
 # DOMAIN-KEYWORD: 34
-# DOMAIN-SUFFIX: 29553
+# DOMAIN-SUFFIX: 29552
 # IP-CIDR: 115
 # IP-CIDR6: 4
 # PROCESS-NAME: 1
@@ -12,6 +13,7 @@
 # TOTAL: 29753
 # SOURCES: fork
 payload:
+  - DOMAIN,lab.skk.moe
   - DOMAIN-SUFFIX,000webhost.com
   - DOMAIN-SUFFIX,01.org
   - DOMAIN-SUFFIX,02weqj32.com
@@ -23162,7 +23164,6 @@ payload:
   - DOMAIN-SUFFIX,skillshare.com
   - DOMAIN-SUFFIX,skimtube.com
   - DOMAIN-SUFFIX,skinstrip.net
-  - DOMAIN-SUFFIX,skk.moe
   - DOMAIN-SUFFIX,skokka.com
   - DOMAIN-SUFFIX,sksarab.top
   - DOMAIN-SUFFIX,skunkgirl.cc

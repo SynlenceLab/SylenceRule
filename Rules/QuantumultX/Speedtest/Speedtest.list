@@ -4,12 +4,12 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/37/6e/44376e71-00c8-9fac-3b7b-6c1b8c691577/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# HOST: 3408
+# HOST: 3405
 # HOST-KEYWORD: 6
 # HOST-SUFFIX: 167
 # URL-REGEX: 1
 # USER-AGENT: 1
-# TOTAL: 3583
+# TOTAL: 3580
 # SOURCES: dlc, fork, quixoticheart, sukkaw
 HOST,1010.hkspeedtest.com,Speedtest
 HOST,172673828273027382738738.de,Speedtest
@@ -18,10 +18,6 @@ HOST,383-2speedtest.wightman.ca,Speedtest
 HOST,40gspeedtest.mnsi.net,Speedtest
 HOST,77.testdebit.info,Speedtest
 HOST,7facile.brsserver.com.br,Speedtest
-HOST,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe,Speedtest
-HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,Speedtest
-HOST,7h15_ru1353t_1s_m4d3_by_5ukk4w.skk.moe,Speedtest
-HOST,7h1s_rul35et_i5_mad3_by_5ukk4w-ruleset.skk.moe,Speedtest
 HOST,7starinternet.com,Speedtest
 HOST,a-speedtest.brasildigital.net.br,Speedtest
 HOST,ab-jlh-ookla01.air-band.net,Speedtest
@@ -40,6 +36,7 @@ HOST,altoonaspeedtest.crowsnestbb.net,Speedtest
 HOST,alzenspeedtest.duckdns.org,Speedtest
 HOST,ams-eq6-tptest1.31173.se,Speedtest
 HOST,ams-speedtest.isp.htb.systems,Speedtest
+HOST,ams.speedtest.flavius.cloud,Speedtest
 HOST,ams.speedtest.rustbanned.net,Speedtest
 HOST,amsspeed.sharktech.net,Speedtest
 HOST,amsterdam.getstreamhosting.com,Speedtest
@@ -622,6 +619,7 @@ HOST,purtel39.purtel.com,Speedtest
 HOST,purtel70.purtel.com,Speedtest
 HOST,puteaux3.d2m.c2d.liveservices.fr,Speedtest
 HOST,qld-speedtest.spirit.com.au,Speedtest
+HOST,qoeookla-albq-01.sys.comcast.net,Speedtest
 HOST,qoeookla-mimi-01.sys.comcast.net,Speedtest
 HOST,qoeookla-ncst-01.sys.comcast.net,Speedtest
 HOST,qoeookla-rmnd-01.sys.comcast.net,Speedtest
@@ -1910,6 +1908,7 @@ HOST,speedtest.leer.jonasdevries.de,Speedtest
 HOST,speedtest.lekloud.net,Speedtest
 HOST,speedtest.lhr1.uk.as61049.net,Speedtest
 HOST,speedtest.lightsource1.com,Speedtest
+HOST,speedtest.lilypawdigital.net,Speedtest
 HOST,speedtest.limericknetworks.com,Speedtest
 HOST,speedtest.link.bm,Speedtest
 HOST,speedtest.linkamos.com.br,Speedtest
@@ -3289,8 +3288,6 @@ HOST,testvelocidadsev.orange.es,Speedtest
 HOST,testvelocidadten.orange.es,Speedtest
 HOST,testvelocidadval.orange.es,Speedtest
 HOST,testvelocidadvld.orange.es,Speedtest
-HOST,th1s_rule5et_1s_m4d3_by_5ukk4w_ruleset.skk.moe,Speedtest
-HOST,this_ruleset_is_made_by_sukkaw.ruleset.skk.moe,Speedtest
 HOST,tmas-ga-st.highlinefast.com,Speedtest
 HOST,tn-speedtest.homeplus.net.tw,Speedtest
 HOST,tn1.chtm.hinet.net,Speedtest

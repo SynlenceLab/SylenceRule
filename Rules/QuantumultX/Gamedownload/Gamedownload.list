@@ -3,11 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# HOST: 40
+# HOST: 39
 # HOST-SUFFIX: 16
-# TOTAL: 56
+# TOTAL: 55
 # SOURCES: acl4ssr, sukkaw
-HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,Gamedownload
 HOST,assets1.xboxlive.com,Gamedownload
 HOST,assets2.xboxlive.com,Gamedownload
 HOST,blizzard.gcdn.cloudn.co.kr,Gamedownload

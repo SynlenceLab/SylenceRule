@@ -6,7 +6,7 @@
 # DOMAIN: 14
 # DOMAIN-SUFFIX: 118
 # TOTAL: 132
-# SOURCES: dlc, geoip
+# SOURCES: dlc
 payload:
   - 'asusrouter.com'
   - 'instant.arubanetworks.com'

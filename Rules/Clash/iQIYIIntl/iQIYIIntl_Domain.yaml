@@ -3,41 +3,14 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN-SUFFIX: 34
-# TOTAL: 34
-# SOURCES: acl4ssr, dlc, fork, lmfirefly
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 5
+# TOTAL: 6
+# SOURCES: acl4ssr, fork, lmfirefly
 payload:
-  - '+.71.am'
-  - '+.71.am.com'
-  - '+.71edge.com'
-  - '+.71edge.net'
-  - '+.aianno.cn'
-  - '+.aianno.com'
-  - '+.aiqiyicloud-mgmt.com'
-  - '+.aiqiyicloud.com'
-  - '+.aiqiyicloud.net'
-  - '+.baiying.com'
-  - '+.gitv.cn'
-  - '+.gitv.tv'
-  - '+.ibkstore.com'
+  - 'cache.video.iqiyi.com'
+  - '+.inter.iqiyi.com'
+  - '+.intl-rcd.iqiyi.com'
+  - '+.intl-subscription.iqiyi.com'
+  - '+.intl.iqiyi.com'
   - '+.iq.com'
-  - '+.iqiyi.com'
-  - '+.iqiyi.demo.uwp'
-  - '+.iqiyiedge.com'
-  - '+.iqiyiedge.net'
-  - '+.iqiyipic.com'
-  - '+.jiangbing.cn'
-  - '+.pps.tv'
-  - '+.ppsimg.com'
-  - '+.ppstream.cn'
-  - '+.ppstream.com'
-  - '+.ppstream.com.cn'
-  - '+.ppstream.net'
-  - '+.ppstream.net.cn'
-  - '+.ppsurl.com'
-  - '+.qiyi.cn'
-  - '+.qiyi.com'
-  - '+.qiyipic.com'
-  - '+.qy.com'
-  - '+.qy.net'
-  - '+.suike.cn'

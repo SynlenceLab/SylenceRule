@@ -4,12 +4,12 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # HOST: 309
-# HOST-KEYWORD: 6
-# HOST-SUFFIX: 110264
+# HOST-KEYWORD: 5
+# HOST-SUFFIX: 110263
 # HOST-WILDCARD: 1
 # URL-REGEX: 3
 # USER-AGENT: 31
-# TOTAL: 110614
+# TOTAL: 110612
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, quixoticheart
 HOST,2mdn-cn.net,ChinaMaxNoIP
 HOST,2mdn.net,ChinaMaxNoIP
@@ -2723,6 +2723,7 @@ HOST-SUFFIX,1dcdp4.com,ChinaMaxNoIP
 HOST-SUFFIX,1der-ad.com,ChinaMaxNoIP
 HOST-SUFFIX,1diaocha.com,ChinaMaxNoIP
 HOST-SUFFIX,1diary.me,ChinaMaxNoIP
+HOST-SUFFIX,1drv.ms,ChinaMaxNoIP
 HOST-SUFFIX,1e44f70c510272.beer,ChinaMaxNoIP
 HOST-SUFFIX,1e9d98e731024.beer,ChinaMaxNoIP
 HOST-SUFFIX,1ed3277798d157ac.com,ChinaMaxNoIP
@@ -9954,6 +9955,7 @@ HOST-SUFFIX,adwintech.com,ChinaMaxNoIP
 HOST-SUFFIX,adwke.com,ChinaMaxNoIP
 HOST-SUFFIX,adwo.com,ChinaMaxNoIP
 HOST-SUFFIX,adwork.net,ChinaMaxNoIP
+HOST-SUFFIX,adx.ms,ChinaMaxNoIP
 HOST-SUFFIX,adx.pw,ChinaMaxNoIP
 HOST-SUFFIX,adxflow.com,ChinaMaxNoIP
 HOST-SUFFIX,adxhi.com,ChinaMaxNoIP
@@ -10987,6 +10989,7 @@ HOST-SUFFIX,ak0.tw,ChinaMaxNoIP
 HOST-SUFFIX,ak005.com,ChinaMaxNoIP
 HOST-SUFFIX,ak1ak1.com,ChinaMaxNoIP
 HOST-SUFFIX,ak47ids.com,ChinaMaxNoIP
+HOST-SUFFIX,aka.ms,ChinaMaxNoIP
 HOST-SUFFIX,aka700.com,ChinaMaxNoIP
 HOST-SUFFIX,aka700.net,ChinaMaxNoIP
 HOST-SUFFIX,aka815.net,ChinaMaxNoIP
@@ -57189,7 +57192,6 @@ HOST-SUFFIX,kiloai.com,ChinaMaxNoIP
 HOST-SUFFIX,kimberley-technology.com,ChinaMaxNoIP
 HOST-SUFFIX,kimderlite.com,ChinaMaxNoIP
 HOST-SUFFIX,kimi-bot.com,ChinaMaxNoIP
-HOST-SUFFIX,kimi.ai,ChinaMaxNoIP
 HOST-SUFFIX,kimi.com,ChinaMaxNoIP
 HOST-SUFFIX,kimi.link,ChinaMaxNoIP
 HOST-SUFFIX,kimi.pub,ChinaMaxNoIP
@@ -64994,7 +64996,6 @@ HOST-SUFFIX,minigui.org,ChinaMaxNoIP
 HOST-SUFFIX,minihaowan.com,ChinaMaxNoIP
 HOST-SUFFIX,minimaituan.com,ChinaMaxNoIP
 HOST-SUFFIX,minimax.chat,ChinaMaxNoIP
-HOST-SUFFIX,minimax.io,ChinaMaxNoIP
 HOST-SUFFIX,minimaxi.com,ChinaMaxNoIP
 HOST-SUFFIX,mining120.com,ChinaMaxNoIP
 HOST-SUFFIX,mininglamp.com,ChinaMaxNoIP
@@ -65705,7 +65706,6 @@ HOST-SUFFIX,moonjer.com,ChinaMaxNoIP
 HOST-SUFFIX,moonlian.com,ChinaMaxNoIP
 HOST-SUFFIX,moonsec.com,ChinaMaxNoIP
 HOST-SUFFIX,moonsees.com,ChinaMaxNoIP
-HOST-SUFFIX,moonshot.ai,ChinaMaxNoIP
 HOST-SUFFIX,moonstatistics.com,ChinaMaxNoIP
 HOST-SUFFIX,moonton.com,ChinaMaxNoIP
 HOST-SUFFIX,moontonapp.com,ChinaMaxNoIP
@@ -65965,7 +65965,6 @@ HOST-SUFFIX,mrxwlb.com,ChinaMaxNoIP
 HOST-SUFFIX,mryunwei.com,ChinaMaxNoIP
 HOST-SUFFIX,mryys.com,ChinaMaxNoIP
 HOST-SUFFIX,mrzhenggang.com,ChinaMaxNoIP
-HOST-SUFFIX,ms,ChinaMaxNoIP
 HOST-SUFFIX,ms08067.com,ChinaMaxNoIP
 HOST-SUFFIX,ms211.com,ChinaMaxNoIP
 HOST-SUFFIX,ms315.com,ChinaMaxNoIP
@@ -74404,7 +74403,6 @@ HOST-SUFFIX,qnydns.net,ChinaMaxNoIP
 HOST-SUFFIX,qnzrmyy.com,ChinaMaxNoIP
 HOST-SUFFIX,qnzyy.com,ChinaMaxNoIP
 HOST-SUFFIX,qoder.ai,ChinaMaxNoIP
-HOST-SUFFIX,qoder.com,ChinaMaxNoIP
 HOST-SUFFIX,qoder.sh,ChinaMaxNoIP
 HOST-SUFFIX,qolai.com,ChinaMaxNoIP
 HOST-SUFFIX,qooboo.com,ChinaMaxNoIP
@@ -79136,6 +79134,7 @@ HOST-SUFFIX,sfuati.com,ChinaMaxNoIP
 HOST-SUFFIX,sfund.com,ChinaMaxNoIP
 HOST-SUFFIX,sfvip1.com,ChinaMaxNoIP
 HOST-SUFFIX,sfwl.co,ChinaMaxNoIP
+HOST-SUFFIX,sfx.ms,ChinaMaxNoIP
 HOST-SUFFIX,sfy-gmc.com,ChinaMaxNoIP
 HOST-SUFFIX,sfyb.com,ChinaMaxNoIP
 HOST-SUFFIX,sfybee.com,ChinaMaxNoIP
@@ -110587,7 +110586,6 @@ HOST-SUFFIX,zzzzzz.me,ChinaMaxNoIP
 HOST-KEYWORD,.tmall.com,ChinaMaxNoIP
 HOST-KEYWORD,alicdn,ChinaMaxNoIP
 HOST-KEYWORD,aliyun,ChinaMaxNoIP
-HOST-KEYWORD,beplay,ChinaMaxNoIP
 HOST-KEYWORD,microsoft,ChinaMaxNoIP
 HOST-KEYWORD,officecdn,ChinaMaxNoIP
 URL-REGEX,^https?://.+-mihayo\.akamaized\.net(?::\d+)?(?:/|$),ChinaMaxNoIP

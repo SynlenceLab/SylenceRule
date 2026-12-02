@@ -3,14 +3,13 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# HOST: 3465
+# HOST: 3464
 # HOST-SUFFIX: 1237
-# TOTAL: 4702
+# TOTAL: 4701
 # SOURCES: quixoticheart, sukkaw
 HOST,0x0.st,CDN
 HOST,3dna.nationbuilder.com,CDN
 HOST,4gtvimg2.4gtv.tv,CDN
-HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,CDN
 HOST,a-cdn.anthropic.com,CDN
 HOST,a-tiles.locationiq.com,CDN
 HOST,a.deviantart.net,CDN

@@ -4,14 +4,14 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # HOST: 309
-# HOST-KEYWORD: 6
-# HOST-SUFFIX: 110264
+# HOST-KEYWORD: 5
+# HOST-SUFFIX: 110263
 # HOST-WILDCARD: 1
 # IP-CIDR: 8169
 # IP6-CIDR: 7032
 # URL-REGEX: 3
 # USER-AGENT: 31
-# TOTAL: 125815
+# TOTAL: 125813
 # SOURCES: acl4ssr, dlc, fork, geoip, handmade, loyalsoldier, quixoticheart
 HOST,2mdn-cn.net,ChinaMax
 HOST,2mdn.net,ChinaMax
@@ -2725,6 +2725,7 @@ HOST-SUFFIX,1dcdp4.com,ChinaMax
 HOST-SUFFIX,1der-ad.com,ChinaMax
 HOST-SUFFIX,1diaocha.com,ChinaMax
 HOST-SUFFIX,1diary.me,ChinaMax
+HOST-SUFFIX,1drv.ms,ChinaMax
 HOST-SUFFIX,1e44f70c510272.beer,ChinaMax
 HOST-SUFFIX,1e9d98e731024.beer,ChinaMax
 HOST-SUFFIX,1ed3277798d157ac.com,ChinaMax
@@ -9956,6 +9957,7 @@ HOST-SUFFIX,adwintech.com,ChinaMax
 HOST-SUFFIX,adwke.com,ChinaMax
 HOST-SUFFIX,adwo.com,ChinaMax
 HOST-SUFFIX,adwork.net,ChinaMax
+HOST-SUFFIX,adx.ms,ChinaMax
 HOST-SUFFIX,adx.pw,ChinaMax
 HOST-SUFFIX,adxflow.com,ChinaMax
 HOST-SUFFIX,adxhi.com,ChinaMax
@@ -10989,6 +10991,7 @@ HOST-SUFFIX,ak0.tw,ChinaMax
 HOST-SUFFIX,ak005.com,ChinaMax
 HOST-SUFFIX,ak1ak1.com,ChinaMax
 HOST-SUFFIX,ak47ids.com,ChinaMax
+HOST-SUFFIX,aka.ms,ChinaMax
 HOST-SUFFIX,aka700.com,ChinaMax
 HOST-SUFFIX,aka700.net,ChinaMax
 HOST-SUFFIX,aka815.net,ChinaMax
@@ -57191,7 +57194,6 @@ HOST-SUFFIX,kiloai.com,ChinaMax
 HOST-SUFFIX,kimberley-technology.com,ChinaMax
 HOST-SUFFIX,kimderlite.com,ChinaMax
 HOST-SUFFIX,kimi-bot.com,ChinaMax
-HOST-SUFFIX,kimi.ai,ChinaMax
 HOST-SUFFIX,kimi.com,ChinaMax
 HOST-SUFFIX,kimi.link,ChinaMax
 HOST-SUFFIX,kimi.pub,ChinaMax
@@ -64996,7 +64998,6 @@ HOST-SUFFIX,minigui.org,ChinaMax
 HOST-SUFFIX,minihaowan.com,ChinaMax
 HOST-SUFFIX,minimaituan.com,ChinaMax
 HOST-SUFFIX,minimax.chat,ChinaMax
-HOST-SUFFIX,minimax.io,ChinaMax
 HOST-SUFFIX,minimaxi.com,ChinaMax
 HOST-SUFFIX,mining120.com,ChinaMax
 HOST-SUFFIX,mininglamp.com,ChinaMax
@@ -65707,7 +65708,6 @@ HOST-SUFFIX,moonjer.com,ChinaMax
 HOST-SUFFIX,moonlian.com,ChinaMax
 HOST-SUFFIX,moonsec.com,ChinaMax
 HOST-SUFFIX,moonsees.com,ChinaMax
-HOST-SUFFIX,moonshot.ai,ChinaMax
 HOST-SUFFIX,moonstatistics.com,ChinaMax
 HOST-SUFFIX,moonton.com,ChinaMax
 HOST-SUFFIX,moontonapp.com,ChinaMax
@@ -65967,7 +65967,6 @@ HOST-SUFFIX,mrxwlb.com,ChinaMax
 HOST-SUFFIX,mryunwei.com,ChinaMax
 HOST-SUFFIX,mryys.com,ChinaMax
 HOST-SUFFIX,mrzhenggang.com,ChinaMax
-HOST-SUFFIX,ms,ChinaMax
 HOST-SUFFIX,ms08067.com,ChinaMax
 HOST-SUFFIX,ms211.com,ChinaMax
 HOST-SUFFIX,ms315.com,ChinaMax
@@ -74406,7 +74405,6 @@ HOST-SUFFIX,qnydns.net,ChinaMax
 HOST-SUFFIX,qnzrmyy.com,ChinaMax
 HOST-SUFFIX,qnzyy.com,ChinaMax
 HOST-SUFFIX,qoder.ai,ChinaMax
-HOST-SUFFIX,qoder.com,ChinaMax
 HOST-SUFFIX,qoder.sh,ChinaMax
 HOST-SUFFIX,qolai.com,ChinaMax
 HOST-SUFFIX,qooboo.com,ChinaMax
@@ -79138,6 +79136,7 @@ HOST-SUFFIX,sfuati.com,ChinaMax
 HOST-SUFFIX,sfund.com,ChinaMax
 HOST-SUFFIX,sfvip1.com,ChinaMax
 HOST-SUFFIX,sfwl.co,ChinaMax
+HOST-SUFFIX,sfx.ms,ChinaMax
 HOST-SUFFIX,sfy-gmc.com,ChinaMax
 HOST-SUFFIX,sfyb.com,ChinaMax
 HOST-SUFFIX,sfybee.com,ChinaMax
@@ -110589,7 +110588,6 @@ HOST-SUFFIX,zzzzzz.me,ChinaMax
 HOST-KEYWORD,.tmall.com,ChinaMax
 HOST-KEYWORD,alicdn,ChinaMax
 HOST-KEYWORD,aliyun,ChinaMax
-HOST-KEYWORD,beplay,ChinaMax
 HOST-KEYWORD,microsoft,ChinaMax
 HOST-KEYWORD,officecdn,ChinaMax
 URL-REGEX,^https?://.+-mihayo\.akamaized\.net(?::\d+)?(?:/|$),ChinaMax

@@ -4,16 +4,15 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/83/16/7b831651-30d2-55a7-aabe-a0d6053df222/AppIcon-0-1x_U007epad-0-0-0-1-0-0-85-220-0.png/512x512bb.jpg
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN: 3
+# DOMAIN: 2
 # DOMAIN-KEYWORD: 6
 # DOMAIN-SUFFIX: 1557
 # DOMAIN-WILDCARD: 15
 # IP-CIDR: 10
 # IP-CIDR6: 4
 # USER-AGENT: 23
-# TOTAL: 1618
+# TOTAL: 1617
 # SOURCES: acl4ssr, dlc, fork, quixoticheart, sukkaw
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,notary-submissions-prod.s3-accelerate.amazonaws.com
 DOMAIN,notary-submissions-prod.s3.us-west-2.amazonaws.com
 DOMAIN-SUFFIX,100beatscheap.com
