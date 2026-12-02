@@ -25,9 +25,11 @@ and QuantumultX; Clash has no equivalent, so it is dropped there. DOMAIN-REGEX, 
 Output layout (per service, per platform):
     Rules/<Platform>/<Service>/<Service>.list      (Shadowrocket/Surge/Loon/QX)
     Rules/<Platform>/<Service>/<Service>_Resolve.list
+        (only when the service has IP rules; see below)
     Rules/Clash/<Service>/<Service>.list
     Rules/Clash/<Service>/<Service>.yaml           (classical, resolve)
     Rules/Clash/<Service>/<Service>_No_Resolve.yaml
+        (only when the service has IP rules; see below)
     Rules/Clash/<Service>/<Service>_Domain.yaml    (domain behaviour)
     Rules/Clash/<Service>/<Service>_Domain.txt     (domain-set text, +.suffix)
     Rules/Stash/<Service>/<Service>.yaml           (classical + USER-AGENT)
@@ -39,6 +41,10 @@ Conventions verified against blackmatrix7's files (2026-12-01):
 - Default .list files carry `,no-resolve` on IP-CIDR/IP-CIDR6/IP-ASN lines;
   the `_Resolve` variant omits it. Clash is the opposite: the default
   `.yaml` omits no-resolve and `_No_Resolve.yaml` adds it.
+  The `_Resolve` / `_No_Resolve` variants are only emitted for services
+  that actually have IP rules (2026-12-02 decision: no indiscriminate
+  generation); for a domain-only service the variant would be byte-identical
+  to the default file.
 - .list files write IPv6 CIDRs as `IP-CIDR` (no IP-CIDR6 type);
   Surge/Loon/Clash/QX split IP-CIDR and IP-CIDR6.
 - Surge merges multiple IP-ASN into one trailing
@@ -2273,15 +2279,21 @@ def _render_service_files(name, rules, platforms, date, sources,
                           upstream_date, icon_url):
     """Render all platform files for one service into {rel_path: lines}."""
     rendered = {}
+    # `_Resolve` / `_No_Resolve` variants only differ on IP rules
+    # (`,no-resolve`); a service without IP rules gets no variant file,
+    # otherwise it would be byte-identical to the default file.
+    has_ip = any(r.rtype in ("IP-CIDR", "IP-CIDR6", "IP-ASN")
+                 for r in rules)
     for platform in platforms:
         pdir = os.path.join(platform, name)
         if platform in ("Shadowrocket", "Surge", "Loon"):
             rendered[os.path.join(pdir, f"{name}.list")] = emit_list(
                 rules, name, platform, False, date, sources,
                 upstream_date, icon_url)
-            rendered[os.path.join(pdir, f"{name}_Resolve.list")] = emit_list(
-                rules, name, platform, True, date, sources,
-                upstream_date, icon_url)
+            if has_ip:
+                rendered[os.path.join(pdir, f"{name}_Resolve.list")] = emit_list(
+                    rules, name, platform, True, date, sources,
+                    upstream_date, icon_url)
         elif platform == "QuantumultX":
             rendered[os.path.join(pdir, f"{name}.list")] = emit_qx(
                 rules, name, date, sources, upstream_date, icon_url)
@@ -2292,9 +2304,10 @@ def _render_service_files(name, rules, platforms, date, sources,
             rendered[os.path.join(pdir, f"{name}.yaml")] = emit_clash_yaml(
                 rules, name, True, date, sources, "classical",
                 upstream_date, icon_url)
-            rendered[os.path.join(pdir, f"{name}_No_Resolve.yaml")] = (
-                emit_clash_yaml(rules, name, False, date, sources,
-                                "classical", upstream_date, icon_url))
+            if has_ip:
+                rendered[os.path.join(pdir, f"{name}_No_Resolve.yaml")] = (
+                    emit_clash_yaml(rules, name, False, date, sources,
+                                    "classical", upstream_date, icon_url))
             rendered[os.path.join(pdir, f"{name}_Domain.yaml")] = (
                 emit_clash_yaml(rules, name, True, date, sources,
                                 "domain", upstream_date, icon_url))
