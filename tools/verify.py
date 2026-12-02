@@ -42,7 +42,13 @@ _SPEC.loader.exec_module(gen)
 COVERAGE_THRESHOLD = 0.90   # per-source sampled coverage must reach this
 DROP_THRESHOLD = 0.50       # a service losing more than this fails
 SERVICE_DROP_THRESHOLD = 0.05  # total services dropping more fails
-SAMPLE_PER_SOURCE = 300     # max sampled rules checked per live source
+GROWTH_THRESHOLD = 0.15    # a core service growing more than this fails
+CORE_SERVICES = frozenset({
+    "China", "Apple", "Google", "Microsoft", "Telegram", "OpenAI",
+    "Netflix", "YouTube", "Spotify", "GitHub",
+})
+SAMPLE_PER_SOURCE = 300     # per-service sample floor, scaled by size
+SAMPLE_MAX = 3000           # per-service sample cap
 
 # Core refine sources that must never silently drop out; empty or
 # missing fails Check 1. Best-effort sources (lmfirefly, fmz200) emit
@@ -320,6 +326,12 @@ def sample_rules(rules, limit):
     return [ordered[int(i * step)] for i in range(limit)]
 
 
+def _sample_limit(total):
+    """Per-service sample size, scaled by service size: at least
+    SAMPLE_PER_SOURCE, 1% of the service, at most SAMPLE_MAX."""
+    return min(max(SAMPLE_PER_SOURCE, total // 100), SAMPLE_MAX)
+
+
 # ---------------------------------------------------------------------------
 # Checks
 # ---------------------------------------------------------------------------
@@ -410,7 +422,7 @@ def check_coverage(new_dir, live):
             resolved = resolve_output_service(service)
             if resolved is None:
                 # No output service holds this service's rules at all.
-                checked += len(sample_rules(rules, SAMPLE_PER_SOURCE))
+                checked += len(sample_rules(rules, _sample_limit(len(rules))))
                 continue
             if resolved.lower() in composite_targets_lower:
                 # Composite targets replace non-component snapshots with
@@ -425,7 +437,7 @@ def check_coverage(new_dir, live):
                                                           resolved,
                                                           "Surge")
             out_surge = surge_cache[resolved]
-            for rule in sample_rules(rules, SAMPLE_PER_SOURCE):
+            for rule in sample_rules(rules, _sample_limit(len(rules))):
                 if gen.is_service_rule_denied(resolved, rule):
                     continue
                 checked += 1
@@ -488,6 +500,13 @@ def check_regression(new_dir, old_dir):
     still_missing = []
     for s in missing:
         parent = gen.is_sub_service(s, new_set)
+        if parent is None:
+            # Alias-merged services (e.g. AppleTvplus -> AppleTV,
+            # X -> Twitter, Kugou&kuwo -> KugouKuwo): not lost when
+            # every old rule is covered in the merge target.
+            canon = gen.normalize_service(s)
+            if canon and canon != s and canon in new_set:
+                parent = canon
         if parent:
             old_sub = read_output_rules(old_dir, s)
             new_par = read_output_rules(new_dir, parent)
@@ -588,9 +607,32 @@ def check_regression(new_dir, old_dir):
         failures.append(
             f"{len(drops)} services lost >{DROP_THRESHOLD:.0%} of rules "
             f"(worst: {drops[0][0]})")
+    # A core service growing sharply is as suspicious as one shrinking:
+    # it usually means an upstream dump or a bad merge, not real growth.
+    # New services are not checked (only the old/new intersection).
+    growths = []
+    for service in sorted(old_set & new_set):
+        if service not in CORE_SERVICES:
+            continue
+        old_total = read_output_total(old_dir, service)
+        new_total = read_output_total(new_dir, service)
+        if old_total is None or new_total is None or old_total == 0:
+            continue
+        if (new_total - old_total) / old_total > GROWTH_THRESHOLD:
+            growths.append((service, old_total, new_total))
+    growths.sort(key=lambda g: (g[2] - g[1]) / g[1], reverse=True)
+    for service, old_total, new_total in growths:
+        report.append(
+            f"  {service}: {old_total} -> {new_total} "
+            f"(+{(new_total - old_total) / old_total:.0%})")
+    if growths:
+        failures.append(
+            f"{len(growths)} core services grew >{GROWTH_THRESHOLD:.0%} "
+            f"(worst: {growths[0][0]})")
     report.append(f"  services: old {len(old_set)} (effective "
                   f"{len(old_effective)}), new {len(new_set)}, "
-                  f"disappeared {len(missing)}, steep drops {len(drops)}")
+                  f"disappeared {len(missing)}, steep drops {len(drops)}, "
+                  f"steep growth {len(growths)}")
     return failures, report
 
 
@@ -865,7 +907,7 @@ def check_platform_integrity(new_dir):
                 failures.append(
                     f"iQIYIIntl must not contain mainland suffix {bad_iq_dom}")
 
-    # 9. state.json integrity & deterministic sorting
+    # 9. state.json integrity, deterministic sorting & file-set match
     state_path = os.path.join(new_dir, "state.json")
     if os.path.isfile(state_path):
         try:
@@ -873,6 +915,23 @@ def check_platform_integrity(new_dir):
             st_paths = [e["path"] for e in st.get("files", [])]
             if st_paths != sorted(st_paths):
                 failures.append("state.json entries are not sorted by path")
+            actual = set()
+            for root, _dirs, files in os.walk(new_dir):
+                for f in files:
+                    if f == "state.json":
+                        continue
+                    actual.add(os.path.relpath(
+                        os.path.join(root, f), new_dir).replace(os.sep, "/"))
+            listed = set(st_paths)
+            if listed != actual:
+                not_listed = sorted(actual - listed)[:5]
+                not_on_disk = sorted(listed - actual)[:5]
+                failures.append(
+                    f"state.json file set mismatch: "
+                    f"{len(actual - listed)} files on disk not listed"
+                    f"{' (' + ', '.join(not_listed) + ')' if not_listed else ''}, "
+                    f"{len(listed - actual)} listed but missing"
+                    f"{' (' + ', '.join(not_on_disk) + ')' if not_on_disk else ''}")
         except Exception as exc:  # noqa: BLE001
             failures.append(f"state.json invalid JSON: {exc}")
     else:
