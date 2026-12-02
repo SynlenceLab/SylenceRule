@@ -67,6 +67,97 @@ def test_sukkaw_watermarks():
         assert gen.make_rule("DOMAIN-SUFFIX", legit) is not None
 
 
+def test_parse_list_text():
+    stats = collections.Counter()
+    # Bare line without a dot is junk, not a suffix (B2-04)
+    rules = gen.parse_list_text("example.com\nstrayword\n# comment\n",
+                                "test", stats)
+    assert gen.Rule("DOMAIN-SUFFIX", "example.com") in rules
+    assert all(r.value != "strayword" for r in rules)
+    # Surge merged ASN line
+    rules2 = gen.parse_list_text(
+        "OR,((IP-ASN,4134,no-resolve),(IP-ASN,4837,no-resolve))\n",
+        "test", stats)
+    assert gen.Rule("IP-ASN", "4134") in rules2
+    assert gen.Rule("IP-ASN", "4837") in rules2
+    # PROCESS-NAME trailing policy is stripped (B2-05)
+    rules3 = gen.parse_list_text("PROCESS-NAME,mstsc.exe,RemoteDesktop\n",
+                                 "test", stats)
+    assert gen.Rule("PROCESS-NAME", "mstsc.exe") in rules3
+
+
+def test_parse_qx_text():
+    stats = collections.Counter()
+    # Trailing inline comment is stripped (B2-06)
+    text = ("HOST-SUFFIX,example.com,Telegram # official\n"
+            "HOST,exact.org,Telegram\n")
+    rules = gen.parse_qx_text(text, "test", stats)
+    assert gen.Rule("DOMAIN-SUFFIX", "example.com") in rules
+    assert gen.Rule("DOMAIN", "exact.org") in rules
+    assert all("#" not in r.value for r in rules)
+    # Invalid URL-REGEX is dropped (B2-06)
+    rules2 = gen.parse_qx_text(
+        "URL-REGEX,^https?://ads\\.,REJECT\nURL-REGEX,(unclosed,REJECT\n",
+        "test", stats)
+    assert gen.Rule("URL-REGEX", "^https?://ads\\.") in rules2
+    assert len([r for r in rules2 if r.rtype == "URL-REGEX"]) == 1
+    # QX has no PROCESS-NAME type: such lines are skipped, not misread
+    rules3 = gen.parse_qx_text("PROCESS-NAME,ToDesk.exe,RemoteDesktop\n",
+                               "test", stats)
+    assert not rules3
+
+
+def test_china_denylist():
+    ms = gen.Rule("DOMAIN-SUFFIX", "ms")
+    assert gen.is_service_rule_denied("China", ms)
+    assert gen.is_service_rule_denied("ChinaMax", ms)
+    assert not gen.is_service_rule_denied(
+        "China", gen.Rule("DOMAIN-SUFFIX", "aka.ms"))
+    assert gen.is_service_rule_denied(
+        "China", gen.Rule("DOMAIN-KEYWORD", "beplay"))
+    assert gen.is_service_rule_denied(
+        "China", gen.Rule("DOMAIN-SUFFIX", "kimi.ai"))
+    assert gen.is_service_rule_denied(
+        "China", gen.Rule("DOMAIN-SUFFIX", "google.com"))
+    assert not gen.is_service_rule_denied(
+        "China", gen.Rule("DOMAIN-SUFFIX", "microsoft.com"))
+    assert not gen.is_service_rule_denied(
+        "Google", gen.Rule("DOMAIN-SUFFIX", "google.com"))
+
+
+def test_service_name_normalization():
+    assert gen.normalize_service("AppleTvplus") == "AppleTV"
+    assert gen.normalize_service("Disneyplus") == "Disney"
+    assert gen.normalize_service("X") == "Twitter"
+    assert gen.normalize_service("Youku&Tudou") == "Youku"
+    assert gen.normalize_service("Kugou&kuwo") == "KugouKuwo"
+    assert gen.normalize_service("ProxyGFWlist") == "ProxyGFWlist"
+    assert gen.service_from_filename("proxygfwlist.list") == "ProxyGFWlist"
+
+
+def test_surge_asn_threshold_and_clash_wildcard():
+    # 16 ASNs stay as individual lines (B2-03); 2 merge into one OR line
+    many = {gen.Rule("IP-ASN", str(1000 + i)) for i in range(16)}
+    lines = gen.emit_list(many, "Test", "Surge", False, "2026-12-02",
+                          ["test"])
+    assert not any(ln.startswith("OR,(") for ln in lines)
+    assert sum(1 for ln in lines if ln.startswith("IP-ASN,")) == 16
+    few = {gen.Rule("IP-ASN", "4134"), gen.Rule("IP-ASN", "4837")}
+    lines2 = gen.emit_list(few, "Test", "Surge", False, "2026-12-02",
+                           ["test"])
+    assert any(ln.startswith("OR,((") for ln in lines2)
+    # Pure *.domain stays DOMAIN-WILDCARD for Clash (B2-07)
+    rules = {gen.Rule("DOMAIN-WILDCARD", "*.example.com")}
+    out = gen._normalize_clash_rules(rules, gen.PLATFORM_TYPES["Clash"])
+    assert gen.Rule("DOMAIN-WILDCARD", "*.example.com") in out
+
+
+def test_sample_limit():
+    assert ver._sample_limit(100) == 300
+    assert ver._sample_limit(110629) == 1106
+    assert ver._sample_limit(500000) == 3000
+
+
 def test_end_to_end_pipeline_and_verifier():
     tmp = tempfile.mkdtemp(prefix="synlence_test_")
     try:
@@ -346,5 +437,11 @@ def test_end_to_end_pipeline_and_verifier():
 if __name__ == "__main__":
     test_sniff_domainset_and_domain_chars()
     test_sukkaw_watermarks()
+    test_parse_list_text()
+    test_parse_qx_text()
+    test_china_denylist()
+    test_service_name_normalization()
+    test_surge_asn_threshold_and_clash_wildcard()
+    test_sample_limit()
     test_end_to_end_pipeline_and_verifier()
-    print("ALL BATCH 1 TESTS PASSED")
+    print("ALL TESTS PASSED")
