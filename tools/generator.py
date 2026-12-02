@@ -599,6 +599,14 @@ CHINA_DENY_SUFFIXES = frozenset({
     "moonshot.ai",
     "minimax.io",
     "qoder.com",
+    # Preventive: currently 0 hits, but the leak check in verify.py
+    # turns them into reverse canaries if an upstream ever re-adds them.
+    "google.com",
+    "github.com",
+    "openai.com",
+    "anthropic.com",
+    "youtube.com",
+    "googlevideo.com",
 })
 
 CHINA_DENY_KEYWORDS = frozenset({
@@ -782,8 +790,10 @@ _WATERMARK_MARKERS = (
 
 
 def _is_watermark_domain(value):
+    if value == "skk.moe":
+        return True
     return (
-        (value == "skk.moe" or value.endswith(".skk.moe"))
+        value.endswith(".skk.moe")
         and any(m in value for m in _WATERMARK_MARKERS)
     )
 
@@ -1343,6 +1353,13 @@ def sniff_format(path, text):
         return "qx"
     if re.search(r"^(full|domain|keyword|regexp|include):", head, re.M):
         return "dlc"
+    if "_domain" in name and not re.search(
+            r"^(DOMAIN|DOMAIN-SUFFIX|IP-CIDR)", head, re.M) and not re.search(
+            r"^\+\.", head, re.M):
+        # Pure bare-domain _Domain file (fork style): suffix semantics.
+        # Files containing Clash `+.` prefixes stay domainset (the `+.`
+        # lines are suffixes, bare lines are exact domains).
+        return "bare_domain"
     if name.endswith((".txt", ".conf")) and re.search(
             r"^(\+\.|\.|[A-Za-z0-9_])", head, re.M):
         # Loyalsoldier / SukkaW / Clash text domain-set files.
@@ -1350,9 +1367,6 @@ def sniff_format(path, text):
                 r"^(DOMAIN|DOMAIN-SUFFIX|IP-CIDR)", head, re.M):
             return "list"
         return "domainset"
-    if "_domain" in name and not re.search(
-            r"^(DOMAIN|DOMAIN-SUFFIX|IP-CIDR)", head, re.M):
-        return "bare_domain"
     return "list"
 
 
