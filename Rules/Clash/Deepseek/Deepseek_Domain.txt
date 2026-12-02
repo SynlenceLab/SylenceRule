@@ -1,2 +1,2 @@
-deepseek.com
-deepseeksvc.com
++.deepseek.com
++.deepseeksvc.com

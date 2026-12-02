@@ -1,4 +1,4 @@
-teams.cdn.live.net
++.teams.cdn.live.net
++.teams.live.com
++.teams.microsoft.com
 teams.events.data.microsoft.com
-teams.live.com
-teams.microsoft.com

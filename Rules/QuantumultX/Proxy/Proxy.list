@@ -3,19 +3,112 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# HOST: 5
+# HOST: 98
 # HOST-KEYWORD: 22
-# HOST-SUFFIX: 29193
+# HOST-SUFFIX: 29100
 # IP-CIDR: 96
 # IP6-CIDR: 4
 # USER-AGENT: 8
 # TOTAL: 29328
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
+HOST,1password.drift.click,Proxy
+HOST,a4e8s8k3.map2.ssl.hwcdn.net,Proxy
+HOST,adobeereg.com,Proxy
+HOST,agb9r0ad.qllfkl.com,Proxy
+HOST,angle.com.tw,Proxy
+HOST,api-p.videomarket.jp,Proxy
+HOST,bbs.boingboing.net,Proxy
+HOST,beck-online.beck.de,Proxy
+HOST,blizzard.nefficient.co.kr,Proxy
 HOST,board.zash.run.place,Proxy
+HOST,bybit.ada.support,Proxy
+HOST,cbsi.live.ott.irdeto.com,Proxy
+HOST,cbsplaylistserver.aws.syncbak.com,Proxy
+HOST,cbsservice.aws.syncbak.com,Proxy
+HOST,cdn-spotify-experiments.conductrics.com,Proxy
+HOST,cdn.js7k.com,Proxy
+HOST,cisco.evergage.com,Proxy
+HOST,courses.myecnu.org,Proxy
+HOST,crl.versign.net,Proxy
+HOST,databank.worldbank.org,Proxy
+HOST,datarouter.apps.netherrealm.com,Proxy
+HOST,deutschewelle.h-cdn.com,Proxy
+HOST,dl.begellhouse.com,Proxy
+HOST,elib.maruzen.co.jp,Proxy
+HOST,f3b7q2p3.ssl.hwcdn.net,Proxy
+HOST,faronics.kayako.com,Proxy
+HOST,firstsearch.oclc.org,Proxy
+HOST,github-api.arkoselabs.com,Proxy
+HOST,gitlab-assets.oss-cn-hongkong.aliyuncs.com,Proxy
+HOST,gog-cdn-lumen.secure2.footprint.net,Proxy
+HOST,hb4bbbbb.pmhcjk.com,Proxy
+HOST,holoxx.f5.si,Proxy
+HOST,hpstore.corpmerchandise.com,Proxy
+HOST,http-intake.logs.us5.datadoghq.com,Proxy
+HOST,hub.slarker.me,Proxy
+HOST,i.jeded.com,Proxy
+HOST,imperial.insendi.com,Proxy
 HOST,ip-scan.adspower.net,Proxy
 HOST,ipv4.ping0.cc,Proxy
 HOST,ipv6.ping0.cc,Proxy
+HOST,licdn.cn.cdn20.com,Proxy
+HOST,link.theplatform.com,Proxy
+HOST,live-patreon-marketing.pantheonsite.io,Proxy
+HOST,medone-education.thieme.com,Proxy
+HOST,muse.jhu.edu,Proxy
+HOST,nbbb1bb7.pmhcjk.com,Proxy
+HOST,ntp-c.colorado.edu,Proxy
+HOST,ntp.time.nl,Proxy
+HOST,ntp0.ntp-servers.net,Proxy
+HOST,ntp1.ntp-servers.net,Proxy
+HOST,ntp1.time.nl,Proxy
+HOST,ntp2.ntp-servers.net,Proxy
+HOST,ntp2.time.nl,Proxy
+HOST,ntp3.ntp-servers.net,Proxy
+HOST,ntp4.ntp-servers.net,Proxy
+HOST,ntp5.ntp-servers.net,Proxy
+HOST,ntp6.ntp-servers.net,Proxy
+HOST,ntp7.ntp-servers.net,Proxy
+HOST,ntppool1.time.nl,Proxy
+HOST,ntppool2.time.nl,Proxy
+HOST,ood.opsource.net,Proxy
+HOST,p16-tiktok-dm-sticker-sign-sg.ibyteimg.com,Proxy
+HOST,public-us-pingsx.api.clonoth.com,Proxy
+HOST,q676790b.pmhcjk.com,Proxy
+HOST,roovza-launches.appsflyersdk.com,Proxy
+HOST,roovza.inapps.appsflyersdk.com,Proxy
+HOST,roovza.launches.appsflyersdk.com,Proxy
+HOST,roovza.skadsdk.appsflyersdk.com,Proxy
+HOST,rss.4040940.xyz,Proxy
+HOST,rss.datuan.dev,Proxy
+HOST,rss.littlebaby.life,Proxy
+HOST,rss.owo.nz,Proxy
+HOST,rss.wudifeixue.com,Proxy
+HOST,rsshub.asailor.org,Proxy
+HOST,rsshub.email-once.com,Proxy
+HOST,rsshub.henry.wang,Proxy
+HOST,rsshub.isrss.com,Proxy
+HOST,rsshub.ktachibana.party,Proxy
+HOST,rsshub.pseudoyu.com,Proxy
+HOST,rsshub.rss.tips,Proxy
+HOST,rsshub.rssforever.com,Proxy
+HOST,rsshub.umzzz.com,Proxy
+HOST,rsshub.woodland.cafe,Proxy
+HOST,rsshub2.asailor.org,Proxy
+HOST,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com,Proxy
+HOST,ubisoft.siteintercept.qualtrics.com,Proxy
+HOST,ut1-time.colorado.edu,Proxy
+HOST,utcnist.colorado.edu,Proxy
+HOST,utcnist2.colorado.edu,Proxy
+HOST,utcnist3.colorado.edu,Proxy
+HOST,vsmarketplacebadge.apphb.com,Proxy
+HOST,widgets.stripst.com,Proxy
+HOST,wrds-www.wharton.upenn.edu,Proxy
+HOST,ws.audioscrobbler.com,Proxy
 HOST,yacd.haishan.me,Proxy
+HOST,yangzhi.app,Proxy
+HOST,zftksc.cdn-settings.appsflyersdk.com,Proxy
+HOST,zftksc.launches.appsflyersdk.com,Proxy
 HOST-SUFFIX,000webhost.com,Proxy
 HOST-SUFFIX,01.org,Proxy
 HOST-SUFFIX,02weqj32.com,Proxy
@@ -219,7 +312,6 @@ HOST-SUFFIX,1password.co,Proxy
 HOST-SUFFIX,1password.com,Proxy
 HOST-SUFFIX,1password.community,Proxy
 HOST-SUFFIX,1password.dev,Proxy
-HOST-SUFFIX,1password.drift.click,Proxy
 HOST-SUFFIX,1password.eu,Proxy
 HOST-SUFFIX,1password.io,Proxy
 HOST-SUFFIX,1passwordservices.com,Proxy
@@ -703,7 +795,6 @@ HOST-SUFFIX,a-teenz.com,Proxy
 HOST-SUFFIX,a0pple.net,Proxy
 HOST-SUFFIX,a1av.xyz,Proxy
 HOST-SUFFIX,a2z.com,Proxy
-HOST-SUFFIX,a4e8s8k3.map2.ssl.hwcdn.net,Proxy
 HOST-SUFFIX,a5.com.ru,Proxy
 HOST-SUFFIX,a7sex.com,Proxy
 HOST-SUFFIX,aa77kk.com,Proxy
@@ -990,7 +1081,6 @@ HOST-SUFFIX,adobecreativityawards.com,Proxy
 HOST-SUFFIX,adobedc.net,Proxy
 HOST-SUFFIX,adobedemo.com,Proxy
 HOST-SUFFIX,adobedtm.com,Proxy
-HOST-SUFFIX,adobeereg.com,Proxy
 HOST-SUFFIX,adobeexchange.com,Proxy
 HOST-SUFFIX,adobeexperienceawards.com,Proxy
 HOST-SUFFIX,adobegov.com,Proxy
@@ -1130,7 +1220,6 @@ HOST-SUFFIX,afreecatv.com,Proxy
 HOST-SUFFIX,afriboyz.com,Proxy
 HOST-SUFFIX,aga-expo.com,Proxy
 HOST-SUFFIX,agag.tw,Proxy
-HOST-SUFFIX,agb9r0ad.qllfkl.com,Proxy
 HOST-SUFFIX,agdbank.com,Proxy
 HOST-SUFFIX,age.tv,Proxy
 HOST-SUFFIX,agedm.app,Proxy
@@ -1881,7 +1970,6 @@ HOST-SUFFIX,angela-merkel.de,Proxy
 HOST-SUFFIX,angelbeats.jp,Proxy
 HOST-SUFFIX,angelfire.com,Proxy
 HOST-SUFFIX,angelweb.jp,Proxy
-HOST-SUFFIX,angle.com.tw,Proxy
 HOST-SUFFIX,angola.org,Proxy
 HOST-SUFFIX,angulardart.org,Proxy
 HOST-SUFFIX,angularjs.org,Proxy
@@ -2003,7 +2091,6 @@ HOST-SUFFIX,apetube.com,Proxy
 HOST-SUFFIX,apexlegends.com,Proxy
 HOST-SUFFIX,apexprint.com.hk,Proxy
 HOST-SUFFIX,api-extractor.com,Proxy
-HOST-SUFFIX,api-p.videomarket.jp,Proxy
 HOST-SUFFIX,api.ai,Proxy
 HOST-SUFFIX,api.amplitude.com,Proxy
 HOST-SUFFIX,api.mixpanel.com,Proxy
@@ -3252,7 +3339,6 @@ HOST-SUFFIX,bbnradio.org,Proxy
 HOST-SUFFIX,bbqm1.xyz,Proxy
 HOST-SUFFIX,bbr.ru,Proxy
 HOST-SUFFIX,bbs-tw.com,Proxy
-HOST-SUFFIX,bbs.boingboing.net,Proxy
 HOST-SUFFIX,bbs.kimy.com.tw,Proxy
 HOST-SUFFIX,bbs.qmzdd.com,Proxy
 HOST-SUFFIX,bbs.tuitui.info,Proxy
@@ -3576,7 +3662,6 @@ HOST-SUFFIX,beautyandthebeastmusical.co.uk,Proxy
 HOST-SUFFIX,beautyescortsamsterdam.com,Proxy
 HOST-SUFFIX,bebepremium3.com.bo,Proxy
 HOST-SUFFIX,bebo.com,Proxy
-HOST-SUFFIX,beck-online.beck.de,Proxy
 HOST-SUFFIX,becomeindex.com,Proxy
 HOST-SUFFIX,beddit.tv,Proxy
 HOST-SUFFIX,bedstegratisporno.com,Proxy
@@ -4027,7 +4112,6 @@ HOST-SUFFIX,blinw.com,Proxy
 HOST-SUFFIX,blip.tv,Proxy
 HOST-SUFFIX,blizzak-juken.jp,Proxy
 HOST-SUFFIX,blizzard.com,Proxy
-HOST-SUFFIX,blizzard.nefficient.co.kr,Proxy
 HOST-SUFFIX,blizzardgearstore.com,Proxy
 HOST-SUFFIX,blockcast.it,Proxy
 HOST-SUFFIX,blockchain.com,Proxy
@@ -5084,7 +5168,6 @@ HOST-SUFFIX,byapps.net,Proxy
 HOST-SUFFIX,bybdc6.com,Proxy
 HOST-SUFFIX,bybeatsdre.com,Proxy
 HOST-SUFFIX,bybit-global.com,Proxy
-HOST-SUFFIX,bybit.ada.support,Proxy
 HOST-SUFFIX,bybit.biz,Proxy
 HOST-SUFFIX,bybit.cloud,Proxy
 HOST-SUFFIX,bybit.com,Proxy
@@ -5435,7 +5518,6 @@ HOST-SUFFIX,cbs.com,Proxy
 HOST-SUFFIX,cbsaavideo.com,Proxy
 HOST-SUFFIX,cbscorporation.com,Proxy
 HOST-SUFFIX,cbsi.com,Proxy
-HOST-SUFFIX,cbsi.live.ott.irdeto.com,Proxy
 HOST-SUFFIX,cbsi.video,Proxy
 HOST-SUFFIX,cbsiam.com,Proxy
 HOST-SUFFIX,cbsig.net,Proxy
@@ -5444,9 +5526,7 @@ HOST-SUFFIX,cbsinteractive.com,Proxy
 HOST-SUFFIX,cbsistatic.com,Proxy
 HOST-SUFFIX,cbsivideo.com,Proxy
 HOST-SUFFIX,cbsnews.com,Proxy
-HOST-SUFFIX,cbsplaylistserver.aws.syncbak.com,Proxy
 HOST-SUFFIX,cbspressexpress.com,Proxy
-HOST-SUFFIX,cbsservice.aws.syncbak.com,Proxy
 HOST-SUFFIX,cbssports.com,Proxy
 HOST-SUFFIX,cbsstatic.com,Proxy
 HOST-SUFFIX,cbssvideo.com,Proxy
@@ -5495,14 +5575,12 @@ HOST-SUFFIX,cdkworkshop.com,Proxy
 HOST-SUFFIX,cdmatech.com,Proxy
 HOST-SUFFIX,cdn-apple.com,Proxy
 HOST-SUFFIX,cdn-cookieyes.com,Proxy
-HOST-SUFFIX,cdn-spotify-experiments.conductrics.com,Proxy
 HOST-SUFFIX,cdn-telegram.org,Proxy
 HOST-SUFFIX,cdn-terapeak.com,Proxy
 HOST-SUFFIX,cdn-tinkoff.ru,Proxy
 HOST-SUFFIX,cdn-vk.net,Proxy
 HOST-SUFFIX,cdn-vk.ru,Proxy
 HOST-SUFFIX,cdn.angruo.com,Proxy
-HOST-SUFFIX,cdn.js7k.com,Proxy
 HOST-SUFFIX,cdn.segment.com,Proxy
 HOST-SUFFIX,cdn77.com,Proxy
 HOST-SUFFIX,cdn77.org,Proxy
@@ -5912,7 +5990,6 @@ HOST-SUFFIX,cisco,Proxy
 HOST-SUFFIX,cisco-returns.com,Proxy
 HOST-SUFFIX,cisco-warrantyfinder.com,Proxy
 HOST-SUFFIX,cisco.com,Proxy
-HOST-SUFFIX,cisco.evergage.com,Proxy
 HOST-SUFFIX,cisco.mobi,Proxy
 HOST-SUFFIX,ciscoccservice.com,Proxy
 HOST-SUFFIX,ciscoconnectcloud.com,Proxy
@@ -6434,7 +6511,6 @@ HOST-SUFFIX,coursera-for-business.org,Proxy
 HOST-SUFFIX,coursera.community,Proxy
 HOST-SUFFIX,coursera.help,Proxy
 HOST-SUFFIX,coursera.org,Proxy
-HOST-SUFFIX,courses.myecnu.org,Proxy
 HOST-SUFFIX,covenantswatch.org.tw,Proxy
 HOST-SUFFIX,coverartarchive.org,Proxy
 HOST-SUFFIX,covid19-rx.org,Proxy
@@ -6505,7 +6581,6 @@ HOST-SUFFIX,crit-staging.com,Proxy
 HOST-SUFFIX,critiquebrainz.org,Proxy
 HOST-SUFFIX,crittercism.com,Proxy
 HOST-SUFFIX,crixet.com,Proxy
-HOST-SUFFIX,crl.versign.net,Proxy
 HOST-SUFFIX,crmdynint-gcc.com,Proxy
 HOST-SUFFIX,crmdynint.com,Proxy
 HOST-SUFFIX,crocoblock.com,Proxy
@@ -6815,13 +6890,11 @@ HOST-SUFFIX,data-vocabulary.org,Proxy
 HOST-SUFFIX,data.com,Proxy
 HOST-SUFFIX,data18.com,Proxy
 HOST-SUFFIX,databank.ru,Proxy
-HOST-SUFFIX,databank.worldbank.org,Proxy
 HOST-SUFFIX,datacloudmy.com,Proxy
 HOST-SUFFIX,dataframeworks.com,Proxy
 HOST-SUFFIX,datalabour.com,Proxy
 HOST-SUFFIX,dataliberation.org,Proxy
 HOST-SUFFIX,datalore.io,Proxy
-HOST-SUFFIX,datarouter.apps.netherrealm.com,Proxy
 HOST-SUFFIX,datasheets360.com,Proxy
 HOST-SUFFIX,datawav.club,Proxy
 HOST-SUFFIX,date2night.xyz,Proxy
@@ -7200,7 +7273,6 @@ HOST-SUFFIX,deutsche-pornos-kostenlos.xxx,Proxy
 HOST-SUFFIX,deutsche-welle.de,Proxy
 HOST-SUFFIX,deutschebank.ru,Proxy
 HOST-SUFFIX,deutschepornos-kostenlos.net,Proxy
-HOST-SUFFIX,deutschewelle.h-cdn.com,Proxy
 HOST-SUFFIX,deutschsex.com,Proxy
 HOST-SUFFIX,dev-guardianapis.com,Proxy
 HOST-SUFFIX,dev-my.com,Proxy
@@ -7524,7 +7596,6 @@ HOST-SUFFIX,dkr.com,Proxy
 HOST-SUFFIX,dkrecttv.com,Proxy
 HOST-SUFFIX,dl-iphone.com,Proxy
 HOST-SUFFIX,dl-laby.jp,Proxy
-HOST-SUFFIX,dl.begellhouse.com,Proxy
 HOST-SUFFIX,dlaf.jp,Proxy
 HOST-SUFFIX,dlap001.xyz,Proxy
 HOST-SUFFIX,dlap301.com,Proxy
@@ -8419,7 +8490,6 @@ HOST-SUFFIX,elevenlabs.io,Proxy
 HOST-SUFFIX,elevenlabsusercontent.com,Proxy
 HOST-SUFFIX,elgaronline.com,Proxy
 HOST-SUFFIX,elgoog.im,Proxy
-HOST-SUFFIX,elib.maruzen.co.jp,Proxy
 HOST-SUFFIX,elifesciences.org,Proxy
 HOST-SUFFIX,eligens.cl,Proxy
 HOST-SUFFIX,eligens.com.br,Proxy
@@ -8909,7 +8979,6 @@ HOST-SUFFIX,f-secure.com,Proxy
 HOST-SUFFIX,f1.com,Proxy
 HOST-SUFFIX,f1tv.com,Proxy
 HOST-SUFFIX,f2pool.com,Proxy
-HOST-SUFFIX,f3b7q2p3.ssl.hwcdn.net,Proxy
 HOST-SUFFIX,f5pf.com,Proxy
 HOST-SUFFIX,f6.dev,Proxy
 HOST-SUFFIX,f6.ru,Proxy
@@ -9342,7 +9411,6 @@ HOST-SUFFIX,faronics.com,Proxy
 HOST-SUFFIX,faronics.com.au,Proxy
 HOST-SUFFIX,faronics.com.sg,Proxy
 HOST-SUFFIX,faronics.eu,Proxy
-HOST-SUFFIX,faronics.kayako.com,Proxy
 HOST-SUFFIX,faronics.tech,Proxy
 HOST-SUFFIX,faronicslabs.com,Proxy
 HOST-SUFFIX,faronicswise.co.uk,Proxy
@@ -9692,7 +9760,6 @@ HOST-SUFFIX,firstpelvicexam.com,Proxy
 HOST-SUFFIX,firstpost.com,Proxy
 HOST-SUFFIX,firstprivatebank.com.mm,Proxy
 HOST-SUFFIX,firstrade.com,Proxy
-HOST-SUFFIX,firstsearch.oclc.org,Proxy
 HOST-SUFFIX,fish.audio,Proxy
 HOST-SUFFIX,fishmpegs.com,Proxy
 HOST-SUFFIX,fitbit.com,Proxy
@@ -10913,7 +10980,6 @@ HOST-SUFFIX,gitbook.io,Proxy
 HOST-SUFFIX,gitbooks.io,Proxy
 HOST-SUFFIX,gitgud.io,Proxy
 HOST-SUFFIX,githack.com,Proxy
-HOST-SUFFIX,github-api.arkoselabs.com,Proxy
 HOST-SUFFIX,github.ai,Proxy
 HOST-SUFFIX,github.blog,Proxy
 HOST-SUFFIX,github.career,Proxy
@@ -10934,7 +11000,6 @@ HOST-SUFFIX,githubstatus.com,Proxy
 HOST-SUFFIX,githubsupport.com,Proxy
 HOST-SUFFIX,githubuniverse.com,Proxy
 HOST-SUFFIX,githubusercontent.com,Proxy
-HOST-SUFFIX,gitlab-assets.oss-cn-hongkong.aliyuncs.com,Proxy
 HOST-SUFFIX,gitlab-static.net,Proxy
 HOST-SUFFIX,gitlab.com,Proxy
 HOST-SUFFIX,gitlab.io,Proxy
@@ -11095,7 +11160,6 @@ HOST-SUFFIX,gofile.me,Proxy
 HOST-SUFFIX,gofucker.com,Proxy
 HOST-SUFFIX,gofuckmenow.com,Proxy
 HOST-SUFFIX,gofundme.com,Proxy
-HOST-SUFFIX,gog-cdn-lumen.secure2.footprint.net,Proxy
 HOST-SUFFIX,gog-services.com,Proxy
 HOST-SUFFIX,gog-statics.com,Proxy
 HOST-SUFFIX,gog.com,Proxy
@@ -11848,7 +11912,6 @@ HOST-SUFFIX,hayday.com,Proxy
 HOST-SUFFIX,haydaygame.com,Proxy
 HOST-SUFFIX,hayu.com,Proxy
 HOST-SUFFIX,hayya.ae,Proxy
-HOST-SUFFIX,hb4bbbbb.pmhcjk.com,Proxy
 HOST-SUFFIX,hbabit.com,Proxy
 HOST-SUFFIX,hbfile.net,Proxy
 HOST-SUFFIX,hbg.com,Proxy
@@ -12399,7 +12462,6 @@ HOST-SUFFIX,holdemstripem.com,Proxy
 HOST-SUFFIX,holloporn.com,Proxy
 HOST-SUFFIX,hollyrandall.com,Proxy
 HOST-SUFFIX,hololens.com,Proxy
-HOST-SUFFIX,holoxx.f5.si,Proxy
 HOST-SUFFIX,holymountaincn.com,Proxy
 HOST-SUFFIX,holyspiritspeaks.org,Proxy
 HOST-SUFFIX,home-made-porn-movies.com,Proxy
@@ -12686,7 +12748,6 @@ HOST-SUFFIX,hpsso.com,Proxy
 HOST-SUFFIX,hpstore-china.com,Proxy
 HOST-SUFFIX,hpstore-emea.com,Proxy
 HOST-SUFFIX,hpstore.com,Proxy
-HOST-SUFFIX,hpstore.corpmerchandise.com,Proxy
 HOST-SUFFIX,hpstorethailand.com,Proxy
 HOST-SUFFIX,hpsupport.com,Proxy
 HOST-SUFFIX,hpsuresupply.com,Proxy
@@ -12796,7 +12857,6 @@ HOST-SUFFIX,htl.li,Proxy
 HOST-SUFFIX,htlvbooks.com,Proxy
 HOST-SUFFIX,html5rocks.com,Proxy
 HOST-SUFFIX,htnewbooks.com,Proxy
-HOST-SUFFIX,http-intake.logs.us5.datadoghq.com,Proxy
 HOST-SUFFIX,httpfacebook.com,Proxy
 HOST-SUFFIX,https443.net,Proxy
 HOST-SUFFIX,https443.org,Proxy
@@ -12833,7 +12893,6 @@ HOST-SUFFIX,huaxin.ph,Proxy
 HOST-SUFFIX,huaxin80.com,Proxy
 HOST-SUFFIX,huaxinvip.top,Proxy
 HOST-SUFFIX,huayuworld.org,Proxy
-HOST-SUFFIX,hub.slarker.me,Proxy
 HOST-SUFFIX,hubblephone.com,Proxy
 HOST-SUFFIX,hudatoriq.web.id,Proxy
 HOST-SUFFIX,hudson.org,Proxy
@@ -12968,7 +13027,6 @@ HOST-SUFFIX,i-cablecomm.com,Proxy
 HOST-SUFFIX,i-o-u.info,Proxy
 HOST-SUFFIX,i-part.com.tw,Proxy
 HOST-SUFFIX,i-scmp.com,Proxy
-HOST-SUFFIX,i.jeded.com,Proxy
 HOST-SUFFIX,i.org,Proxy
 HOST-SUFFIX,i1.hk,Proxy
 HOST-SUFFIX,i234.me,Proxy
@@ -13459,7 +13517,6 @@ HOST-SUFFIX,imoviegallery.com,Proxy
 HOST-SUFFIX,imoviestage.com,Proxy
 HOST-SUFFIX,impact.org.au,Proxy
 HOST-SUFFIX,impactdesignhub.com,Proxy
-HOST-SUFFIX,imperial.insendi.com,Proxy
 HOST-SUFFIX,imperialbusiness.school,Proxy
 HOST-SUFFIX,imperiodefamosas.com,Proxy
 HOST-SUFFIX,impermium.com,Proxy
@@ -15412,7 +15469,6 @@ HOST-SUFFIX,libsolutions.app,Proxy
 HOST-SUFFIX,libsolutions.domains,Proxy
 HOST-SUFFIX,libsolutions.net,Proxy
 HOST-SUFFIX,libsyn.com,Proxy
-HOST-SUFFIX,licdn.cn.cdn20.com,Proxy
 HOST-SUFFIX,licdn.com,Proxy
 HOST-SUFFIX,licensebuttons.net,Proxy
 HOST-SUFFIX,licenseparser.com,Proxy
@@ -15487,7 +15543,6 @@ HOST-SUFFIX,linguee.com,Proxy
 HOST-SUFFIX,lingvodics.com,Proxy
 HOST-SUFFIX,link-o-rama.com,Proxy
 HOST-SUFFIX,link.com,Proxy
-HOST-SUFFIX,link.theplatform.com,Proxy
 HOST-SUFFIX,link2galleries.com,Proxy
 HOST-SUFFIX,link69.com,Proxy
 HOST-SUFFIX,linkedin.at,Proxy
@@ -15540,7 +15595,6 @@ HOST-SUFFIX,liuhefabu.club,Proxy
 HOST-SUFFIX,liujianshu.com,Proxy
 HOST-SUFFIX,liuxiaobo.net,Proxy
 HOST-SUFFIX,liuxiaotong.com,Proxy
-HOST-SUFFIX,live-patreon-marketing.pantheonsite.io,Proxy
 HOST-SUFFIX,live-video.net,Proxy
 HOST-SUFFIX,live.com,Proxy
 HOST-SUFFIX,live.com.au,Proxy
@@ -16368,7 +16422,6 @@ HOST-SUFFIX,medicalimplants-cadcam.com,Proxy
 HOST-SUFFIX,medium.com,Proxy
 HOST-SUFFIX,medium.systems,Proxy
 HOST-SUFFIX,mediumquality.ru,Proxy
-HOST-SUFFIX,medone-education.thieme.com,Proxy
 HOST-SUFFIX,medow.ru,Proxy
 HOST-SUFFIX,medrxiv.org,Proxy
 HOST-SUFFIX,meee.com.tw,Proxy
@@ -17560,7 +17613,6 @@ HOST-SUFFIX,muscache.com,Proxy
 HOST-SUFFIX,muscdn.com,Proxy
 HOST-SUFFIX,musclegirlflix.com,Proxy
 HOST-SUFFIX,muse.ai,Proxy
-HOST-SUFFIX,muse.jhu.edu,Proxy
 HOST-SUFFIX,mushroomtrack.com,Proxy
 HOST-SUFFIX,mushymush.tv,Proxy
 HOST-SUFFIX,musicade.net,Proxy
@@ -17944,7 +17996,6 @@ HOST-SUFFIX,navy.mil,Proxy
 HOST-SUFFIX,naweeklytimes.com,Proxy
 HOST-SUFFIX,naydex.net,Proxy
 HOST-SUFFIX,nbabot.net,Proxy
-HOST-SUFFIX,nbbb1bb7.pmhcjk.com,Proxy
 HOST-SUFFIX,nbc.co,Proxy
 HOST-SUFFIX,nbc.com,Proxy
 HOST-SUFFIX,nbcnews.com,Proxy
@@ -18690,7 +18741,6 @@ HOST-SUFFIX,ntdvn.com,Proxy
 HOST-SUFFIX,nthlink.com,Proxy
 HOST-SUFFIX,ntl.fyi,Proxy
 HOST-SUFFIX,ntnews.com.au,Proxy
-HOST-SUFFIX,ntp-c.colorado.edu,Proxy
 HOST-SUFFIX,ntp-os01.ocn.ad.jp,Proxy
 HOST-SUFFIX,ntp-tk01.ocn.ad.jp,Proxy
 HOST-SUFFIX,ntp-tk02.ocn.ad.jp,Proxy
@@ -18705,37 +18755,24 @@ HOST-SUFFIX,ntp.ring.gr.jp,Proxy
 HOST-SUFFIX,ntp.ripe.net,Proxy
 HOST-SUFFIX,ntp.se,Proxy
 HOST-SUFFIX,ntp.t.ring.gr.jp,Proxy
-HOST-SUFFIX,ntp.time.nl,Proxy
 HOST-SUFFIX,ntp.tohoku.ac.jp,Proxy
 HOST-SUFFIX,ntp.tut.ac.jp,Proxy
 HOST-SUFFIX,ntp.ufe.cz,Proxy
-HOST-SUFFIX,ntp0.ntp-servers.net,Proxy
 HOST-SUFFIX,ntp0.ring.gr.jp,Proxy
 HOST-SUFFIX,ntp1.jst.mfeed.ad.jp,Proxy
-HOST-SUFFIX,ntp1.ntp-servers.net,Proxy
 HOST-SUFFIX,ntp1.plala.or.jp,Proxy
 HOST-SUFFIX,ntp1.ring.gr.jp,Proxy
-HOST-SUFFIX,ntp1.time.nl,Proxy
 HOST-SUFFIX,ntp1.tohoku.ac.jp,Proxy
 HOST-SUFFIX,ntp1.v6.mfeed.ad.jp,Proxy
 HOST-SUFFIX,ntp1.wakwak.com,Proxy
 HOST-SUFFIX,ntp2.jst.mfeed.ad.jp,Proxy
-HOST-SUFFIX,ntp2.ntp-servers.net,Proxy
 HOST-SUFFIX,ntp2.plala.or.jp,Proxy
 HOST-SUFFIX,ntp2.ring.gr.jp,Proxy
-HOST-SUFFIX,ntp2.time.nl,Proxy
 HOST-SUFFIX,ntp2.tohoku.ac.jp,Proxy
 HOST-SUFFIX,ntp2.v6.mfeed.ad.jp,Proxy
 HOST-SUFFIX,ntp2.wakwak.com,Proxy
 HOST-SUFFIX,ntp3.jst.mfeed.ad.jp,Proxy
-HOST-SUFFIX,ntp3.ntp-servers.net,Proxy
 HOST-SUFFIX,ntp3.v6.mfeed.ad.jp,Proxy
-HOST-SUFFIX,ntp4.ntp-servers.net,Proxy
-HOST-SUFFIX,ntp5.ntp-servers.net,Proxy
-HOST-SUFFIX,ntp6.ntp-servers.net,Proxy
-HOST-SUFFIX,ntp7.ntp-servers.net,Proxy
-HOST-SUFFIX,ntppool1.time.nl,Proxy
-HOST-SUFFIX,ntppool2.time.nl,Proxy
 HOST-SUFFIX,ntrfun.com,Proxy
 HOST-SUFFIX,ntten-mg.buzz,Proxy
 HOST-SUFFIX,ntu.edu.tw,Proxy
@@ -19200,7 +19237,6 @@ HOST-SUFFIX,onthehunt.com,Proxy
 HOST-SUFFIX,ontrac.com,Proxy
 HOST-SUFFIX,onxxxtube.com,Proxy
 HOST-SUFFIX,onxxxvideo.com,Proxy
-HOST-SUFFIX,ood.opsource.net,Proxy
 HOST-SUFFIX,oojj.de,Proxy
 HOST-SUFFIX,ooni.io,Proxy
 HOST-SUFFIX,ooni.org,Proxy
@@ -19455,7 +19491,6 @@ HOST-SUFFIX,ozonusercontent.com,Proxy
 HOST-SUFFIX,ozvoice.org,Proxy
 HOST-SUFFIX,ozxw.com,Proxy
 HOST-SUFFIX,ozyoyo.com,Proxy
-HOST-SUFFIX,p16-tiktok-dm-sticker-sign-sg.ibyteimg.com,Proxy
 HOST-SUFFIX,pa9pal.com,Proxy
 HOST-SUFFIX,paaypal.com,Proxy
 HOST-SUFFIX,pachosting.com,Proxy
@@ -20902,7 +20937,6 @@ HOST-SUFFIX,pub.dev,Proxy
 HOST-SUFFIX,pubg.com,Proxy
 HOST-SUFFIX,public-sex-porn.com,Proxy
 HOST-SUFFIX,public-trust.com,Proxy
-HOST-SUFFIX,public-us-pingsx.api.clonoth.com,Proxy
 HOST-SUFFIX,publicagentxxx.com,Proxy
 HOST-SUFFIX,publicpornvideo.com,Proxy
 HOST-SUFFIX,publicsexhub.com,Proxy
@@ -20998,7 +21032,6 @@ HOST-SUFFIX,pzhanfor.today,Proxy
 HOST-SUFFIX,q10.jp,Proxy
 HOST-SUFFIX,q13.com,Proxy
 HOST-SUFFIX,q13fox.com,Proxy
-HOST-SUFFIX,q676790b.pmhcjk.com,Proxy
 HOST-SUFFIX,qanote.com,Proxy
 HOST-SUFFIX,qatarescortsvip.com,Proxy
 HOST-SUFFIX,qattdh.cc,Proxy
@@ -21682,10 +21715,6 @@ HOST-SUFFIX,ronjoneswriter.com,Proxy
 HOST-SUFFIX,roodo.com,Proxy
 HOST-SUFFIX,root-signing.ch,Proxy
 HOST-SUFFIX,rootsigning.com,Proxy
-HOST-SUFFIX,roovza-launches.appsflyersdk.com,Proxy
-HOST-SUFFIX,roovza.inapps.appsflyersdk.com,Proxy
-HOST-SUFFIX,roovza.launches.appsflyersdk.com,Proxy
-HOST-SUFFIX,roovza.skadsdk.appsflyersdk.com,Proxy
 HOST-SUFFIX,rosbank-auto.ru,Proxy
 HOST-SUFFIX,rosbank-capital.ru,Proxy
 HOST-SUFFIX,rosbank-credit.com,Proxy
@@ -21737,23 +21766,7 @@ HOST-SUFFIX,rsgamen.org,Proxy
 HOST-SUFFIX,rshb.ru,Proxy
 HOST-SUFFIX,rsk.co,Proxy
 HOST-SUFFIX,rspao.com,Proxy
-HOST-SUFFIX,rss.4040940.xyz,Proxy
-HOST-SUFFIX,rss.datuan.dev,Proxy
-HOST-SUFFIX,rss.littlebaby.life,Proxy
-HOST-SUFFIX,rss.owo.nz,Proxy
-HOST-SUFFIX,rss.wudifeixue.com,Proxy
 HOST-SUFFIX,rsshub.app,Proxy
-HOST-SUFFIX,rsshub.asailor.org,Proxy
-HOST-SUFFIX,rsshub.email-once.com,Proxy
-HOST-SUFFIX,rsshub.henry.wang,Proxy
-HOST-SUFFIX,rsshub.isrss.com,Proxy
-HOST-SUFFIX,rsshub.ktachibana.party,Proxy
-HOST-SUFFIX,rsshub.pseudoyu.com,Proxy
-HOST-SUFFIX,rsshub.rss.tips,Proxy
-HOST-SUFFIX,rsshub.rssforever.com,Proxy
-HOST-SUFFIX,rsshub.umzzz.com,Proxy
-HOST-SUFFIX,rsshub.woodland.cafe,Proxy
-HOST-SUFFIX,rsshub2.asailor.org,Proxy
 HOST-SUFFIX,rssing.com,Proxy
 HOST-SUFFIX,rssmeme.com,Proxy
 HOST-SUFFIX,rstatic.net,Proxy
@@ -23695,7 +23708,6 @@ HOST-SUFFIX,stoweboyd.com,Proxy
 HOST-SUFFIX,straightouttasomewhere.com,Proxy
 HOST-SUFFIX,straightpornstuds.com,Proxy
 HOST-SUFFIX,straitstimes.com,Proxy
-HOST-SUFFIX,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com,Proxy
 HOST-SUFFIX,straitsx.com,Proxy
 HOST-SUFFIX,stranabg.com,Proxy
 HOST-SUFFIX,straplessdildo.com,Proxy
@@ -25509,7 +25521,6 @@ HOST-SUFFIX,ubereats.com,Proxy
 HOST-SUFFIX,uberproxy.net,Proxy
 HOST-SUFFIX,ubi.com,Proxy
 HOST-SUFFIX,ubisoft.com,Proxy
-HOST-SUFFIX,ubisoft.siteintercept.qualtrics.com,Proxy
 HOST-SUFFIX,ubisoftconnect.com,Proxy
 HOST-SUFFIX,ublock.org,Proxy
 HOST-SUFFIX,ubncloud.com,Proxy
@@ -25780,10 +25791,6 @@ HOST-SUFFIX,usunitednews.com,Proxy
 HOST-SUFFIX,usus.cc,Proxy
 HOST-SUFFIX,usvimosquito.com,Proxy
 HOST-SUFFIX,usvimosquitoproject.com,Proxy
-HOST-SUFFIX,ut1-time.colorado.edu,Proxy
-HOST-SUFFIX,utcnist.colorado.edu,Proxy
-HOST-SUFFIX,utcnist2.colorado.edu,Proxy
-HOST-SUFFIX,utcnist3.colorado.edu,Proxy
 HOST-SUFFIX,utdstc.com,Proxy
 HOST-SUFFIX,utopianpal.com,Proxy
 HOST-SUFFIX,uu-gg.com,Proxy
@@ -26848,7 +26855,6 @@ HOST-SUFFIX,vscodeedu.com,Proxy
 HOST-SUFFIX,vsemrabota.ru,Proxy
 HOST-SUFFIX,vsex.in,Proxy
 HOST-SUFFIX,vsezoo.com,Proxy
-HOST-SUFFIX,vsmarketplacebadge.apphb.com,Proxy
 HOST-SUFFIX,vsphere.com,Proxy
 HOST-SUFFIX,vsphere.net,Proxy
 HOST-SUFFIX,vtb-direct.com,Proxy
@@ -27250,7 +27256,6 @@ HOST-SUFFIX,wibes.ru,Proxy
 HOST-SUFFIX,widberri.ru,Proxy
 HOST-SUFFIX,widberris.ru,Proxy
 HOST-SUFFIX,widevine.com,Proxy
-HOST-SUFFIX,widgets.stripst.com,Proxy
 HOST-SUFFIX,wieldberris.ru,Proxy
 HOST-SUFFIX,wife-home-videos.com,Proxy
 HOST-SUFFIX,wifehomeporn.com,Proxy
@@ -27548,14 +27553,12 @@ HOST-SUFFIX,wpoforum.com,Proxy
 HOST-SUFFIX,wpvip.com,Proxy
 HOST-SUFFIX,wqyd.org,Proxy
 HOST-SUFFIX,wrchina.org,Proxy
-HOST-SUFFIX,wrds-www.wharton.upenn.edu,Proxy
 HOST-SUFFIX,wrenchead.com,Proxy
 HOST-SUFFIX,wretch.cc,Proxy
 HOST-SUFFIX,write.as,Proxy
 HOST-SUFFIX,writesonic.com,Proxy
 HOST-SUFFIX,ws-blau.com,Proxy
 HOST-SUFFIX,ws-tcg.com,Proxy
-HOST-SUFFIX,ws.audioscrobbler.com,Proxy
 HOST-SUFFIX,wsimg.com,Proxy
 HOST-SUFFIX,wsj.com,Proxy
 HOST-SUFFIX,wsj.jobs,Proxy
@@ -28527,7 +28530,6 @@ HOST-SUFFIX,yango.qa,Proxy
 HOST-SUFFIX,yango.taxi,Proxy
 HOST-SUFFIX,yango.tech,Proxy
 HOST-SUFFIX,yangofellowship.com,Proxy
-HOST-SUFFIX,yangzhi.app,Proxy
 HOST-SUFFIX,yangzhi.org,Proxy
 HOST-SUFFIX,yantaqu.com,Proxy
 HOST-SUFFIX,yaohubaba.com,Proxy
@@ -29038,8 +29040,6 @@ HOST-SUFFIX,zert.ch,Proxy
 HOST-SUFFIX,zettai-ero.com,Proxy
 HOST-SUFFIX,zeutch.com,Proxy
 HOST-SUFFIX,zfreet.com,Proxy
-HOST-SUFFIX,zftksc.cdn-settings.appsflyersdk.com,Proxy
-HOST-SUFFIX,zftksc.launches.appsflyersdk.com,Proxy
 HOST-SUFFIX,zgsddh.com,Proxy
 HOST-SUFFIX,zgzcjj.net,Proxy
 HOST-SUFFIX,zh99.net,Proxy

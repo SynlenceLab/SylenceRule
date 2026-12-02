@@ -1,6 +1,6 @@
-iflix-images.akamaized.net
-iflix.com
-vv.video.qq.com
++.iflix-images.akamaized.net
++.iflix.com
++.vv.video.qq.com
++.wetv.vip
++.wetvinfo.com
 wetv.qq.com
-wetv.vip
-wetvinfo.com

@@ -5,8 +5,7 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN-SUFFIX: 4
-# USER-AGENT: 2
-# TOTAL: 6
+# TOTAL: 4
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - '+.tidal-cms.s3.amazonaws.com'

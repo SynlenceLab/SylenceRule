@@ -1,3 +1,5 @@
++.dl.playstation.net
++.egdownload.fastly-edge.com
 akamai.cdn.steampipe.steamcontent.com
 alibaba.cdn.steampipe.steamcontent.com
 ares.secure.dyn.riotcdn.net
@@ -425,7 +427,6 @@ cdn-ws.content.steamchina.com
 cloudflare.epicgamescdn.com
 content.cdp.bethesda.net
 dl.delivery.mp.microsoft.com
-dl.playstation.net
 dl.steam.clngaa.com
 download.cdp.bethesda.net
 download.epicgames.com
@@ -434,7 +435,6 @@ download3.epicgames.com
 download4.epicgames.com
 dyn.riotcdn.net
 edge.steam-dns.top.comcast.net
-egdownload.fastly-edge.com
 epicgames-download1-1251447533.file.myqcloud.com
 epicgames-download1.akamaized.net
 eu.cdn.blizzard.com

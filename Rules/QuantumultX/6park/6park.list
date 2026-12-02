@@ -3,17 +3,13 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# HOST-SUFFIX: 11
-# TOTAL: 11
+# HOST-SUFFIX: 7
+# TOTAL: 7
 # SOURCES: dlc, fork
 HOST-SUFFIX,6park.com,6park
-HOST-SUFFIX,6park.com,6park,6park
 HOST-SUFFIX,6parkbbs.com,6park
-HOST-SUFFIX,6parkbbs.com,6park,6park
 HOST-SUFFIX,6parknews.com,6park
-HOST-SUFFIX,6parknews.com,6park,6park
 HOST-SUFFIX,cool18.com,6park
-HOST-SUFFIX,cool18.com,6park,6park
 HOST-SUFFIX,parkvv.com,6park
 HOST-SUFFIX,popo8.com,6park
 HOST-SUFFIX,xwbo.com,6park

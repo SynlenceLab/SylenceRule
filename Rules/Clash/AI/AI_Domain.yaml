@@ -4,12 +4,8 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN: 48
-# DOMAIN-KEYWORD: 7
 # DOMAIN-SUFFIX: 120
-# DOMAIN-WILDCARD: 3
-# IP-CIDR: 1
-# IP-CIDR6: 1
-# TOTAL: 180
+# TOTAL: 168
 # SOURCES: acl4ssr, ddgksf2013, fmz200, iab0x00
 payload:
   - 'ai.google.dev'

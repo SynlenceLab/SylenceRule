@@ -55,7 +55,7 @@ domain_keyword_set:
   - dualstack.ichnaea-web-
   - netflixdnstest
 domain_wildcard_set:
-  - "*.netflixdnstest*.com"
+  - "netflixdnstest*.com"
 ip_cidr_set:
   - 103.87.204.0/22
   - 107.23.255.0/26

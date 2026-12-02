@@ -1,2 +1,0 @@
-appsec-mobile.meituan.com
-file.myqcloud.com

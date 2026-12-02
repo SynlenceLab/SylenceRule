@@ -1,3 +1,3 @@
-faceit-cdn.net
-faceit.com
-fce.gg
++.faceit-cdn.net
++.faceit.com
++.fce.gg

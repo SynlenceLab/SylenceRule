@@ -5,10 +5,8 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN: 6
-# DOMAIN-KEYWORD: 3
 # DOMAIN-SUFFIX: 60
-# IP-CIDR: 12
-# TOTAL: 81
+# TOTAL: 66
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - 'a4e8s8k3.map2.ssl.hwcdn.net'

@@ -186,8 +186,8 @@ HOST-KEYWORD,museai,AI
 HOST-KEYWORD,openai,AI
 HOST-KEYWORD,openaiapi,AI
 HOST-KEYWORD,openaicom,AI
-HOST-WILDCARD,*.*mask*.apple-dns.net,AI
-HOST-WILDCARD,*.*mask*.icloud.com,AI
-HOST-WILDCARD,*.*siri*.apple.com,AI
+HOST-WILDCARD,*mask*.apple-dns.net,AI
+HOST-WILDCARD,*mask*.icloud.com,AI
+HOST-WILDCARD,*siri*.apple.com,AI
 IP-CIDR,160.79.104.0/21,AI
 IP6-CIDR,2607:6bc0::/32,AI

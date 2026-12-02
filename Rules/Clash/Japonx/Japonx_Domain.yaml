@@ -3,9 +3,8 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN-KEYWORD: 2
 # DOMAIN-SUFFIX: 12
-# TOTAL: 14
+# TOTAL: 12
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - '+.japonx.com'

@@ -3,8 +3,6 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-10-27
-# IP-CIDR: 1
-# IP-CIDR6: 1
-# TOTAL: 2
+# TOTAL: 0
 # SOURCES: fork
-payload:
+payload: []

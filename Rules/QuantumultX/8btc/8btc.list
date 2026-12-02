@@ -3,16 +3,11 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# HOST-SUFFIX: 10
-# TOTAL: 10
+# HOST-SUFFIX: 5
+# TOTAL: 5
 # SOURCES: dlc, fork, lmfirefly
 HOST-SUFFIX,8btc.com,8btc
-HOST-SUFFIX,8btc.com,8btc,8btc
 HOST-SUFFIX,bystack.com,8btc
-HOST-SUFFIX,bystack.com,8btc,8btc
 HOST-SUFFIX,chainnode.com,8btc
-HOST-SUFFIX,chainnode.com,8btc,8btc
 HOST-SUFFIX,matpool.com,8btc
-HOST-SUFFIX,matpool.com,8btc,8btc
 HOST-SUFFIX,matpool.net,8btc
-HOST-SUFFIX,matpool.net,8btc,8btc

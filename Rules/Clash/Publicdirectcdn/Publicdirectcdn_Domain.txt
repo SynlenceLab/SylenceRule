@@ -1,5 +1,5 @@
-baomitu.com
-bootcss.com
-jiasule.com
-staticfile.org
-upaiyun.com
++.baomitu.com
++.bootcss.com
++.jiasule.com
++.staticfile.org
++.upaiyun.com

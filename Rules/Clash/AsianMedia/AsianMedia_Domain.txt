@@ -1,9 +1,12 @@
++.api.mgtv.com
++.iq.com
++.wetv.vip
++.wetvinfo.com
 akmcdnoversea-tw.inter.iqiyi.com
 akmcdnoversea-tw.inter.ptqy.gitv.tv
 api.biliapi.com
 api.biliapi.net
 api.bilibili.com
-api.mgtv.com
 app.biliapi.com
 app.biliapi.net
 app.bilibili.com
@@ -14,10 +17,7 @@ grpc.biliapi.net
 intl-rcd.iqiyi.com
 intl-subscription.iqiyi.com
 intl.iqiyi.com
-iq.com
 m.bilibili.com
 mobileso.bz.mgtv.com
 upos-hz-mirrorakam.akamaized.net
-wetv.vip
-wetvinfo.com
 www.bilibili.com

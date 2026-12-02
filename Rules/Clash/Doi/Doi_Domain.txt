@@ -1,2 +1,2 @@
-doi.info
-doi.org
++.doi.info
++.doi.org

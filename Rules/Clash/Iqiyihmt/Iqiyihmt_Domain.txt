@@ -1,2 +1,2 @@
++.iq.com
 cache.video.iqiyi.com
-iq.com

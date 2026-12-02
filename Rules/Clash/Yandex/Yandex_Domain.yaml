@@ -6,9 +6,7 @@
 # UPSTREAM: 2026-12-02
 # DOMAIN: 3
 # DOMAIN-SUFFIX: 120
-# IP-CIDR: 16
-# IP-CIDR6: 2
-# TOTAL: 141
+# TOTAL: 123
 # SOURCES: dlc, fork
 payload:
   - 'kp-config-smart-tv.akamaized.net'

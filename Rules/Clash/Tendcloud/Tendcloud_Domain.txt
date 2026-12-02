@@ -1,4 +1,4 @@
-cpatrk.net
-talkingdata.com
-talkinggame.com
-tendcloud.com
++.cpatrk.net
++.talkingdata.com
++.talkinggame.com
++.tendcloud.com

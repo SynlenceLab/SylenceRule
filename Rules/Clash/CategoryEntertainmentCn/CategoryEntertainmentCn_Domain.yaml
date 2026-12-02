@@ -5,8 +5,7 @@
 # UPSTREAM: 2026-12-02
 # DOMAIN: 12
 # DOMAIN-SUFFIX: 876
-# URL-REGEX: 1
-# TOTAL: 889
+# TOTAL: 888
 # SOURCES: dlc
 payload:
   - 'ads3-normal-hl.zijieapi.com'

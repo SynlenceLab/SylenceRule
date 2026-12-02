@@ -4,11 +4,8 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/e6/2a/cbe62afe-8cc1-107e-cd5b-d3f77caf6210/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN-KEYWORD: 2
 # DOMAIN-SUFFIX: 548
-# IP-ASN: 1
-# IP-CIDR: 33
-# TOTAL: 584
+# TOTAL: 548
 # SOURCES: acl4ssr, dlc, fork
 payload:
   - '+.aboutfacebook.com'

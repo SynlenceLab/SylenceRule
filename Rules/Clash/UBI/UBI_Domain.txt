@@ -1,9 +1,10 @@
-ubi.com
++.ubi.com
++.ubisoft.com
++.ubisoftconnect.com
++.uplay.com
 ubisoft-orbit-savegames.s3.amazonaws.com
 ubisoft-uplay-savegames.s3.amazonaws.com
-ubisoft.com
 ubisoft.siteintercept.qualtrics.com
-ubisoftconnect.com
 ubistatic1-a.akamaihd.net
 ubistatic10-a.akamaihd.net
 ubistatic11-a.akamaihd.net
@@ -28,4 +29,3 @@ ubistatic6-a.akamaihd.net
 ubistatic7-a.akamaihd.net
 ubistatic8-a.akamaihd.net
 ubistatic9-a.akamaihd.net
-uplay.com

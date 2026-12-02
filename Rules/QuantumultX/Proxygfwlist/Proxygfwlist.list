@@ -3,10 +3,9 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# HOST-SUFFIX: 4398
-# TOTAL: 4398
+# HOST-SUFFIX: 4390
+# TOTAL: 4390
 # SOURCES: acl4ssr
-HOST-SUFFIX,*2.bahamut.com.tw,Proxygfwlist
 HOST-SUFFIX,000webhost.com,Proxygfwlist
 HOST-SUFFIX,0rz.tw,Proxygfwlist
 HOST-SUFFIX,1-apple.com.tw,Proxygfwlist
@@ -501,7 +500,6 @@ HOST-SUFFIX,borgenmagazine.com,Proxygfwlist
 HOST-SUFFIX,botanwang.com,Proxygfwlist
 HOST-SUFFIX,bowenpress.com,Proxygfwlist
 HOST-SUFFIX,boxpn.com,Proxygfwlist
-HOST-SUFFIX,boxun*.azurewebsites.net,Proxygfwlist
 HOST-SUFFIX,boxun.com,Proxygfwlist
 HOST-SUFFIX,boxun.tv,Proxygfwlist
 HOST-SUFFIX,boylove.cc,Proxygfwlist
@@ -622,8 +620,6 @@ HOST-SUFFIX,cdbook.org,Proxygfwlist
 HOST-SUFFIX,cdef.org,Proxygfwlist
 HOST-SUFFIX,cdig.info,Proxygfwlist
 HOST-SUFFIX,cdjp.org,Proxygfwlist
-HOST-SUFFIX,cdn*.i-scmp.com,Proxygfwlist
-HOST-SUFFIX,cdn*.search.xxx,Proxygfwlist
 HOST-SUFFIX,cdn-images.mailchimp.com,Proxygfwlist
 HOST-SUFFIX,cdn-telegram.org,Proxygfwlist
 HOST-SUFFIX,cdn.arstechnica.net,Proxygfwlist
@@ -1208,7 +1204,6 @@ HOST-SUFFIX,fb.com,Proxygfwlist
 HOST-SUFFIX,fb.me,Proxygfwlist
 HOST-SUFFIX,fb.watch,Proxygfwlist
 HOST-SUFFIX,fbaddins.com,Proxygfwlist
-HOST-SUFFIX,fbcdn*.akamaihd.net,Proxygfwlist
 HOST-SUFFIX,fbcdn.net,Proxygfwlist
 HOST-SUFFIX,fbsbx.com,Proxygfwlist
 HOST-SUFFIX,fbworkmail.com,Proxygfwlist
@@ -1938,7 +1933,6 @@ HOST-SUFFIX,huhamhire.com,Proxygfwlist
 HOST-SUFFIX,huhangfei.com,Proxygfwlist
 HOST-SUFFIX,hulu.com,Proxygfwlist
 HOST-SUFFIX,huluim.com,Proxygfwlist
-HOST-SUFFIX,hum*.uchicago.edu,Proxygfwlist
 HOST-SUFFIX,humanparty.me,Proxygfwlist
 HOST-SUFFIX,humanrightspressawards.org,Proxygfwlist
 HOST-SUFFIX,hung-ya.com,Proxygfwlist
@@ -2006,7 +2000,6 @@ HOST-SUFFIX,imagevenue.com,Proxygfwlist
 HOST-SUFFIX,imagezilla.net,Proxygfwlist
 HOST-SUFFIX,imago-images.com,Proxygfwlist
 HOST-SUFFIX,imb.org,Proxygfwlist
-HOST-SUFFIX,img*.picturedip.com,Proxygfwlist
 HOST-SUFFIX,img.dlsite.jp,Proxygfwlist
 HOST-SUFFIX,img.ly,Proxygfwlist
 HOST-SUFFIX,img.picgo.net,Proxygfwlist
@@ -3389,7 +3382,6 @@ HOST-SUFFIX,springboardplatform.com,Proxygfwlist
 HOST-SUFFIX,springwood.me,Proxygfwlist
 HOST-SUFFIX,sproutcore.com,Proxygfwlist
 HOST-SUFFIX,squirrelvpn.com,Proxygfwlist
-HOST-SUFFIX,ss*.4sqi.net,Proxygfwlist
 HOST-SUFFIX,ss-link.com,Proxygfwlist
 HOST-SUFFIX,ssglobal.co,Proxygfwlist
 HOST-SUFFIX,ssl.webpack.de,Proxygfwlist

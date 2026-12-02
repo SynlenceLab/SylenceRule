@@ -5,8 +5,7 @@
 # UPSTREAM: 2026-12-02
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 28
-# URL-REGEX: 1
-# TOTAL: 30
+# TOTAL: 29
 # SOURCES: dlc, fork
 payload:
   - 'd2anahhhmp1ffz.cloudfront.net'

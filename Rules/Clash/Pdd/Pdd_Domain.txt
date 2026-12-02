@@ -1,2 +1,2 @@
-pinduoduo.com
-yangkeduo.com
++.pinduoduo.com
++.yangkeduo.com

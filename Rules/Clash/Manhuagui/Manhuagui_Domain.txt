@@ -1,2 +1,2 @@
-manhuagui.com
-mhgui.com
++.manhuagui.com
++.mhgui.com

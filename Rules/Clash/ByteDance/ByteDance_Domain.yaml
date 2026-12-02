@@ -5,12 +5,8 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN: 8
-# DOMAIN-KEYWORD: 1
 # DOMAIN-SUFFIX: 1061
-# IP-CIDR: 1
-# PROCESS-NAME: 1
-# USER-AGENT: 1
-# TOTAL: 1073
+# TOTAL: 1069
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - 'bytedance.map.fastly.net'

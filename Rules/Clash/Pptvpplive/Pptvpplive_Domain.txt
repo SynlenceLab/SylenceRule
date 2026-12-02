@@ -1,2 +1,2 @@
-pplive.com
-pptv.com
++.pplive.com
++.pptv.com

@@ -492,7 +492,7 @@ domain_suffix_set:
   - nissan
   - nissay
   - nl
-  - no
+  - "no"
   - nokia
   - norton
   - nowtv

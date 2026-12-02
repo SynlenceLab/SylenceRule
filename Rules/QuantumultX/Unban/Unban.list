@@ -3,10 +3,9 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# HOST-SUFFIX: 52
-# TOTAL: 52
+# HOST-SUFFIX: 51
+# TOTAL: 51
 # SOURCES: acl4ssr
-HOST-SUFFIX,*.tokenplus.app,Unban
 HOST-SUFFIX,adservice.google.com,Unban
 HOST-SUFFIX,c.pki.goog,Unban
 HOST-SUFFIX,cdn-china.ampproject.org,Unban

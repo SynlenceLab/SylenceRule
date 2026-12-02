@@ -3,9 +3,9 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN: 5
+# DOMAIN: 98
 # DOMAIN-KEYWORD: 22
-# DOMAIN-SUFFIX: 29193
+# DOMAIN-SUFFIX: 29100
 # IP-CIDR: 96
 # IP-CIDR6: 4
 # USER-AGENT: 8
@@ -13,11 +13,104 @@
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 no_resolve: true
 domain_set:
+  - 1password.drift.click
+  - a4e8s8k3.map2.ssl.hwcdn.net
+  - adobeereg.com
+  - agb9r0ad.qllfkl.com
+  - angle.com.tw
+  - api-p.videomarket.jp
+  - bbs.boingboing.net
+  - beck-online.beck.de
+  - blizzard.nefficient.co.kr
   - board.zash.run.place
+  - bybit.ada.support
+  - cbsi.live.ott.irdeto.com
+  - cbsplaylistserver.aws.syncbak.com
+  - cbsservice.aws.syncbak.com
+  - cdn-spotify-experiments.conductrics.com
+  - cdn.js7k.com
+  - cisco.evergage.com
+  - courses.myecnu.org
+  - crl.versign.net
+  - databank.worldbank.org
+  - datarouter.apps.netherrealm.com
+  - deutschewelle.h-cdn.com
+  - dl.begellhouse.com
+  - elib.maruzen.co.jp
+  - f3b7q2p3.ssl.hwcdn.net
+  - faronics.kayako.com
+  - firstsearch.oclc.org
+  - github-api.arkoselabs.com
+  - gitlab-assets.oss-cn-hongkong.aliyuncs.com
+  - gog-cdn-lumen.secure2.footprint.net
+  - hb4bbbbb.pmhcjk.com
+  - holoxx.f5.si
+  - hpstore.corpmerchandise.com
+  - http-intake.logs.us5.datadoghq.com
+  - hub.slarker.me
+  - i.jeded.com
+  - imperial.insendi.com
   - ip-scan.adspower.net
   - ipv4.ping0.cc
   - ipv6.ping0.cc
+  - licdn.cn.cdn20.com
+  - link.theplatform.com
+  - live-patreon-marketing.pantheonsite.io
+  - medone-education.thieme.com
+  - muse.jhu.edu
+  - nbbb1bb7.pmhcjk.com
+  - ntp-c.colorado.edu
+  - ntp.time.nl
+  - ntp0.ntp-servers.net
+  - ntp1.ntp-servers.net
+  - ntp1.time.nl
+  - ntp2.ntp-servers.net
+  - ntp2.time.nl
+  - ntp3.ntp-servers.net
+  - ntp4.ntp-servers.net
+  - ntp5.ntp-servers.net
+  - ntp6.ntp-servers.net
+  - ntp7.ntp-servers.net
+  - ntppool1.time.nl
+  - ntppool2.time.nl
+  - ood.opsource.net
+  - p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
+  - public-us-pingsx.api.clonoth.com
+  - q676790b.pmhcjk.com
+  - roovza-launches.appsflyersdk.com
+  - roovza.inapps.appsflyersdk.com
+  - roovza.launches.appsflyersdk.com
+  - roovza.skadsdk.appsflyersdk.com
+  - rss.4040940.xyz
+  - rss.datuan.dev
+  - rss.littlebaby.life
+  - rss.owo.nz
+  - rss.wudifeixue.com
+  - rsshub.asailor.org
+  - rsshub.email-once.com
+  - rsshub.henry.wang
+  - rsshub.isrss.com
+  - rsshub.ktachibana.party
+  - rsshub.pseudoyu.com
+  - rsshub.rss.tips
+  - rsshub.rssforever.com
+  - rsshub.umzzz.com
+  - rsshub.woodland.cafe
+  - rsshub2.asailor.org
+  - straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
+  - ubisoft.siteintercept.qualtrics.com
+  - ut1-time.colorado.edu
+  - utcnist.colorado.edu
+  - utcnist2.colorado.edu
+  - utcnist3.colorado.edu
+  - vsmarketplacebadge.apphb.com
+  - widgets.stripst.com
+  - wrds-www.wharton.upenn.edu
+  - ws.audioscrobbler.com
   - yacd.haishan.me
+  - yangzhi.app
+  - zftksc.cdn-settings.appsflyersdk.com
+  - zftksc.launches.appsflyersdk.com
 domain_suffix_set:
   - 000webhost.com
   - 01.org
@@ -222,7 +315,6 @@ domain_suffix_set:
   - 1password.com
   - 1password.community
   - 1password.dev
-  - 1password.drift.click
   - 1password.eu
   - 1password.io
   - 1passwordservices.com
@@ -706,7 +798,6 @@ domain_suffix_set:
   - a0pple.net
   - a1av.xyz
   - a2z.com
-  - a4e8s8k3.map2.ssl.hwcdn.net
   - a5.com.ru
   - a7sex.com
   - aa77kk.com
@@ -993,7 +1084,6 @@ domain_suffix_set:
   - adobedc.net
   - adobedemo.com
   - adobedtm.com
-  - adobeereg.com
   - adobeexchange.com
   - adobeexperienceawards.com
   - adobegov.com
@@ -1133,7 +1223,6 @@ domain_suffix_set:
   - afriboyz.com
   - aga-expo.com
   - agag.tw
-  - agb9r0ad.qllfkl.com
   - agdbank.com
   - age.tv
   - agedm.app
@@ -1884,7 +1973,6 @@ domain_suffix_set:
   - angelbeats.jp
   - angelfire.com
   - angelweb.jp
-  - angle.com.tw
   - angola.org
   - angulardart.org
   - angularjs.org
@@ -2006,7 +2094,6 @@ domain_suffix_set:
   - apexlegends.com
   - apexprint.com.hk
   - api-extractor.com
-  - api-p.videomarket.jp
   - api.ai
   - api.amplitude.com
   - api.mixpanel.com
@@ -3255,7 +3342,6 @@ domain_suffix_set:
   - bbqm1.xyz
   - bbr.ru
   - bbs-tw.com
-  - bbs.boingboing.net
   - bbs.kimy.com.tw
   - bbs.qmzdd.com
   - bbs.tuitui.info
@@ -3579,7 +3665,6 @@ domain_suffix_set:
   - beautyescortsamsterdam.com
   - bebepremium3.com.bo
   - bebo.com
-  - beck-online.beck.de
   - becomeindex.com
   - beddit.tv
   - bedstegratisporno.com
@@ -4030,7 +4115,6 @@ domain_suffix_set:
   - blip.tv
   - blizzak-juken.jp
   - blizzard.com
-  - blizzard.nefficient.co.kr
   - blizzardgearstore.com
   - blockcast.it
   - blockchain.com
@@ -5087,7 +5171,6 @@ domain_suffix_set:
   - bybdc6.com
   - bybeatsdre.com
   - bybit-global.com
-  - bybit.ada.support
   - bybit.biz
   - bybit.cloud
   - bybit.com
@@ -5438,7 +5521,6 @@ domain_suffix_set:
   - cbsaavideo.com
   - cbscorporation.com
   - cbsi.com
-  - cbsi.live.ott.irdeto.com
   - cbsi.video
   - cbsiam.com
   - cbsig.net
@@ -5447,9 +5529,7 @@ domain_suffix_set:
   - cbsistatic.com
   - cbsivideo.com
   - cbsnews.com
-  - cbsplaylistserver.aws.syncbak.com
   - cbspressexpress.com
-  - cbsservice.aws.syncbak.com
   - cbssports.com
   - cbsstatic.com
   - cbssvideo.com
@@ -5498,14 +5578,12 @@ domain_suffix_set:
   - cdmatech.com
   - cdn-apple.com
   - cdn-cookieyes.com
-  - cdn-spotify-experiments.conductrics.com
   - cdn-telegram.org
   - cdn-terapeak.com
   - cdn-tinkoff.ru
   - cdn-vk.net
   - cdn-vk.ru
   - cdn.angruo.com
-  - cdn.js7k.com
   - cdn.segment.com
   - cdn77.com
   - cdn77.org
@@ -5915,7 +5993,6 @@ domain_suffix_set:
   - cisco-returns.com
   - cisco-warrantyfinder.com
   - cisco.com
-  - cisco.evergage.com
   - cisco.mobi
   - ciscoccservice.com
   - ciscoconnectcloud.com
@@ -6437,7 +6514,6 @@ domain_suffix_set:
   - coursera.community
   - coursera.help
   - coursera.org
-  - courses.myecnu.org
   - covenantswatch.org.tw
   - coverartarchive.org
   - covid19-rx.org
@@ -6508,7 +6584,6 @@ domain_suffix_set:
   - critiquebrainz.org
   - crittercism.com
   - crixet.com
-  - crl.versign.net
   - crmdynint-gcc.com
   - crmdynint.com
   - crocoblock.com
@@ -6818,13 +6893,11 @@ domain_suffix_set:
   - data.com
   - data18.com
   - databank.ru
-  - databank.worldbank.org
   - datacloudmy.com
   - dataframeworks.com
   - datalabour.com
   - dataliberation.org
   - datalore.io
-  - datarouter.apps.netherrealm.com
   - datasheets360.com
   - datawav.club
   - date2night.xyz
@@ -7203,7 +7276,6 @@ domain_suffix_set:
   - deutsche-welle.de
   - deutschebank.ru
   - deutschepornos-kostenlos.net
-  - deutschewelle.h-cdn.com
   - deutschsex.com
   - dev-guardianapis.com
   - dev-my.com
@@ -7527,7 +7599,6 @@ domain_suffix_set:
   - dkrecttv.com
   - dl-iphone.com
   - dl-laby.jp
-  - dl.begellhouse.com
   - dlaf.jp
   - dlap001.xyz
   - dlap301.com
@@ -8422,7 +8493,6 @@ domain_suffix_set:
   - elevenlabsusercontent.com
   - elgaronline.com
   - elgoog.im
-  - elib.maruzen.co.jp
   - elifesciences.org
   - eligens.cl
   - eligens.com.br
@@ -8912,7 +8982,6 @@ domain_suffix_set:
   - f1.com
   - f1tv.com
   - f2pool.com
-  - f3b7q2p3.ssl.hwcdn.net
   - f5pf.com
   - f6.dev
   - f6.ru
@@ -9345,7 +9414,6 @@ domain_suffix_set:
   - faronics.com.au
   - faronics.com.sg
   - faronics.eu
-  - faronics.kayako.com
   - faronics.tech
   - faronicslabs.com
   - faronicswise.co.uk
@@ -9695,7 +9763,6 @@ domain_suffix_set:
   - firstpost.com
   - firstprivatebank.com.mm
   - firstrade.com
-  - firstsearch.oclc.org
   - fish.audio
   - fishmpegs.com
   - fitbit.com
@@ -10916,7 +10983,6 @@ domain_suffix_set:
   - gitbooks.io
   - gitgud.io
   - githack.com
-  - github-api.arkoselabs.com
   - github.ai
   - github.blog
   - github.career
@@ -10937,7 +11003,6 @@ domain_suffix_set:
   - githubsupport.com
   - githubuniverse.com
   - githubusercontent.com
-  - gitlab-assets.oss-cn-hongkong.aliyuncs.com
   - gitlab-static.net
   - gitlab.com
   - gitlab.io
@@ -11098,7 +11163,6 @@ domain_suffix_set:
   - gofucker.com
   - gofuckmenow.com
   - gofundme.com
-  - gog-cdn-lumen.secure2.footprint.net
   - gog-services.com
   - gog-statics.com
   - gog.com
@@ -11851,7 +11915,6 @@ domain_suffix_set:
   - haydaygame.com
   - hayu.com
   - hayya.ae
-  - hb4bbbbb.pmhcjk.com
   - hbabit.com
   - hbfile.net
   - hbg.com
@@ -12402,7 +12465,6 @@ domain_suffix_set:
   - holloporn.com
   - hollyrandall.com
   - hololens.com
-  - holoxx.f5.si
   - holymountaincn.com
   - holyspiritspeaks.org
   - home-made-porn-movies.com
@@ -12689,7 +12751,6 @@ domain_suffix_set:
   - hpstore-china.com
   - hpstore-emea.com
   - hpstore.com
-  - hpstore.corpmerchandise.com
   - hpstorethailand.com
   - hpsupport.com
   - hpsuresupply.com
@@ -12799,7 +12860,6 @@ domain_suffix_set:
   - htlvbooks.com
   - html5rocks.com
   - htnewbooks.com
-  - http-intake.logs.us5.datadoghq.com
   - httpfacebook.com
   - https443.net
   - https443.org
@@ -12836,7 +12896,6 @@ domain_suffix_set:
   - huaxin80.com
   - huaxinvip.top
   - huayuworld.org
-  - hub.slarker.me
   - hubblephone.com
   - hudatoriq.web.id
   - hudson.org
@@ -12971,7 +13030,6 @@ domain_suffix_set:
   - i-o-u.info
   - i-part.com.tw
   - i-scmp.com
-  - i.jeded.com
   - i.org
   - i1.hk
   - i234.me
@@ -13462,7 +13520,6 @@ domain_suffix_set:
   - imoviestage.com
   - impact.org.au
   - impactdesignhub.com
-  - imperial.insendi.com
   - imperialbusiness.school
   - imperiodefamosas.com
   - impermium.com
@@ -15415,7 +15472,6 @@ domain_suffix_set:
   - libsolutions.domains
   - libsolutions.net
   - libsyn.com
-  - licdn.cn.cdn20.com
   - licdn.com
   - licensebuttons.net
   - licenseparser.com
@@ -15490,7 +15546,6 @@ domain_suffix_set:
   - lingvodics.com
   - link-o-rama.com
   - link.com
-  - link.theplatform.com
   - link2galleries.com
   - link69.com
   - linkedin.at
@@ -15543,7 +15598,6 @@ domain_suffix_set:
   - liujianshu.com
   - liuxiaobo.net
   - liuxiaotong.com
-  - live-patreon-marketing.pantheonsite.io
   - live-video.net
   - live.com
   - live.com.au
@@ -16371,7 +16425,6 @@ domain_suffix_set:
   - medium.com
   - medium.systems
   - mediumquality.ru
-  - medone-education.thieme.com
   - medow.ru
   - medrxiv.org
   - meee.com.tw
@@ -17563,7 +17616,6 @@ domain_suffix_set:
   - muscdn.com
   - musclegirlflix.com
   - muse.ai
-  - muse.jhu.edu
   - mushroomtrack.com
   - mushymush.tv
   - musicade.net
@@ -17947,7 +17999,6 @@ domain_suffix_set:
   - naweeklytimes.com
   - naydex.net
   - nbabot.net
-  - nbbb1bb7.pmhcjk.com
   - nbc.co
   - nbc.com
   - nbcnews.com
@@ -18693,7 +18744,6 @@ domain_suffix_set:
   - nthlink.com
   - ntl.fyi
   - ntnews.com.au
-  - ntp-c.colorado.edu
   - ntp-os01.ocn.ad.jp
   - ntp-tk01.ocn.ad.jp
   - ntp-tk02.ocn.ad.jp
@@ -18708,37 +18758,24 @@ domain_suffix_set:
   - ntp.ripe.net
   - ntp.se
   - ntp.t.ring.gr.jp
-  - ntp.time.nl
   - ntp.tohoku.ac.jp
   - ntp.tut.ac.jp
   - ntp.ufe.cz
-  - ntp0.ntp-servers.net
   - ntp0.ring.gr.jp
   - ntp1.jst.mfeed.ad.jp
-  - ntp1.ntp-servers.net
   - ntp1.plala.or.jp
   - ntp1.ring.gr.jp
-  - ntp1.time.nl
   - ntp1.tohoku.ac.jp
   - ntp1.v6.mfeed.ad.jp
   - ntp1.wakwak.com
   - ntp2.jst.mfeed.ad.jp
-  - ntp2.ntp-servers.net
   - ntp2.plala.or.jp
   - ntp2.ring.gr.jp
-  - ntp2.time.nl
   - ntp2.tohoku.ac.jp
   - ntp2.v6.mfeed.ad.jp
   - ntp2.wakwak.com
   - ntp3.jst.mfeed.ad.jp
-  - ntp3.ntp-servers.net
   - ntp3.v6.mfeed.ad.jp
-  - ntp4.ntp-servers.net
-  - ntp5.ntp-servers.net
-  - ntp6.ntp-servers.net
-  - ntp7.ntp-servers.net
-  - ntppool1.time.nl
-  - ntppool2.time.nl
   - ntrfun.com
   - ntten-mg.buzz
   - ntu.edu.tw
@@ -19203,7 +19240,6 @@ domain_suffix_set:
   - ontrac.com
   - onxxxtube.com
   - onxxxvideo.com
-  - ood.opsource.net
   - oojj.de
   - ooni.io
   - ooni.org
@@ -19458,7 +19494,6 @@ domain_suffix_set:
   - ozvoice.org
   - ozxw.com
   - ozyoyo.com
-  - p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
   - pa9pal.com
   - paaypal.com
   - pachosting.com
@@ -20905,7 +20940,6 @@ domain_suffix_set:
   - pubg.com
   - public-sex-porn.com
   - public-trust.com
-  - public-us-pingsx.api.clonoth.com
   - publicagentxxx.com
   - publicpornvideo.com
   - publicsexhub.com
@@ -21001,7 +21035,6 @@ domain_suffix_set:
   - q10.jp
   - q13.com
   - q13fox.com
-  - q676790b.pmhcjk.com
   - qanote.com
   - qatarescortsvip.com
   - qattdh.cc
@@ -21685,10 +21718,6 @@ domain_suffix_set:
   - roodo.com
   - root-signing.ch
   - rootsigning.com
-  - roovza-launches.appsflyersdk.com
-  - roovza.inapps.appsflyersdk.com
-  - roovza.launches.appsflyersdk.com
-  - roovza.skadsdk.appsflyersdk.com
   - rosbank-auto.ru
   - rosbank-capital.ru
   - rosbank-credit.com
@@ -21740,23 +21769,7 @@ domain_suffix_set:
   - rshb.ru
   - rsk.co
   - rspao.com
-  - rss.4040940.xyz
-  - rss.datuan.dev
-  - rss.littlebaby.life
-  - rss.owo.nz
-  - rss.wudifeixue.com
   - rsshub.app
-  - rsshub.asailor.org
-  - rsshub.email-once.com
-  - rsshub.henry.wang
-  - rsshub.isrss.com
-  - rsshub.ktachibana.party
-  - rsshub.pseudoyu.com
-  - rsshub.rss.tips
-  - rsshub.rssforever.com
-  - rsshub.umzzz.com
-  - rsshub.woodland.cafe
-  - rsshub2.asailor.org
   - rssing.com
   - rssmeme.com
   - rstatic.net
@@ -23698,7 +23711,6 @@ domain_suffix_set:
   - straightouttasomewhere.com
   - straightpornstuds.com
   - straitstimes.com
-  - straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
   - straitsx.com
   - stranabg.com
   - straplessdildo.com
@@ -25512,7 +25524,6 @@ domain_suffix_set:
   - uberproxy.net
   - ubi.com
   - ubisoft.com
-  - ubisoft.siteintercept.qualtrics.com
   - ubisoftconnect.com
   - ublock.org
   - ubncloud.com
@@ -25783,10 +25794,6 @@ domain_suffix_set:
   - usus.cc
   - usvimosquito.com
   - usvimosquitoproject.com
-  - ut1-time.colorado.edu
-  - utcnist.colorado.edu
-  - utcnist2.colorado.edu
-  - utcnist3.colorado.edu
   - utdstc.com
   - utopianpal.com
   - uu-gg.com
@@ -26851,7 +26858,6 @@ domain_suffix_set:
   - vsemrabota.ru
   - vsex.in
   - vsezoo.com
-  - vsmarketplacebadge.apphb.com
   - vsphere.com
   - vsphere.net
   - vtb-direct.com
@@ -27253,7 +27259,6 @@ domain_suffix_set:
   - widberri.ru
   - widberris.ru
   - widevine.com
-  - widgets.stripst.com
   - wieldberris.ru
   - wife-home-videos.com
   - wifehomeporn.com
@@ -27551,14 +27556,12 @@ domain_suffix_set:
   - wpvip.com
   - wqyd.org
   - wrchina.org
-  - wrds-www.wharton.upenn.edu
   - wrenchead.com
   - wretch.cc
   - write.as
   - writesonic.com
   - ws-blau.com
   - ws-tcg.com
-  - ws.audioscrobbler.com
   - wsimg.com
   - wsj.com
   - wsj.jobs
@@ -28530,7 +28533,6 @@ domain_suffix_set:
   - yango.taxi
   - yango.tech
   - yangofellowship.com
-  - yangzhi.app
   - yangzhi.org
   - yantaqu.com
   - yaohubaba.com
@@ -29041,8 +29043,6 @@ domain_suffix_set:
   - zettai-ero.com
   - zeutch.com
   - zfreet.com
-  - zftksc.cdn-settings.appsflyersdk.com
-  - zftksc.launches.appsflyersdk.com
   - zgsddh.com
   - zgzcjj.net
   - zh99.net

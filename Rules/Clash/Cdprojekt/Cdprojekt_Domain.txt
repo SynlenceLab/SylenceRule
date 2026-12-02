@@ -1,7 +1,7 @@
-cdpred.services
-cdprojekt.com
-cdprojekt.red
-cdprojektred.com
-cyberpunk.net
-playgwent.com
-thewitcher.com
++.cdpred.services
++.cdprojekt.com
++.cdprojekt.red
++.cdprojektred.com
++.cyberpunk.net
++.playgwent.com
++.thewitcher.com

@@ -1,2 +1,2 @@
-ping.sx
++.ping.sx
 public-us-pingsx.api.clonoth.com

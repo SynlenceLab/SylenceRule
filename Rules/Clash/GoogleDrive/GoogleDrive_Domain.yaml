@@ -5,9 +5,7 @@
 # UPSTREAM: 2026-10-27
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 4
-# PROCESS-NAME: 1
-# USER-AGENT: 3
-# TOTAL: 9
+# TOTAL: 5
 # SOURCES: fork
 payload:
   - 'www.googleapis.com'

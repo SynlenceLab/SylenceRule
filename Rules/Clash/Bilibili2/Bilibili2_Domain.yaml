@@ -4,8 +4,7 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN-SUFFIX: 3
-# URL-REGEX: 1
-# TOTAL: 4
+# TOTAL: 3
 # SOURCES: dlc
 payload:
   - '+.bili2.cc'

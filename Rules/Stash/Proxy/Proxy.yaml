@@ -3,20 +3,113 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN: 5
+# DOMAIN: 98
 # DOMAIN-KEYWORD: 22
-# DOMAIN-SUFFIX: 29193
+# DOMAIN-SUFFIX: 29100
 # IP-CIDR: 96
 # IP-CIDR6: 4
 # USER-AGENT: 8
 # TOTAL: 29328
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 payload:
+  - DOMAIN,1password.drift.click
+  - DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
+  - DOMAIN,adobeereg.com
+  - DOMAIN,agb9r0ad.qllfkl.com
+  - DOMAIN,angle.com.tw
+  - DOMAIN,api-p.videomarket.jp
+  - DOMAIN,bbs.boingboing.net
+  - DOMAIN,beck-online.beck.de
+  - DOMAIN,blizzard.nefficient.co.kr
   - DOMAIN,board.zash.run.place
+  - DOMAIN,bybit.ada.support
+  - DOMAIN,cbsi.live.ott.irdeto.com
+  - DOMAIN,cbsplaylistserver.aws.syncbak.com
+  - DOMAIN,cbsservice.aws.syncbak.com
+  - DOMAIN,cdn-spotify-experiments.conductrics.com
+  - DOMAIN,cdn.js7k.com
+  - DOMAIN,cisco.evergage.com
+  - DOMAIN,courses.myecnu.org
+  - DOMAIN,crl.versign.net
+  - DOMAIN,databank.worldbank.org
+  - DOMAIN,datarouter.apps.netherrealm.com
+  - DOMAIN,deutschewelle.h-cdn.com
+  - DOMAIN,dl.begellhouse.com
+  - DOMAIN,elib.maruzen.co.jp
+  - DOMAIN,f3b7q2p3.ssl.hwcdn.net
+  - DOMAIN,faronics.kayako.com
+  - DOMAIN,firstsearch.oclc.org
+  - DOMAIN,github-api.arkoselabs.com
+  - DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com
+  - DOMAIN,gog-cdn-lumen.secure2.footprint.net
+  - DOMAIN,hb4bbbbb.pmhcjk.com
+  - DOMAIN,holoxx.f5.si
+  - DOMAIN,hpstore.corpmerchandise.com
+  - DOMAIN,http-intake.logs.us5.datadoghq.com
+  - DOMAIN,hub.slarker.me
+  - DOMAIN,i.jeded.com
+  - DOMAIN,imperial.insendi.com
   - DOMAIN,ip-scan.adspower.net
   - DOMAIN,ipv4.ping0.cc
   - DOMAIN,ipv6.ping0.cc
+  - DOMAIN,licdn.cn.cdn20.com
+  - DOMAIN,link.theplatform.com
+  - DOMAIN,live-patreon-marketing.pantheonsite.io
+  - DOMAIN,medone-education.thieme.com
+  - DOMAIN,muse.jhu.edu
+  - DOMAIN,nbbb1bb7.pmhcjk.com
+  - DOMAIN,ntp-c.colorado.edu
+  - DOMAIN,ntp.time.nl
+  - DOMAIN,ntp0.ntp-servers.net
+  - DOMAIN,ntp1.ntp-servers.net
+  - DOMAIN,ntp1.time.nl
+  - DOMAIN,ntp2.ntp-servers.net
+  - DOMAIN,ntp2.time.nl
+  - DOMAIN,ntp3.ntp-servers.net
+  - DOMAIN,ntp4.ntp-servers.net
+  - DOMAIN,ntp5.ntp-servers.net
+  - DOMAIN,ntp6.ntp-servers.net
+  - DOMAIN,ntp7.ntp-servers.net
+  - DOMAIN,ntppool1.time.nl
+  - DOMAIN,ntppool2.time.nl
+  - DOMAIN,ood.opsource.net
+  - DOMAIN,p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
+  - DOMAIN,public-us-pingsx.api.clonoth.com
+  - DOMAIN,q676790b.pmhcjk.com
+  - DOMAIN,roovza-launches.appsflyersdk.com
+  - DOMAIN,roovza.inapps.appsflyersdk.com
+  - DOMAIN,roovza.launches.appsflyersdk.com
+  - DOMAIN,roovza.skadsdk.appsflyersdk.com
+  - DOMAIN,rss.4040940.xyz
+  - DOMAIN,rss.datuan.dev
+  - DOMAIN,rss.littlebaby.life
+  - DOMAIN,rss.owo.nz
+  - DOMAIN,rss.wudifeixue.com
+  - DOMAIN,rsshub.asailor.org
+  - DOMAIN,rsshub.email-once.com
+  - DOMAIN,rsshub.henry.wang
+  - DOMAIN,rsshub.isrss.com
+  - DOMAIN,rsshub.ktachibana.party
+  - DOMAIN,rsshub.pseudoyu.com
+  - DOMAIN,rsshub.rss.tips
+  - DOMAIN,rsshub.rssforever.com
+  - DOMAIN,rsshub.umzzz.com
+  - DOMAIN,rsshub.woodland.cafe
+  - DOMAIN,rsshub2.asailor.org
+  - DOMAIN,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
+  - DOMAIN,ubisoft.siteintercept.qualtrics.com
+  - DOMAIN,ut1-time.colorado.edu
+  - DOMAIN,utcnist.colorado.edu
+  - DOMAIN,utcnist2.colorado.edu
+  - DOMAIN,utcnist3.colorado.edu
+  - DOMAIN,vsmarketplacebadge.apphb.com
+  - DOMAIN,widgets.stripst.com
+  - DOMAIN,wrds-www.wharton.upenn.edu
+  - DOMAIN,ws.audioscrobbler.com
   - DOMAIN,yacd.haishan.me
+  - DOMAIN,yangzhi.app
+  - DOMAIN,zftksc.cdn-settings.appsflyersdk.com
+  - DOMAIN,zftksc.launches.appsflyersdk.com
   - DOMAIN-SUFFIX,000webhost.com
   - DOMAIN-SUFFIX,01.org
   - DOMAIN-SUFFIX,02weqj32.com
@@ -220,7 +313,6 @@ payload:
   - DOMAIN-SUFFIX,1password.com
   - DOMAIN-SUFFIX,1password.community
   - DOMAIN-SUFFIX,1password.dev
-  - DOMAIN-SUFFIX,1password.drift.click
   - DOMAIN-SUFFIX,1password.eu
   - DOMAIN-SUFFIX,1password.io
   - DOMAIN-SUFFIX,1passwordservices.com
@@ -704,7 +796,6 @@ payload:
   - DOMAIN-SUFFIX,a0pple.net
   - DOMAIN-SUFFIX,a1av.xyz
   - DOMAIN-SUFFIX,a2z.com
-  - DOMAIN-SUFFIX,a4e8s8k3.map2.ssl.hwcdn.net
   - DOMAIN-SUFFIX,a5.com.ru
   - DOMAIN-SUFFIX,a7sex.com
   - DOMAIN-SUFFIX,aa77kk.com
@@ -991,7 +1082,6 @@ payload:
   - DOMAIN-SUFFIX,adobedc.net
   - DOMAIN-SUFFIX,adobedemo.com
   - DOMAIN-SUFFIX,adobedtm.com
-  - DOMAIN-SUFFIX,adobeereg.com
   - DOMAIN-SUFFIX,adobeexchange.com
   - DOMAIN-SUFFIX,adobeexperienceawards.com
   - DOMAIN-SUFFIX,adobegov.com
@@ -1131,7 +1221,6 @@ payload:
   - DOMAIN-SUFFIX,afriboyz.com
   - DOMAIN-SUFFIX,aga-expo.com
   - DOMAIN-SUFFIX,agag.tw
-  - DOMAIN-SUFFIX,agb9r0ad.qllfkl.com
   - DOMAIN-SUFFIX,agdbank.com
   - DOMAIN-SUFFIX,age.tv
   - DOMAIN-SUFFIX,agedm.app
@@ -1882,7 +1971,6 @@ payload:
   - DOMAIN-SUFFIX,angelbeats.jp
   - DOMAIN-SUFFIX,angelfire.com
   - DOMAIN-SUFFIX,angelweb.jp
-  - DOMAIN-SUFFIX,angle.com.tw
   - DOMAIN-SUFFIX,angola.org
   - DOMAIN-SUFFIX,angulardart.org
   - DOMAIN-SUFFIX,angularjs.org
@@ -2004,7 +2092,6 @@ payload:
   - DOMAIN-SUFFIX,apexlegends.com
   - DOMAIN-SUFFIX,apexprint.com.hk
   - DOMAIN-SUFFIX,api-extractor.com
-  - DOMAIN-SUFFIX,api-p.videomarket.jp
   - DOMAIN-SUFFIX,api.ai
   - DOMAIN-SUFFIX,api.amplitude.com
   - DOMAIN-SUFFIX,api.mixpanel.com
@@ -3253,7 +3340,6 @@ payload:
   - DOMAIN-SUFFIX,bbqm1.xyz
   - DOMAIN-SUFFIX,bbr.ru
   - DOMAIN-SUFFIX,bbs-tw.com
-  - DOMAIN-SUFFIX,bbs.boingboing.net
   - DOMAIN-SUFFIX,bbs.kimy.com.tw
   - DOMAIN-SUFFIX,bbs.qmzdd.com
   - DOMAIN-SUFFIX,bbs.tuitui.info
@@ -3577,7 +3663,6 @@ payload:
   - DOMAIN-SUFFIX,beautyescortsamsterdam.com
   - DOMAIN-SUFFIX,bebepremium3.com.bo
   - DOMAIN-SUFFIX,bebo.com
-  - DOMAIN-SUFFIX,beck-online.beck.de
   - DOMAIN-SUFFIX,becomeindex.com
   - DOMAIN-SUFFIX,beddit.tv
   - DOMAIN-SUFFIX,bedstegratisporno.com
@@ -4028,7 +4113,6 @@ payload:
   - DOMAIN-SUFFIX,blip.tv
   - DOMAIN-SUFFIX,blizzak-juken.jp
   - DOMAIN-SUFFIX,blizzard.com
-  - DOMAIN-SUFFIX,blizzard.nefficient.co.kr
   - DOMAIN-SUFFIX,blizzardgearstore.com
   - DOMAIN-SUFFIX,blockcast.it
   - DOMAIN-SUFFIX,blockchain.com
@@ -5085,7 +5169,6 @@ payload:
   - DOMAIN-SUFFIX,bybdc6.com
   - DOMAIN-SUFFIX,bybeatsdre.com
   - DOMAIN-SUFFIX,bybit-global.com
-  - DOMAIN-SUFFIX,bybit.ada.support
   - DOMAIN-SUFFIX,bybit.biz
   - DOMAIN-SUFFIX,bybit.cloud
   - DOMAIN-SUFFIX,bybit.com
@@ -5436,7 +5519,6 @@ payload:
   - DOMAIN-SUFFIX,cbsaavideo.com
   - DOMAIN-SUFFIX,cbscorporation.com
   - DOMAIN-SUFFIX,cbsi.com
-  - DOMAIN-SUFFIX,cbsi.live.ott.irdeto.com
   - DOMAIN-SUFFIX,cbsi.video
   - DOMAIN-SUFFIX,cbsiam.com
   - DOMAIN-SUFFIX,cbsig.net
@@ -5445,9 +5527,7 @@ payload:
   - DOMAIN-SUFFIX,cbsistatic.com
   - DOMAIN-SUFFIX,cbsivideo.com
   - DOMAIN-SUFFIX,cbsnews.com
-  - DOMAIN-SUFFIX,cbsplaylistserver.aws.syncbak.com
   - DOMAIN-SUFFIX,cbspressexpress.com
-  - DOMAIN-SUFFIX,cbsservice.aws.syncbak.com
   - DOMAIN-SUFFIX,cbssports.com
   - DOMAIN-SUFFIX,cbsstatic.com
   - DOMAIN-SUFFIX,cbssvideo.com
@@ -5496,14 +5576,12 @@ payload:
   - DOMAIN-SUFFIX,cdmatech.com
   - DOMAIN-SUFFIX,cdn-apple.com
   - DOMAIN-SUFFIX,cdn-cookieyes.com
-  - DOMAIN-SUFFIX,cdn-spotify-experiments.conductrics.com
   - DOMAIN-SUFFIX,cdn-telegram.org
   - DOMAIN-SUFFIX,cdn-terapeak.com
   - DOMAIN-SUFFIX,cdn-tinkoff.ru
   - DOMAIN-SUFFIX,cdn-vk.net
   - DOMAIN-SUFFIX,cdn-vk.ru
   - DOMAIN-SUFFIX,cdn.angruo.com
-  - DOMAIN-SUFFIX,cdn.js7k.com
   - DOMAIN-SUFFIX,cdn.segment.com
   - DOMAIN-SUFFIX,cdn77.com
   - DOMAIN-SUFFIX,cdn77.org
@@ -5913,7 +5991,6 @@ payload:
   - DOMAIN-SUFFIX,cisco-returns.com
   - DOMAIN-SUFFIX,cisco-warrantyfinder.com
   - DOMAIN-SUFFIX,cisco.com
-  - DOMAIN-SUFFIX,cisco.evergage.com
   - DOMAIN-SUFFIX,cisco.mobi
   - DOMAIN-SUFFIX,ciscoccservice.com
   - DOMAIN-SUFFIX,ciscoconnectcloud.com
@@ -6435,7 +6512,6 @@ payload:
   - DOMAIN-SUFFIX,coursera.community
   - DOMAIN-SUFFIX,coursera.help
   - DOMAIN-SUFFIX,coursera.org
-  - DOMAIN-SUFFIX,courses.myecnu.org
   - DOMAIN-SUFFIX,covenantswatch.org.tw
   - DOMAIN-SUFFIX,coverartarchive.org
   - DOMAIN-SUFFIX,covid19-rx.org
@@ -6506,7 +6582,6 @@ payload:
   - DOMAIN-SUFFIX,critiquebrainz.org
   - DOMAIN-SUFFIX,crittercism.com
   - DOMAIN-SUFFIX,crixet.com
-  - DOMAIN-SUFFIX,crl.versign.net
   - DOMAIN-SUFFIX,crmdynint-gcc.com
   - DOMAIN-SUFFIX,crmdynint.com
   - DOMAIN-SUFFIX,crocoblock.com
@@ -6816,13 +6891,11 @@ payload:
   - DOMAIN-SUFFIX,data.com
   - DOMAIN-SUFFIX,data18.com
   - DOMAIN-SUFFIX,databank.ru
-  - DOMAIN-SUFFIX,databank.worldbank.org
   - DOMAIN-SUFFIX,datacloudmy.com
   - DOMAIN-SUFFIX,dataframeworks.com
   - DOMAIN-SUFFIX,datalabour.com
   - DOMAIN-SUFFIX,dataliberation.org
   - DOMAIN-SUFFIX,datalore.io
-  - DOMAIN-SUFFIX,datarouter.apps.netherrealm.com
   - DOMAIN-SUFFIX,datasheets360.com
   - DOMAIN-SUFFIX,datawav.club
   - DOMAIN-SUFFIX,date2night.xyz
@@ -7201,7 +7274,6 @@ payload:
   - DOMAIN-SUFFIX,deutsche-welle.de
   - DOMAIN-SUFFIX,deutschebank.ru
   - DOMAIN-SUFFIX,deutschepornos-kostenlos.net
-  - DOMAIN-SUFFIX,deutschewelle.h-cdn.com
   - DOMAIN-SUFFIX,deutschsex.com
   - DOMAIN-SUFFIX,dev-guardianapis.com
   - DOMAIN-SUFFIX,dev-my.com
@@ -7525,7 +7597,6 @@ payload:
   - DOMAIN-SUFFIX,dkrecttv.com
   - DOMAIN-SUFFIX,dl-iphone.com
   - DOMAIN-SUFFIX,dl-laby.jp
-  - DOMAIN-SUFFIX,dl.begellhouse.com
   - DOMAIN-SUFFIX,dlaf.jp
   - DOMAIN-SUFFIX,dlap001.xyz
   - DOMAIN-SUFFIX,dlap301.com
@@ -8420,7 +8491,6 @@ payload:
   - DOMAIN-SUFFIX,elevenlabsusercontent.com
   - DOMAIN-SUFFIX,elgaronline.com
   - DOMAIN-SUFFIX,elgoog.im
-  - DOMAIN-SUFFIX,elib.maruzen.co.jp
   - DOMAIN-SUFFIX,elifesciences.org
   - DOMAIN-SUFFIX,eligens.cl
   - DOMAIN-SUFFIX,eligens.com.br
@@ -8910,7 +8980,6 @@ payload:
   - DOMAIN-SUFFIX,f1.com
   - DOMAIN-SUFFIX,f1tv.com
   - DOMAIN-SUFFIX,f2pool.com
-  - DOMAIN-SUFFIX,f3b7q2p3.ssl.hwcdn.net
   - DOMAIN-SUFFIX,f5pf.com
   - DOMAIN-SUFFIX,f6.dev
   - DOMAIN-SUFFIX,f6.ru
@@ -9343,7 +9412,6 @@ payload:
   - DOMAIN-SUFFIX,faronics.com.au
   - DOMAIN-SUFFIX,faronics.com.sg
   - DOMAIN-SUFFIX,faronics.eu
-  - DOMAIN-SUFFIX,faronics.kayako.com
   - DOMAIN-SUFFIX,faronics.tech
   - DOMAIN-SUFFIX,faronicslabs.com
   - DOMAIN-SUFFIX,faronicswise.co.uk
@@ -9693,7 +9761,6 @@ payload:
   - DOMAIN-SUFFIX,firstpost.com
   - DOMAIN-SUFFIX,firstprivatebank.com.mm
   - DOMAIN-SUFFIX,firstrade.com
-  - DOMAIN-SUFFIX,firstsearch.oclc.org
   - DOMAIN-SUFFIX,fish.audio
   - DOMAIN-SUFFIX,fishmpegs.com
   - DOMAIN-SUFFIX,fitbit.com
@@ -10914,7 +10981,6 @@ payload:
   - DOMAIN-SUFFIX,gitbooks.io
   - DOMAIN-SUFFIX,gitgud.io
   - DOMAIN-SUFFIX,githack.com
-  - DOMAIN-SUFFIX,github-api.arkoselabs.com
   - DOMAIN-SUFFIX,github.ai
   - DOMAIN-SUFFIX,github.blog
   - DOMAIN-SUFFIX,github.career
@@ -10935,7 +11001,6 @@ payload:
   - DOMAIN-SUFFIX,githubsupport.com
   - DOMAIN-SUFFIX,githubuniverse.com
   - DOMAIN-SUFFIX,githubusercontent.com
-  - DOMAIN-SUFFIX,gitlab-assets.oss-cn-hongkong.aliyuncs.com
   - DOMAIN-SUFFIX,gitlab-static.net
   - DOMAIN-SUFFIX,gitlab.com
   - DOMAIN-SUFFIX,gitlab.io
@@ -11096,7 +11161,6 @@ payload:
   - DOMAIN-SUFFIX,gofucker.com
   - DOMAIN-SUFFIX,gofuckmenow.com
   - DOMAIN-SUFFIX,gofundme.com
-  - DOMAIN-SUFFIX,gog-cdn-lumen.secure2.footprint.net
   - DOMAIN-SUFFIX,gog-services.com
   - DOMAIN-SUFFIX,gog-statics.com
   - DOMAIN-SUFFIX,gog.com
@@ -11849,7 +11913,6 @@ payload:
   - DOMAIN-SUFFIX,haydaygame.com
   - DOMAIN-SUFFIX,hayu.com
   - DOMAIN-SUFFIX,hayya.ae
-  - DOMAIN-SUFFIX,hb4bbbbb.pmhcjk.com
   - DOMAIN-SUFFIX,hbabit.com
   - DOMAIN-SUFFIX,hbfile.net
   - DOMAIN-SUFFIX,hbg.com
@@ -12400,7 +12463,6 @@ payload:
   - DOMAIN-SUFFIX,holloporn.com
   - DOMAIN-SUFFIX,hollyrandall.com
   - DOMAIN-SUFFIX,hololens.com
-  - DOMAIN-SUFFIX,holoxx.f5.si
   - DOMAIN-SUFFIX,holymountaincn.com
   - DOMAIN-SUFFIX,holyspiritspeaks.org
   - DOMAIN-SUFFIX,home-made-porn-movies.com
@@ -12687,7 +12749,6 @@ payload:
   - DOMAIN-SUFFIX,hpstore-china.com
   - DOMAIN-SUFFIX,hpstore-emea.com
   - DOMAIN-SUFFIX,hpstore.com
-  - DOMAIN-SUFFIX,hpstore.corpmerchandise.com
   - DOMAIN-SUFFIX,hpstorethailand.com
   - DOMAIN-SUFFIX,hpsupport.com
   - DOMAIN-SUFFIX,hpsuresupply.com
@@ -12797,7 +12858,6 @@ payload:
   - DOMAIN-SUFFIX,htlvbooks.com
   - DOMAIN-SUFFIX,html5rocks.com
   - DOMAIN-SUFFIX,htnewbooks.com
-  - DOMAIN-SUFFIX,http-intake.logs.us5.datadoghq.com
   - DOMAIN-SUFFIX,httpfacebook.com
   - DOMAIN-SUFFIX,https443.net
   - DOMAIN-SUFFIX,https443.org
@@ -12834,7 +12894,6 @@ payload:
   - DOMAIN-SUFFIX,huaxin80.com
   - DOMAIN-SUFFIX,huaxinvip.top
   - DOMAIN-SUFFIX,huayuworld.org
-  - DOMAIN-SUFFIX,hub.slarker.me
   - DOMAIN-SUFFIX,hubblephone.com
   - DOMAIN-SUFFIX,hudatoriq.web.id
   - DOMAIN-SUFFIX,hudson.org
@@ -12969,7 +13028,6 @@ payload:
   - DOMAIN-SUFFIX,i-o-u.info
   - DOMAIN-SUFFIX,i-part.com.tw
   - DOMAIN-SUFFIX,i-scmp.com
-  - DOMAIN-SUFFIX,i.jeded.com
   - DOMAIN-SUFFIX,i.org
   - DOMAIN-SUFFIX,i1.hk
   - DOMAIN-SUFFIX,i234.me
@@ -13460,7 +13518,6 @@ payload:
   - DOMAIN-SUFFIX,imoviestage.com
   - DOMAIN-SUFFIX,impact.org.au
   - DOMAIN-SUFFIX,impactdesignhub.com
-  - DOMAIN-SUFFIX,imperial.insendi.com
   - DOMAIN-SUFFIX,imperialbusiness.school
   - DOMAIN-SUFFIX,imperiodefamosas.com
   - DOMAIN-SUFFIX,impermium.com
@@ -15413,7 +15470,6 @@ payload:
   - DOMAIN-SUFFIX,libsolutions.domains
   - DOMAIN-SUFFIX,libsolutions.net
   - DOMAIN-SUFFIX,libsyn.com
-  - DOMAIN-SUFFIX,licdn.cn.cdn20.com
   - DOMAIN-SUFFIX,licdn.com
   - DOMAIN-SUFFIX,licensebuttons.net
   - DOMAIN-SUFFIX,licenseparser.com
@@ -15488,7 +15544,6 @@ payload:
   - DOMAIN-SUFFIX,lingvodics.com
   - DOMAIN-SUFFIX,link-o-rama.com
   - DOMAIN-SUFFIX,link.com
-  - DOMAIN-SUFFIX,link.theplatform.com
   - DOMAIN-SUFFIX,link2galleries.com
   - DOMAIN-SUFFIX,link69.com
   - DOMAIN-SUFFIX,linkedin.at
@@ -15541,7 +15596,6 @@ payload:
   - DOMAIN-SUFFIX,liujianshu.com
   - DOMAIN-SUFFIX,liuxiaobo.net
   - DOMAIN-SUFFIX,liuxiaotong.com
-  - DOMAIN-SUFFIX,live-patreon-marketing.pantheonsite.io
   - DOMAIN-SUFFIX,live-video.net
   - DOMAIN-SUFFIX,live.com
   - DOMAIN-SUFFIX,live.com.au
@@ -16369,7 +16423,6 @@ payload:
   - DOMAIN-SUFFIX,medium.com
   - DOMAIN-SUFFIX,medium.systems
   - DOMAIN-SUFFIX,mediumquality.ru
-  - DOMAIN-SUFFIX,medone-education.thieme.com
   - DOMAIN-SUFFIX,medow.ru
   - DOMAIN-SUFFIX,medrxiv.org
   - DOMAIN-SUFFIX,meee.com.tw
@@ -17561,7 +17614,6 @@ payload:
   - DOMAIN-SUFFIX,muscdn.com
   - DOMAIN-SUFFIX,musclegirlflix.com
   - DOMAIN-SUFFIX,muse.ai
-  - DOMAIN-SUFFIX,muse.jhu.edu
   - DOMAIN-SUFFIX,mushroomtrack.com
   - DOMAIN-SUFFIX,mushymush.tv
   - DOMAIN-SUFFIX,musicade.net
@@ -17945,7 +17997,6 @@ payload:
   - DOMAIN-SUFFIX,naweeklytimes.com
   - DOMAIN-SUFFIX,naydex.net
   - DOMAIN-SUFFIX,nbabot.net
-  - DOMAIN-SUFFIX,nbbb1bb7.pmhcjk.com
   - DOMAIN-SUFFIX,nbc.co
   - DOMAIN-SUFFIX,nbc.com
   - DOMAIN-SUFFIX,nbcnews.com
@@ -18691,7 +18742,6 @@ payload:
   - DOMAIN-SUFFIX,nthlink.com
   - DOMAIN-SUFFIX,ntl.fyi
   - DOMAIN-SUFFIX,ntnews.com.au
-  - DOMAIN-SUFFIX,ntp-c.colorado.edu
   - DOMAIN-SUFFIX,ntp-os01.ocn.ad.jp
   - DOMAIN-SUFFIX,ntp-tk01.ocn.ad.jp
   - DOMAIN-SUFFIX,ntp-tk02.ocn.ad.jp
@@ -18706,37 +18756,24 @@ payload:
   - DOMAIN-SUFFIX,ntp.ripe.net
   - DOMAIN-SUFFIX,ntp.se
   - DOMAIN-SUFFIX,ntp.t.ring.gr.jp
-  - DOMAIN-SUFFIX,ntp.time.nl
   - DOMAIN-SUFFIX,ntp.tohoku.ac.jp
   - DOMAIN-SUFFIX,ntp.tut.ac.jp
   - DOMAIN-SUFFIX,ntp.ufe.cz
-  - DOMAIN-SUFFIX,ntp0.ntp-servers.net
   - DOMAIN-SUFFIX,ntp0.ring.gr.jp
   - DOMAIN-SUFFIX,ntp1.jst.mfeed.ad.jp
-  - DOMAIN-SUFFIX,ntp1.ntp-servers.net
   - DOMAIN-SUFFIX,ntp1.plala.or.jp
   - DOMAIN-SUFFIX,ntp1.ring.gr.jp
-  - DOMAIN-SUFFIX,ntp1.time.nl
   - DOMAIN-SUFFIX,ntp1.tohoku.ac.jp
   - DOMAIN-SUFFIX,ntp1.v6.mfeed.ad.jp
   - DOMAIN-SUFFIX,ntp1.wakwak.com
   - DOMAIN-SUFFIX,ntp2.jst.mfeed.ad.jp
-  - DOMAIN-SUFFIX,ntp2.ntp-servers.net
   - DOMAIN-SUFFIX,ntp2.plala.or.jp
   - DOMAIN-SUFFIX,ntp2.ring.gr.jp
-  - DOMAIN-SUFFIX,ntp2.time.nl
   - DOMAIN-SUFFIX,ntp2.tohoku.ac.jp
   - DOMAIN-SUFFIX,ntp2.v6.mfeed.ad.jp
   - DOMAIN-SUFFIX,ntp2.wakwak.com
   - DOMAIN-SUFFIX,ntp3.jst.mfeed.ad.jp
-  - DOMAIN-SUFFIX,ntp3.ntp-servers.net
   - DOMAIN-SUFFIX,ntp3.v6.mfeed.ad.jp
-  - DOMAIN-SUFFIX,ntp4.ntp-servers.net
-  - DOMAIN-SUFFIX,ntp5.ntp-servers.net
-  - DOMAIN-SUFFIX,ntp6.ntp-servers.net
-  - DOMAIN-SUFFIX,ntp7.ntp-servers.net
-  - DOMAIN-SUFFIX,ntppool1.time.nl
-  - DOMAIN-SUFFIX,ntppool2.time.nl
   - DOMAIN-SUFFIX,ntrfun.com
   - DOMAIN-SUFFIX,ntten-mg.buzz
   - DOMAIN-SUFFIX,ntu.edu.tw
@@ -19201,7 +19238,6 @@ payload:
   - DOMAIN-SUFFIX,ontrac.com
   - DOMAIN-SUFFIX,onxxxtube.com
   - DOMAIN-SUFFIX,onxxxvideo.com
-  - DOMAIN-SUFFIX,ood.opsource.net
   - DOMAIN-SUFFIX,oojj.de
   - DOMAIN-SUFFIX,ooni.io
   - DOMAIN-SUFFIX,ooni.org
@@ -19456,7 +19492,6 @@ payload:
   - DOMAIN-SUFFIX,ozvoice.org
   - DOMAIN-SUFFIX,ozxw.com
   - DOMAIN-SUFFIX,ozyoyo.com
-  - DOMAIN-SUFFIX,p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
   - DOMAIN-SUFFIX,pa9pal.com
   - DOMAIN-SUFFIX,paaypal.com
   - DOMAIN-SUFFIX,pachosting.com
@@ -20903,7 +20938,6 @@ payload:
   - DOMAIN-SUFFIX,pubg.com
   - DOMAIN-SUFFIX,public-sex-porn.com
   - DOMAIN-SUFFIX,public-trust.com
-  - DOMAIN-SUFFIX,public-us-pingsx.api.clonoth.com
   - DOMAIN-SUFFIX,publicagentxxx.com
   - DOMAIN-SUFFIX,publicpornvideo.com
   - DOMAIN-SUFFIX,publicsexhub.com
@@ -20999,7 +21033,6 @@ payload:
   - DOMAIN-SUFFIX,q10.jp
   - DOMAIN-SUFFIX,q13.com
   - DOMAIN-SUFFIX,q13fox.com
-  - DOMAIN-SUFFIX,q676790b.pmhcjk.com
   - DOMAIN-SUFFIX,qanote.com
   - DOMAIN-SUFFIX,qatarescortsvip.com
   - DOMAIN-SUFFIX,qattdh.cc
@@ -21683,10 +21716,6 @@ payload:
   - DOMAIN-SUFFIX,roodo.com
   - DOMAIN-SUFFIX,root-signing.ch
   - DOMAIN-SUFFIX,rootsigning.com
-  - DOMAIN-SUFFIX,roovza-launches.appsflyersdk.com
-  - DOMAIN-SUFFIX,roovza.inapps.appsflyersdk.com
-  - DOMAIN-SUFFIX,roovza.launches.appsflyersdk.com
-  - DOMAIN-SUFFIX,roovza.skadsdk.appsflyersdk.com
   - DOMAIN-SUFFIX,rosbank-auto.ru
   - DOMAIN-SUFFIX,rosbank-capital.ru
   - DOMAIN-SUFFIX,rosbank-credit.com
@@ -21738,23 +21767,7 @@ payload:
   - DOMAIN-SUFFIX,rshb.ru
   - DOMAIN-SUFFIX,rsk.co
   - DOMAIN-SUFFIX,rspao.com
-  - DOMAIN-SUFFIX,rss.4040940.xyz
-  - DOMAIN-SUFFIX,rss.datuan.dev
-  - DOMAIN-SUFFIX,rss.littlebaby.life
-  - DOMAIN-SUFFIX,rss.owo.nz
-  - DOMAIN-SUFFIX,rss.wudifeixue.com
   - DOMAIN-SUFFIX,rsshub.app
-  - DOMAIN-SUFFIX,rsshub.asailor.org
-  - DOMAIN-SUFFIX,rsshub.email-once.com
-  - DOMAIN-SUFFIX,rsshub.henry.wang
-  - DOMAIN-SUFFIX,rsshub.isrss.com
-  - DOMAIN-SUFFIX,rsshub.ktachibana.party
-  - DOMAIN-SUFFIX,rsshub.pseudoyu.com
-  - DOMAIN-SUFFIX,rsshub.rss.tips
-  - DOMAIN-SUFFIX,rsshub.rssforever.com
-  - DOMAIN-SUFFIX,rsshub.umzzz.com
-  - DOMAIN-SUFFIX,rsshub.woodland.cafe
-  - DOMAIN-SUFFIX,rsshub2.asailor.org
   - DOMAIN-SUFFIX,rssing.com
   - DOMAIN-SUFFIX,rssmeme.com
   - DOMAIN-SUFFIX,rstatic.net
@@ -23696,7 +23709,6 @@ payload:
   - DOMAIN-SUFFIX,straightouttasomewhere.com
   - DOMAIN-SUFFIX,straightpornstuds.com
   - DOMAIN-SUFFIX,straitstimes.com
-  - DOMAIN-SUFFIX,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
   - DOMAIN-SUFFIX,straitsx.com
   - DOMAIN-SUFFIX,stranabg.com
   - DOMAIN-SUFFIX,straplessdildo.com
@@ -25510,7 +25522,6 @@ payload:
   - DOMAIN-SUFFIX,uberproxy.net
   - DOMAIN-SUFFIX,ubi.com
   - DOMAIN-SUFFIX,ubisoft.com
-  - DOMAIN-SUFFIX,ubisoft.siteintercept.qualtrics.com
   - DOMAIN-SUFFIX,ubisoftconnect.com
   - DOMAIN-SUFFIX,ublock.org
   - DOMAIN-SUFFIX,ubncloud.com
@@ -25781,10 +25792,6 @@ payload:
   - DOMAIN-SUFFIX,usus.cc
   - DOMAIN-SUFFIX,usvimosquito.com
   - DOMAIN-SUFFIX,usvimosquitoproject.com
-  - DOMAIN-SUFFIX,ut1-time.colorado.edu
-  - DOMAIN-SUFFIX,utcnist.colorado.edu
-  - DOMAIN-SUFFIX,utcnist2.colorado.edu
-  - DOMAIN-SUFFIX,utcnist3.colorado.edu
   - DOMAIN-SUFFIX,utdstc.com
   - DOMAIN-SUFFIX,utopianpal.com
   - DOMAIN-SUFFIX,uu-gg.com
@@ -26849,7 +26856,6 @@ payload:
   - DOMAIN-SUFFIX,vsemrabota.ru
   - DOMAIN-SUFFIX,vsex.in
   - DOMAIN-SUFFIX,vsezoo.com
-  - DOMAIN-SUFFIX,vsmarketplacebadge.apphb.com
   - DOMAIN-SUFFIX,vsphere.com
   - DOMAIN-SUFFIX,vsphere.net
   - DOMAIN-SUFFIX,vtb-direct.com
@@ -27251,7 +27257,6 @@ payload:
   - DOMAIN-SUFFIX,widberri.ru
   - DOMAIN-SUFFIX,widberris.ru
   - DOMAIN-SUFFIX,widevine.com
-  - DOMAIN-SUFFIX,widgets.stripst.com
   - DOMAIN-SUFFIX,wieldberris.ru
   - DOMAIN-SUFFIX,wife-home-videos.com
   - DOMAIN-SUFFIX,wifehomeporn.com
@@ -27549,14 +27554,12 @@ payload:
   - DOMAIN-SUFFIX,wpvip.com
   - DOMAIN-SUFFIX,wqyd.org
   - DOMAIN-SUFFIX,wrchina.org
-  - DOMAIN-SUFFIX,wrds-www.wharton.upenn.edu
   - DOMAIN-SUFFIX,wrenchead.com
   - DOMAIN-SUFFIX,wretch.cc
   - DOMAIN-SUFFIX,write.as
   - DOMAIN-SUFFIX,writesonic.com
   - DOMAIN-SUFFIX,ws-blau.com
   - DOMAIN-SUFFIX,ws-tcg.com
-  - DOMAIN-SUFFIX,ws.audioscrobbler.com
   - DOMAIN-SUFFIX,wsimg.com
   - DOMAIN-SUFFIX,wsj.com
   - DOMAIN-SUFFIX,wsj.jobs
@@ -28528,7 +28531,6 @@ payload:
   - DOMAIN-SUFFIX,yango.taxi
   - DOMAIN-SUFFIX,yango.tech
   - DOMAIN-SUFFIX,yangofellowship.com
-  - DOMAIN-SUFFIX,yangzhi.app
   - DOMAIN-SUFFIX,yangzhi.org
   - DOMAIN-SUFFIX,yantaqu.com
   - DOMAIN-SUFFIX,yaohubaba.com
@@ -29039,8 +29041,6 @@ payload:
   - DOMAIN-SUFFIX,zettai-ero.com
   - DOMAIN-SUFFIX,zeutch.com
   - DOMAIN-SUFFIX,zfreet.com
-  - DOMAIN-SUFFIX,zftksc.cdn-settings.appsflyersdk.com
-  - DOMAIN-SUFFIX,zftksc.launches.appsflyersdk.com
   - DOMAIN-SUFFIX,zgsddh.com
   - DOMAIN-SUFFIX,zgzcjj.net
   - DOMAIN-SUFFIX,zh99.net

@@ -4,18 +4,14 @@
 # ICON: https://www.google.com/s2/favicons?domain_url=2k.com&sz=128
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN-SUFFIX: 11
-# TOTAL: 11
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
 # SOURCES: dlc, fork
 payload:
   - DOMAIN-SUFFIX,2k.com
-  - DOMAIN-SUFFIX,2k.com,2kgames
   - DOMAIN-SUFFIX,2kcoretech.online
-  - DOMAIN-SUFFIX,2kcoretech.online,2kgames
   - DOMAIN-SUFFIX,2kct.onl
   - DOMAIN-SUFFIX,2kgames.com
-  - DOMAIN-SUFFIX,2kgames.com,2kgames
   - DOMAIN-SUFFIX,2ksports.com
   - DOMAIN-SUFFIX,2kweb.online
   - DOMAIN-SUFFIX,take2games.com
-  - DOMAIN-SUFFIX,take2games.com,2kgames

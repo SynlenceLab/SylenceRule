@@ -4,10 +4,8 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-10-27
 # DOMAIN: 19
-# DOMAIN-KEYWORD: 1
 # DOMAIN-SUFFIX: 4
-# IP-CIDR: 7
-# TOTAL: 31
+# TOTAL: 23
 # SOURCES: fork
 payload:
   - 'akmcdnoversea-tw.inter.iqiyi.com'

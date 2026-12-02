@@ -1,10 +1,9 @@
 {
-  "version": 5,
+  "version": 1,
   "rules": [
     {
       "domain_suffix": [
-        "4paradigm.com",
-        "4paradigm.com,4paradigm"
+        "4paradigm.com"
       ]
     }
   ]

@@ -3,9 +3,8 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN-KEYWORD: 1
 # DOMAIN-SUFFIX: 10
-# TOTAL: 11
+# TOTAL: 10
 # SOURCES: acl4ssr, fork
 payload:
   - '+.biggggg.com'

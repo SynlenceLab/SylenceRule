@@ -4,51 +4,29 @@
 # ICON: https://www.google.com/s2/favicons?domain_url=178.com&sz=128
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN-SUFFIX: 44
-# TOTAL: 44
+# DOMAIN-SUFFIX: 22
+# TOTAL: 22
 # SOURCES: fork, lmfirefly
 payload:
   - '+.178.com'
-  - '+.178.com,178'
   - '+.178.net'
-  - '+.178.net,178'
   - '+.766.com'
-  - '+.766.com,178'
   - '+.766app.com'
-  - '+.766app.com,178'
   - '+.766er.com'
-  - '+.766er.com,178'
   - '+.766test.com'
-  - '+.766test.com,178'
   - '+.a9vg.com'
-  - '+.a9vg.com,178'
   - '+.bigccq.cn'
-  - '+.bigccq.cn,178'
   - '+.bjyueshenzj.com'
-  - '+.bjyueshenzj.com,178'
   - '+.carry6.cn'
-  - '+.carry6.cn,178'
   - '+.carry6.com'
-  - '+.carry6.com,178'
   - '+.carry6.net'
-  - '+.carry6.net,178'
   - '+.dospy.com'
-  - '+.dospy.com,178'
   - '+.nga.cn'
-  - '+.nga.cn,178'
   - '+.nga.wiki'
-  - '+.nga.wiki,178'
   - '+.ngabbs.com'
-  - '+.ngabbs.com,178'
   - '+.ngacn.cc'
-  - '+.ngacn.cc,178'
   - '+.psnine.com'
-  - '+.psnine.com,178'
   - '+.stargame.com'
-  - '+.stargame.com,178'
   - '+.tgbus.com'
-  - '+.tgbus.com,178'
   - '+.tgbusdata.cn'
-  - '+.tgbusdata.cn,178'
   - '+.xyous.com'
-  - '+.xyous.com,178'

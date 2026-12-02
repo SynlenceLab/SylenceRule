@@ -4,8 +4,7 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-10-27
 # DOMAIN: 4
-# IP-CIDR: 84
-# TOTAL: 88
+# TOTAL: 4
 # SOURCES: fork
 payload:
   - 'ap-oversea-tls.agora.io'

@@ -4,11 +4,8 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN: 8
-# DOMAIN-KEYWORD: 3
 # DOMAIN-SUFFIX: 51
-# PROCESS-NAME: 1
-# USER-AGENT: 1
-# TOTAL: 64
+# TOTAL: 59
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - 'lf16-effectcdn.byteeffecttos-g.com'

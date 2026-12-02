@@ -1,2 +1,2 @@
-wynd.network
-wyndlabs.ai
++.wynd.network
++.wyndlabs.ai

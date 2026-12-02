@@ -3,17 +3,12 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN: 2
-# DOMAIN-KEYWORD: 6
-# DOMAIN-SUFFIX: 1558
-# DOMAIN-WILDCARD: 15
-# IP-CIDR: 10
-# IP-CIDR6: 4
-# PROCESS-NAME: 13
-# USER-AGENT: 23
-# TOTAL: 1631
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 1557
+# TOTAL: 1560
 # SOURCES: acl4ssr, dlc, fork, quixoticheart, sukkaw
 payload:
+  - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'
   - 'notary-submissions-prod.s3-accelerate.amazonaws.com'
   - 'notary-submissions-prod.s3.us-west-2.amazonaws.com'
   - '+.100beatscheap.com'
@@ -51,7 +46,6 @@ payload:
   - '+.4beatsbydre.com'
   - '+.5beatsbydre.com'
   - '+.5lml.com'
-  - '+.7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'
   - '+.a0pple.net'
   - '+.aaagradeheadphones.com'
   - '+.aanaan.com'

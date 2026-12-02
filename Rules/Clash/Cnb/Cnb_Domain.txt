@@ -1,2 +1,2 @@
-cnb.cool
-cnb.space
++.cnb.cool
++.cnb.space

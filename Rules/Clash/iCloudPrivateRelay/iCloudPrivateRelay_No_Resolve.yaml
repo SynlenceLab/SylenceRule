@@ -3,16 +3,17 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN: 2
-# DOMAIN-SUFFIX: 6
-# TOTAL: 8
+# DOMAIN: 6
+# DOMAIN-SUFFIX: 3
+# TOTAL: 9
 # SOURCES: dlc, fork, sukkaw
 payload:
+  - DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+  - DOMAIN,canary.mask.apple-dns.net
   - DOMAIN,mask-api.fe.apple-dns.net
+  - DOMAIN,mask-canary.icloud.com
   - DOMAIN,mask-t.apple-dns.net
-  - DOMAIN-SUFFIX,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+  - DOMAIN,mask.apple-dns.net
   - DOMAIN-SUFFIX,mask-api.icloud.com
-  - DOMAIN-SUFFIX,mask-canary.icloud.com
   - DOMAIN-SUFFIX,mask-h2.icloud.com
-  - DOMAIN-SUFFIX,mask.apple-dns.net
   - DOMAIN-SUFFIX,mask.icloud.com

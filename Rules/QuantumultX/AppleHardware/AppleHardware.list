@@ -4,15 +4,16 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/c6/81/62c6814b-4813-12f7-a3c3-b3738f416d1b/AppIcon-1x_U007epad-0-10-0-P3-85-220-0.png/512x512bb.jpg
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# HOST: 2
+# HOST: 3
 # HOST-KEYWORD: 6
-# HOST-SUFFIX: 1558
+# HOST-SUFFIX: 1557
 # HOST-WILDCARD: 15
 # IP-CIDR: 10
 # IP6-CIDR: 4
 # USER-AGENT: 23
 # TOTAL: 1618
 # SOURCES: acl4ssr, dlc, fork, quixoticheart, sukkaw
+HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,AppleHardware
 HOST,notary-submissions-prod.s3-accelerate.amazonaws.com,AppleHardware
 HOST,notary-submissions-prod.s3.us-west-2.amazonaws.com,AppleHardware
 HOST-SUFFIX,100beatscheap.com,AppleHardware
@@ -50,7 +51,6 @@ HOST-SUFFIX,40shopping.com,AppleHardware
 HOST-SUFFIX,4beatsbydre.com,AppleHardware
 HOST-SUFFIX,5beatsbydre.com,AppleHardware
 HOST-SUFFIX,5lml.com,AppleHardware
-HOST-SUFFIX,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,AppleHardware
 HOST-SUFFIX,a0pple.net,AppleHardware
 HOST-SUFFIX,aaagradeheadphones.com,AppleHardware
 HOST-SUFFIX,aanaan.com,AppleHardware
@@ -1579,21 +1579,21 @@ HOST-KEYWORD,buy.itunes.apple.com,AppleHardware
 HOST-KEYWORD,icloud.com.akadns.net,AppleHardware
 HOST-KEYWORD,smp-device,AppleHardware
 HOST-KEYWORD,testflight,AppleHardware
-HOST-WILDCARD,*.*-content.icloud.com.cn,AppleHardware
-HOST-WILDCARD,*.apple.*,AppleHardware
-HOST-WILDCARD,*.apple.com.*,AppleHardware
-HOST-WILDCARD,*.appleworldwidedeveloper.*.net,AppleHardware
-HOST-WILDCARD,*.imac.*,AppleHardware
-HOST-WILDCARD,*.init*.push-apple.com.akadns.net,AppleHardware
-HOST-WILDCARD,*.init*.push.apple.com,AppleHardware
-HOST-WILDCARD,*.ipad.*,AppleHardware
-HOST-WILDCARD,*.ipadair.*,AppleHardware
-HOST-WILDCARD,*.ipadmini.*,AppleHardware
-HOST-WILDCARD,*.iphone.*,AppleHardware
-HOST-WILDCARD,*.ipod.*,AppleHardware
-HOST-WILDCARD,*.macbook.*,AppleHardware
-HOST-WILDCARD,*.macbookair.*,AppleHardware
-HOST-WILDCARD,*.macbookpro.*,AppleHardware
+HOST-WILDCARD,*-content.icloud.com.cn,AppleHardware
+HOST-WILDCARD,apple.*,AppleHardware
+HOST-WILDCARD,apple.com.*,AppleHardware
+HOST-WILDCARD,appleworldwidedeveloper.*.net,AppleHardware
+HOST-WILDCARD,imac.*,AppleHardware
+HOST-WILDCARD,init*.push-apple.com.akadns.net,AppleHardware
+HOST-WILDCARD,init*.push.apple.com,AppleHardware
+HOST-WILDCARD,ipad.*,AppleHardware
+HOST-WILDCARD,ipadair.*,AppleHardware
+HOST-WILDCARD,ipadmini.*,AppleHardware
+HOST-WILDCARD,iphone.*,AppleHardware
+HOST-WILDCARD,ipod.*,AppleHardware
+HOST-WILDCARD,macbook.*,AppleHardware
+HOST-WILDCARD,macbookair.*,AppleHardware
+HOST-WILDCARD,macbookpro.*,AppleHardware
 IP-CIDR,17.0.0.0/8,AppleHardware
 IP-CIDR,63.92.224.0/19,AppleHardware
 IP-CIDR,65.199.22.0/23,AppleHardware

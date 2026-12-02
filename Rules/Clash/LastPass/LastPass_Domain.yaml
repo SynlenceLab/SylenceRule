@@ -4,9 +4,7 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN-SUFFIX: 3
-# PROCESS-NAME: 1
-# USER-AGENT: 1
-# TOTAL: 5
+# TOTAL: 3
 # SOURCES: dlc, fork
 payload:
   - '+.lastpass.com'

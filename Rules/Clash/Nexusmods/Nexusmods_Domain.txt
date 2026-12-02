@@ -1,2 +1,2 @@
-nexus-cdn.com
-nexusmods.com
++.nexus-cdn.com
++.nexusmods.com

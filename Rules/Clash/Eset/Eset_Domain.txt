@@ -1,8 +1,8 @@
-e5.sk
++.e5.sk
++.eset.com
++.eset.eu
++.eset.sk
++.eset.systems
++.esetsoftware.com
 epc-de-agent-proxy.germanywestcentral.cloudapp.azure.com
 eset-prod-ca48648d0ce7cadf.elb.eu-central-1.amazonaws.com
-eset.com
-eset.eu
-eset.sk
-eset.systems
-esetsoftware.com

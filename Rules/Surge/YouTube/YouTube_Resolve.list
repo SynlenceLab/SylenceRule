@@ -192,9 +192,9 @@ DOMAIN-SUFFIX,youtubekids.com
 DOMAIN-SUFFIX,youtubemobilesupport.com
 DOMAIN-SUFFIX,yt.be
 DOMAIN-SUFFIX,ytimg.com
-DOMAIN-WILDCARD,*.youtube.*
-DOMAIN-WILDCARD,*.youtube.*.*
-DOMAIN-WILDCARD,*.youtube.com.*
+DOMAIN-WILDCARD,youtube.*
+DOMAIN-WILDCARD,youtube.*.*
+DOMAIN-WILDCARD,youtube.com.*
 IP-CIDR,172.110.32.0/21
 IP-CIDR,216.73.80.0/20
 IP-CIDR6,2620:120:e000::/40

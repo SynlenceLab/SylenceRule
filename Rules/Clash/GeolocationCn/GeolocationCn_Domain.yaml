@@ -5,8 +5,7 @@
 # UPSTREAM: 2026-12-02
 # DOMAIN: 14
 # DOMAIN-SUFFIX: 8105
-# URL-REGEX: 3
-# TOTAL: 8122
+# TOTAL: 8119
 # SOURCES: dlc
 payload:
   - 'account-cn.alibabacloud.com'

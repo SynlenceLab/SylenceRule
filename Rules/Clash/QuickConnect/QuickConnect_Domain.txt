@@ -1,6 +1,6 @@
++.download.synology.com
++.quickconnect.com
++.quickconnect.to
 account.synology.com
-download.synology.com
 global.quickconnect.cn
-quickconnect.com
-quickconnect.to
 sns.synology.com

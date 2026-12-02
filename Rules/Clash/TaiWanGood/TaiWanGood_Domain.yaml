@@ -6,8 +6,7 @@
 # UPSTREAM: 2026-12-02
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 1
-# USER-AGENT: 1
-# TOTAL: 3
+# TOTAL: 2
 # SOURCES: acl4ssr, fork, lmfirefly
 payload:
   - 'hamifans.emome.net'

@@ -776,6 +776,6 @@ DOMAIN-SUFFIX,yammerusercontent.com
 DOMAIN-KEYWORD,1drv
 DOMAIN-KEYWORD,onedrive
 DOMAIN-KEYWORD,skydrive
-DOMAIN-WILDCARD,*.onedrive.*
+DOMAIN-WILDCARD,onedrive.*
 PROCESS-NAME,OneDrive
 PROCESS-NAME,OneDriveUpdater

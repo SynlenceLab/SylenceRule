@@ -1,5 +1,5 @@
-amplitude.com
-firebaseio.com
-hockeyapp.net
-readdle.com
-smartmailcloud.com
++.amplitude.com
++.firebaseio.com
++.hockeyapp.net
++.readdle.com
++.smartmailcloud.com

@@ -6,9 +6,7 @@
 # UPSTREAM: 2026-12-02
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 12
-# IP-CIDR: 25
-# IP-CIDR6: 4
-# TOTAL: 42
+# TOTAL: 13
 # SOURCES: dlc, fork
 payload:
   - 'lgelectronics.122.2o7.net'

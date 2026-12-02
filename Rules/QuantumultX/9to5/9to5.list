@@ -4,20 +4,13 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/27/a7/dc27a7bf-a6c1-b99b-064b-75c5e3897a43/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# HOST-SUFFIX: 14
-# TOTAL: 14
+# HOST-SUFFIX: 7
+# TOTAL: 7
 # SOURCES: dlc, fork
 HOST-SUFFIX,9to5google.com,9to5
-HOST-SUFFIX,9to5google.com,9to5,9to5
 HOST-SUFFIX,9to5mac.com,9to5
-HOST-SUFFIX,9to5mac.com,9to5,9to5
 HOST-SUFFIX,9to5terminal.com,9to5
-HOST-SUFFIX,9to5terminal.com,9to5,9to5
 HOST-SUFFIX,9to5toys.com,9to5
-HOST-SUFFIX,9to5toys.com,9to5,9to5
 HOST-SUFFIX,dronedj.com,9to5
-HOST-SUFFIX,dronedj.com,9to5,9to5
 HOST-SUFFIX,electrek.co,9to5
-HOST-SUFFIX,electrek.co,9to5,9to5
 HOST-SUFFIX,spaceexplored.com,9to5
-HOST-SUFFIX,spaceexplored.com,9to5,9to5

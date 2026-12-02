@@ -4,8 +4,7 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN-SUFFIX: 26
-# URL-REGEX: 1
-# TOTAL: 27
+# TOTAL: 26
 # SOURCES: dlc, lmfirefly
 payload:
   - '+.benghuai.com'

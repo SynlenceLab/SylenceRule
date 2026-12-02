@@ -777,6 +777,6 @@ payload:
   - DOMAIN-KEYWORD,1drv
   - DOMAIN-KEYWORD,onedrive
   - DOMAIN-KEYWORD,skydrive
-  - DOMAIN-SUFFIX,onedrive.*
+  - DOMAIN-WILDCARD,onedrive.*
   - PROCESS-NAME,OneDrive
   - PROCESS-NAME,OneDriveUpdater

@@ -3,12 +3,8 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN-KEYWORD: 1
 # DOMAIN-SUFFIX: 3
-# IP-CIDR: 2
-# PROCESS-NAME: 1
-# USER-AGENT: 2
-# TOTAL: 9
+# TOTAL: 3
 # SOURCES: acl4ssr, fork, lmfirefly
 payload:
   - '+.i-joox.com'

@@ -256,11 +256,11 @@ payload:
   - DOMAIN-SUFFIX,z.cn
   - DOMAIN-SUFFIX,zappos
   - DOMAIN-KEYWORD,avoddashs
-  - DOMAIN-SUFFIX,aboutamazon*
-  - DOMAIN-SUFFIX,amazon.*
-  - DOMAIN-SUFFIX,amazonaws.*
-  - DOMAIN-SUFFIX,kindle.*
-  - DOMAIN-SUFFIX,kindleoasis.*
+  - DOMAIN-WILDCARD,aboutamazon*
+  - DOMAIN-WILDCARD,amazon.*
+  - DOMAIN-WILDCARD,amazonaws.*
+  - DOMAIN-WILDCARD,kindle.*
+  - DOMAIN-WILDCARD,kindleoasis.*
   - IP-CIDR,13.32.0.0/15
   - IP-CIDR,13.35.0.0/17
   - IP-CIDR,18.184.0.0/15

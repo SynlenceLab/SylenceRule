@@ -1,5 +1,5 @@
-adnxs.com
-criteo.com
-doubleclick.net
-googlesyndication.com
++.adnxs.com
++.criteo.com
++.doubleclick.net
++.googlesyndication.com
 taboola.com

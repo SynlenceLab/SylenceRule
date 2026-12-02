@@ -4,17 +4,13 @@
 # ICON: https://www.google.com/s2/favicons?domain_url=2k.com&sz=128
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# HOST-SUFFIX: 11
-# TOTAL: 11
+# HOST-SUFFIX: 7
+# TOTAL: 7
 # SOURCES: dlc, fork
 HOST-SUFFIX,2k.com,2KGames
-HOST-SUFFIX,2k.com,2kgames,2KGames
 HOST-SUFFIX,2kcoretech.online,2KGames
-HOST-SUFFIX,2kcoretech.online,2kgames,2KGames
 HOST-SUFFIX,2kct.onl,2KGames
 HOST-SUFFIX,2kgames.com,2KGames
-HOST-SUFFIX,2kgames.com,2kgames,2KGames
 HOST-SUFFIX,2ksports.com,2KGames
 HOST-SUFFIX,2kweb.online,2KGames
 HOST-SUFFIX,take2games.com,2KGames
-HOST-SUFFIX,take2games.com,2kgames,2KGames

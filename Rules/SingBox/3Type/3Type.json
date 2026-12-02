@@ -1,10 +1,9 @@
 {
-  "version": 5,
+  "version": 1,
   "rules": [
     {
       "domain_suffix": [
-        "3type.cn",
-        "3type.cn,3type"
+        "3type.cn"
       ]
     }
   ]

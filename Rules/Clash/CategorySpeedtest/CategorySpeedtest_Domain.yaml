@@ -5,8 +5,7 @@
 # UPSTREAM: 2026-12-02
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 326
-# URL-REGEX: 1
-# TOTAL: 329
+# TOTAL: 328
 # SOURCES: dlc
 payload:
   - 'hk-global-bgp.hkg.speedtest.yecaoyun.com'

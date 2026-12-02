@@ -5,12 +5,8 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN: 27
-# DOMAIN-KEYWORD: 1
 # DOMAIN-SUFFIX: 9
-# IP-CIDR: 11
-# IP-CIDR6: 1
-# PROCESS-NAME: 1
-# TOTAL: 50
+# TOTAL: 36
 # SOURCES: acl4ssr, dlc, fork
 payload:
   - 'd1g1f25tn8m2e6.cloudfront.net'

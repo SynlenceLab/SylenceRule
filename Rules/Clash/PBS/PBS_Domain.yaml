@@ -5,8 +5,7 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN-SUFFIX: 1
-# USER-AGENT: 1
-# TOTAL: 2
+# TOTAL: 1
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - '+.pbs.org'

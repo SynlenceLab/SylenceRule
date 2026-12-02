@@ -5,8 +5,7 @@
 # UPSTREAM: 2026-12-02
 # DOMAIN: 19
 # DOMAIN-SUFFIX: 839
-# URL-REGEX: 2
-# TOTAL: 860
+# TOTAL: 858
 # SOURCES: dlc
 payload:
   - 'apps5.oingo.com'

@@ -5,8 +5,7 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN-SUFFIX: 77
-# URL-REGEX: 3
-# TOTAL: 80
+# TOTAL: 77
 # SOURCES: dlc
 payload:
   - '+.a2z.org.cn'

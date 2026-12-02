@@ -6,9 +6,7 @@
 # UPSTREAM: 2026-12-02
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 37
-# IP-CIDR: 1
-# USER-AGENT: 2
-# TOTAL: 41
+# TOTAL: 38
 # SOURCES: acl4ssr, dlc, fork
 payload:
   - 'ykimg.alicdn.com'

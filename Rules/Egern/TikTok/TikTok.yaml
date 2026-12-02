@@ -71,7 +71,7 @@ domain_suffix_set:
   - ttwebview.com
   - ttwstatic.com
 domain_keyword_set:
-  - -tiktokcdn-com
+  - "-tiktokcdn-com"
   - tiktok
   - tiktokcdn
 user_agent_set:

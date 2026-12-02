@@ -3,63 +3,63 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# HOST: 3
-# HOST-SUFFIX: 53
+# HOST: 40
+# HOST-SUFFIX: 16
 # TOTAL: 56
 # SOURCES: acl4ssr, sukkaw
+HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,Gamedownload
+HOST,assets1.xboxlive.com,Gamedownload
+HOST,assets2.xboxlive.com,Gamedownload
+HOST,blizzard.gcdn.cloudn.co.kr,Gamedownload
+HOST,blzddist1-a.akamaihd.net,Gamedownload
+HOST,blzddist2-a.akamaihd.net,Gamedownload
+HOST,blzddist3-a.akamaihd.net,Gamedownload
+HOST,blzddistkr1-a.akamaihd.net,Gamedownload
+HOST,cdn-patch.swtor.com,Gamedownload
 HOST,client.hikarifield.co.jp,Gamedownload
+HOST,content-origin.steampowered.com,Gamedownload
+HOST,dist.blizzard.com,Gamedownload
+HOST,dlgarenanow-a.akamaihd.net,Gamedownload
+HOST,download.hikarifield.co.jp,Gamedownload
+HOST,download.xbox.com,Gamedownload
+HOST,download2.epicgames.com,Gamedownload
+HOST,download3.epicgames.com,Gamedownload
+HOST,download4.epicgames.com,Gamedownload
+HOST,edge.steam-dns.top.comcast.net,Gamedownload
+HOST,epicgames-download1.akamaized.net,Gamedownload
+HOST,fastly-download.epicgames.com,Gamedownload
+HOST,gamedownloads-rockstargames-com.akamaized.net,Gamedownload
+HOST,gog-cdn-fastly-cp77.gog.com,Gamedownload
+HOST,gog-cdn-fastly.gog.com,Gamedownload
 HOST,gog-cdn-lumen.secure2.footprint.net,Gamedownload
+HOST,level3.blizzard.com,Gamedownload
+HOST,origin-a.akamaihd.net,Gamedownload
+HOST,packagespc.xboxlive.com,Gamedownload
+HOST,pf-cdn-content-prod.azureedge.net,Gamedownload
+HOST,static.hikarifield.co.jp,Gamedownload
+HOST,steam.apac.qtlglb.com,Gamedownload
+HOST,steam.eca.qtlglb.com,Gamedownload
+HOST,steam.naeu.qtlglb.com,Gamedownload
+HOST,steam.ru.qtlglb.com,Gamedownload
+HOST,steampipe-kr.akamaized.net,Gamedownload
+HOST,steampipe-partner.akamaized.net,Gamedownload
+HOST,steampipe.akamaized.net,Gamedownload
 HOST,uplaypc-s-ubisoft.cdn.ubionline.com.cn,Gamedownload
-HOST-SUFFIX,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,Gamedownload
-HOST-SUFFIX,assets1.xboxlive.com,Gamedownload
-HOST-SUFFIX,assets2.xboxlive.com,Gamedownload
-HOST-SUFFIX,blizzard.gcdn.cloudn.co.kr,Gamedownload
-HOST-SUFFIX,blzddist1-a.akamaihd.net,Gamedownload
-HOST-SUFFIX,blzddist2-a.akamaihd.net,Gamedownload
-HOST-SUFFIX,blzddist3-a.akamaihd.net,Gamedownload
-HOST-SUFFIX,blzddistkr1-a.akamaihd.net,Gamedownload
-HOST-SUFFIX,cdn-patch.swtor.com,Gamedownload
+HOST,xvcf1.xboxlive.com,Gamedownload
+HOST,xvcf2.xboxlive.com,Gamedownload
 HOST-SUFFIX,cdn.blizzard.com,Gamedownload
 HOST-SUFFIX,cdn.ea.com,Gamedownload
 HOST-SUFFIX,cdn.nintendo.net,Gamedownload
 HOST-SUFFIX,cdn.ubi.com,Gamedownload
-HOST-SUFFIX,content-origin.steampowered.com,Gamedownload
 HOST-SUFFIX,content.cdp.bethesda.net,Gamedownload
 HOST-SUFFIX,content.steampowered.com,Gamedownload
-HOST-SUFFIX,dist.blizzard.com,Gamedownload
 HOST-SUFFIX,dl.playstation.net,Gamedownload
-HOST-SUFFIX,dlgarenanow-a.akamaihd.net,Gamedownload
 HOST-SUFFIX,download.cdp.bethesda.net,Gamedownload
 HOST-SUFFIX,download.dm.origin.com,Gamedownload
 HOST-SUFFIX,download.epicgames.com,Gamedownload
-HOST-SUFFIX,download.hikarifield.co.jp,Gamedownload
-HOST-SUFFIX,download.xbox.com,Gamedownload
-HOST-SUFFIX,download2.epicgames.com,Gamedownload
-HOST-SUFFIX,download3.epicgames.com,Gamedownload
-HOST-SUFFIX,download4.epicgames.com,Gamedownload
 HOST-SUFFIX,dyn.riotcdn.net,Gamedownload
-HOST-SUFFIX,edge.steam-dns.top.comcast.net,Gamedownload
 HOST-SUFFIX,egdownload.fastly-edge.com,Gamedownload
-HOST-SUFFIX,epicgames-download1.akamaized.net,Gamedownload
 HOST-SUFFIX,epicgamescdn.com,Gamedownload
-HOST-SUFFIX,fastly-download.epicgames.com,Gamedownload
-HOST-SUFFIX,gamedownloads-rockstargames-com.akamaized.net,Gamedownload
-HOST-SUFFIX,gog-cdn-fastly-cp77.gog.com,Gamedownload
-HOST-SUFFIX,gog-cdn-fastly.gog.com,Gamedownload
-HOST-SUFFIX,level3.blizzard.com,Gamedownload
-HOST-SUFFIX,origin-a.akamaihd.net,Gamedownload
-HOST-SUFFIX,packagespc.xboxlive.com,Gamedownload
-HOST-SUFFIX,pf-cdn-content-prod.azureedge.net,Gamedownload
-HOST-SUFFIX,static.hikarifield.co.jp,Gamedownload
-HOST-SUFFIX,steam.apac.qtlglb.com,Gamedownload
-HOST-SUFFIX,steam.eca.qtlglb.com,Gamedownload
-HOST-SUFFIX,steam.naeu.qtlglb.com,Gamedownload
-HOST-SUFFIX,steam.ru.qtlglb.com,Gamedownload
 HOST-SUFFIX,steamcontent.com,Gamedownload
-HOST-SUFFIX,steampipe-kr.akamaized.net,Gamedownload
-HOST-SUFFIX,steampipe-partner.akamaized.net,Gamedownload
-HOST-SUFFIX,steampipe.akamaized.net,Gamedownload
 HOST-SUFFIX,wup.eshop.nintendo.net,Gamedownload
 HOST-SUFFIX,wup.shop.nintendo.net,Gamedownload
-HOST-SUFFIX,xvcf1.xboxlive.com,Gamedownload
-HOST-SUFFIX,xvcf2.xboxlive.com,Gamedownload

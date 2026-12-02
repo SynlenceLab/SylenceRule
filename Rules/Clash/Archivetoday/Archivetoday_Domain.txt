@@ -1,7 +1,7 @@
-archive.fo
-archive.is
-archive.li
-archive.md
-archive.ph
-archive.today
-archive.vn
++.archive.fo
++.archive.is
++.archive.li
++.archive.md
++.archive.ph
++.archive.today
++.archive.vn

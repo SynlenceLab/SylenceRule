@@ -1,18 +1,13 @@
 {
-  "version": 5,
+  "version": 1,
   "rules": [
     {
       "domain_suffix": [
         "8btc.com",
-        "8btc.com,8btc",
         "bystack.com",
-        "bystack.com,8btc",
         "chainnode.com",
-        "chainnode.com,8btc",
         "matpool.com",
-        "matpool.com,8btc",
-        "matpool.net",
-        "matpool.net,8btc"
+        "matpool.net"
       ]
     }
   ]

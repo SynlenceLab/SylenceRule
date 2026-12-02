@@ -5,10 +5,8 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN: 1
-# DOMAIN-KEYWORD: 1
 # DOMAIN-SUFFIX: 13
-# IP-CIDR: 15
-# TOTAL: 30
+# TOTAL: 14
 # SOURCES: acl4ssr, dlc, fork
 payload:
   - 'graph.facebook.com'

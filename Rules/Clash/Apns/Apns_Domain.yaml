@@ -4,11 +4,8 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN: 1
-# DOMAIN-KEYWORD: 1
 # DOMAIN-SUFFIX: 2
-# IP-CIDR: 5
-# IP-CIDR6: 4
-# TOTAL: 13
+# TOTAL: 3
 # SOURCES: quixoticheart
 payload:
   - 'identity.apple.com'

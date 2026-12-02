@@ -5,8 +5,7 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN: 93
-# IP-CIDR: 26
-# TOTAL: 119
+# TOTAL: 93
 # SOURCES: fork, lmfirefly
 payload:
   - '1dot1dot1dot1.cloudflare-dns.com'

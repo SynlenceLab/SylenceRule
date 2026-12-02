@@ -6,9 +6,7 @@
 # UPSTREAM: 2026-12-02
 # DOMAIN: 6
 # DOMAIN-SUFFIX: 1
-# PROCESS-NAME: 1
-# USER-AGENT: 2
-# TOTAL: 10
+# TOTAL: 7
 # SOURCES: acl4ssr, fork
 payload:
   - 'hls-amt.itunes.apple.com'

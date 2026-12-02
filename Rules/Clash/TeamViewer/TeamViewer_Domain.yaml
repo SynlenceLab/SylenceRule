@@ -6,9 +6,7 @@
 # UPSTREAM: 2026-12-02
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 3
-# IP-CIDR: 4
-# IP-CIDR6: 4
-# TOTAL: 13
+# TOTAL: 5
 # SOURCES: acl4ssr, dlc, fork
 payload:
   - 'client-teamviewer-com.trafficmanager.net'

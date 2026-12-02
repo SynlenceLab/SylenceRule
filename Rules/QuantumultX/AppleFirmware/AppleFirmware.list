@@ -3,15 +3,16 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# HOST: 2
+# HOST: 3
 # HOST-KEYWORD: 6
-# HOST-SUFFIX: 1558
+# HOST-SUFFIX: 1557
 # HOST-WILDCARD: 15
 # IP-CIDR: 10
 # IP6-CIDR: 4
 # USER-AGENT: 23
 # TOTAL: 1618
 # SOURCES: acl4ssr, dlc, fork, quixoticheart, sukkaw
+HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,AppleFirmware
 HOST,notary-submissions-prod.s3-accelerate.amazonaws.com,AppleFirmware
 HOST,notary-submissions-prod.s3.us-west-2.amazonaws.com,AppleFirmware
 HOST-SUFFIX,100beatscheap.com,AppleFirmware
@@ -49,7 +50,6 @@ HOST-SUFFIX,40shopping.com,AppleFirmware
 HOST-SUFFIX,4beatsbydre.com,AppleFirmware
 HOST-SUFFIX,5beatsbydre.com,AppleFirmware
 HOST-SUFFIX,5lml.com,AppleFirmware
-HOST-SUFFIX,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,AppleFirmware
 HOST-SUFFIX,a0pple.net,AppleFirmware
 HOST-SUFFIX,aaagradeheadphones.com,AppleFirmware
 HOST-SUFFIX,aanaan.com,AppleFirmware
@@ -1578,21 +1578,21 @@ HOST-KEYWORD,buy.itunes.apple.com,AppleFirmware
 HOST-KEYWORD,icloud.com.akadns.net,AppleFirmware
 HOST-KEYWORD,smp-device,AppleFirmware
 HOST-KEYWORD,testflight,AppleFirmware
-HOST-WILDCARD,*.*-content.icloud.com.cn,AppleFirmware
-HOST-WILDCARD,*.apple.*,AppleFirmware
-HOST-WILDCARD,*.apple.com.*,AppleFirmware
-HOST-WILDCARD,*.appleworldwidedeveloper.*.net,AppleFirmware
-HOST-WILDCARD,*.imac.*,AppleFirmware
-HOST-WILDCARD,*.init*.push-apple.com.akadns.net,AppleFirmware
-HOST-WILDCARD,*.init*.push.apple.com,AppleFirmware
-HOST-WILDCARD,*.ipad.*,AppleFirmware
-HOST-WILDCARD,*.ipadair.*,AppleFirmware
-HOST-WILDCARD,*.ipadmini.*,AppleFirmware
-HOST-WILDCARD,*.iphone.*,AppleFirmware
-HOST-WILDCARD,*.ipod.*,AppleFirmware
-HOST-WILDCARD,*.macbook.*,AppleFirmware
-HOST-WILDCARD,*.macbookair.*,AppleFirmware
-HOST-WILDCARD,*.macbookpro.*,AppleFirmware
+HOST-WILDCARD,*-content.icloud.com.cn,AppleFirmware
+HOST-WILDCARD,apple.*,AppleFirmware
+HOST-WILDCARD,apple.com.*,AppleFirmware
+HOST-WILDCARD,appleworldwidedeveloper.*.net,AppleFirmware
+HOST-WILDCARD,imac.*,AppleFirmware
+HOST-WILDCARD,init*.push-apple.com.akadns.net,AppleFirmware
+HOST-WILDCARD,init*.push.apple.com,AppleFirmware
+HOST-WILDCARD,ipad.*,AppleFirmware
+HOST-WILDCARD,ipadair.*,AppleFirmware
+HOST-WILDCARD,ipadmini.*,AppleFirmware
+HOST-WILDCARD,iphone.*,AppleFirmware
+HOST-WILDCARD,ipod.*,AppleFirmware
+HOST-WILDCARD,macbook.*,AppleFirmware
+HOST-WILDCARD,macbookair.*,AppleFirmware
+HOST-WILDCARD,macbookpro.*,AppleFirmware
 IP-CIDR,17.0.0.0/8,AppleFirmware
 IP-CIDR,63.92.224.0/19,AppleFirmware
 IP-CIDR,65.199.22.0/23,AppleFirmware

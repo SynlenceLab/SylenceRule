@@ -5,8 +5,7 @@
 # UPSTREAM: 2026-12-02
 # DOMAIN: 53
 # DOMAIN-SUFFIX: 7502
-# URL-REGEX: 6
-# TOTAL: 7561
+# TOTAL: 7555
 # SOURCES: dlc
 payload:
   - 'adobeereg.com'

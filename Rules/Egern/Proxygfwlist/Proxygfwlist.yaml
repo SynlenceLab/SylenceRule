@@ -3,11 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN-SUFFIX: 4398
-# TOTAL: 4398
+# DOMAIN-SUFFIX: 4390
+# TOTAL: 4390
 # SOURCES: acl4ssr
 domain_suffix_set:
-  - "*2.bahamut.com.tw"
   - 000webhost.com
   - 0rz.tw
   - 1-apple.com.tw
@@ -502,7 +501,6 @@ domain_suffix_set:
   - botanwang.com
   - bowenpress.com
   - boxpn.com
-  - "boxun*.azurewebsites.net"
   - boxun.com
   - boxun.tv
   - boylove.cc
@@ -623,8 +621,6 @@ domain_suffix_set:
   - cdef.org
   - cdig.info
   - cdjp.org
-  - "cdn*.i-scmp.com"
-  - "cdn*.search.xxx"
   - cdn-images.mailchimp.com
   - cdn-telegram.org
   - cdn.arstechnica.net
@@ -1209,7 +1205,6 @@ domain_suffix_set:
   - fb.me
   - fb.watch
   - fbaddins.com
-  - "fbcdn*.akamaihd.net"
   - fbcdn.net
   - fbsbx.com
   - fbworkmail.com
@@ -1939,7 +1934,6 @@ domain_suffix_set:
   - huhangfei.com
   - hulu.com
   - huluim.com
-  - "hum*.uchicago.edu"
   - humanparty.me
   - humanrightspressawards.org
   - hung-ya.com
@@ -2007,7 +2001,6 @@ domain_suffix_set:
   - imagezilla.net
   - imago-images.com
   - imb.org
-  - "img*.picturedip.com"
   - img.dlsite.jp
   - img.ly
   - img.picgo.net
@@ -3390,7 +3383,6 @@ domain_suffix_set:
   - springwood.me
   - sproutcore.com
   - squirrelvpn.com
-  - "ss*.4sqi.net"
   - ss-link.com
   - ssglobal.co
   - ssl.webpack.de

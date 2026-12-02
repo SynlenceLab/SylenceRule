@@ -4,8 +4,7 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN-SUFFIX: 23
-# IP-CIDR: 2
-# TOTAL: 25
+# TOTAL: 23
 # SOURCES: fork, lmfirefly
 payload:
   - '+.brainplusplus.com.cn'

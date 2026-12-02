@@ -4,8 +4,7 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN-SUFFIX: 6
-# IP-CIDR: 1
-# TOTAL: 7
+# TOTAL: 6
 # SOURCES: acl4ssr, fork, lmfirefly
 payload:
   - '+.e-hentai.org'

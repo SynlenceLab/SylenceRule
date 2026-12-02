@@ -1,2 +1,2 @@
-oskelly.co
-oskelly.ru
++.oskelly.co
++.oskelly.ru

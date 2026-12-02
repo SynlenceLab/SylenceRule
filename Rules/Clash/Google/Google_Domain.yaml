@@ -5,14 +5,8 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN: 1
-# DOMAIN-KEYWORD: 3
 # DOMAIN-SUFFIX: 879
-# IP-CIDR: 4
-# IP-CIDR6: 1
-# PROCESS-NAME: 6
-# URL-REGEX: 2
-# USER-AGENT: 3
-# TOTAL: 899
+# TOTAL: 880
 # SOURCES: acl4ssr, dlc, fork
 payload:
   - 'google-ohttp-relay-safebrowsing.fastly-edge.com'

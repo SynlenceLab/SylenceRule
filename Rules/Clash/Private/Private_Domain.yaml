@@ -5,10 +5,7 @@
 # UPSTREAM: 2026-12-02
 # DOMAIN: 14
 # DOMAIN-SUFFIX: 118
-# IP-CIDR: 14
-# IP-CIDR6: 4
-# URL-REGEX: 1
-# TOTAL: 151
+# TOTAL: 132
 # SOURCES: dlc, geoip
 payload:
   - 'asusrouter.com'

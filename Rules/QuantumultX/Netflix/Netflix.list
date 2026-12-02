@@ -54,7 +54,7 @@ URL-REGEX,^https?://[^/:]*(^|\.)apiproxy-device-prod-nlb-.+\.amazonaws\.com(?::\
 URL-REGEX,^https?://[^/:]*(^|\.)apiproxy-website-nlb-prod-.+\.amazonaws\.com(?::\d+)?(?:/|$),Netflix
 URL-REGEX,^https?://[^/:]*(^|\.)dualstack\.apiproxy-.+\.amazonaws\.com(?::\d+)?(?:/|$),Netflix
 URL-REGEX,^https?://[^/:]*(^|\.)dualstack\.ichnaea-web-.+\.amazonaws\.com(?::\d+)?(?:/|$),Netflix
-HOST-WILDCARD,*.netflixdnstest*.com,Netflix
+HOST-WILDCARD,netflixdnstest*.com,Netflix
 IP-CIDR,3.0.5.32/29,Netflix
 IP-CIDR,3.0.5.224/27,Netflix
 IP-CIDR,3.6.70.76/30,Netflix

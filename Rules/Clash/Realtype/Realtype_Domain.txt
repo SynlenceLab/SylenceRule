@@ -1,2 +1,2 @@
-realtype.co.jp
-realtype.jp
++.realtype.co.jp
++.realtype.jp

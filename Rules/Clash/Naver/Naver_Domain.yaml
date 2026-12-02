@@ -6,11 +6,7 @@
 # UPSTREAM: 2026-12-02
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 51
-# IP-CIDR: 32
-# IP-CIDR6: 1
-# PROCESS-NAME: 1
-# USER-AGENT: 1
-# TOTAL: 88
+# TOTAL: 53
 # SOURCES: dlc, fork
 payload:
   - 'd17lx9ucc6k9fc.cloudfront.net'

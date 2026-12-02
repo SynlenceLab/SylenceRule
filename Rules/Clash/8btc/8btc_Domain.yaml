@@ -3,17 +3,12 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN-SUFFIX: 10
-# TOTAL: 10
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
 # SOURCES: dlc, fork, lmfirefly
 payload:
   - '+.8btc.com'
-  - '+.8btc.com,8btc'
   - '+.bystack.com'
-  - '+.bystack.com,8btc'
   - '+.chainnode.com'
-  - '+.chainnode.com,8btc'
   - '+.matpool.com'
-  - '+.matpool.com,8btc'
   - '+.matpool.net'
-  - '+.matpool.net,8btc'

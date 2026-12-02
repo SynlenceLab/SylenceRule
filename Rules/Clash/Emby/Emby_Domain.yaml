@@ -5,10 +5,8 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-10-27
 # DOMAIN: 3
-# DOMAIN-KEYWORD: 2
 # DOMAIN-SUFFIX: 45
-# PROCESS-NAME: 1
-# TOTAL: 51
+# TOTAL: 48
 # SOURCES: fork
 payload:
   - 'emby.enjoyit.eu.org'

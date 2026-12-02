@@ -1,46 +1,27 @@
 {
-  "version": 5,
+  "version": 1,
   "rules": [
     {
       "domain_suffix": [
         "6.cn",
-        "6.cn,6jianfang",
         "6.com.cn",
-        "6.com.cn,6jianfang",
         "6imgcss.cn",
-        "6imgcss.cn,6jianfang",
         "6resource.cn",
-        "6resource.cn,6jianfang",
         "6rooms.com",
-        "6rooms.com,6jianfang",
         "6static.cn",
-        "6static.cn,6jianfang",
         "6staticcdn.cn",
-        "6staticcdn.cn,6jianfang",
         "6webimg.cn",
-        "6webimg.cn,6jianfang",
         "ccpod.com",
-        "ccpod.com,6jianfang",
         "faceroom.cn",
-        "faceroom.cn,6jianfang",
         "footbig.com",
-        "footbig.com,6jianfang",
         "huanpeng.com",
-        "huanpeng.com,6jianfang",
         "imgjs6.cn",
-        "imgjs6.cn,6jianfang",
         "luyanhui.com",
-        "luyanhui.com,6jianfang",
         "sixresource.cn",
-        "sixresource.cn,6jianfang",
         "sixstatic.cn",
-        "sixstatic.cn,6jianfang",
         "webimgs.cn",
-        "webimgs.cn,6jianfang",
         "wwwstatic.cn",
-        "wwwstatic.cn,6jianfang",
-        "xiu123.cn",
-        "xiu123.cn,6jianfang"
+        "xiu123.cn"
       ]
     }
   ]

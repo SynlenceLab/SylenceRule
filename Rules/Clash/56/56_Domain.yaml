@@ -4,27 +4,17 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/e8/9a/bfe89a64-43f4-32ba-0019-d6329d2ac27a/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN-SUFFIX: 20
-# TOTAL: 20
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
 # SOURCES: fork, lmfirefly
 payload:
   - '+.56.com'
-  - '+.56.com,56'
   - '+.56img.com'
-  - '+.56img.com,56'
   - '+.56imgs.com'
-  - '+.56imgs.com,56'
   - '+.icaneasy.com'
-  - '+.icaneasy.com,56'
   - '+.icanvideo.com'
-  - '+.icanvideo.com,56'
   - '+.qf.com.cn'
-  - '+.qf.com.cn,56'
   - '+.qianfan.tv'
-  - '+.qianfan.tv,56'
   - '+.somama.com'
-  - '+.somama.com,56'
   - '+.v-56.com'
-  - '+.v-56.com,56'
   - '+.vicovico.com'
-  - '+.vicovico.com,56'

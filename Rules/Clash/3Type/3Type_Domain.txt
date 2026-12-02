@@ -1,2 +1,1 @@
-3type.cn
-3type.cn,3type
++.3type.cn

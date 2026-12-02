@@ -5,10 +5,7 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN-SUFFIX: 7
-# IP-CIDR: 3
-# IP-CIDR6: 7
-# PROCESS-NAME: 1
-# TOTAL: 18
+# TOTAL: 7
 # SOURCES: dlc, fork
 payload:
   - '+.mega.co.nz'

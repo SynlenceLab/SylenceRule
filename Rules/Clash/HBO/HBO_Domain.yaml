@@ -5,9 +5,7 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN-SUFFIX: 90
-# PROCESS-NAME: 1
-# USER-AGENT: 2
-# TOTAL: 93
+# TOTAL: 90
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - '+.bcbolthboa-a.akamaihd.net'

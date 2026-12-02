@@ -5,13 +5,8 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN: 3
-# DOMAIN-KEYWORD: 2
 # DOMAIN-SUFFIX: 27
-# IP-ASN: 5
-# IP-CIDR: 9
-# IP-CIDR6: 4
-# PROCESS-NAME: 6
-# TOTAL: 56
+# TOTAL: 30
 # SOURCES: acl4ssr, dlc, fork, quixoticheart
 payload:
   - 'api.imem.app'

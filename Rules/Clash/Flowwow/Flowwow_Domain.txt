@@ -1,2 +1,2 @@
-flowwow-images.com
-flowwow.com
++.flowwow-images.com
++.flowwow.com

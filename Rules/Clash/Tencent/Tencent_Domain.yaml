@@ -5,9 +5,7 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN-SUFFIX: 2601
-# IP-CIDR: 20
-# USER-AGENT: 5
-# TOTAL: 2626
+# TOTAL: 2601
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - '+.001dl.cn'

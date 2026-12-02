@@ -1,2 +1,2 @@
-nordcdn.com
-nordvpn.com
++.nordcdn.com
++.nordvpn.com

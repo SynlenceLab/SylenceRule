@@ -4,10 +4,8 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/bd/d6/68bdd6c8-0699-a2e2-ec51-3e0c5333798a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN-KEYWORD: 3
 # DOMAIN-SUFFIX: 19
-# PROCESS-NAME: 2
-# TOTAL: 24
+# TOTAL: 19
 # SOURCES: acl4ssr, dlc, fork
 payload:
   - '+.1drv.com'

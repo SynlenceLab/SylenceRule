@@ -1,10 +1,9 @@
 {
-  "version": 5,
+  "version": 1,
   "rules": [
     {
       "domain_suffix": [
-        "3dmgame.com",
-        "3dmgame.com,3dm"
+        "3dmgame.com"
       ]
     }
   ]

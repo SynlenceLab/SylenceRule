@@ -4,8 +4,7 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN-SUFFIX: 11
-# USER-AGENT: 1
-# TOTAL: 12
+# TOTAL: 11
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - '+.nico'

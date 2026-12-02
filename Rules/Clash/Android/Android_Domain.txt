@@ -1,5 +1,5 @@
++.android
++.android.com
++.androidify.com
 aida.googleapis.com
-android
-android.com
 android.googlesource.com
-androidify.com

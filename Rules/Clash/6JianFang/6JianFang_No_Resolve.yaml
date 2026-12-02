@@ -4,45 +4,26 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/0c/91/2c0c919a-6839-026a-ab21-83164b351926/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN-SUFFIX: 38
-# TOTAL: 38
+# DOMAIN-SUFFIX: 19
+# TOTAL: 19
 # SOURCES: fork, lmfirefly
 payload:
   - DOMAIN-SUFFIX,6.cn
-  - DOMAIN-SUFFIX,6.cn,6jianfang
   - DOMAIN-SUFFIX,6.com.cn
-  - DOMAIN-SUFFIX,6.com.cn,6jianfang
   - DOMAIN-SUFFIX,6imgcss.cn
-  - DOMAIN-SUFFIX,6imgcss.cn,6jianfang
   - DOMAIN-SUFFIX,6resource.cn
-  - DOMAIN-SUFFIX,6resource.cn,6jianfang
   - DOMAIN-SUFFIX,6rooms.com
-  - DOMAIN-SUFFIX,6rooms.com,6jianfang
   - DOMAIN-SUFFIX,6static.cn
-  - DOMAIN-SUFFIX,6static.cn,6jianfang
   - DOMAIN-SUFFIX,6staticcdn.cn
-  - DOMAIN-SUFFIX,6staticcdn.cn,6jianfang
   - DOMAIN-SUFFIX,6webimg.cn
-  - DOMAIN-SUFFIX,6webimg.cn,6jianfang
   - DOMAIN-SUFFIX,ccpod.com
-  - DOMAIN-SUFFIX,ccpod.com,6jianfang
   - DOMAIN-SUFFIX,faceroom.cn
-  - DOMAIN-SUFFIX,faceroom.cn,6jianfang
   - DOMAIN-SUFFIX,footbig.com
-  - DOMAIN-SUFFIX,footbig.com,6jianfang
   - DOMAIN-SUFFIX,huanpeng.com
-  - DOMAIN-SUFFIX,huanpeng.com,6jianfang
   - DOMAIN-SUFFIX,imgjs6.cn
-  - DOMAIN-SUFFIX,imgjs6.cn,6jianfang
   - DOMAIN-SUFFIX,luyanhui.com
-  - DOMAIN-SUFFIX,luyanhui.com,6jianfang
   - DOMAIN-SUFFIX,sixresource.cn
-  - DOMAIN-SUFFIX,sixresource.cn,6jianfang
   - DOMAIN-SUFFIX,sixstatic.cn
-  - DOMAIN-SUFFIX,sixstatic.cn,6jianfang
   - DOMAIN-SUFFIX,webimgs.cn
-  - DOMAIN-SUFFIX,webimgs.cn,6jianfang
   - DOMAIN-SUFFIX,wwwstatic.cn
-  - DOMAIN-SUFFIX,wwwstatic.cn,6jianfang
   - DOMAIN-SUFFIX,xiu123.cn
-  - DOMAIN-SUFFIX,xiu123.cn,6jianfang

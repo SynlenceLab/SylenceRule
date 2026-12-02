@@ -1354,16 +1354,16 @@ domain_keyword_set:
   - uk-live
   - voddazn
 domain_wildcard_set:
-  - "*.dc?livedazn.akamaized.net"
-  - "*.dc?voddazn.akamaized.net"
-  - "*.netflixdnstest*.com"
-  - "*.youtube.*"
-  - "*.youtube.*.*"
-  - "*.youtube.co.*"
-  - "*.youtube.com.*"
-  - "*.youtubego.*"
-  - "*.youtubego.co.*"
-  - "*.youtubego.com.*"
+  - "dc?livedazn.akamaized.net"
+  - "dc?voddazn.akamaized.net"
+  - "netflixdnstest*.com"
+  - "youtube.*"
+  - "youtube.*.*"
+  - "youtube.co.*"
+  - "youtube.com.*"
+  - "youtubego.*"
+  - "youtubego.co.*"
+  - "youtubego.com.*"
 ip_cidr_set:
   - 1.201.0.0/24
   - 1.37.35.6/32

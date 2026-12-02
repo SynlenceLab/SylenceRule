@@ -4,14 +4,15 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/c6/81/62c6814b-4813-12f7-a3c3-b3738f416d1b/AppIcon-1x_U007epad-0-10-0-P3-85-220-0.png/512x512bb.jpg
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN: 2
+# DOMAIN: 3
 # DOMAIN-KEYWORD: 6
-# DOMAIN-SUFFIX: 1558
+# DOMAIN-SUFFIX: 1557
 # DOMAIN-WILDCARD: 15
 # IP-CIDR: 14
 # USER-AGENT: 23
 # TOTAL: 1618
 # SOURCES: acl4ssr, dlc, fork, quixoticheart, sukkaw
+DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,notary-submissions-prod.s3-accelerate.amazonaws.com
 DOMAIN,notary-submissions-prod.s3.us-west-2.amazonaws.com
 DOMAIN-SUFFIX,100beatscheap.com
@@ -49,7 +50,6 @@ DOMAIN-SUFFIX,40shopping.com
 DOMAIN-SUFFIX,4beatsbydre.com
 DOMAIN-SUFFIX,5beatsbydre.com
 DOMAIN-SUFFIX,5lml.com
-DOMAIN-SUFFIX,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,a0pple.net
 DOMAIN-SUFFIX,aaagradeheadphones.com
 DOMAIN-SUFFIX,aanaan.com
@@ -1578,21 +1578,21 @@ DOMAIN-KEYWORD,buy.itunes.apple.com
 DOMAIN-KEYWORD,icloud.com.akadns.net
 DOMAIN-KEYWORD,smp-device
 DOMAIN-KEYWORD,testflight
-DOMAIN-WILDCARD,*.*-content.icloud.com.cn
-DOMAIN-WILDCARD,*.apple.*
-DOMAIN-WILDCARD,*.apple.com.*
-DOMAIN-WILDCARD,*.appleworldwidedeveloper.*.net
-DOMAIN-WILDCARD,*.imac.*
-DOMAIN-WILDCARD,*.init*.push-apple.com.akadns.net
-DOMAIN-WILDCARD,*.init*.push.apple.com
-DOMAIN-WILDCARD,*.ipad.*
-DOMAIN-WILDCARD,*.ipadair.*
-DOMAIN-WILDCARD,*.ipadmini.*
-DOMAIN-WILDCARD,*.iphone.*
-DOMAIN-WILDCARD,*.ipod.*
-DOMAIN-WILDCARD,*.macbook.*
-DOMAIN-WILDCARD,*.macbookair.*
-DOMAIN-WILDCARD,*.macbookpro.*
+DOMAIN-WILDCARD,*-content.icloud.com.cn
+DOMAIN-WILDCARD,apple.*
+DOMAIN-WILDCARD,apple.com.*
+DOMAIN-WILDCARD,appleworldwidedeveloper.*.net
+DOMAIN-WILDCARD,imac.*
+DOMAIN-WILDCARD,init*.push-apple.com.akadns.net
+DOMAIN-WILDCARD,init*.push.apple.com
+DOMAIN-WILDCARD,ipad.*
+DOMAIN-WILDCARD,ipadair.*
+DOMAIN-WILDCARD,ipadmini.*
+DOMAIN-WILDCARD,iphone.*
+DOMAIN-WILDCARD,ipod.*
+DOMAIN-WILDCARD,macbook.*
+DOMAIN-WILDCARD,macbookair.*
+DOMAIN-WILDCARD,macbookpro.*
 USER-AGENT,*FindMyiPhone?
 USER-AGENT,*Music?
 USER-AGENT,*WeatherFoundation*

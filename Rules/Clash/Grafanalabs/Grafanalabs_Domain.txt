@@ -1,2 +1,2 @@
-grafana.com
-grafana.net
++.grafana.com
++.grafana.net

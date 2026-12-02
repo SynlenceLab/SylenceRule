@@ -4,9 +4,9 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/c6/81/62c6814b-4813-12f7-a3c3-b3738f416d1b/AppIcon-1x_U007epad-0-10-0-P3-85-220-0.png/512x512bb.jpg
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN: 2
+# DOMAIN: 3
 # DOMAIN-KEYWORD: 6
-# DOMAIN-SUFFIX: 1558
+# DOMAIN-SUFFIX: 1557
 # DOMAIN-WILDCARD: 15
 # IP-CIDR: 10
 # IP-CIDR6: 4
@@ -15,6 +15,7 @@
 # SOURCES: acl4ssr, dlc, fork, quixoticheart, sukkaw
 no_resolve: true
 domain_set:
+  - 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - notary-submissions-prod.s3-accelerate.amazonaws.com
   - notary-submissions-prod.s3.us-west-2.amazonaws.com
 domain_suffix_set:
@@ -53,7 +54,6 @@ domain_suffix_set:
   - 4beatsbydre.com
   - 5beatsbydre.com
   - 5lml.com
-  - 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - a0pple.net
   - aaagradeheadphones.com
   - aanaan.com
@@ -1584,21 +1584,21 @@ domain_keyword_set:
   - smp-device
   - testflight
 domain_wildcard_set:
-  - "*.*-content.icloud.com.cn"
-  - "*.apple.*"
-  - "*.apple.com.*"
-  - "*.appleworldwidedeveloper.*.net"
-  - "*.imac.*"
-  - "*.init*.push-apple.com.akadns.net"
-  - "*.init*.push.apple.com"
-  - "*.ipad.*"
-  - "*.ipadair.*"
-  - "*.ipadmini.*"
-  - "*.iphone.*"
-  - "*.ipod.*"
-  - "*.macbook.*"
-  - "*.macbookair.*"
-  - "*.macbookpro.*"
+  - "*-content.icloud.com.cn"
+  - "apple.*"
+  - "apple.com.*"
+  - "appleworldwidedeveloper.*.net"
+  - "imac.*"
+  - "init*.push-apple.com.akadns.net"
+  - "init*.push.apple.com"
+  - "ipad.*"
+  - "ipadair.*"
+  - "ipadmini.*"
+  - "iphone.*"
+  - "ipod.*"
+  - "macbook.*"
+  - "macbookair.*"
+  - "macbookpro.*"
 ip_cidr_set:
   - 139.178.128.0/18
   - 144.178.0.0/19
@@ -1630,7 +1630,7 @@ user_agent_set:
   - "Maps*"
   - "Music*"
   - "Wallet*"
-  - com.apple.Maps
+  - "com.apple.Maps"
   - "com.apple.appstored*"
   - "com.apple.news*"
   - "com.apple.trustd*"

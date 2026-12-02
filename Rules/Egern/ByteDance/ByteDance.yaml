@@ -1084,7 +1084,7 @@ domain_suffix_set:
   - zml81.cn
   - zvip.cn
 domain_keyword_set:
-  - -tiktokcdn-com
+  - "-tiktokcdn-com"
 ip_cidr_set:
   - 114.246.10.65/32
 user_agent_set:

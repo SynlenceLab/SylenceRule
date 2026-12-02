@@ -4,8 +4,7 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN-SUFFIX: 129
-# IP-CIDR: 1
-# TOTAL: 130
+# TOTAL: 129
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - '+.100classicbooks.com'

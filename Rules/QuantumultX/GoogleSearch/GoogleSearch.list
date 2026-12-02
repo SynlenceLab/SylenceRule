@@ -6,4 +6,4 @@
 # HOST-KEYWORD: 1
 # TOTAL: 1
 # SOURCES: fork
-HOST-KEYWORD,www.google,GoogleSearch
+HOST-KEYWORD,www.google.,GoogleSearch

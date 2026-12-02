@@ -780,7 +780,7 @@ domain_keyword_set:
   - onedrive
   - skydrive
 domain_wildcard_set:
-  - "*.onedrive.*"
+  - "onedrive.*"
 user_agent_set:
   - "Microsoft*"
   - "OneDrive*"

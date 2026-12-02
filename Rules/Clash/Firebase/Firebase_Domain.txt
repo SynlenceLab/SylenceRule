@@ -1,11 +1,12 @@
-crashlytics.com
++.crashlytics.com
++.firebase.com
++.firebase.dev
++.firebase.google.com
++.firebase.io
++.firebaseapp.com
++.firebaseio.com
 crashlyticsreports-pa.googleapis.com
-firebase.com
-firebase.dev
-firebase.google.com
 firebase.googleapis.com
-firebase.io
-firebaseapp.com
 firebaseappcheck.googleapis.com
 firebaseappdistribution.googleapis.com
 firebaseapptesters.googleapis.com
@@ -14,7 +15,6 @@ firebasedynamiclinks-ipv6.googleapis.com
 firebasedynamiclinks.googleapis.com
 firebaseinappmessaging.googleapis.com
 firebaseinstallations.googleapis.com
-firebaseio.com
 firebaselogging-pa.googleapis.com
 firebaselogging.googleapis.com
 firebaseperusertopics-pa.googleapis.com

@@ -6,9 +6,7 @@
 # UPSTREAM: 2026-12-02
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 9
-# IP-CIDR: 18
-# USER-AGENT: 2
-# TOTAL: 30
+# TOTAL: 10
 # SOURCES: acl4ssr, fork, lmfirefly
 payload:
   - 'netease.ugcvideoss.ourdvs.com'

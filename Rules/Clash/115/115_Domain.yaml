@@ -4,33 +4,23 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/f1/69/bff169e9-8443-14ea-caa9-432bb92660b8/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN: 2
-# DOMAIN-SUFFIX: 23
-# TOTAL: 25
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 14
+# TOTAL: 15
 # SOURCES: dlc, fork, lmfirefly
 payload:
   - 'fhnfile.oss-cn-shenzhen.aliyuncs.com'
-  - 'fhnfile.oss-cn-shenzhen.aliyuncs.com,115'
   - '+.115.com'
-  - '+.115.com,115'
   - '+.115cdn.com'
-  - '+.115cdn.com,115'
   - '+.115cdn.net'
-  - '+.115cdn.net,115'
   - '+.115cloud.cn'
   - '+.115cloud.com'
   - '+.115cloud.net'
   - '+.115img.com'
-  - '+.115img.com,115'
   - '+.115meta.com'
   - '+.115vod.com'
   - '+.116cd.cn'
-  - '+.116cd.cn,115'
   - '+.116cd.com'
-  - '+.116cd.com,115'
   - '+.116cd.net'
-  - '+.116cd.net,115'
   - '+.anxia.com'
-  - '+.anxia.com,115'
   - '+.sq.cc'
-  - '+.sq.cc,115'

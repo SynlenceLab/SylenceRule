@@ -5,10 +5,7 @@
 # UPSTREAM: 2026-12-02
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 277
-# PROCESS-NAME: 5
-# URL-REGEX: 1
-# USER-AGENT: 2
-# TOTAL: 287
+# TOTAL: 279
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - 'link.theplatform.com'

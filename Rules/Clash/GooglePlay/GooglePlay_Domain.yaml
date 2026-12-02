@@ -5,8 +5,7 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN-SUFFIX: 7
-# URL-REGEX: 2
-# TOTAL: 9
+# TOTAL: 7
 # SOURCES: dlc
 payload:
   - '+.googleplay.com'

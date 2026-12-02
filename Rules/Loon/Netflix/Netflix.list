@@ -54,7 +54,7 @@ URL-REGEX,^https?://[^/:]*(^|\.)apiproxy-device-prod-nlb-.+\.amazonaws\.com(?::\
 URL-REGEX,^https?://[^/:]*(^|\.)apiproxy-website-nlb-prod-.+\.amazonaws\.com(?::\d+)?(?:/|$)
 URL-REGEX,^https?://[^/:]*(^|\.)dualstack\.apiproxy-.+\.amazonaws\.com(?::\d+)?(?:/|$)
 URL-REGEX,^https?://[^/:]*(^|\.)dualstack\.ichnaea-web-.+\.amazonaws\.com(?::\d+)?(?:/|$)
-DOMAIN-WILDCARD,*.netflixdnstest*.com
+DOMAIN-WILDCARD,netflixdnstest*.com
 IP-CIDR,3.0.5.32/29,no-resolve
 IP-CIDR,3.0.5.224/27,no-resolve
 IP-CIDR,3.6.70.76/30,no-resolve

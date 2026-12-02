@@ -1,2 +1,2 @@
-kingkong.com.tw
-kingkongapp.com
++.kingkong.com.tw
++.kingkongapp.com

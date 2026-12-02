@@ -1,6 +1,6 @@
++.pki.goog
 clients1.google.com
 pki-goog.l.google.com
-pki.goog
 pki.google.com
 preprod-publicca.googleapis.com
 publicca.googleapis.com

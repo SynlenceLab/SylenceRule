@@ -4,8 +4,7 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-10-27
 # DOMAIN: 350
-# IP-CIDR6: 16
-# TOTAL: 366
+# TOTAL: 350
 # SOURCES: fork
 payload:
   - 'iphone-stun.strato-iphone.de'

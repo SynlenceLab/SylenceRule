@@ -6,8 +6,7 @@
 # UPSTREAM: 2026-12-02
 # DOMAIN: 3
 # DOMAIN-SUFFIX: 19
-# USER-AGENT: 2
-# TOTAL: 24
+# TOTAL: 22
 # SOURCES: dlc, fork, lmfirefly
 payload:
   - 'bcbolt446c5271-a.akamaihd.net'

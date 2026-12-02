@@ -5,9 +5,7 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-10-27
 # DOMAIN-SUFFIX: 14
-# IP-CIDR: 7
-# IP-CIDR6: 1
-# TOTAL: 22
+# TOTAL: 14
 # SOURCES: fork
 payload:
   - '+.1npq4.tk'

@@ -4,19 +4,14 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/37/6e/44376e71-00c8-9fac-3b7b-6c1b8c691577/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN: 4
+# DOMAIN: 3408
 # DOMAIN-KEYWORD: 6
-# DOMAIN-SUFFIX: 3570
+# DOMAIN-SUFFIX: 167
 # URL-REGEX: 1
 # USER-AGENT: 1
-# TOTAL: 3582
+# TOTAL: 3583
 # SOURCES: dlc, fork, quixoticheart, sukkaw
 domain_set:
-  - cdn.ziffstatic.com
-  - ipv4.duiadns.net
-  - ipv4.excathedra.co
-  - www.speedtest.net.cdn.cloudflare.net
-domain_suffix_set:
   - 1010.hkspeedtest.com
   - 172673828273027382738738.de
   - 2bnetwork.brsserver.com.br
@@ -29,7 +24,6 @@ domain_suffix_set:
   - 7h15_ru1353t_1s_m4d3_by_5ukk4w.skk.moe
   - 7h1s_rul35et_i5_mad3_by_5ukk4w-ruleset.skk.moe
   - 7starinternet.com
-  - 8n1.org
   - a-speedtest.brasildigital.net.br
   - ab-jlh-ookla01.air-band.net
   - ab-thn-ookla01.air-band.net
@@ -51,7 +45,6 @@ domain_suffix_set:
   - amsspeed.sharktech.net
   - amsterdam.getstreamhosting.com
   - ant1speedtest.turktelekom.com.tr
-  - antradar.com
   - aragonnetspeedtest.com.br
   - argalasti.skoultsos.eu
   - armageddon.uvensys.de
@@ -70,7 +63,6 @@ domain_suffix_set:
   - avspeedtest.apfutura.net
   - awaelisp.premiumtechiot.com
   - babeltik.com
-  - backend.librespeed.org
   - balikesirspeedtest.fixnet.com.tr
   - bass.fc-net.fr
   - bassoon-sg-1.violin.co.th
@@ -93,8 +85,7 @@ domain_suffix_set:
   - bytp-speedtest-1.123.net
   - ca00svp-speed11.svc.tds.net
   - cbpuspeed.aspensmart.net
-  - cdnst.net
-  - cellmaps.com
+  - cdn.ziffstatic.com
   - cesu-hz.zjtelecom.com.cn
   - cesu-nb.zjtelecom.com.cn
   - ch1.chtm.hinet.net
@@ -169,8 +160,6 @@ domain_suffix_set:
   - east-speedtest.frontiernetworks.ca
   - edgemark-chi.cust.edgemark.io
   - edgemark-lax.cust.edgemark.io
-  - ekahau.cloud
-  - ekahau.com
   - ellsworth.from-ks.com
   - emr1-ookla.perf.fastedge.it
   - eregli.flix.net.tr
@@ -180,7 +169,6 @@ domain_suffix_set:
   - exc-speedtest.unitedfiber.com
   - falcon.its.utoronto.ca
   - fast.blackbearfiber.com
-  - fast.com
   - fast.kabi.tk
   - fastme.ir
   - fetdl2.seed.net.tw
@@ -223,7 +211,6 @@ domain_suffix_set:
   - hizaydin.durunet.com.tr
   - hizbalikesir.durunet.com.tr
   - hizgaziantep.durunet.com.tr
-  - hizinitestet.com
   - hiztesti-ist.codit.com.tr
   - hiztesti.codit.com.tr
   - hiztesti.fiberim.com.tr
@@ -257,9 +244,8 @@ domain_suffix_set:
   - iperf.gakijken.nl
   - ipl3pt.fft.ops.eu.uu.net
   - ipl3pt.syd.ops.aspac.uu.net
-  - ipv6-test.com
-  - ipv6.br
-  - ipv6test.com
+  - ipv4.duiadns.net
+  - ipv4.excathedra.co
   - iq-netspeed.nwtel.ca
   - iskendurum.veganet.com.tr
   - istanbul.sth.tr
@@ -267,12 +253,10 @@ domain_suffix_set:
   - ivry.testdebit.info
   - izm1speedtest.turktelekom.com.tr
   - izmit-speed.tbtnet.com.tr
-  - jamieweb.net
   - jldrooklaspeed1.jioconnect.com
   - jmmuooklaspeed1.jioconnect.com
   - jodyspeed.hammoud.store
   - joplin1.cabospeed.com
-  - joram.it
   - jp-nperf.verizon.net
   - jp1-speedtest-infra.lunaiz.com
   - kami.smartone.com
@@ -349,7 +333,6 @@ domain_suffix_set:
   - librespeed.turris.cz
   - lifitelecom.brsserver.com.br
   - lille3.d2m.c2d.liveservices.fr
-  - linknetspeedtest.net.br
   - lmb1-ookla.perf.fastedge.it
   - lnk-speedtest.networknebraska.net
   - lnk11-speedtest01.as15108.com
@@ -370,8 +353,6 @@ domain_suffix_set:
   - mars-speedtest.guzel.net.tr
   - marseille3.d2m.c2d.liveservices.fr
   - mct-speed.twmbroadband.com
-  - measurement-lab.org
-  - measurementlab.net
   - medidor.nortelecom.com.br
   - melndm1speed1.wireline.com.au
   - mensura.cdn-apple.com
@@ -399,7 +380,6 @@ domain_suffix_set:
   - mspeedtest.linkceara.com.br
   - mtcspeedtest.catskill.net
   - mu.st.spacecore.pro
-  - mudgee.host
   - mum-speedtest.digianaspeednet.com
   - mum-speedtest.sanghviinfo.com
   - mumbaispeedtest.onebroadband.in
@@ -420,7 +400,6 @@ domain_suffix_set:
   - nets-mad01.servihosting.net
   - netservice01.ber01.lwlcom.net
   - netspeed.empireaccess.com
-  - netspeedtestmaster.com
   - nico2004-speedtest.de
   - nico2004canada.de
   - nico2004uk.de
@@ -432,9 +411,7 @@ domain_suffix_set:
   - nms.bhrbroadband.com
   - node01-eulon-free.tropicalgames.net
   - nohar.softechinfosol.com
-  - nop.hu
   - northernaccess.de
-  - nperf.net
   - npl01-speedtest01.bluestreamfiber.net
   - ns1.anlnetwork.in
   - ns1.fab5network.com
@@ -442,7 +419,6 @@ domain_suffix_set:
   - ns1.netfmb.in
   - ns10.fab5network.com
   - ns2.peer.net.in
-  - nsx.de
   - nt-speed.kbro.com.tw
   - ntp-speed.kbro.com.tw
   - ntp-speedtest.homeplus.net.tw
@@ -496,14 +472,11 @@ domain_suffix_set:
   - ookla-mrs.services.proxad.net
   - ookla-rm.tech.tiscali.it
   - ookla-server.vim.web.tr
-  - ookla-speedtest-central.hgconair.hgc.com.hk
   - ookla-speedtest.e-ports.eu
-  - ookla-speedtest.fsr.com
   - ookla-speedtest.hgconair.hgc.com.hk
   - ookla-speedtest.iu13.net
   - ookla-speedtest.starverse.network
   - ookla-speedtest.tkrz.de
-  - ookla-speedtests.e2ro.com
   - ookla-toronto.aerioncloud.com
   - ookla.4g5g.co.uk
   - ookla.a1.neptune.net.au
@@ -521,19 +494,15 @@ domain_suffix_set:
   - ookla.ber-01.testpub.telefonica.de
   - ookla.besttelekom.com.tr
   - ookla.bigredne.com
-  - ookla.bytel.fr
   - ookla.cgn-01.testpub.telefonica.de
-  - ookla.com
   - ookla.cozycritters.eu
   - ookla.ct8.as6453.net
-  - ookla.ddnsgeek.com
   - ookla.delhitel.net
   - ookla.devitalia.it
   - ookla.dl.as4755.net
   - ookla.dns-net.de
   - ookla.dt8.as6453.net
   - ookla.dus-02.testpub.telefonica.de
-  - ookla.enventis.net
   - ookla.ess-01.testpub.telefonica.de
   - ookla.esu10.org
   - ookla.evolushost.com
@@ -545,7 +514,6 @@ domain_suffix_set:
   - ookla.gru.net
   - ookla.haj-01.testpub.telefonica.de
   - ookla.ham-02.testpub.telefonica.de
-  - ookla.ham1.x-ion.de
   - ookla.hk2.as6453.net
   - ookla.idnet.net
   - ookla.intracex.de
@@ -586,7 +554,6 @@ domain_suffix_set:
   - ookla.pye.as6453.net
   - ookla.radishnetworks.net
   - ookla.rbn.gr
-  - ookla.rcp.net
   - ookla.sh.com.tr
   - ookla.siditelecom-isp.com.br
   - ookla.slewes.ch
@@ -596,7 +563,6 @@ domain_suffix_set:
   - ookla.speedking.in
   - ookla.speedtest.cnix.cn
   - ookla.speedtest.freethought-internet.co.uk
-  - ookla.surfinternet.com
   - ookla.surnet.com.tr
   - ookla.svw.as6453.net
   - ookla.sy1.neptune.net.au
@@ -618,7 +584,6 @@ domain_suffix_set:
   - ooklaserver.asbn.va.ogital.net
   - ooklaserver.atln.ga.ogital.net
   - ooklaserver.dlls.tx.ogital.net
-  - ooklaserver.net
   - ooklaserver1-del1.skymaxbroadband.com
   - ooklaspdtstsvr.zitel.com
   - ooklaspeed.statenet.in
@@ -647,7 +612,6 @@ domain_suffix_set:
   - phoenix1.cabospeed.com
   - phoenixim-speedtest.commnetbroadband.com
   - phxme0001speedtestserver01.wiline.com
-  - pingtest.net
   - pl-1.node.delton.ovh
   - pl-lg.h2.nexus
   - poitiers3.d2m.c2d.liveservices.fr
@@ -722,7 +686,6 @@ domain_suffix_set:
   - siliguri.zitatel.com
   - siouxcity1.cabospeed.com
   - sirsa.softechinfosol.com
-  - sixte.st
   - sjdm-speedtest.globe.com.ph
   - sky-speedtest.homeplus.net.tw
   - sky.almotafael.com
@@ -904,7 +867,6 @@ domain_suffix_set:
   - speed.circlecityinternet.com
   - speed.ckt.net
   - speed.clair.global
-  - speed.cloudflare.com
   - speed.coe.ad.jp
   - speed.connextelecom.com.br
   - speed.coralis.net.au
@@ -915,10 +877,8 @@ domain_suffix_set:
   - speed.ddbroadband.co.in
   - speed.de-west-02.wiit-cloud.io
   - speed.dedi.zone
-  - speed.dler.io
   - speed.econett.com.br
   - speed.farknet.net
-  - speed.ffq-test.com
   - speed.fgtelecom.com.br
   - speed.fiber23.it
   - speed.fibraencasa.cr
@@ -931,11 +891,9 @@ domain_suffix_set:
   - speed.giganet.com.tr
   - speed.gmavt.net
   - speed.golddata.net
-  - speed.googlefiber.net
   - speed.grinternett.com.br
   - speed.haefeleconnect.com
   - speed.hamilton.net
-  - speed.hinet.net
   - speed.idnet.net.br
   - speed.inet-isp.com
   - speed.isrcomunicaciones.es
@@ -953,7 +911,6 @@ domain_suffix_set:
   - speed.mei.net
   - speed.mel.aussiebroadband.com.au
   - speed.michwave.com
-  - speed.misaka.one
   - speed.mpvnetworks.com
   - speed.msarat.site
   - speed.msk.avantel.ru
@@ -969,7 +926,6 @@ domain_suffix_set:
   - speed.onlinedersm.xyz
   - speed.open.ad.jp
   - speed.per.aussiebroadband.com.au
-  - speed.pfm.gg
   - speed.rikanet.com.br
   - speed.riverside.rocks
   - speed.rnipnet.com.br
@@ -989,7 +945,6 @@ domain_suffix_set:
   - speed.telfo.com.br
   - speed.tepenet.com.tr
   - speed.tnahosting.net
-  - speed.tng.de
   - speed.toronto.telmax.ca
   - speed.tritan-bb.net
   - speed.tudoall.com.br
@@ -1076,7 +1031,6 @@ domain_suffix_set:
   - speedmum.n-tel.in
   - speednet-atn.brsserver.com.br
   - speednet.brsserver.com.br
-  - speednet.net.tr
   - speednld.phoenixnap.com
   - speedperf.axione.fr
   - speedpilas.liberatel.es
@@ -1413,12 +1367,10 @@ domain_suffix_set:
   - speedtest.58243.as
   - speedtest.5x5tele.com
   - speedtest.603.sbaedge.net
-  - speedtest.6667890.xyz
   - speedtest.7stardigitalnetwork.com
   - speedtest.832communications.com
   - speedtest.a4telecom.com.br
   - speedtest.aabroadband.in
-  - speedtest.aarnet.net.au
   - speedtest.aattizen.net
   - speedtest.absenterprises.co.in
   - speedtest.absolutevalidation.com
@@ -1435,13 +1387,11 @@ domain_suffix_set:
   - speedtest.agw1.as49436.net
   - speedtest.agw2.as49436.net
   - speedtest.ahm.vodafone.nl
-  - speedtest.airlinkdc.com
   - speedtest.airmaxnetwork.com
   - speedtest.airnetnetworks.com
   - speedtest.airsip.net
   - speedtest.aitire.es
   - speedtest.ak4digital.com.br
-  - speedtest.alagas.net
   - speedtest.alanyanet.com.tr
   - speedtest.alastyr.com
   - speedtest.albatroznetwork.com.br
@@ -1468,7 +1418,6 @@ domain_suffix_set:
   - speedtest.ams1.macarne.com
   - speedtest.ams14.usenet.farm
   - speedtest.amsterdam.valtrix.org
-  - speedtest.angolacables.co.ao
   - speedtest.ank01.edge.kernzen.com
   - speedtest.anksoft.net
   - speedtest.antisatelecom.es
@@ -1477,8 +1426,6 @@ domain_suffix_set:
   - speedtest.apnet-rr.com.br
   - speedtest.apnetbv.com.br
   - speedtest.apnic.net
-  - speedtest.app
-  - speedtest.aptg.com.tw
   - speedtest.aquiss.net
   - speedtest.aquitelecom.tv.br
   - speedtest.archtopfiber.com
@@ -1486,7 +1433,6 @@ domain_suffix_set:
   - speedtest.arktel.in
   - speedtest.artelco.net
   - speedtest.artofautomation.net
-  - speedtest.aruba.it
   - speedtest.as203446.net
   - speedtest.as210667.net
   - speedtest.as210699.net
@@ -1526,7 +1472,6 @@ domain_suffix_set:
   - speedtest.berlin.jonasdevries.de
   - speedtest.beyondair.ca
   - speedtest.bgsi.io
-  - speedtest.bhaukaalbaba.com
   - speedtest.bigventuresmedia.com
   - speedtest.binet.com.tr
   - speedtest.bitel.io
@@ -1535,8 +1480,6 @@ domain_suffix_set:
   - speedtest.blizznet.at
   - speedtest.bloomingdalecom.net
   - speedtest.bltnilaa.metronetinc.com
-  - speedtest.bluespan.com
-  - speedtest.bluespanwireless.com
   - speedtest.bluevalley.net
   - speedtest.bmcc.com.cn
   - speedtest.bne.ozvps.com.au
@@ -1548,14 +1491,12 @@ domain_suffix_set:
   - speedtest.brarokaa.metronetinc.com
   - speedtest.breedband.nl
   - speedtest.bri01.launtel.net.au
-  - speedtest.brightspeed.com
   - speedtest.brightstar.cloud
   - speedtest.briteline.de
   - speedtest.brnchost.com
   - speedtest.brooketel.coop
   - speedtest.brsk.co.uk
   - speedtest.btc-bci.com
-  - speedtest.bug.pw
   - speedtest.bursabil.com.tr
   - speedtest.buzzbroadband.com
   - speedtest.bwtelcom.net
@@ -1567,14 +1508,12 @@ domain_suffix_set:
   - speedtest.cadence.net.uk
   - speedtest.capti.com.au
   - speedtest.cascadecomm.com
-  - speedtest.cc
   - speedtest.cdlan.net
   - speedtest.cdmsfirst.com
   - speedtest.cdpalace.in
   - speedtest.ceanettelecom.com.br
   - speedtest.cenosnetworks.net
   - speedtest.centralnetprovedor.net.br
-  - speedtest.centurylink.net
   - speedtest.cerberusnetworks.co.uk
   - speedtest.cesnet.cz
   - speedtest.cfnet.ca
@@ -1595,25 +1534,19 @@ domain_suffix_set:
   - speedtest.citycom-austria.com
   - speedtest.citynet.at
   - speedtest.citytelecom.ru
-  - speedtest.civitanet.com
   - speedtest.cj2.nl
   - speedtest.clarkson.edu
   - speedtest.clicknconnect.co.in
   - speedtest.cloudinet.com.br
   - speedtest.cloudwifi.ca
-  - speedtest.clouvider.net
   - speedtest.cltel.com
-  - speedtest.cmcnetworks.net
   - speedtest.cmltelephone.com
   - speedtest.cncbroadband.in
   - speedtest.cns-internet.com
-  - speedtest.co
   - speedtest.co-fi.net
   - speedtest.cod4-server.com
   - speedtest.cogeco.ca
   - speedtest.coliseunet.com.br
-  - speedtest.com.sg
-  - speedtest.comnet.com.tr
   - speedtest.comunica.com
   - speedtest.comvive.es
   - speedtest.conecta-t.es
@@ -1626,7 +1559,6 @@ domain_suffix_set:
   - speedtest.connectsp.com
   - speedtest.connectzone.in
   - speedtest.connexio.ca
-  - speedtest.contabo.net
   - speedtest.coopesantos.com
   - speedtest.cooptel.ca
   - speedtest.coreix.net
@@ -1658,7 +1590,6 @@ domain_suffix_set:
   - speedtest.dathannetworks.com
   - speedtest.datonofibra.com
   - speedtest.datos101.com
-  - speedtest.dchost.com
   - speedtest.dcnord.ca
   - speedtest.dcsi.net.au
   - speedtest.ddl.red
@@ -1707,7 +1638,6 @@ domain_suffix_set:
   - speedtest.edgefox.net
   - speedtest.ediscom.net
   - speedtest.edv-kossmann.de
-  - speedtest.ee
   - speedtest.ehv.vodafone.nl
   - speedtest.eidnet.org
   - speedtest.einet.etc.br
@@ -1729,15 +1659,12 @@ domain_suffix_set:
   - speedtest.exatel.pl
   - speedtest.excom.net
   - speedtest.execulink.ca
-  - speedtest.exetel.com.au
   - speedtest.extremanetwork.com.br
   - speedtest.eyeit.com.br
   - speedtest.eyg01.nl
-  - speedtest.faelix.net
   - speedtest.falconet.in
   - speedtest.fastel.net.in
   - speedtest.fastwebnetworks.in
-  - speedtest.fastwyre.com
   - speedtest.fbc-tele.com
   - speedtest.fc-fra4.as51202.net
   - speedtest.fehmer.tech
@@ -1746,7 +1673,6 @@ domain_suffix_set:
   - speedtest.fiber91.com
   - speedtest.fibercast.net
   - speedtest.fibercomm.net
-  - speedtest.fiberfirst.com
   - speedtest.fiberlink.com.pe
   - speedtest.fiberlink.net.ua
   - speedtest.fiberlinknetwork.net
@@ -1781,7 +1707,6 @@ domain_suffix_set:
   - speedtest.frachtwerk.de
   - speedtest.frankfurt-am-main.valtrix.org
   - speedtest.frantic.link
-  - speedtest.frontier.com
   - speedtest.frontlineinternetservices.com
   - speedtest.frontlinetechnologies.in
   - speedtest.ftmojave.net
@@ -1792,7 +1717,6 @@ domain_suffix_set:
   - speedtest.gamedoping.com
   - speedtest.gatchina.ru
   - speedtest.gayatricable.co.in
-  - speedtest.gci.net
   - speedtest.gelicon.ru
   - speedtest.geneseo.com
   - speedtest.geniusnetwork.in
@@ -1800,7 +1724,6 @@ domain_suffix_set:
   - speedtest.getstreamhosting.com
   - speedtest.getwireless.net
   - speedtest.ggcmedia.net
-  - speedtest.gibir.net.tr
   - speedtest.giganetbroadband.net
   - speedtest.giganetesmejor.com
   - speedtest.gigas.com
@@ -1825,8 +1748,6 @@ domain_suffix_set:
   - speedtest.grr1-mi.incx.net
   - speedtest.grupoip2.com.br
   - speedtest.gruponetfibra.com.br
-  - speedtest.gslnetworks.com
-  - speedtest.gslnetworks.com.au
   - speedtest.gsu.edu
   - speedtest.gv.shawcable.net
   - speedtest.hanhosting.com
@@ -1844,7 +1765,6 @@ domain_suffix_set:
   - speedtest.heuer-und-sack.de
   - speedtest.hh.addix.net
   - speedtest.hiboonetworks.com
-  - speedtest.highnet.com
   - speedtest.hivedatacenter.com
   - speedtest.hizhosting.com
   - speedtest.hk.aixxycode.id
@@ -1866,12 +1786,10 @@ domain_suffix_set:
   - speedtest.hostgrap.com
   - speedtest.hostimux.com
   - speedtest.huxleycommunications.net
-  - speedtest.hybridmail.in
   - speedtest.hynetwifi.it
   - speedtest.hyperwave.uk
   - speedtest.hytekcomputers.com
   - speedtest.i3broadband.com
-  - speedtest.i3d.net
   - speedtest.i4networks.nl
   - speedtest.iad.fdcservers.net
   - speedtest.iad01.wdc.pilotfiber.com
@@ -1879,7 +1797,6 @@ domain_suffix_set:
   - speedtest.ibltelecom.com.br
   - speedtest.idnet.net.br
   - speedtest.idsi.co.uk
-  - speedtest.idv.tw
   - speedtest.iftecnologia.net.br
   - speedtest.igennetworks.in
   - speedtest.ihrtelecom.com
@@ -1889,7 +1806,6 @@ domain_suffix_set:
   - speedtest.imais.com.br
   - speedtest.imcloud.tw
   - speedtest.impactusnet.net.br
-  - speedtest.in
   - speedtest.inclusivebytes.org
   - speedtest.ind1.gigabitnow.com
   - speedtest.infinirc.com
@@ -1943,7 +1859,6 @@ domain_suffix_set:
   - speedtest.joycloud.services
   - speedtest.jp230.hnd.jp.ctcsci.com
   - speedtest.jprdigital.in
-  - speedtest.jsinfo.net
   - speedtest.jsqiuying.com
   - speedtest.jvswifi.com.br
   - speedtest.k-fo.net
@@ -1951,7 +1866,6 @@ domain_suffix_set:
   - speedtest.kabeltex.nl
   - speedtest.kairun.jp
   - speedtest.kamilszczepanski.com
-  - speedtest.kansuiun.com
   - speedtest.kappenhagen.tech
   - speedtest.kapper.net
   - speedtest.kapteyan.com.tr
@@ -1962,7 +1876,6 @@ domain_suffix_set:
   - speedtest.kko.me
   - speedtest.kmtel.com
   - speedtest.knettelecomce.com.br
-  - speedtest.komdsl.de
   - speedtest.komogoto.com
   - speedtest.konverto.eu
   - speedtest.kos.net
@@ -1978,7 +1891,6 @@ domain_suffix_set:
   - speedtest.kyouma.net
   - speedtest.la2.gigabitnow.com
   - speedtest.la3eq.fdcservers.net
-  - speedtest.labixe.net
   - speedtest.lagrangeremcisp.net
   - speedtest.lakelandnetworks.com
   - speedtest.lamasatpro.com
@@ -1994,7 +1906,6 @@ domain_suffix_set:
   - speedtest.lazco.tw
   - speedtest.lcom.net
   - speedtest.ld7.fdcservers.net
-  - speedtest.leaptel.com.au
   - speedtest.lecrintv.com
   - speedtest.leer.jonasdevries.de
   - speedtest.lekloud.net
@@ -2007,7 +1918,6 @@ domain_suffix_set:
   - speedtest.linknetsolucoes.com.br
   - speedtest.linkselect.com.br
   - speedtest.linkuniao.com.br
-  - speedtest.linode.com
   - speedtest.liveoakfiber.com
   - speedtest.lla-cr.com
   - speedtest.lnngmiaa.metronetinc.com
@@ -2017,9 +1927,7 @@ domain_suffix_set:
   - speedtest.lon1.hivelocity.net
   - speedtest.longlines.com
   - speedtest.lorscheid-edv.de
-  - speedtest.love
   - speedtest.lrecok.net
-  - speedtest.lshiy.net
   - speedtest.lsvl.cooptel.ca
   - speedtest.lucas.company
   - speedtest.lumianetwork.it
@@ -2046,11 +1954,9 @@ domain_suffix_set:
   - speedtest.matrixdata.nl
   - speedtest.matrixtelecon.com.br
   - speedtest.maxnetdigital.in
-  - speedtest.mbs.cloud
   - speedtest.mci.as1003.net
   - speedtest.mcr0.uk.as61049.net
   - speedtest.mdtc.net
-  - speedtest.me
   - speedtest.me.mycci.net
   - speedtest.meerfarbig.net
   - speedtest.megahertz.net.in
@@ -2074,14 +1980,12 @@ domain_suffix_set:
   - speedtest.milink1.com
   - speedtest.milkywan.fr
   - speedtest.miplhr.com
-  - speedtest.mire.sfr.net
   - speedtest.miriquidi-net.works
   - speedtest.mirror.digitalpacific.com.au
   - speedtest.mirror.serversaustralia.com.au
   - speedtest.mismenet.net
   - speedtest.mixam.com.br
   - speedtest.mnetplus.in
-  - speedtest.moack.co.kr
   - speedtest.mobtelecom.com.br
   - speedtest.mornington.ca
   - speedtest.moscow.gldn.net
@@ -2129,7 +2033,6 @@ domain_suffix_set:
   - speedtest.nemr.net
   - speedtest.nesildc.com
   - speedtest.nessus.at
-  - speedtest.net
   - speedtest.net.usf.edu
   - speedtest.net360.cloud
   - speedtest.netafy.com
@@ -2162,7 +2065,6 @@ domain_suffix_set:
   - speedtest.nextfibra.com
   - speedtest.nextlayer.at
   - speedtest.nftctelecom.net
-  - speedtest.ng
   - speedtest.ngcbroadband.com
   - speedtest.nik.fiber.nl
   - speedtest.nikhef.qonnected.net
@@ -2173,6 +2075,7 @@ domain_suffix_set:
   - speedtest.nl3.mirhosting.net
   - speedtest.nmparibas.com
   - speedtest.nocix.net
+  - speedtest.northernaccess.de
   - speedtest.norwoodlight.com
   - speedtest.novateldigital.com
   - speedtest.nrbn.ca
@@ -2203,10 +2106,7 @@ domain_suffix_set:
   - speedtest.opennetfortaleza.com.br
   - speedtest.opiquad.it
   - speedtest.optic-communications.com
-  - speedtest.optitel.com.au
   - speedtest.optyxbroadband.com
-  - speedtest.orange.fr
-  - speedtest.orange.pl
   - speedtest.ord1.hivelocity.net
   - speedtest.orixinet.com.br
   - speedtest.osage.net
@@ -2215,7 +2115,6 @@ domain_suffix_set:
   - speedtest.oswgilaa.metronetinc.com
   - speedtest.ot01.zaq.ad.jp
   - speedtest.oxon3.net
-  - speedtest.ozarksgo.net
   - speedtest.p1.mhn.cloud
   - speedtest.pa10.fdcservers.net
   - speedtest.pa5.as198831.net
@@ -2224,7 +2123,6 @@ domain_suffix_set:
   - speedtest.par1.adky.net
   - speedtest.par2.as216190.net
   - speedtest.parishbroadband.com
-  - speedtest.pavlovmedia.net
   - speedtest.paynetdigital.com
   - speedtest.pcibroadband.in
   - speedtest.peariverbroadband.com
@@ -2254,7 +2152,6 @@ domain_suffix_set:
   - speedtest.plusnetworks.com.br
   - speedtest.plutex.de
   - speedtest.pnb.vodafoneidea.com
-  - speedtest.pni.tw
   - speedtest.pnpt.com
   - speedtest.polycomm.net
   - speedtest.por-aire.es
@@ -2280,10 +2177,7 @@ domain_suffix_set:
   - speedtest.quickqc.nl
   - speedtest.rackoona.com
   - speedtest.raftarnet.com
-  - speedtest.railtel.in
   - speedtest.rajeshcable.com
-  - speedtest.rascom.ru
-  - speedtest.razorblue.com
   - speedtest.readingsd.org
   - speedtest.reconn.ru
   - speedtest.redactus.co.uk
@@ -2307,11 +2201,8 @@ domain_suffix_set:
   - speedtest.roraimanet.com.br
   - speedtest.routinger.com.br
   - speedtest.roweinternet.com
-  - speedtest.royalehosting.net
   - speedtest.rpmgllc.com
   - speedtest.rpworld.co.in
-  - speedtest.rt.ru
-  - speedtest.rtc1.com
   - speedtest.rtm.t-mobile.nl
   - speedtest.s3rdv.com
   - speedtest.sahinotomotiv.com
@@ -2320,7 +2211,6 @@ domain_suffix_set:
   - speedtest.sandiego.intrepidfiber.com
   - speedtest.sarnettelekom.net.tr
   - speedtest.satellitenetcom.in
-  - speedtest.sbcglobal.net
   - speedtest.sc1.loopinternet.com
   - speedtest.schlueter-server.de
   - speedtest.scotnet.co.uk
@@ -2330,26 +2220,21 @@ domain_suffix_set:
   - speedtest.sea1.hivelocity.net
   - speedtest.sea1.nitelusa.net
   - speedtest.seaside.ns.ca
-  - speedtest.seattle.wa.limewave.net
   - speedtest.securenetfiber.com
-  - speedtest.secv.com
   - speedtest.sentco.net
   - speedtest.sercomm.com
   - speedtest.server.battern.eu
   - speedtest.serveroyun.com
   - speedtest.serverpronto.com
-  - speedtest.serverside.com
   - speedtest.serversistemleri.com
   - speedtest.sesfiber.com.br
   - speedtest.sewan.es
   - speedtest.sewan.fr
-  - speedtest.sg
   - speedtest.sg.aixxycode.id
   - speedtest.sg.fdcservers.net
   - speedtest.sg.hsp.net.id
   - speedtest.sg220.sgp.sg.ctcsci.com
   - speedtest.sgbroadband.in
-  - speedtest.shentel.net
   - speedtest.shtrueinternet.com
   - speedtest.sidicoimbratelecom.com.br
   - speedtest.sin.atharva.co.id
@@ -2357,7 +2242,6 @@ domain_suffix_set:
   - speedtest.sinetonline.net
   - speedtest.singapore.atharva.co.id
   - speedtest.singapore.globalxtreme.net
-  - speedtest.singnet.com.sg
   - speedtest.sinovatec.com
   - speedtest.siqesnet.com
   - speedtest.sistel.it
@@ -2384,7 +2268,6 @@ domain_suffix_set:
   - speedtest.sogetel.net
   - speedtest.solutechzk.com
   - speedtest.sonepat.softechinfosol.com
-  - speedtest.soraxus.com
   - speedtest.southernfiberworx.com
   - speedtest.spacelink.com
   - speedtest.spacenet.ru
@@ -2403,7 +2286,6 @@ domain_suffix_set:
   - speedtest.ssnetcom.co.in
   - speedtest.sstelco.com
   - speedtest.stadtwerke-soest.de
-  - speedtest.starhub.com
   - speedtest.starlink.ru
   - speedtest.stel.it
   - speedtest.stellar-synergy.de
@@ -2416,7 +2298,6 @@ domain_suffix_set:
   - speedtest.stradacomm.com
   - speedtest.stratoone.com
   - speedtest.stw-bonn.de
-  - speedtest.sukaininfoway.com
   - speedtest.summithq.com
   - speedtest.sunnysidehosting.net
   - speedtest.sunucum.net.tr
@@ -2457,8 +2338,6 @@ domain_suffix_set:
   - speedtest.telerys.net
   - speedtest.telfs.com
   - speedtest.telmekom.net
-  - speedtest.telstra.net
-  - speedtest.telus.com
   - speedtest.theisp.in
   - speedtest.theskyinternet.com
   - speedtest.thn.lon.network.as201838.net
@@ -2469,12 +2348,9 @@ domain_suffix_set:
   - speedtest.tierpoint.net
   - speedtest.tigo.co.cr
   - speedtest.tigo.cr
-  - speedtest.timeweb.ru
   - speedtest.tinp.net.tw
   - speedtest.tirolnet.com
-  - speedtest.tjokas.com
   - speedtest.tlhsflaa.metronetinc.com
-  - speedtest.tng.de
   - speedtest.tngnet.com
   - speedtest.tnp.net.uk
   - speedtest.toob.co.uk
@@ -2496,7 +2372,6 @@ domain_suffix_set:
   - speedtest.turbo.net.tr
   - speedtest.turnkeyinternet.net
   - speedtest.tushino.com
-  - speedtest.tv
   - speedtest.tvtcable.com
   - speedtest.twds.com.tw
   - speedtest.twerion.net
@@ -2549,16 +2424,13 @@ domain_suffix_set:
   - speedtest.verimek.com
   - speedtest.vermontel.net
   - speedtest.verycloud.fr
-  - speedtest.vianet.ca
   - speedtest.viberlink.net
   - speedtest.vie.fdcservers.net
   - speedtest.vienna.nodescrape.net
   - speedtest.viperhost.net
-  - speedtest.vipnetconexao.com.br
   - speedtest.virtical.cloud
   - speedtest.visiontelecom.com.br
   - speedtest.vnet.su
-  - speedtest.vodafone.com.au
   - speedtest.vodafone.com.tr
   - speedtest.vodafone.it
   - speedtest.voiceone.dev
@@ -2573,10 +2445,8 @@ domain_suffix_set:
   - speedtest.vyme.fr
   - speedtest.w-net.us
   - speedtest.wa.edgeix.net.au
-  - speedtest.waicore.com
   - speedtest.wakewireless.net
   - speedtest.war.fdcservers.net
-  - speedtest.warian.net
   - speedtest.warsaw.valtrix.org
   - speedtest.waterloofiber.com
   - speedtest.waveruralconnect.com
@@ -2587,7 +2457,6 @@ domain_suffix_set:
   - speedtest.webfibertelecom.com.br
   - speedtest.weblance.nl
   - speedtest.webturbo.net.br
-  - speedtest.welcomeitalia.it
   - speedtest.westcall.ru
   - speedtest.westianet.com
   - speedtest.westpa.net
@@ -2605,14 +2474,12 @@ domain_suffix_set:
   - speedtest.wilsontelephone.com
   - speedtest.wime.it
   - speedtest.winchesterwireless.com
-  - speedtest.windstream.net
   - speedtest.wiprabroadband.in
   - speedtest.wiretelecom.com.br
   - speedtest.witcom.cloud
   - speedtest.wnet.net.in
   - speedtest.wnettelecom.net.br
   - speedtest.wnmc.com
-  - speedtest.wobcom.de
   - speedtest.wol.jonasdevries.de
   - speedtest.wolfpaw.net
   - speedtest.wolnet.it
@@ -2915,7 +2782,6 @@ domain_suffix_set:
   - speedtestce.vtal.net.br
   - speedtestchd.netplus.co.in
   - speedtestchi.cytranet.net
-  - speedtestcustom.com
   - speedtestd.kpn.com
   - speedtestda.fiberfasthomes.com
   - speedtestde.pvdatanet.com
@@ -2949,7 +2815,6 @@ domain_suffix_set:
   - speedtestjbd.angelbroadband.com
   - speedtestjld.netplus.co.in
   - speedtestjmu.airtel.in
-  - speedtestkorea.com
   - speedtestla.gethotwired.com
   - speedtestldn.grainconnect.com
   - speedtestloj.fibergy.es
@@ -3018,7 +2883,6 @@ domain_suffix_set:
   - speedtestto2.tilab.com
   - speedtesttucson.arkdnacloud.com
   - speedtestuk1.cybersmart.co.za
-  - speedtestunonet.com.br
   - speedtestus.pvdatanet.com
   - speedtestve1.telecomitalia.it
   - speedtestversatile.meghbelabroadband.in
@@ -3082,7 +2946,6 @@ domain_suffix_set:
   - srv1298001.hstgr.cloud
   - srv1298003.hstgr.cloud
   - srv3.vncv1.bc.net
-  - srvr.bell.ca
   - srvteste.edntelecom.net.br
   - ssrb-ict-irs-prod-speedtest-01.server.ufl.edu
   - st-4.fibrenest.com
@@ -3191,10 +3054,8 @@ domain_suffix_set:
   - stdal.highlinefast.com
   - stdel.blazencr.com
   - stdel.tatatelebusiness.com
-  - stdio.be
   - stealth.net
   - stedmontonwireless.rogers.com
-  - steffann.nl
   - stest.broadstarnet.in
   - stest.ultraconnect.com.br
   - stestacb.netspeed.com.tr
@@ -3342,25 +3203,6 @@ domain_suffix_set:
   - tc1.chtm.hinet.net
   - tdc01-speedtest.whipcord.com
   - tem11-speedtest01.as15108.com
-  - test-ipv6.alpinedc.ch
-  - test-ipv6.belwue.net
-  - test-ipv6.carnet.hr
-  - test-ipv6.cl
-  - test-ipv6.coloradointerlink.net
-  - test-ipv6.com
-  - test-ipv6.cs.umd.edu
-  - test-ipv6.csclub.uwaterloo.ca
-  - test-ipv6.cz
-  - test-ipv6.epic.network
-  - test-ipv6.fratec.net
-  - test-ipv6.freerangecloud.com
-  - test-ipv6.hu
-  - test-ipv6.is
-  - test-ipv6.iu13.net
-  - test-ipv6.noroutetohost.net
-  - test-ipv6.roedu.net
-  - test-ipv6.se
-  - test-ipv6.ttk.ru
   - test-mi.netoip.com
   - test-pbx.opiquad.it
   - test.accesso.net.br
@@ -3368,7 +3210,6 @@ domain_suffix_set:
   - test.curionet.com.br
   - test.eolo.it
   - test.geocity.co.in
-  - test.gslnetworks.com.au
   - test.infoconnecttelecom.com.br
   - test.internetliontelecom.com.br
   - test.intred.it
@@ -3437,8 +3278,6 @@ domain_suffix_set:
   - teste2.c3link.ciriaco.net.br
   - testeconexao.texnet.net.br
   - testenew.eibroadband.com
-  - testipv6.com
-  - testipv6.de
   - testmyspeed.urbancom.net
   - testsantaellatv.ddns.net
   - testvelocidad.ibersontel.com
@@ -3470,7 +3309,6 @@ domain_suffix_set:
   - trtspeedtest.altimatel.com
   - tsdvuspeedtest01p.allstream.com
   - tul-speedtest.onenet.net
-  - tunnelbroker.net
   - turknet16.residential.tr
   - two.speed.airc.it
   - tx.speedtest.openinfra.com
@@ -3555,28 +3393,23 @@ domain_suffix_set:
   - vic-speedtest.spirit.com.au
   - vitesse.cogeco.ca
   - vitesse3.alliancetelecom.ca
-  - vyncke.org
   - w2speed.jprdigital.in
   - wa01svp-speed11.svc.tds.net
   - warp.cronon.net
   - warsaw.netia.pl
   - wd-speedtest.homeplus.net.tw
   - web01.onthepixel.net
-  - webtest.net
   - wellington-speedtest.connectwithusa.com
   - west-speedtest.frontiernetworks.ca
   - wh-netspeed.nwtel.ca
   - whvl-ga-st.highlinefast.com
-  - wifiman-stability-test.ubncloud.com
-  - wifiman.com
-  - wifiman.me
-  - wifiman.ubncloud.com
   - wipl-speedtest.wipl.online
   - wpa-speed.magna5.com
   - wrbg-speedtest-02.brightspeed.com
   - wrlcc.synology.me
   - wrsw-speedtest-02.brightspeed.com
   - www.librespeed.fi
+  - www.speedtest.net.cdn.cloudflare.net
   - wybo-speedtest.northstate.net
   - yjl-speed.twmbroadband.com
   - yk-netspeed.nwtel.ca
@@ -3587,6 +3420,174 @@ domain_suffix_set:
   - yyz-speedtest.xplore.ca
   - zdt-iptv.highspeed.com.tr
   - zeusnet.almotafael.com
+domain_suffix_set:
+  - 8n1.org
+  - antradar.com
+  - backend.librespeed.org
+  - cdnst.net
+  - cellmaps.com
+  - ekahau.cloud
+  - ekahau.com
+  - fast.com
+  - hizinitestet.com
+  - ipv6-test.com
+  - ipv6.br
+  - ipv6test.com
+  - jamieweb.net
+  - joram.it
+  - linknetspeedtest.net.br
+  - measurement-lab.org
+  - measurementlab.net
+  - mudgee.host
+  - netspeedtestmaster.com
+  - nop.hu
+  - nperf.net
+  - nsx.de
+  - ookla-speedtest-central.hgconair.hgc.com.hk
+  - ookla-speedtest.fsr.com
+  - ookla-speedtests.e2ro.com
+  - ookla.bytel.fr
+  - ookla.com
+  - ookla.ddnsgeek.com
+  - ookla.enventis.net
+  - ookla.ham1.x-ion.de
+  - ookla.rcp.net
+  - ookla.surfinternet.com
+  - ooklaserver.net
+  - pingtest.net
+  - sixte.st
+  - speed.cloudflare.com
+  - speed.dler.io
+  - speed.ffq-test.com
+  - speed.googlefiber.net
+  - speed.hinet.net
+  - speed.misaka.one
+  - speed.pfm.gg
+  - speed.tng.de
+  - speednet.net.tr
+  - speedtest.6667890.xyz
+  - speedtest.aarnet.net.au
+  - speedtest.airlinkdc.com
+  - speedtest.alagas.net
+  - speedtest.angolacables.co.ao
+  - speedtest.app
+  - speedtest.aptg.com.tw
+  - speedtest.aruba.it
+  - speedtest.bhaukaalbaba.com
+  - speedtest.bluespan.com
+  - speedtest.bluespanwireless.com
+  - speedtest.brightspeed.com
+  - speedtest.bug.pw
+  - speedtest.cc
+  - speedtest.centurylink.net
+  - speedtest.civitanet.com
+  - speedtest.clouvider.net
+  - speedtest.cmcnetworks.net
+  - speedtest.co
+  - speedtest.com.sg
+  - speedtest.comnet.com.tr
+  - speedtest.contabo.net
+  - speedtest.dchost.com
+  - speedtest.ee
+  - speedtest.exetel.com.au
+  - speedtest.faelix.net
+  - speedtest.fastwyre.com
+  - speedtest.fiberfirst.com
+  - speedtest.frontier.com
+  - speedtest.gci.net
+  - speedtest.gibir.net.tr
+  - speedtest.gslnetworks.com
+  - speedtest.gslnetworks.com.au
+  - speedtest.highnet.com
+  - speedtest.hybridmail.in
+  - speedtest.i3d.net
+  - speedtest.idv.tw
+  - speedtest.in
+  - speedtest.jsinfo.net
+  - speedtest.kansuiun.com
+  - speedtest.komdsl.de
+  - speedtest.labixe.net
+  - speedtest.leaptel.com.au
+  - speedtest.linode.com
+  - speedtest.love
+  - speedtest.lshiy.net
+  - speedtest.mbs.cloud
+  - speedtest.me
+  - speedtest.mire.sfr.net
+  - speedtest.moack.co.kr
+  - speedtest.net
+  - speedtest.ng
+  - speedtest.optitel.com.au
+  - speedtest.orange.fr
+  - speedtest.orange.pl
+  - speedtest.ozarksgo.net
+  - speedtest.pavlovmedia.net
+  - speedtest.pni.tw
+  - speedtest.railtel.in
+  - speedtest.rascom.ru
+  - speedtest.razorblue.com
+  - speedtest.royalehosting.net
+  - speedtest.rt.ru
+  - speedtest.rtc1.com
+  - speedtest.sbcglobal.net
+  - speedtest.seattle.wa.limewave.net
+  - speedtest.secv.com
+  - speedtest.serverside.com
+  - speedtest.sg
+  - speedtest.shentel.net
+  - speedtest.singnet.com.sg
+  - speedtest.soraxus.com
+  - speedtest.starhub.com
+  - speedtest.sukaininfoway.com
+  - speedtest.telstra.net
+  - speedtest.telus.com
+  - speedtest.timeweb.ru
+  - speedtest.tjokas.com
+  - speedtest.tng.de
+  - speedtest.tv
+  - speedtest.vianet.ca
+  - speedtest.vipnetconexao.com.br
+  - speedtest.vodafone.com.au
+  - speedtest.waicore.com
+  - speedtest.warian.net
+  - speedtest.welcomeitalia.it
+  - speedtest.windstream.net
+  - speedtest.wobcom.de
+  - speedtestcustom.com
+  - speedtestkorea.com
+  - speedtestunonet.com.br
+  - srvr.bell.ca
+  - stdio.be
+  - steffann.nl
+  - test-ipv6.alpinedc.ch
+  - test-ipv6.belwue.net
+  - test-ipv6.carnet.hr
+  - test-ipv6.cl
+  - test-ipv6.coloradointerlink.net
+  - test-ipv6.com
+  - test-ipv6.cs.umd.edu
+  - test-ipv6.csclub.uwaterloo.ca
+  - test-ipv6.cz
+  - test-ipv6.epic.network
+  - test-ipv6.fratec.net
+  - test-ipv6.freerangecloud.com
+  - test-ipv6.hu
+  - test-ipv6.is
+  - test-ipv6.iu13.net
+  - test-ipv6.noroutetohost.net
+  - test-ipv6.roedu.net
+  - test-ipv6.se
+  - test-ipv6.ttk.ru
+  - test.gslnetworks.com.au
+  - testipv6.com
+  - testipv6.de
+  - tunnelbroker.net
+  - vyncke.org
+  - webtest.net
+  - wifiman-stability-test.ubncloud.com
+  - wifiman.com
+  - wifiman.me
+  - wifiman.ubncloud.com
 domain_keyword_set:
   - ipv6-test
   - ipv6test

@@ -3,10 +3,8 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN-KEYWORD: 1
 # DOMAIN-SUFFIX: 246
-# USER-AGENT: 1
-# TOTAL: 248
+# TOTAL: 246
 # SOURCES: dlc, fork
 payload:
   - '+.account-paypal.info'

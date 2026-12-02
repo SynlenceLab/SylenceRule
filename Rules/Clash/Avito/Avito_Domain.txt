@@ -1,4 +1,4 @@
-avito.com
-avito.ru
-avito.st
-avito.tech
++.avito.com
++.avito.ru
++.avito.st
++.avito.tech

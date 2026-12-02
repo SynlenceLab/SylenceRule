@@ -5,8 +5,7 @@
 # UPSTREAM: 2026-12-02
 # DOMAIN: 137
 # DOMAIN-SUFFIX: 24087
-# URL-REGEX: 158
-# TOTAL: 24382
+# TOTAL: 24224
 # SOURCES: dlc
 payload:
   - '1password.drift.click'

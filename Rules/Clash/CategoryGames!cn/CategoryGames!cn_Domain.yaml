@@ -5,8 +5,7 @@
 # UPSTREAM: 2026-12-02
 # DOMAIN: 94
 # DOMAIN-SUFFIX: 785
-# URL-REGEX: 3
-# TOTAL: 882
+# TOTAL: 879
 # SOURCES: dlc
 payload:
   - 'a.ppy.sh'

@@ -4,10 +4,7 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN-SUFFIX: 119
-# IP-CIDR: 14
-# IP-CIDR6: 6
-# PROCESS-NAME: 12
-# TOTAL: 151
+# TOTAL: 119
 # SOURCES: lmfirefly
 payload:
   - '+.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa'

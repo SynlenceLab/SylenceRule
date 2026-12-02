@@ -4,15 +4,8 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/f1/2a/84f12aa0-3cb2-e882-0338-6f8439b7af03/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-10-27
-# DOMAIN-KEYWORD: 25
 # DOMAIN-SUFFIX: 1312
-# DOMAIN-WILDCARD: 10
-# IP-CIDR: 918
-# IP-CIDR6: 6
-# PROCESS-NAME: 3
-# URL-REGEX: 1
-# USER-AGENT: 69
-# TOTAL: 2344
+# TOTAL: 1312
 # SOURCES: fork
 payload:
   - '+.112263.com'

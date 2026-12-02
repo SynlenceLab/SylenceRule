@@ -4,8 +4,7 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-10-27
 # DOMAIN-SUFFIX: 2287
-# IP-CIDR: 515
-# TOTAL: 2802
+# TOTAL: 2287
 # SOURCES: fork
 payload:
   - '+.0813a4e76b5d404a97a4070b8e087bc4.mediatailor.us-east-1.amazonaws.com'

@@ -3,8 +3,6 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# IP-CIDR: 282
-# IP-CIDR6: 163
-# TOTAL: 445
+# TOTAL: 0
 # SOURCES: geoip
-payload:
+payload: []

@@ -185,8 +185,8 @@ DOMAIN-KEYWORD,museai
 DOMAIN-KEYWORD,openai
 DOMAIN-KEYWORD,openaiapi
 DOMAIN-KEYWORD,openaicom
-DOMAIN-WILDCARD,*.*mask*.apple-dns.net
-DOMAIN-WILDCARD,*.*mask*.icloud.com
-DOMAIN-WILDCARD,*.*siri*.apple.com
+DOMAIN-WILDCARD,*mask*.apple-dns.net
+DOMAIN-WILDCARD,*mask*.icloud.com
+DOMAIN-WILDCARD,*siri*.apple.com
 IP-CIDR,160.79.104.0/21
 IP-CIDR,2607:6bc0::/32

@@ -3,8 +3,7 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-10-27
-# HOST-SUFFIX: 2
-# TOTAL: 2
+# HOST-SUFFIX: 1
+# TOTAL: 1
 # SOURCES: fork
 HOST-SUFFIX,3dmgame.com,3dm
-HOST-SUFFIX,3dmgame.com,3dm,3dm

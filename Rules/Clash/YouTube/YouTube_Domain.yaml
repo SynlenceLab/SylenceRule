@@ -6,11 +6,7 @@
 # UPSTREAM: 2026-12-02
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 179
-# DOMAIN-WILDCARD: 3
-# IP-CIDR: 2
-# IP-CIDR6: 1
-# USER-AGENT: 7
-# TOTAL: 193
+# TOTAL: 180
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - 'yt3.googleusercontent.com'

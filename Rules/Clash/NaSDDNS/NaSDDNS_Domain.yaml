@@ -3,10 +3,8 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN-KEYWORD: 1
 # DOMAIN-SUFFIX: 32
-# IP-CIDR: 13
-# TOTAL: 46
+# TOTAL: 32
 # SOURCES: acl4ssr, fork
 payload:
   - '+.3322.net'

@@ -1,2 +1,2 @@
-applepodcasts.com
-podcasts.apple.com
++.applepodcasts.com
++.podcasts.apple.com

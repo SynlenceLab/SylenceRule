@@ -1,2 +1,2 @@
-newgrounds.com
-ngfiles.com
++.newgrounds.com
++.ngfiles.com

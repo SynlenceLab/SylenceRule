@@ -5,9 +5,7 @@
 # UPSTREAM: 2026-12-02
 # DOMAIN: 3
 # DOMAIN-SUFFIX: 5
-# PROCESS-NAME: 1
-# USER-AGENT: 1
-# TOTAL: 10
+# TOTAL: 8
 # SOURCES: acl4ssr, fork, lmfirefly
 payload:
   - 'd17lx9ucc6k9fc.cloudfront.net'

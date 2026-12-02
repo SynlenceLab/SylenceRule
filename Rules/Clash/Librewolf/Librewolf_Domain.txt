@@ -1,2 +1,2 @@
-librewolf.dev
-librewolf.net
++.librewolf.dev
++.librewolf.net

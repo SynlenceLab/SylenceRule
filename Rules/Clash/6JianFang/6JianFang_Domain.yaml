@@ -4,45 +4,26 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/0c/91/2c0c919a-6839-026a-ab21-83164b351926/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN-SUFFIX: 38
-# TOTAL: 38
+# DOMAIN-SUFFIX: 19
+# TOTAL: 19
 # SOURCES: fork, lmfirefly
 payload:
   - '+.6.cn'
-  - '+.6.cn,6jianfang'
   - '+.6.com.cn'
-  - '+.6.com.cn,6jianfang'
   - '+.6imgcss.cn'
-  - '+.6imgcss.cn,6jianfang'
   - '+.6resource.cn'
-  - '+.6resource.cn,6jianfang'
   - '+.6rooms.com'
-  - '+.6rooms.com,6jianfang'
   - '+.6static.cn'
-  - '+.6static.cn,6jianfang'
   - '+.6staticcdn.cn'
-  - '+.6staticcdn.cn,6jianfang'
   - '+.6webimg.cn'
-  - '+.6webimg.cn,6jianfang'
   - '+.ccpod.com'
-  - '+.ccpod.com,6jianfang'
   - '+.faceroom.cn'
-  - '+.faceroom.cn,6jianfang'
   - '+.footbig.com'
-  - '+.footbig.com,6jianfang'
   - '+.huanpeng.com'
-  - '+.huanpeng.com,6jianfang'
   - '+.imgjs6.cn'
-  - '+.imgjs6.cn,6jianfang'
   - '+.luyanhui.com'
-  - '+.luyanhui.com,6jianfang'
   - '+.sixresource.cn'
-  - '+.sixresource.cn,6jianfang'
   - '+.sixstatic.cn'
-  - '+.sixstatic.cn,6jianfang'
   - '+.webimgs.cn'
-  - '+.webimgs.cn,6jianfang'
   - '+.wwwstatic.cn'
-  - '+.wwwstatic.cn,6jianfang'
   - '+.xiu123.cn'
-  - '+.xiu123.cn,6jianfang'

@@ -5,8 +5,7 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN-SUFFIX: 47
-# IP-CIDR: 1
-# TOTAL: 48
+# TOTAL: 47
 # SOURCES: dlc, fork, lmfirefly
 payload:
   - '+.10010.cn'

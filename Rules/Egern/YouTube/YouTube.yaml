@@ -196,9 +196,9 @@ domain_suffix_set:
   - yt.be
   - ytimg.com
 domain_wildcard_set:
-  - "*.youtube.*"
-  - "*.youtube.*.*"
-  - "*.youtube.com.*"
+  - "youtube.*"
+  - "youtube.*.*"
+  - "youtube.com.*"
 ip_cidr_set:
   - 172.110.32.0/21
   - 216.73.80.0/20

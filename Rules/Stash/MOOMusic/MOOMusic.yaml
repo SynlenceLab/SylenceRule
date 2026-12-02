@@ -3,9 +3,8 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-10-27
-# USER-AGENT: 2
-# TOTAL: 2
+# USER-AGENT: 1
+# TOTAL: 1
 # SOURCES: fork
 payload:
   - USER-AGENT,TencentMidasConnect*
-  - USER-AGENT,TencentMidasConnect*,MOOMusic

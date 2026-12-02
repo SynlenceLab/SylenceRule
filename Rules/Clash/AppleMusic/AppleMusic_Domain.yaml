@@ -6,9 +6,7 @@
 # UPSTREAM: 2026-12-02
 # DOMAIN: 6
 # DOMAIN-SUFFIX: 12
-# PROCESS-NAME: 1
-# USER-AGENT: 1
-# TOTAL: 20
+# TOTAL: 18
 # SOURCES: dlc, fork
 payload:
   - 'aod-ssl.itunes.apple.com'

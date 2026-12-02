@@ -5,8 +5,7 @@
 # UPSTREAM: 2026-12-02
 # DOMAIN: 3
 # DOMAIN-SUFFIX: 6515
-# URL-REGEX: 140
-# TOTAL: 6658
+# TOTAL: 6518
 # SOURCES: dlc
 payload:
   - 'anime-rule34-world.b-cdn.net'

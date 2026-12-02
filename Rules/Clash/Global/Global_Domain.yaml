@@ -3,13 +3,8 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-10-27
-# DOMAIN-KEYWORD: 34
 # DOMAIN-SUFFIX: 29553
-# IP-CIDR: 115
-# IP-CIDR6: 4
-# PROCESS-NAME: 1
-# USER-AGENT: 46
-# TOTAL: 29753
+# TOTAL: 29553
 # SOURCES: fork
 payload:
   - '+.000webhost.com'
