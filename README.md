@@ -144,19 +144,19 @@ rules:
 
 ## 规则集规模
 
-各平台为全部活跃服务（约 2,120+ 个，具体见 [Rules/README.md](Rules/README.md)）
-生成如下文件布局：
+各平台为全部活跃服务（约 1,880+ 个，具体见 [Rules/README.md](Rules/README.md)）
+生成如下文件布局（仅输出包含至少 1 条该平台支持规则的文件，不生成空壳文件）：
 
 | 平台 | 每服务文件数 | 说明 |
 | --- | --- | --- |
-| Shadowrocket | 1–2 | `<Service>.list`；含 IP 规则的服务另有 `<Service>_Resolve.list` |
-| Surge | 1–2 | 与 Shadowrocket 相同，多 ASN 合并为单条 `OR` 规则，含 `PROCESS-NAME` |
-| Loon | 1–2 | 与 Shadowrocket 相同 |
-| QuantumultX | 1 | `<Service>.list` |
-| Clash | 4–5 | `.list`、`.yaml`、`_Domain.yaml`、`_Domain.txt`；含 IP 规则的服务另有 `_No_Resolve.yaml` |
-| Stash | 1 | `<Service>.yaml`（与 Clash classical 相同，含 `USER-AGENT`） |
-| Sing-box | 1 | `<Service>.json`（source 格式，`version: 1`） |
-| Egern | 1 | `<Service>.yaml`（集合格式 YAML） |
+| Shadowrocket | 0–2 | `<Service>.list`；含 IP 规则另有 `<Service>_Resolve.list` |
+| Surge | 0–2 | 与 Shadowrocket 相同，多 ASN 合并为单条 `OR` 规则，含 `PROCESS-NAME` |
+| Loon | 0–2 | 与 Shadowrocket 相同 |
+| QuantumultX | 0–1 | `<Service>.list` |
+| Clash | 0–5 | `.list`、`.yaml`；含域名规则另有 `_Domain.yaml`、`_Domain.txt`；含 IP 规则另有 `_No_Resolve.yaml` |
+| Stash | 0–1 | `<Service>.yaml`（与 Clash classical 相同，含 `USER-AGENT`） |
+| Sing-box | 0–1 | `<Service>.json`（source 格式，`version: 1`） |
+| Egern | 0–1 | `<Service>.yaml`（集合格式 YAML） |
 | **公共索引与清单** | **29** | **`Rules/README.md`、27 个 `index-*.md` 与 `state.json`** |
 
 规则集由约 670 个精修服务与 `v2fly/domain-list-community` 分类、`v2fly/geoip`

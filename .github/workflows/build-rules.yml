@@ -185,6 +185,9 @@ jobs:
           fi
           echo "META_ARGS=$META_ARGS" >> "$GITHUB_ENV"
 
+      - name: Run generator self-tests
+        run: python3 synlencerule/tests/test_generator.py
+
       - name: Run generator
         run: |
           python3 synlencerule/tools/generator.py \

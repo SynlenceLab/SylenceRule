@@ -26,6 +26,7 @@ import json
 import os
 import re
 import sys
+from urllib.parse import unquote as _url_unquote
 
 # ---------------------------------------------------------------------------
 # Load the generator module (same directory) to reuse its parser and
@@ -75,6 +76,8 @@ CANARIES = [
     ("Netflix", "netflix.com"),
     ("GitHub", "github.com"),
     ("Apple", "apple.com"),
+    ("AppleFirmware", "mesu.apple.com"),
+    ("iQIYIIntl", "iq.com"),
     ("OpenAI", "openai.com"),
     ("Microsoft", "microsoft.com"),
     ("Twitter", "twitter.com"),
@@ -168,35 +171,60 @@ def rule_covered(rule, out):
     return False
 
 
+def all_output_services(base_dir):
+    """Return sorted union of service directory names across all platforms."""
+    found = set()
+    if not base_dir or not os.path.isdir(base_dir):
+        return []
+    for plat in gen.PLATFORMS:
+        pdir = os.path.join(base_dir, plat)
+        if os.path.isdir(pdir):
+            found.update(
+                d for d in os.listdir(pdir)
+                if os.path.isdir(os.path.join(pdir, d))
+            )
+    return sorted(found)
+
+
 def read_output_total(new_dir, service):
-    """TOTAL from a service's new Shadowrocket .list header."""
-    path = os.path.join(new_dir, "Shadowrocket", service,
-                        f"{service}.list")
-    if not os.path.isfile(path):
-        return None
-    with open(path, encoding="utf-8", errors="replace") as fh:
-        for line in fh:
-            if line.startswith("# TOTAL:"):
-                try:
-                    return int(line.split(":", 1)[1].strip())
-                except ValueError:
-                    return None
+    """TOTAL from a service's primary header (Shadowrocket first, falling
+    back to Surge / Stash / Clash for desktop- or UA-only services)."""
+    candidates = (
+        os.path.join(new_dir, "Shadowrocket", service, f"{service}.list"),
+        os.path.join(new_dir, "Surge", service, f"{service}.list"),
+        os.path.join(new_dir, "Stash", service, f"{service}.yaml"),
+        os.path.join(new_dir, "Clash", service, f"{service}.yaml"),
+    )
+    for path in candidates:
+        if not os.path.isfile(path):
+            continue
+        with open(path, encoding="utf-8", errors="replace") as fh:
+            for line in fh:
+                if line.startswith("# TOTAL:"):
+                    try:
+                        return int(line.split(":", 1)[1].strip())
+                    except ValueError:
+                        break
     return None
 
 
 def read_output_sources(base_dir, service):
-    """SOURCES list from a service's Shadowrocket .list header.
-    Returns a list of source labels, or None when the file is
-    missing or has no SOURCES line."""
-    path = os.path.join(base_dir, "Shadowrocket", service,
-                        f"{service}.list")
-    if not os.path.isfile(path):
-        return None
-    with open(path, encoding="utf-8", errors="replace") as fh:
-        for line in fh:
-            if line.startswith("# SOURCES:"):
-                return [s.strip() for s in
-                        line.split(":", 1)[1].split(",") if s.strip()]
+    """SOURCES list from a service's primary header (Shadowrocket first,
+    falling back to Surge / Stash / Clash)."""
+    candidates = (
+        os.path.join(base_dir, "Shadowrocket", service, f"{service}.list"),
+        os.path.join(base_dir, "Surge", service, f"{service}.list"),
+        os.path.join(base_dir, "Stash", service, f"{service}.yaml"),
+        os.path.join(base_dir, "Clash", service, f"{service}.yaml"),
+    )
+    for path in candidates:
+        if not os.path.isfile(path):
+            continue
+        with open(path, encoding="utf-8", errors="replace") as fh:
+            for line in fh:
+                if line.startswith("# SOURCES:"):
+                    return [s.strip() for s in
+                            line.split(":", 1)[1].split(",") if s.strip()]
     return None
 
 
@@ -342,19 +370,17 @@ def check_coverage(new_dir, live):
     """Check 1: per-live-source sampled coverage in the new output."""
     failures = []
     report = []
-    # Output service names, keyed by lowercase for case-insensitive
-    # lookup (the generator merges service names case-insensitively,
-    # so the output spelling can differ from a source filename).
-    shadowrocket_dir = os.path.join(new_dir, "Shadowrocket")
-    output_names = set()
-    if os.path.isdir(shadowrocket_dir):
-        output_names = set(os.listdir(shadowrocket_dir))
+    # Output service names across all platforms, keyed by lowercase for
+    # case-insensitive lookup (the generator merges service names
+    # case-insensitively, and desktop/UA-only services omit Shadowrocket).
+    output_names = set(all_output_services(new_dir))
     lower_to_canonical = {n.lower(): n for n in output_names}
+    composite_targets_lower = {k.lower() for k in gen.SERVICE_COMPOSITES}
     output_cache = {}
     surge_cache = {}
 
     def resolve_output_service(service):
-        """Map a source service to the output service whose .list holds
+        """Map a source service to the output service whose ruleset holds
         its rules: exact name, case-insensitive match, or the parent
         service when the generator folded a regional sub-service
         (op7: a sub-service is dropped only when its rules are a
@@ -367,10 +393,12 @@ def check_coverage(new_dir, live):
         parent = gen.is_sub_service(service, output_names)
         if parent:
             return parent
-        parent_lower = gen.is_sub_service(service.lower(),
-                                          {n.lower() for n in output_names})
-        if parent_lower:
-            return lower_to_canonical.get(parent_lower, parent_lower)
+        upper_name = service.upper()
+        for suffix in gen.COUNTRY_SUFFIXES:
+            if upper_name.endswith(suffix) and len(service) > len(suffix):
+                cand = service[: -len(suffix)].lower()
+                if cand in lower_to_canonical and cand != service.lower():
+                    return lower_to_canonical[cand]
         return None
 
     for label, svcmap in sorted(live.items()):
@@ -383,6 +411,10 @@ def check_coverage(new_dir, live):
             if resolved is None:
                 # No output service holds this service's rules at all.
                 checked += len(sample_rules(rules, SAMPLE_PER_SOURCE))
+                continue
+            if resolved.lower() in composite_targets_lower:
+                # Composite targets replace non-component snapshots with
+                # their declared component union by design.
                 continue
             if resolved not in output_cache:
                 output_cache[resolved] = read_output_rules(new_dir,
@@ -413,24 +445,42 @@ def check_coverage(new_dir, live):
     return failures, report
 
 
+def _is_pruned_geoip_service(old_dir, service):
+    """Return True if `service` in old_dir was a pure GeoIP 2-letter
+    country service pruned by `gen.GEOIP_ALLOWED_CODES`."""
+    if not (len(service) == 2 and service.isalpha() and service.isupper()):
+        return False
+    if service in gen.GEOIP_ALLOWED_CODES:
+        return False
+    old_sources = read_output_sources(old_dir, service)
+    return old_sources == ["geoip"]
+
+
 def check_regression(new_dir, old_dir):
     """Check 2: no service disappears and no service loses more than
     DROP_THRESHOLD of its rules vs the previous build."""
     failures = []
     report = []
-    if not old_dir or not os.path.isdir(os.path.join(old_dir,
-                                                     "Shadowrocket")):
+    old_services = all_output_services(old_dir)
+    if not old_services:
         report.append("  (no previous build found, regression check "
                       "skipped)")
         return failures, report
-    old_services = sorted(os.listdir(os.path.join(old_dir, "Shadowrocket")))
-    new_services = sorted(os.listdir(os.path.join(new_dir, "Shadowrocket")))
+    new_services = all_output_services(new_dir)
     old_set, new_set = set(old_services), set(new_services)
-    missing = sorted(old_set - new_set)
-    # Intentionally excluded services (case-insensitive) are not a
-    # regression: they were removed by design.
-    missing = [s for s in missing
-               if s.lower() not in gen.EXCLUDED_SERVICES_LOWER]
+    pruned_geoip = {s for s in (old_set - new_set)
+                    if _is_pruned_geoip_service(old_dir, s)}
+    if pruned_geoip:
+        report.append(
+            f"  pruned non-whitelisted GeoIP services: {len(pruned_geoip)}")
+    missing = sorted(old_set - new_set - pruned_geoip)
+    # Intentionally excluded services (case-insensitive) and empty 0-rule
+    # legacy shell directories are not regressions.
+    missing = [
+        s for s in missing
+        if s.lower() not in gen.EXCLUDED_SERVICES_LOWER
+        and (read_output_total(old_dir, s) or 0) > 0
+    ]
     # Regional sub-services folded into their parent by Op 7 are not
     # lost when every rule from the old sub-service is covered in the
     # parent's new output.
@@ -451,7 +501,7 @@ def check_regression(new_dir, old_dir):
     if folded_ok:
         report.append(f"  folded into parent (op 7): {', '.join(folded_ok)}")
     missing = still_missing
-    # A service whose directory exists but whose .list file is gone is
+    # A service whose directory exists but whose primary file is gone is
     # just as lost as one whose directory is gone.
     for service in sorted(old_set & new_set):
         if read_output_total(new_dir, service) is None:
@@ -461,8 +511,12 @@ def check_regression(new_dir, old_dir):
         failures.append(f"{len(missing)} services disappeared: "
                         f"{', '.join(missing[:10])}"
                         f"{'...' if len(missing) > 10 else ''}")
-    old_effective = {s for s in old_set
-                     if s.lower() not in gen.EXCLUDED_SERVICES_LOWER}
+    old_effective = {
+        s for s in old_set
+        if s.lower() not in gen.EXCLUDED_SERVICES_LOWER
+        and s not in pruned_geoip
+        and (read_output_total(old_dir, s) or 0) > 0
+    }
     if (len(old_effective)
             and (len(old_effective) - len(new_set)) / len(old_effective)
             > SERVICE_DROP_THRESHOLD):
@@ -475,10 +529,10 @@ def check_regression(new_dir, old_dir):
         if old_total is None or new_total is None or old_total == 0:
             continue
         if (old_total - new_total) / old_total > DROP_THRESHOLD:
-            # One-time exemption for the intentional GeoIP exclusion
-            # (generator.GEOIP_EXCLUDE_CODES).
             old_sources = read_output_sources(old_dir, service) or []
             new_sources = read_output_sources(new_dir, service) or []
+            # One-time exemption for the intentional GeoIP exclusion
+            # (generator.GEOIP_EXCLUDE_CODES).
             if (service.upper() in gen.GEOIP_EXCLUDE_CODES
                     and "geoip" in old_sources
                     and "geoip" not in new_sources):
@@ -486,6 +540,23 @@ def check_regression(new_dir, old_dir):
                     f"  {service}: {old_total} -> {new_total} "
                     f"(-{(old_total - new_total) / old_total:.0%}, "
                     f"geoip excluded by design)")
+                continue
+            # Self-limiting one-time exemption for de-bloated composites
+            # (AppleFirmware/AppleHardware detached from Apple's sukkaw
+            # union; iQIYIIntl detached from mainland Iqiyi's dlc union).
+            if (service in ("AppleFirmware", "AppleHardware")
+                    and "sukkaw" in old_sources
+                    and "sukkaw" not in new_sources):
+                report.append(
+                    f"  {service}: {old_total} -> {new_total} "
+                    f"(detached from full Apple composite by design)")
+                continue
+            if (service == "iQIYIIntl"
+                    and "dlc" in old_sources
+                    and "dlc" not in new_sources):
+                report.append(
+                    f"  {service}: {old_total} -> {new_total} "
+                    f"(detached from mainland Iqiyi by design)")
                 continue
             # Self-limiting exemption when old_dir contained legacy
             # comma-polluted domain/UA lines that were cleaned up.
@@ -558,15 +629,16 @@ def _check_yaml_scalar_hazard(val):
 
 def check_platform_integrity(new_dir):
     """Check 4: cross-platform syntax & structural integrity across all
-    8 platforms, state.json, and key composite/difference invariants."""
+    8 platforms, index links, state.json, and anti-pollution invariants."""
     failures = []
     report = []
     sr_dir = os.path.join(new_dir, "Shadowrocket")
     if not os.path.isdir(sr_dir):
         failures.append("missing Shadowrocket output directory")
         return failures, report
-    services = sorted(os.listdir(sr_dir))
+    services = all_output_services(new_dir)
 
+    empty_shell_files = []
     bad_domain_lines = []
     bad_qx_lines = []
     bad_surge_or = []
@@ -576,9 +648,21 @@ def check_platform_integrity(new_dir):
     bad_stash_yaml = []
     bad_singbox = []
     bad_egern = []
+    dead_index_links = []
 
     for svc in services:
-        # 1. Shadowrocket domain sanity
+        # 0. Reject empty `.list` files on all .list platforms
+        for plat in ("Shadowrocket", "Surge", "Loon", "QuantumultX", "Clash"):
+            lp = os.path.join(new_dir, plat, svc, f"{svc}.list")
+            if os.path.isfile(lp):
+                rule_cnt = sum(
+                    1 for ln in open(lp, encoding="utf-8", errors="replace")
+                    if ln.strip() and not ln.lstrip().startswith("#")
+                )
+                if rule_cnt == 0:
+                    empty_shell_files.append(f"{plat}/{svc}/{svc}.list")
+
+        # 1. Shadowrocket domain & watermark sanity
         sr_path = os.path.join(sr_dir, svc, f"{svc}.list")
         if os.path.isfile(sr_path):
             with open(sr_path, encoding="utf-8", errors="replace") as fh:
@@ -592,8 +676,9 @@ def check_platform_integrity(new_dir):
                         if "," in val:
                             bad_domain_lines.append((svc, ln))
                         elif (rtype in ("DOMAIN", "DOMAIN-SUFFIX")
-                              and any(c in gen._ILLEGAL_DOMAIN_CHARS
-                                      or c.isspace() for c in val)):
+                              and (any(c in gen._ILLEGAL_DOMAIN_CHARS
+                                       or c.isspace() for c in val)
+                                   or gen._is_watermark_domain(val))):
                             bad_domain_lines.append((svc, ln))
 
         # 2. Surge OR vs individual IP-ASN duplication
@@ -617,7 +702,7 @@ def check_platform_integrity(new_dir):
                         if len(ln.split(",")) != 3:
                             bad_qx_lines.append((svc, ln))
 
-        # 4. Clash classical YAML & Stash YAML
+        # 4. Clash classical YAML & Stash YAML (must be non-empty)
         for plat, bucket in (("Clash", bad_clash_yaml),
                              ("Stash", bad_stash_yaml)):
             yp = os.path.join(new_dir, plat, svc, f"{svc}.yaml")
@@ -627,15 +712,12 @@ def check_platform_integrity(new_dir):
                          errors="replace").read().splitlines()
             hdr_total = None
             payload_items = []
-            has_empty_list = False
             for ln in lines:
                 if ln.startswith("# TOTAL:"):
                     try:
                         hdr_total = int(ln.split(":", 1)[1].strip())
                     except ValueError:
                         pass
-                elif ln == "payload: []":
-                    has_empty_list = True
                 elif ln.startswith("  - "):
                     item = ln[4:]
                     payload_items.append(item)
@@ -648,41 +730,47 @@ def check_platform_integrity(new_dir):
             if hdr_total is not None and hdr_total != len(payload_items):
                 bucket.append((svc, f"header TOTAL={hdr_total} != "
                                     f"payload={len(payload_items)}"))
-            if not payload_items and not has_empty_list:
-                bucket.append((svc, "dangling empty payload:"))
+            if not payload_items:
+                empty_shell_files.append(f"{plat}/{svc}/{svc}.yaml")
 
-        # 5. Clash _Domain.yaml header & _Domain.txt parity
+        # 5. Clash _Domain.yaml & _Domain.txt (must be non-empty & paired)
         cdy = os.path.join(new_dir, "Clash", svc, f"{svc}_Domain.yaml")
         cdt = os.path.join(new_dir, "Clash", svc, f"{svc}_Domain.txt")
+        if os.path.isfile(cdy) != os.path.isfile(cdt):
+            bad_clash_domain_txt.append((svc, "unpaired _Domain.yaml/.txt"))
         if os.path.isfile(cdy):
             lines = open(cdy, encoding="utf-8",
                          errors="replace").read().splitlines()
             hdr_total = None
             dom_items = []
-            has_empty_list = False
             for ln in lines:
                 if ln.startswith("# TOTAL:"):
                     try:
                         hdr_total = int(ln.split(":", 1)[1].strip())
                     except ValueError:
                         pass
-                elif ln == "payload: []":
-                    has_empty_list = True
                 elif ln.startswith("  - "):
                     dom_items.append(gen._unquote_yaml_item(ln[4:]))
             if hdr_total is not None and hdr_total != len(dom_items):
                 bad_clash_domain_hdr.append(
                     (svc, hdr_total, len(dom_items)))
-            if not dom_items and not has_empty_list:
-                bad_clash_domain_hdr.append((svc, "dangling empty payload:"))
+            if not dom_items:
+                empty_shell_files.append(f"Clash/{svc}/{svc}_Domain.yaml")
             if os.path.isfile(cdt):
                 txt_items = [l.strip() for l in open(
                     cdt, encoding="utf-8", errors="replace") if l.strip()]
-                if set(txt_items) != set(dom_items):
+                if not txt_items:
+                    empty_shell_files.append(f"Clash/{svc}/{svc}_Domain.txt")
+                elif set(txt_items) != set(dom_items):
                     bad_clash_domain_txt.append(
                         (svc, len(txt_items), len(dom_items)))
+        elif os.path.isfile(cdt):
+            txt_items = [l.strip() for l in open(
+                cdt, encoding="utf-8", errors="replace") if l.strip()]
+            if not txt_items:
+                empty_shell_files.append(f"Clash/{svc}/{svc}_Domain.txt")
 
-        # 6. SingBox JSON validity, version, non-empty rule objects
+        # 6. SingBox JSON validity, version, non-empty rules array & objects
         sb_path = os.path.join(new_dir, "SingBox", svc, f"{svc}.json")
         if os.path.isfile(sb_path):
             try:
@@ -690,13 +778,14 @@ def check_platform_integrity(new_dir):
                 if data.get("version") not in (1, 2, 3):
                     bad_singbox.append((svc, f"version={data.get('version')}"))
                 rules_arr = data.get("rules")
-                if not isinstance(rules_arr, list) or any(
-                        not isinstance(r, dict) or not r for r in rules_arr):
+                if not isinstance(rules_arr, list) or not rules_arr:
+                    empty_shell_files.append(f"SingBox/{svc}/{svc}.json")
+                elif any(not isinstance(r, dict) or not r for r in rules_arr):
                     bad_singbox.append((svc, "empty or invalid rule object"))
             except Exception as exc:  # noqa: BLE001
                 bad_singbox.append((svc, f"invalid json: {exc}"))
 
-        # 7. Egern YAML quoting & no_resolve
+        # 7. Egern YAML quoting, non-empty sets & no_resolve
         eg_path = os.path.join(new_dir, "Egern", svc, f"{svc}.yaml")
         if os.path.isfile(eg_path):
             e_lines = open(eg_path, encoding="utf-8",
@@ -708,14 +797,29 @@ def check_platform_integrity(new_dir):
             if has_ip_or_asn and not has_no_resolve:
                 bad_egern.append((svc, "missing no_resolve: true"))
             cur_set = None
+            eg_items = 0
             for ln in e_lines:
                 if ln.endswith(":") and not ln.startswith(" "):
                     cur_set = ln[:-1]
-                elif ln.startswith("  - ") and cur_set != "asn_set":
-                    if _check_yaml_scalar_hazard(ln[4:]):
+                elif ln.startswith("  - "):
+                    eg_items += 1
+                    if cur_set != "asn_set" and _check_yaml_scalar_hazard(ln[4:]):
                         bad_egern.append((svc, f"yaml hazard: {ln}"))
+            if eg_items == 0:
+                empty_shell_files.append(f"Egern/{svc}/{svc}.yaml")
 
-    # 8. Composite / difference invariants
+    # 7b. Verify every Raw link in Rules/index-*.md points to an emitted file
+    raw_link_re = re.compile(re.escape(gen.RAW_BASE) + r"([^\s)]+)")
+    for fname in sorted(os.listdir(new_dir)):
+        if fname.startswith("index-") and fname.endswith(".md"):
+            idx_path = os.path.join(new_dir, fname)
+            txt = open(idx_path, encoding="utf-8", errors="replace").read()
+            for m in raw_link_re.finditer(txt):
+                rel_decoded = _url_unquote(m.group(1)).replace("/", os.sep)
+                if not os.path.isfile(os.path.join(new_dir, rel_decoded)):
+                    dead_index_links.append((fname, m.group(1)))
+
+    # 8. Composite / difference / anti-pollution invariants
     cnm_out = read_output_rules(new_dir, "ChinaMaxNoMedia")
     cm_out = read_output_rules(new_dir, "ChinaMedia")
     if cnm_out and cm_out:
@@ -732,17 +836,34 @@ def check_platform_integrity(new_dir):
             failures.append(
                 f"ChinaMaxNoIP still contains {ip_cnt} IP/ASN rules")
 
-    # 8b. AI anti-pollution invariant: zero denied infra/noisy rules in AI
-    ai_out = read_output_rules(new_dir, "AI")
-    if ai_out:
-        leaked_ai = sorted(
-            f"{t},{v}" for t, v in ai_out["rules"]
-            if gen.is_service_rule_denied("AI", gen.Rule(t, v))
+    # 8b. Anti-pollution invariants on AI and China family
+    for guarded_svc in ("AI", "China", "ChinaMax", "ChinaMaxNoIP",
+                        "ChinaNoMedia", "ChinaMaxNoMedia"):
+        g_out = read_output_rules(new_dir, guarded_svc)
+        if not g_out:
+            continue
+        leaked = sorted(
+            f"{t},{v}" for t, v in g_out["rules"]
+            if gen.is_service_rule_denied(guarded_svc, gen.Rule(t, v))
         )
-        if leaked_ai:
+        if leaked:
             failures.append(
-                f"AI contains {len(leaked_ai)} denied infrastructure/noisy "
-                f"rules (e.g. {leaked_ai[0]})")
+                f"{guarded_svc} contains {len(leaked)} denied rules "
+                f"(e.g. {leaked[0]})")
+
+    # 8c. AppleFirmware & iQIYIIntl semantic guards
+    af_out = read_output_rules(new_dir, "AppleFirmware")
+    if af_out:
+        for bad_apple_dom in ("appleid.com", "icloud.com"):
+            if domain_covered(af_out, bad_apple_dom):
+                failures.append(
+                    f"AppleFirmware must not cover {bad_apple_dom}")
+    iq_out = read_output_rules(new_dir, "iQIYIIntl")
+    if iq_out:
+        for bad_iq_dom in ("iqiyi.com", "71.am"):
+            if ("DOMAIN-SUFFIX", bad_iq_dom) in iq_out["rules"]:
+                failures.append(
+                    f"iQIYIIntl must not contain mainland suffix {bad_iq_dom}")
 
     # 9. state.json integrity & deterministic sorting
     state_path = os.path.join(new_dir, "state.json")
@@ -758,7 +879,9 @@ def check_platform_integrity(new_dir):
         failures.append("state.json missing")
 
     checks = [
-        ("malformed domain lines", bad_domain_lines),
+        ("empty shell files", empty_shell_files),
+        ("dead index links", dead_index_links),
+        ("malformed/watermark domain lines", bad_domain_lines),
         ("Surge duplicated IP-ASN+OR", bad_surge_or),
         ("QuantumultX !=3-field HOST lines", bad_qx_lines),
         ("Clash YAML issues", bad_clash_yaml),

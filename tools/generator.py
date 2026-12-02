@@ -204,6 +204,14 @@ EXCLUDED_SERVICES = frozenset({
     # the LM-Firefly source stays connected for its other services.
     "DmcaSensitive",
     "VideoCrack",
+    # Internal / dummy / duplicate test lists (2026-12-02):
+    # DirectNeedToRemove is QuixoticHeart's exclusion scratchpad, not a
+    # user-facing service; Test is the v2fly unit-test fixture
+    # (test.example.com + 127.0.0.0/8); ChinaTest was a full duplicate of
+    # China (~41 MiB across platforms).
+    "DirectNeedToRemove",
+    "Test",
+    "ChinaTest",
 })
 EXCLUDED_SERVICES_LOWER = frozenset(s.lower() for s in EXCLUDED_SERVICES)
 
@@ -216,8 +224,10 @@ EXCLUDED_SERVICES_LOWER = frozenset(s.lower() for s in EXCLUDED_SERVICES)
 # normalized service names. "CN" is the geoip service (IP rules
 # only) and supplies the IP part for ChinaMax / ChinaMaxNoMedia.
 SERVICE_COMPOSITES = {
-    "AppleFirmware": ["Apple"],
-    "AppleHardware": ["Apple"],
+    # Pure OTA firmware domains from dlc:apple-update so REJECTing
+    # AppleFirmware blocks iOS/macOS updates without breaking Apple ID or
+    # App Store. AppleHardware uses its own LM-Firefly + fork rules.
+    "AppleFirmware": ["AppleUpdate"],
     "BardAI": ["GoogleGemini"],
     "BiliBiliIntl": ["Bilibilihmt"],
     "Bootcss": ["Bootcdn"],
@@ -225,7 +235,6 @@ SERVICE_COMPOSITES = {
     "CHT": ["Hinet", "Litv"],
     "ChinaMax": ["China", "CN"],
     "ChinaMaxNoIP": ["China"],
-    "ChinaTest": ["China"],
     "ChunYou": ["4399"],
     "Claude": ["Anthropic"],
     "Claudeai": ["Anthropic"],
@@ -253,13 +262,12 @@ SERVICE_COMPOSITES = {
     "XingKongWuXian": ["Xingkongwuxianmedia"],
     "YiChe": ["Bitauto"],
     "ZhongGuoShiHua": ["Sinopec"],
-    "iQIYIIntl": ["Iqiyi", "Iqiyihmt"],
 }
 
 # Additive service augmentation: unlike SERVICE_COMPOSITES (which replaces
 # a fork snapshot), SERVICE_AUGMENTS preserves the target service's own
-# rules (e.g. fmz200 + source/AI.list for AI, Microsoft Copilot rules for
-# Copilot) and unions the listed live component services into it.
+# rules (e.g. fmz200 + source/AI.list for AI, LM-Firefly iQIYI-Intl + fork
+# for iQIYIIntl) and unions the listed live component services into it.
 SERVICE_AUGMENTS = {
     "AI": [
         "CategoryAi!cn",
@@ -277,6 +285,7 @@ SERVICE_AUGMENTS = {
         "Groq",
     ],
     "Copilot": ["GitHubCopilot"],
+    "iQIYIIntl": ["Iqiyihmt"],
 }
 
 # Anti-pollution guard for the AI service: blocks shared internet
@@ -570,28 +579,64 @@ def apply_augments(services, stats):
     return applied
 
 
+# Anti-pollution guard for China and its composite/difference family:
+# strips Montserrat's `.ms` TLD (prevents hijacking nyti.ms / google.ms),
+# legacy gambling keywords (`beplay`), and overseas-only `!cn` AI suffixes
+# (`kimi.ai`, `moonshot.ai`, `minimax.io`, `qoder.com`) while preserving
+# domestic editions (`kimi.com`, `moonshot.cn`, `minimaxi.com`) and
+# intentional Microsoft direct rules (`microsoft.com`, `windows.net`, etc.).
+CHINA_FAMILY_LOWER = frozenset({
+    "china",
+    "chinamax",
+    "chinamaxnoip",
+    "chinanomedia",
+    "chinamaxnomedia",
+})
+
+CHINA_DENY_SUFFIXES = frozenset({
+    "ms",
+    "kimi.ai",
+    "moonshot.ai",
+    "minimax.io",
+    "qoder.com",
+})
+
+CHINA_DENY_KEYWORDS = frozenset({
+    "beplay",
+})
+
+
 def is_service_rule_denied(service, rule):
     """Return True if `rule` violates a service's anti-pollution guard
-    (currently enforced on the AI service to prevent shared internet
-    infrastructure root domains and Apple system rules from hijacking
-    non-AI traffic onto dedicated AI nodes)."""
-    if not service or service.lower() != "ai":
+    (enforced on AI and on the China family)."""
+    if not service:
         return False
-    if rule.rtype == "DOMAIN-SUFFIX" and rule.value in AI_DENY_SUFFIXES:
-        return True
-    if rule.rtype == "DOMAIN" and rule.value in AI_DENY_DOMAINS:
-        return True
-    if rule.rtype == "DOMAIN-KEYWORD" and rule.value in AI_DENY_KEYWORDS:
-        return True
-    if rule.rtype == "DOMAIN-WILDCARD" and rule.value in AI_DENY_WILDCARDS:
-        return True
+    svc_lower = service.lower()
+    if svc_lower == "ai":
+        if rule.rtype == "DOMAIN-SUFFIX" and rule.value in AI_DENY_SUFFIXES:
+            return True
+        if rule.rtype == "DOMAIN" and rule.value in AI_DENY_DOMAINS:
+            return True
+        if rule.rtype == "DOMAIN-KEYWORD" and rule.value in AI_DENY_KEYWORDS:
+            return True
+        if rule.rtype == "DOMAIN-WILDCARD" and rule.value in AI_DENY_WILDCARDS:
+            return True
+        return False
+    if svc_lower in CHINA_FAMILY_LOWER:
+        if rule.rtype == "DOMAIN-SUFFIX" and rule.value in CHINA_DENY_SUFFIXES:
+            return True
+        if rule.rtype == "DOMAIN-KEYWORD" and rule.value in CHINA_DENY_KEYWORDS:
+            return True
+        return False
     return False
 
 
 def apply_service_denylists(services, stats):
     """Strip rules matching `is_service_rule_denied` from protected
-    services (e.g. AI)."""
-    stripped = {}
+    services (e.g. AI, China family)."""
+    stripped = stats.get("denied_service_rules")
+    if not isinstance(stripped, dict):
+        stripped = {}
     for name, svc in sorted(services.items()):
         before = len(svc["rules"])
         svc["rules"] = {
@@ -600,7 +645,7 @@ def apply_service_denylists(services, stats):
         }
         removed = before - len(svc["rules"])
         if removed:
-            stripped[name] = removed
+            stripped[name] = stripped.get(name, 0) + removed
     stats["denied_service_rules"] = stripped
     return stripped
 
@@ -684,16 +729,11 @@ REFINE_FILENAME_MAP = {
 # (e.g. "CN" is the IP list; "China" is the domain list).
 GEOIP_SERVICE_PREFIX = ""
 
-# Country codes excluded from the GeoIP load. Each code collides
-# (case-insensitively) with a domain service of the same name, and
-# the case-insensitive merge in _add_rules would fold the country's
-# IP ranges into that service's rule set:
-#   AI - Anguilla IPs into the AI-services service
-#   HM - Heard Island IPs into H&M (hm.com)
-#   SB - Solomon Islands IPs into the .sb-domain service (dns.sb, ip.sb)
-#   ST - Sao Tome and Principe IPs into STMicroelectronics (st.com)
-# These are small countries whose ranges are not needed for routing,
-# so the codes are skipped instead of renaming the services.
+# Whitelist of GeoIP country/region codes emitted as standalone IP rule
+# sets (2026-12-02 decision: keep CN plus the 6 high-frequency proxy node
+# regions HK/TW/JP/SG/KR/US; drop the remaining ~240 cold GeoIP text
+# lists to save ~382 MiB and avoid colliding codes like AI/HM/SB/ST).
+GEOIP_ALLOWED_CODES = frozenset({"CN", "HK", "TW", "JP", "SG", "KR", "US"})
 GEOIP_EXCLUDE_CODES = frozenset({"AI", "HM", "SB", "ST"})
 
 
@@ -723,7 +763,29 @@ def _norm_cidr(value):
     return rtype, str(net)
 
 
-_ILLEGAL_DOMAIN_CHARS = frozenset(",/:*?@[]\\|^=!;\"'()")
+# Reject characters illegal in domain / suffix rules (preserving `_` and
+# non-ASCII / punycode IDN labels, while blocking `+`, `~`, `<`, `>`, etc.
+# so Clash `+.example.com` prefixes can never leak into DOMAIN values).
+_ILLEGAL_DOMAIN_CHARS = frozenset(",/:*?@[]\\|^=!;\"'()+~<>`${}%&#")
+
+# SukkaW anti-scraping watermark placeholder domains embedded in
+# ruleset.skk.moe files (e.g. `7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe`,
+# `this_ruleset_is_made_by_sukkaw.ruleset.skk.moe`). Real `*.skk.moe`
+# endpoints (`cdn.skk.moe`, `ruleset.skk.moe`, `latency-test.skk.moe`)
+# do not match and are preserved.
+_WATERMARK_MARKERS = (
+    "7h15",
+    "7h1s",
+    "th1s_rule",
+    "this_ruleset_is_made_by",
+)
+
+
+def _is_watermark_domain(value):
+    return (
+        (value == "skk.moe" or value.endswith(".skk.moe"))
+        and any(m in value for m in _WATERMARK_MARKERS)
+    )
 
 
 def _strip_inline_comment(value):
@@ -749,7 +811,8 @@ def make_rule(rtype, value):
                 or any(c.isspace() or c in _ILLEGAL_DOMAIN_CHARS
                        for c in value)
                 or value.startswith("-") or value.endswith("-")
-                or ".." in value):
+                or ".." in value
+                or _is_watermark_domain(value)):
             return None
         return Rule(rtype, value)
     if rtype == "DOMAIN-KEYWORD":
@@ -1187,7 +1250,9 @@ def parse_domainset_text(text, source, stats):
             else:
                 stats["skipped"] += 1
             continue
-        if line.startswith("."):
+        if line.startswith("+."):
+            rule = make_rule("DOMAIN-SUFFIX", line[2:])
+        elif line.startswith("."):
             rule = make_rule("DOMAIN-SUFFIX", line.lstrip("."))
         else:
             rule = make_rule("DOMAIN", line)
@@ -1279,8 +1344,8 @@ def sniff_format(path, text):
     if re.search(r"^(full|domain|keyword|regexp|include):", head, re.M):
         return "dlc"
     if name.endswith((".txt", ".conf")) and re.search(
-            r"^(\.|[A-Za-z0-9])", head, re.M):
-        # Loyalsoldier / SukkaW domain-set files.
+            r"^(\+\.|\.|[A-Za-z0-9_])", head, re.M):
+        # Loyalsoldier / SukkaW / Clash text domain-set files.
         if "," in head and re.search(
                 r"^(DOMAIN|DOMAIN-SUFFIX|IP-CIDR)", head, re.M):
             return "list"
@@ -1946,7 +2011,8 @@ def load_skeleton(services, skeleton_dir, stats):
             stem = fname[:-len(".list")]
             # GeoIP country codes become their own services (e.g. "CN").
             service = stem.strip().upper()
-            if service in GEOIP_EXCLUDE_CODES:
+            if (service not in GEOIP_ALLOWED_CODES
+                    or service in GEOIP_EXCLUDE_CODES):
                 continue
             fpath = os.path.join(idir, fname)
             try:
@@ -1976,7 +2042,7 @@ def load_refine(services, refine_dir, stats):
         for fname in sorted(files):
             fpath = os.path.join(root, fname)
             service = service_from_filename(fname)
-            if not service:
+            if not service or service.lower() in EXCLUDED_SERVICES_LOWER:
                 continue
             try:
                 rules, _fmt = parse_file(fpath, source, stats)
@@ -2093,10 +2159,12 @@ def _read_old_index_date(old_dir):
 
 
 def _emit_rules_index(out_dir, platforms, entries, date, meta=None,
-                      old_dir=None, preserve_date=False):
+                      old_dir=None, preserve_date=False,
+                      service_platforms=None):
     """Write the service index (Rules/README.md + Rules/index-<letter>.md).
     Service names in Raw URLs are percent-encoded so names containing `!`
-    or `&` (e.g. `Tld!cn`, `Kugou&kuwo`) remain valid links.
+    or `&` (e.g. `Tld!cn`, `Kugou&kuwo`) remain valid links. Only platforms
+    for which a service actually emitted a non-empty file are linked.
     Returns the actual number of index files written."""
     def _enc(n):
         return _url_quote(n, safe="")
@@ -2133,8 +2201,12 @@ def _emit_rules_index(out_dir, platforms, entries, date, meta=None,
             icon_cell = (f'<img src="{icon}" width="20" height="20" alt="">'
                          if icon else "")
             cn = m.get("chinese_name", "")
+            allowed = (service_platforms.get(name, set(platforms))
+                       if service_platforms is not None else set(platforms))
             links = []
             for platform in platforms:
+                if platform not in allowed:
+                    continue
                 label, path_fn = primary[platform]
                 links.append(f"[{label}]({RAW_BASE}{path_fn(name)})")
             rows.append("| " + " | ".join([icon_cell, name, cn,
@@ -2277,49 +2349,70 @@ def _read_old_service_dates(old_dir, name, platforms):
 
 def _render_service_files(name, rules, platforms, date, sources,
                           upstream_date, icon_url):
-    """Render all platform files for one service into {rel_path: lines}."""
+    """Render non-empty platform files for one service into {rel_path: lines}.
+    A platform or sub-variant (`_Resolve`, `_No_Resolve`, `_Domain`) whose
+    usable rule subset is empty is omitted so zero-rule shell files are
+    never written."""
     rendered = {}
-    # `_Resolve` / `_No_Resolve` variants only differ on IP rules
-    # (`,no-resolve`); a service without IP rules gets no variant file,
-    # otherwise it would be byte-identical to the default file.
-    has_ip = any(r.rtype in ("IP-CIDR", "IP-CIDR6", "IP-ASN")
-                 for r in rules)
     for platform in platforms:
         pdir = os.path.join(platform, name)
+        supported = PLATFORM_TYPES[platform]
         if platform in ("Shadowrocket", "Surge", "Loon"):
+            usable = {r for r in rules if r.rtype in supported}
+            if not usable:
+                continue
             rendered[os.path.join(pdir, f"{name}.list")] = emit_list(
                 rules, name, platform, False, date, sources,
                 upstream_date, icon_url)
-            if has_ip:
+            if any(r.rtype in ("IP-CIDR", "IP-CIDR6", "IP-ASN")
+                   for r in usable):
                 rendered[os.path.join(pdir, f"{name}_Resolve.list")] = emit_list(
                     rules, name, platform, True, date, sources,
                     upstream_date, icon_url)
         elif platform == "QuantumultX":
+            usable = {r for r in rules if r.rtype in supported}
+            if not usable:
+                continue
             rendered[os.path.join(pdir, f"{name}.list")] = emit_qx(
                 rules, name, date, sources, upstream_date, icon_url)
         elif platform == "Clash":
-            rendered[os.path.join(pdir, f"{name}.list")] = emit_list(
-                rules, name, "Clash", False, date, sources,
-                upstream_date, icon_url)
-            rendered[os.path.join(pdir, f"{name}.yaml")] = emit_clash_yaml(
-                rules, name, True, date, sources, "classical",
-                upstream_date, icon_url)
-            if has_ip:
-                rendered[os.path.join(pdir, f"{name}_No_Resolve.yaml")] = (
-                    emit_clash_yaml(rules, name, False, date, sources,
-                                    "classical", upstream_date, icon_url))
-            rendered[os.path.join(pdir, f"{name}_Domain.yaml")] = (
-                emit_clash_yaml(rules, name, True, date, sources,
-                                "domain", upstream_date, icon_url))
-            rendered[os.path.join(pdir, f"{name}_Domain.txt")] = (
-                emit_clash_domain_txt(rules, name))
+            usable_classical = _normalize_clash_rules(rules, supported)
+            usable_domain = {r for r in rules
+                             if r.rtype in ("DOMAIN", "DOMAIN-SUFFIX")}
+            if usable_classical:
+                rendered[os.path.join(pdir, f"{name}.list")] = emit_list(
+                    rules, name, "Clash", False, date, sources,
+                    upstream_date, icon_url)
+                rendered[os.path.join(pdir, f"{name}.yaml")] = emit_clash_yaml(
+                    rules, name, True, date, sources, "classical",
+                    upstream_date, icon_url)
+                if any(r.rtype in ("IP-CIDR", "IP-CIDR6", "IP-ASN")
+                       for r in usable_classical):
+                    rendered[os.path.join(pdir, f"{name}_No_Resolve.yaml")] = (
+                        emit_clash_yaml(rules, name, False, date, sources,
+                                        "classical", upstream_date, icon_url))
+            if usable_domain:
+                rendered[os.path.join(pdir, f"{name}_Domain.yaml")] = (
+                    emit_clash_yaml(rules, name, True, date, sources,
+                                    "domain", upstream_date, icon_url))
+                rendered[os.path.join(pdir, f"{name}_Domain.txt")] = (
+                    emit_clash_domain_txt(rules, name))
         elif platform == "Stash":
+            usable = _normalize_clash_rules(rules, supported)
+            if not usable:
+                continue
             rendered[os.path.join(pdir, f"{name}.yaml")] = emit_stash(
                 rules, name, True, date, sources, upstream_date, icon_url)
         elif platform == "SingBox":
+            usable = {r for r in rules if r.rtype in supported}
+            if not usable:
+                continue
             rendered[os.path.join(pdir, f"{name}.json")] = emit_singbox_json(
                 rules, name)
         elif platform == "Egern":
+            usable = {r for r in rules if r.rtype in supported}
+            if not usable:
+                continue
             rendered[os.path.join(pdir, f"{name}.yaml")] = emit_egern(
                 rules, name, date, sources, upstream_date, icon_url)
     return rendered
@@ -2361,18 +2454,21 @@ def build(services, out_dir, platforms, date, stats, only=None,
         if name.lower() in EXCLUDED_SERVICES_LOWER:
             del services[name]
     stats["excluded_services"] = sorted(EXCLUDED_SERVICES)
+    # Strip denied rules on base services (e.g. China) BEFORE composites
+    # and differences copy from them, then again after augments/differences.
+    apply_service_denylists(services, stats)
     # Composite services: replace each target's fork snapshot with
     # the union of its live component services' rules.
     apply_composites(services, stats)
     # Augmented services: union live components into target while
-    # preserving target's own rules (e.g. AI, Copilot).
+    # preserving target's own rules (e.g. AI, Copilot, iQIYIIntl).
     apply_augments(services, stats)
     # Difference services: replace each target's fork snapshot with
     # its parent service's rules minus its exclusion services' rules.
     apply_differences(services, stats)
     # Strip disallowed rule types from services such as ChinaMaxNoIP.
     apply_strip_types(services, stats)
-    # Apply anti-pollution denylists (e.g. shared infra guard on AI).
+    # Apply anti-pollution denylists again after augments/differences.
     apply_service_denylists(services, stats)
     # Run Ops 1-5 dedup BEFORE Op 7 sub-service folding so subset checks
     # compare cleaned, canonical rule sets.
@@ -2396,6 +2492,7 @@ def build(services, out_dir, platforms, date, stats, only=None,
     files_written = 0
     built = 0
     built_services = []
+    service_platforms = {}
     unchanged_services = 0
     any_service_changed = False
     for name in sorted(services):
@@ -2405,14 +2502,19 @@ def build(services, out_dir, platforms, date, stats, only=None,
         rules = svc["rules"]
         if not rules:
             continue
-        built += 1
-        built_services.append(name)
         upstream_date = (base_date if svc["sources"] == {"fork"}
                          else date)
         icon_url = (meta or {}).get(name.lower(), {}).get("icon_url")
         rendered = _render_service_files(
             name, rules, platforms, date, svc["sources"],
             upstream_date, icon_url)
+        if not rendered:
+            continue
+        built += 1
+        built_services.append(name)
+        service_platforms[name] = {
+            rel.split(os.sep)[0] for rel in rendered
+        }
         if old_dir and _service_unchanged_in_old(old_dir, rendered):
             old_upd, old_ups = _read_old_service_dates(
                 old_dir, name, platforms)
@@ -2430,7 +2532,8 @@ def build(services, out_dir, platforms, date, stats, only=None,
     stats["unchanged_services"] = unchanged_services
     files_written += _emit_rules_index(
         out_dir, platforms, built_services, date, meta,
-        old_dir=old_dir, preserve_date=(not any_service_changed))
+        old_dir=old_dir, preserve_date=(not any_service_changed),
+        service_platforms=service_platforms)
     files_written += _emit_state_json(out_dir, date, old_dir=old_dir)
     return built, files_written, report
 
