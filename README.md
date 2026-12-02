@@ -1,4 +1,4 @@
-![SynlenceRule](https://socialify.git.ci/SynlenceLab/SynlenceRule/image?custom_description=SynlenceLab&description=1&font=Rokkitt&logo=https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/refs/heads/main/Data/IMG/LOGO-Trans.png&name=1&pattern=Circuit+Board&theme=Dark)
+[<img src="https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/refs/heads/main/data/IMG/SynlenceRule.png" width="100%">](https://github.com/SynlenceLab/SynlenceRule)
 
 # SynlenceRule
 
