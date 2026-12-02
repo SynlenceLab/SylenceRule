@@ -149,11 +149,11 @@ rules:
 
 | 平台 | 每服务文件数 | 说明 |
 | --- | --- | --- |
-| Shadowrocket | 2 | `<Service>.list` 与 `<Service>_Resolve.list` |
-| Surge | 2 | 与 Shadowrocket 相同，多 ASN 合并为单条 `OR` 规则，含 `PROCESS-NAME` |
-| Loon | 2 | 与 Shadowrocket 相同 |
+| Shadowrocket | 1–2 | `<Service>.list`；含 IP 规则的服务另有 `<Service>_Resolve.list` |
+| Surge | 1–2 | 与 Shadowrocket 相同，多 ASN 合并为单条 `OR` 规则，含 `PROCESS-NAME` |
+| Loon | 1–2 | 与 Shadowrocket 相同 |
 | QuantumultX | 1 | `<Service>.list` |
-| Clash | 5 | `.list`、`.yaml`、`_No_Resolve.yaml`、`_Domain.yaml`、`_Domain.txt` |
+| Clash | 4–5 | `.list`、`.yaml`、`_Domain.yaml`、`_Domain.txt`；含 IP 规则的服务另有 `_No_Resolve.yaml` |
 | Stash | 1 | `<Service>.yaml`（与 Clash classical 相同，含 `USER-AGENT`） |
 | Sing-box | 1 | `<Service>.json`（source 格式，`version: 1`） |
 | Egern | 1 | `<Service>.yaml`（集合格式 YAML） |
