@@ -904,6 +904,12 @@ def normalize_service(name):
     parts = re.split(r"[-_\s&]+", key)
     out = "".join(
         WORD_FIXES.get(p, p[:1].upper() + p[1:]) for p in parts if p)
+    # Second alias pass: a separator-spelled name (apple-tvplus) joins
+    # to the same form as the plain spelling (appletvplus) and must
+    # merge the same way; without this the DLC stem "apple-tvplus"
+    # survives as a separate AppleTvplus service.
+    if out and out.lower() in SERVICE_ALIASES:
+        return SERVICE_ALIASES[out.lower()]
     return out or None
 
 
