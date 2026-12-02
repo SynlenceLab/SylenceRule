@@ -43,6 +43,8 @@ https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/<平台>/<
 `_Resolve` 变体：默认 `.list` 的 IP/ASN 规则带 `,no-resolve`（按 IP 段
 直接匹配，不触发 DNS 解析）；`_Resolve` 变体去掉 `,no-resolve`，由引擎
 解析后再匹配。Clash 相反：默认 `.yaml` 解析，`_No_Resolve.yaml` 不解析。
+QuantumultX 除外：其 IP 行不带 `,no-resolve`（fork 原格式，
+`IP-CIDR,ip,策略` 三字段；QX 的 no-resolve 为可选字段，本仓不启用）。
 
 ### Shadowrocket / Loon
 
