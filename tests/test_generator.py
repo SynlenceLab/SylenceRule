@@ -133,6 +133,13 @@ def test_service_name_normalization():
     assert gen.normalize_service("Kugou&kuwo") == "KugouKuwo"
     assert gen.normalize_service("ProxyGFWlist") == "ProxyGFWlist"
     assert gen.service_from_filename("proxygfwlist.list") == "ProxyGFWlist"
+    # Separator spellings join to the same form and must merge too:
+    # the DLC category is "apple-tvplus", not "appletvplus".
+    assert gen.normalize_service("apple-tvplus") == "AppleTV"
+    assert gen.normalize_service("apple_tvplus") == "AppleTV"
+    assert gen.normalize_service("youku-tudou") == "Youku"
+    assert gen.normalize_service("proxy-gfwlist") == "ProxyGFWlist"
+    assert gen.normalize_service("disney-plus") == "Disney"
 
 
 def test_surge_asn_threshold_and_clash_wildcard():
