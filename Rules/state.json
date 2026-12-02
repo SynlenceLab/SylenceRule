@@ -744,28 +744,28 @@
     },
     {
       "path": "Clash/AI/AI.list",
-      "size": 8240,
-      "sha256": "95e584ba9882a353bcaf7021cb5324506801ff98337c00c6b18c8b0c39fbf8d6"
+      "size": 8266,
+      "sha256": "130b71e1a21dd0409b00f18431db95d0a9b120da69d2a5709883aa95df5b6f5c"
     },
     {
       "path": "Clash/AI/AI.yaml",
-      "size": 9230,
-      "sha256": "2b94eb3190c3d5bea28850c02a115d039beb63045e84d539d586952f6da6e4b4"
+      "size": 9260,
+      "sha256": "99522af8b0aa3c2af10c5596a7f5ba0ba91c7626eeba8d905eaf67ca683055df"
     },
     {
       "path": "Clash/AI/AI_Domain.txt",
-      "size": 4967,
-      "sha256": "6194ab2914da2bb3fd56bb25cfca14559c760eb1c21fa31bdf159c16775e7bd3"
+      "size": 4981,
+      "sha256": "ac0a889199a4799bba7e7475bfdd022432fa5df7438de46a11c4836a724772f4"
     },
     {
       "path": "Clash/AI/AI_Domain.yaml",
-      "size": 6713,
-      "sha256": "901cfca33fb320e99904b26db829a3afd331020f85cb10c89bd1ff026bee1247"
+      "size": 6733,
+      "sha256": "0deaa1512711db919fcd396ad9605330797c32862d67db090e1225204c108ad2"
     },
     {
       "path": "Clash/AI/AI_No_Resolve.yaml",
-      "size": 9285,
-      "sha256": "953b1654b7ba88fe570ba62e52973342ee549a2ece2e32034657d55da2111438"
+      "size": 9315,
+      "sha256": "74224aa2c808720aa0c535af7edcd3aac431bbfa2f3b576b13375cc692c3fe2e"
     },
     {
       "path": "Clash/ALJazeera/ALJazeera.list",
@@ -11049,13 +11049,13 @@
     },
     {
       "path": "Clash/Disney/Disney.list",
-      "size": 7598,
-      "sha256": "a6197a2e9e391a4f7b11d5270e27bcdc2a1e9644849678d0191e1c243bb11e13"
+      "size": 7607,
+      "sha256": "3b3548bdaeb552c87982ad0bb6410e6a9a1f30d5b6abd4198db8e8aa9e0c99f4"
     },
     {
       "path": "Clash/Disney/Disney.yaml",
-      "size": 8551,
-      "sha256": "84c62373200c32d1e59136050abb81d5801c36e79700445d564b26cd96a96abe"
+      "size": 8560,
+      "sha256": "cb75cfeba9e4e593242d561fccc50d6b1be7237b65886474d1c7ef11a15d9578"
     },
     {
       "path": "Clash/Disney/Disney_Domain.txt",
@@ -11064,28 +11064,8 @@
     },
     {
       "path": "Clash/Disney/Disney_Domain.yaml",
-      "size": 6094,
-      "sha256": "5116738f656863574bb68f36c4004ea11df501095be030bf131c315691b68b67"
-    },
-    {
-      "path": "Clash/Disneyplus/Disneyplus.list",
-      "size": 828,
-      "sha256": "97b72afa861d0ad0f4d607871a1dbba9b9a9db4d61ad06cd9aef1b2d3e89795e"
-    },
-    {
-      "path": "Clash/Disneyplus/Disneyplus.yaml",
-      "size": 913,
-      "sha256": "dcd9f31ce1b7e288856c60f98f0aa9243e7d7c8332d2844bdd9f853dba1748c4"
-    },
-    {
-      "path": "Clash/Disneyplus/Disneyplus_Domain.txt",
-      "size": 411,
-      "sha256": "e0e193431502abe9f6ea18b3cd1f077d299be2a51cea218f27cbf07cdda55fc0"
-    },
-    {
-      "path": "Clash/Disneyplus/Disneyplus_Domain.yaml",
-      "size": 723,
-      "sha256": "06bebb6910d192df38fcdc8db9508c45bd649dd2b836db3fc55fdbaf7d3cf946"
+      "size": 6103,
+      "sha256": "65a7db4898b36582ed7fe674c4dbe9c5ca08cf10f502c1eb65f4ba2edbfc5439"
     },
     {
       "path": "Clash/Disqus/Disqus.list",
@@ -19868,31 +19848,6 @@
       "sha256": "9a27625c8cc8a6101b84c23d285672cc9f142081c44678a0ba78fc7ebb8b089b"
     },
     {
-      "path": "Clash/Kugou&kuwo/Kugou&kuwo.list",
-      "size": 3812,
-      "sha256": "9d6ca7ad9eea85a55ba003c021d8f4be4eb0f7d1ee08f150390f0def9929b2b8"
-    },
-    {
-      "path": "Clash/Kugou&kuwo/Kugou&kuwo.yaml",
-      "size": 3267,
-      "sha256": "6ce6cce793d65f8c86b03f4912c4899edf1780b2704a957ce6a218a264425668"
-    },
-    {
-      "path": "Clash/Kugou&kuwo/Kugou&kuwo_Domain.txt",
-      "size": 230,
-      "sha256": "72aee14a335c51845f5ee9d82aac59a4a7189d55a2dad1fd3ef37f6912655b52"
-    },
-    {
-      "path": "Clash/Kugou&kuwo/Kugou&kuwo_Domain.yaml",
-      "size": 544,
-      "sha256": "d6eb2f061ea93afe1e87677be6aa9e0733634e98f745f4779071fe9844f92dbd"
-    },
-    {
-      "path": "Clash/Kugou&kuwo/Kugou&kuwo_No_Resolve.yaml",
-      "size": 4257,
-      "sha256": "0114ffd979ba5a2f5e96a59fe0e8afa358c819dbd0be2e8d9d7c2406b0eef566"
-    },
-    {
       "path": "Clash/Kugou/Kugou.list",
       "size": 621,
       "sha256": "1ecf86bfb2e03f6aba0943c290d8b47ea2ef3d9b34b0e545c653e0bda20725d2"
@@ -19914,13 +19869,13 @@
     },
     {
       "path": "Clash/KugouKuwo/KugouKuwo.list",
-      "size": 3969,
-      "sha256": "f4c2d25111a996235a46cb212f8861a0c056d70cdbf34b3191e68ac5ff05717e"
+      "size": 3980,
+      "sha256": "d4b8ff9cb25aa9f2354279312f03c2501a8b560c33a5712ad4a4a4f04c6b409f"
     },
     {
       "path": "Clash/KugouKuwo/KugouKuwo.yaml",
-      "size": 3424,
-      "sha256": "19db0796841c95935d79dc216ed2a2b9bf8d586a5655f71fdf31c50aba7c7766"
+      "size": 3435,
+      "sha256": "e25700d1ff1ad9f9d75a5f1fc0a7c4bd27792833726c31a6c9307d77de9b5b2c"
     },
     {
       "path": "Clash/KugouKuwo/KugouKuwo_Domain.txt",
@@ -19929,13 +19884,13 @@
     },
     {
       "path": "Clash/KugouKuwo/KugouKuwo_Domain.yaml",
-      "size": 701,
-      "sha256": "ca96fbe9c747d0b348def7f1fe0f0981998b646a72739257bd397eadaab1cc98"
+      "size": 712,
+      "sha256": "7d4b03461bba63c67b8dfdf385747b78fba2468a96ec0f9238191a00b5f7a8de"
     },
     {
       "path": "Clash/KugouKuwo/KugouKuwo_No_Resolve.yaml",
-      "size": 4414,
-      "sha256": "5ed10dd8c5cac1a64d0a54bc77c8e7ada8cf4357ddcf145813caf8981dab156e"
+      "size": 4425,
+      "sha256": "82a40a0a1c40a47397ae55aa0fae70df8d3875031bab87430b5697feb4117d94"
     },
     {
       "path": "Clash/Kurogames/Kurogames.list",
@@ -26693,24 +26648,24 @@
       "sha256": "5c89d5350b158470da4a2d6ee20fd1925d913eb717374ef9462f1b420d5a413d"
     },
     {
-      "path": "Clash/Proxygfwlist/Proxygfwlist.list",
+      "path": "Clash/ProxyGFWlist/ProxyGFWlist.list",
       "size": 120402,
-      "sha256": "7da3f908d2cc747efcdc9f99044ae206369d397f2dfe3c7dc4a53b39c9ce9e87"
+      "sha256": "970c5a27a1dc9057004b83a4a1cd5119ceb00235d7728c3609373337ae8be565"
     },
     {
-      "path": "Clash/Proxygfwlist/Proxygfwlist.yaml",
+      "path": "Clash/ProxyGFWlist/ProxyGFWlist.yaml",
       "size": 137971,
-      "sha256": "08900768e36078e6cc9ae0528db229d1e8b513b34d81a97ad67e53b89eb4ae03"
+      "sha256": "1b59c11a6c34111ca57b10b4ed942186207a230e453804fc75caf22e9619a1e9"
     },
     {
-      "path": "Clash/Proxygfwlist/Proxygfwlist_Domain.txt",
+      "path": "Clash/ProxyGFWlist/ProxyGFWlist_Domain.txt",
       "size": 67527,
       "sha256": "04777b621bfb8d38c437a4ec9cdd937856aebf29ed38c64fecbe7a3085288053"
     },
     {
-      "path": "Clash/Proxygfwlist/Proxygfwlist_Domain.yaml",
+      "path": "Clash/ProxyGFWlist/ProxyGFWlist_Domain.yaml",
       "size": 94071,
-      "sha256": "4923bd898d6486cd4bceedb3e731fb8a0ae50818ab14a52b390391ae5f27c7ff"
+      "sha256": "96f0e63a09b0850058e786021390101efd385dca09edccab4858cc94e121f41f"
     },
     {
       "path": "Clash/Pstorage/Pstorage.list",
@@ -33079,28 +33034,28 @@
     },
     {
       "path": "Clash/Twitter/Twitter.list",
-      "size": 1375,
-      "sha256": "8be60c135d5a49d1d80b5878e4083fc6e523dc04fb2487755279ecd029dcd907"
+      "size": 1449,
+      "sha256": "ecd3103422cb8c77640b32a68c0500608292b95dcd169484b1ef4159975cec9a"
     },
     {
       "path": "Clash/Twitter/Twitter.yaml",
-      "size": 1454,
-      "sha256": "fffec2e64aff72c504fa76caecc1d31886026241422e6d515b9f2e5523bcdcb4"
+      "size": 1540,
+      "sha256": "e55a38cfbf5b4f0fa5a49b2cb3703935a7aa2122422221e4346203c4d509c315"
     },
     {
       "path": "Clash/Twitter/Twitter_Domain.txt",
-      "size": 404,
-      "sha256": "9b5d2800f9e16d876c79394831fdbdf8ad0ff07f628012ebdd4c5e40e4cde2b8"
+      "size": 442,
+      "sha256": "eb99f59d8c3cbccacec1adb8c185905c58c16ff274eac05129445709e5fc7b5f"
     },
     {
       "path": "Clash/Twitter/Twitter_Domain.yaml",
-      "size": 955,
-      "sha256": "2df5fe091d3a8ba5c0c7241566fb7f047d62dc39e55255da4da5600f8790dfdd"
+      "size": 1011,
+      "sha256": "115c0cd3b3c304de27cb7aaec573e15840485f6f75e9b44201897e141eb3345c"
     },
     {
       "path": "Clash/Twitter/Twitter_No_Resolve.yaml",
-      "size": 1520,
-      "sha256": "0550f6e9994cd0c7244c7742e5ed8f05d9ed141f31e1eb3fb0342cd9bfa97534"
+      "size": 1606,
+      "sha256": "d9c7007262240283785819d51372a5e420f56211909eafef95a63472106e3588"
     },
     {
       "path": "Clash/Typekit/Typekit.list",
@@ -35688,26 +35643,6 @@
       "sha256": "b9e6da499b36598b67d7d2b3c384512acde40c9f38e56143edcc3c9d8f7092af"
     },
     {
-      "path": "Clash/X/X.list",
-      "size": 931,
-      "sha256": "5309a052cb52b1299a98c30fad0ef870ad5c8f518c82237e5f334ab00432fadd"
-    },
-    {
-      "path": "Clash/X/X.yaml",
-      "size": 1052,
-      "sha256": "caed7db405f0acbc84046e7d79d54f5128f05f003b93ee7f53cb8826b68d0452"
-    },
-    {
-      "path": "Clash/X/X_Domain.txt",
-      "size": 419,
-      "sha256": "71c8efaf38e8a765ce77fa59a6be9c6a62de869abb952a2fc6cc492b080bb345"
-    },
-    {
-      "path": "Clash/X/X_Domain.yaml",
-      "size": 772,
-      "sha256": "1c09859b02581acf25ff29200f8d723d8ae6ecc99f729a2ae04761a2775e9883"
-    },
-    {
       "path": "Clash/X5/X5.list",
       "size": 945,
       "sha256": "a66cbe769288e3186e7943cd34eb79a12a27bd693615928375bed633983e29e6"
@@ -36643,34 +36578,14 @@
       "sha256": "3a1dbe2ad38cc73134e48c7b28ad2288cf243476824f1217a4be33c452babe3b"
     },
     {
-      "path": "Clash/Youku&tudou/Youku&tudou.list",
-      "size": 1102,
-      "sha256": "ea960bea4168c91176e164cf695d90491f6fb3450cee6547cb5e332d44cbbe01"
-    },
-    {
-      "path": "Clash/Youku&tudou/Youku&tudou.yaml",
-      "size": 1247,
-      "sha256": "3ecfa3d93502308c0252e7db97acc14265a07612fbb253f25e276a003c45cda2"
-    },
-    {
-      "path": "Clash/Youku&tudou/Youku&tudou_Domain.txt",
-      "size": 502,
-      "sha256": "7daec950c02375ddb70e4b77a58834cd44389f7b0ebb259a108d478e2d81543d"
-    },
-    {
-      "path": "Clash/Youku&tudou/Youku&tudou_Domain.yaml",
-      "size": 907,
-      "sha256": "45638600e65463b5643d412392f8b4e64393a6c682f6d8c6eaf95e92a7bbeb10"
-    },
-    {
       "path": "Clash/Youku/Youku.list",
-      "size": 1438,
-      "sha256": "888343f0a00bbac13d0392024274c3b2de7650f0601d7b4f439cb2546686a5a6"
+      "size": 1449,
+      "sha256": "8124a0f0c2134021526bee9532ceecd20776a18b14a6f7f3c9247e2052ef9c2d"
     },
     {
       "path": "Clash/Youku/Youku.yaml",
-      "size": 1592,
-      "sha256": "df288e38020ad8dbb2ac26833aaedab13f45025cf54cef40c9ed96e3c220842e"
+      "size": 1603,
+      "sha256": "b8a60c032e0d5b03e13375c8c7dbe469b762c44a7d703b944b1c063a9b5f133a"
     },
     {
       "path": "Clash/Youku/Youku_Domain.txt",
@@ -36679,13 +36594,13 @@
     },
     {
       "path": "Clash/Youku/Youku_Domain.yaml",
-      "size": 1178,
-      "sha256": "117c4aaec04cdffa2d7a4b5e7225068e4c7c642d0c94d7fba83924b668a04b20"
+      "size": 1189,
+      "sha256": "ae868e50d8e7a769424e5fb51fcff67bb9be00eef59bc7fe6dce398c59a77edb"
     },
     {
       "path": "Clash/Youku/Youku_No_Resolve.yaml",
-      "size": 1603,
-      "sha256": "3bbc39992fb058b978c1d1a3cfe3e156ec5b7af710c52816e56580c51bc902e2"
+      "size": 1614,
+      "sha256": "7cee89cebda6c6e876dc7aa78f621511a4705c24141feb001c2e2cb65437d2f1"
     },
     {
       "path": "Clash/Youmind/Youmind.list",
@@ -38009,8 +37924,8 @@
     },
     {
       "path": "Egern/AI/AI.yaml",
-      "size": 6203,
-      "sha256": "0abda2c15d81c7b4695ea3f3e4904c669066bc215a20e31d169ab560a660bd26"
+      "size": 6219,
+      "sha256": "85a69cb31ddbb6103e3f8fa0cfe445390050d72e7c804f72bb509a044a963e24"
     },
     {
       "path": "Egern/ALJazeera/ALJazeera.yaml",
@@ -40564,13 +40479,8 @@
     },
     {
       "path": "Egern/Disney/Disney.yaml",
-      "size": 5307,
-      "sha256": "8644b0061d9d704ecb1dcef1c8ff09f66492fe2dcd16160ffde1a6e36c4faaaf"
-    },
-    {
-      "path": "Egern/Disneyplus/Disneyplus.yaml",
-      "size": 657,
-      "sha256": "c9a55ae5099c47b98721e1d96119935f311a7bc9d1a37a96111683f372afdb91"
+      "size": 5316,
+      "sha256": "54a985969613f0722beaa9ddc059f97f3c70c22a1e99832ca48ceabce2a0193d"
     },
     {
       "path": "Egern/Disqus/Disqus.yaml",
@@ -42763,19 +42673,14 @@
       "sha256": "4c3932a6344b44c4c43409eff49a711b54af25dad399eda35c2676aafbb7ab36"
     },
     {
-      "path": "Egern/Kugou&kuwo/Kugou&kuwo.yaml",
-      "size": 2321,
-      "sha256": "e4a09c41b5290ec388c837cdbba0b19df8e37a4ca39d0c87f1fd0753d697243d"
-    },
-    {
       "path": "Egern/Kugou/Kugou.yaml",
       "size": 480,
       "sha256": "b222a85bb2a58f50f7f6cb4c038b2b29b4acd2ac3966c2bb1b72ddb9d0af7cbd"
     },
     {
       "path": "Egern/KugouKuwo/KugouKuwo.yaml",
-      "size": 2478,
-      "sha256": "6c27e5585d2c8bf52cb83d1e70eb667d3de1406090469abacac4aca13afe8a65"
+      "size": 2489,
+      "sha256": "e77d5cba91c2cf37dca9257261387fe7378c43977f45496bcb5144b4dd0a2fec"
     },
     {
       "path": "Egern/Kurogames/Kurogames.yaml",
@@ -44458,9 +44363,9 @@
       "sha256": "c78299b156e5d982eb302f8478d7e4849c66e2c022c333ac78ffd1b2aa8a5dab"
     },
     {
-      "path": "Egern/Proxygfwlist/Proxygfwlist.yaml",
+      "path": "Egern/ProxyGFWlist/ProxyGFWlist.yaml",
       "size": 76521,
-      "sha256": "9685fa5bb8d3626c8093cbee8fa3bda6e1e9c658bfc554ff319040be2be01001"
+      "sha256": "5b7f99d59f1c177739412ab2e4f90fbab529f5f84dcc33b5ac1f052bee7f991b"
     },
     {
       "path": "Egern/Pstorage/Pstorage.yaml",
@@ -46049,8 +45954,8 @@
     },
     {
       "path": "Egern/Twitter/Twitter.yaml",
-      "size": 1073,
-      "sha256": "ce5d17c85eee2c63ea454072416d9f147179cb5eaace1ecc49f3432cc15f7fd3"
+      "size": 1117,
+      "sha256": "89ac1386834bfd140a8df84d34822a9d674a13f532e754736934bbc993b36ae8"
     },
     {
       "path": "Egern/Typekit/Typekit.yaml",
@@ -46698,11 +46603,6 @@
       "sha256": "5bee26d3c0cf7fb10bbc4633d255f68b54f0aaef5e7b52b4ecfd39bb35d5ef69"
     },
     {
-      "path": "Egern/X/X.yaml",
-      "size": 670,
-      "sha256": "e8452666385cc2f2c3fe7117e401e95bb1cda96ead429a535cdba1b88c9e6e98"
-    },
-    {
       "path": "Egern/X5/X5.yaml",
       "size": 644,
       "sha256": "ae456e12b906b6efa633740c16c0c631629b010c5cff5a5bb7216bba97b80c0d"
@@ -46933,14 +46833,9 @@
       "sha256": "4a2412de3d28a2ec19ebcf049c4a573e0bb107207c8a4d845f5c6bbe458df065"
     },
     {
-      "path": "Egern/Youku&tudou/Youku&tudou.yaml",
-      "size": 852,
-      "sha256": "03328af8c1bdf85c79ee8609f0b59e15488dedb706788595e24e522b8898e012"
-    },
-    {
       "path": "Egern/Youku/Youku.yaml",
-      "size": 1182,
-      "sha256": "613ce90697baaacf0e1460223018f26413c9194cf0acdc1cc23105dab6096576"
+      "size": 1193,
+      "sha256": "9832eeae992bd2c23a454a71c87d5e232081e0f16cd9da170dbe4b4982580c98"
     },
     {
       "path": "Egern/Youmind/Youmind.yaml",
@@ -47409,13 +47304,13 @@
     },
     {
       "path": "Loon/AI/AI.list",
-      "size": 8347,
-      "sha256": "04a9f53b847904d399a5e4f1951d4be58a04efaa7681c728e37e850110539e65"
+      "size": 8373,
+      "sha256": "7c3a494b281c245bf771db343ab99faaf72bc65a65c05766cb9ddca428946c14"
     },
     {
       "path": "Loon/AI/AI_Resolve.list",
-      "size": 8292,
-      "sha256": "3bbfffd7d88e19ebba92b40e1869e56bda5f2b30d514e21ef1d508ee333dc73f"
+      "size": 8318,
+      "sha256": "3f9398e23d5d733f7cc62951728c2a8186acf866c347d5df2c188e0e626b8563"
     },
     {
       "path": "Loon/ALJazeera/ALJazeera.list",
@@ -50119,13 +50014,8 @@
     },
     {
       "path": "Loon/Disney/Disney.list",
-      "size": 7603,
-      "sha256": "3ba6e816fc9fd23dbec03dc4c717a7bbdb25fad715257e92ae4747b25a44a355"
-    },
-    {
-      "path": "Loon/Disneyplus/Disneyplus.list",
-      "size": 828,
-      "sha256": "97b72afa861d0ad0f4d607871a1dbba9b9a9db4d61ad06cd9aef1b2d3e89795e"
+      "size": 7612,
+      "sha256": "b72d275857a4f4d0e5ec3dca5f785a9bf7fbe2eeabf4d80cdc78aa45fec2e20e"
     },
     {
       "path": "Loon/Disqus/Disqus.list",
@@ -52408,29 +52298,19 @@
       "sha256": "dc5fedb6f26538571a50d2367d0dd85e6ad225024d2fafc356172b974de53501"
     },
     {
-      "path": "Loon/Kugou&kuwo/Kugou&kuwo.list",
-      "size": 3812,
-      "sha256": "9d6ca7ad9eea85a55ba003c021d8f4be4eb0f7d1ee08f150390f0def9929b2b8"
-    },
-    {
-      "path": "Loon/Kugou&kuwo/Kugou&kuwo_Resolve.list",
-      "size": 2822,
-      "sha256": "8f39db49f31d0aa0f7d08db80f9637ef7c3f64cd6623b1c8873154952301fd09"
-    },
-    {
       "path": "Loon/Kugou/Kugou.list",
       "size": 621,
       "sha256": "1ecf86bfb2e03f6aba0943c290d8b47ea2ef3d9b34b0e545c653e0bda20725d2"
     },
     {
       "path": "Loon/KugouKuwo/KugouKuwo.list",
-      "size": 3969,
-      "sha256": "f4c2d25111a996235a46cb212f8861a0c056d70cdbf34b3191e68ac5ff05717e"
+      "size": 3980,
+      "sha256": "d4b8ff9cb25aa9f2354279312f03c2501a8b560c33a5712ad4a4a4f04c6b409f"
     },
     {
       "path": "Loon/KugouKuwo/KugouKuwo_Resolve.list",
-      "size": 2979,
-      "sha256": "08596c5d7bb9d32f4649fcba54e96db39a13bb6204551844a69864ff7193182c"
+      "size": 2990,
+      "sha256": "96c91569daf59b4ca8e8ec9186cc297fd02515cf15011266bff192658687dca7"
     },
     {
       "path": "Loon/Kurogames/Kurogames.list",
@@ -54208,9 +54088,9 @@
       "sha256": "74a632c8ca7bb139ed7259c028be9d2430dab8c135e8a8c953e22815f91c9ff0"
     },
     {
-      "path": "Loon/Proxygfwlist/Proxygfwlist.list",
+      "path": "Loon/ProxyGFWlist/ProxyGFWlist.list",
       "size": 120402,
-      "sha256": "7da3f908d2cc747efcdc9f99044ae206369d397f2dfe3c7dc4a53b39c9ce9e87"
+      "sha256": "970c5a27a1dc9057004b83a4a1cd5119ceb00235d7728c3609373337ae8be565"
     },
     {
       "path": "Loon/Pstorage/Pstorage.list",
@@ -55884,13 +55764,13 @@
     },
     {
       "path": "Loon/Twitter/Twitter.list",
-      "size": 1375,
-      "sha256": "8be60c135d5a49d1d80b5878e4083fc6e523dc04fb2487755279ecd029dcd907"
+      "size": 1449,
+      "sha256": "ecd3103422cb8c77640b32a68c0500608292b95dcd169484b1ef4159975cec9a"
     },
     {
       "path": "Loon/Twitter/Twitter_Resolve.list",
-      "size": 1309,
-      "sha256": "c604c4be802b216d7292c02a921fe67f618842552c286f111a74e9b8aa700f12"
+      "size": 1383,
+      "sha256": "1dce408aa40fa65c323ffad88e6f2571a9812f19a21a98096a30654e2e3ad05f"
     },
     {
       "path": "Loon/Typekit/Typekit.list",
@@ -56563,11 +56443,6 @@
       "sha256": "d09ecbc19bf72d43f2acbb0cb78c9f643358f2d1167609b67a6368f5cb1be76e"
     },
     {
-      "path": "Loon/X/X.list",
-      "size": 931,
-      "sha256": "5309a052cb52b1299a98c30fad0ef870ad5c8f518c82237e5f334ab00432fadd"
-    },
-    {
       "path": "Loon/X5/X5.list",
       "size": 945,
       "sha256": "a66cbe769288e3186e7943cd34eb79a12a27bd693615928375bed633983e29e6"
@@ -56813,19 +56688,14 @@
       "sha256": "b01af0149aed5a89408d651ecdc1f0fb3e3f49f718a8beeb3b96f6cd6641e5d6"
     },
     {
-      "path": "Loon/Youku&tudou/Youku&tudou.list",
-      "size": 1167,
-      "sha256": "1c54d3d151d419e673ce62820c85e1b5de1b7b60a20a8ef364e9c15ac2d07ebc"
-    },
-    {
       "path": "Loon/Youku/Youku.list",
-      "size": 1503,
-      "sha256": "a477b830394e3aa5c89076d5ee62017d177a1392606eb02cfe854143bd3dc594"
+      "size": 1514,
+      "sha256": "66c7baf8d035afabd15cb18620d7adfc383c76e8043abf8bf99b5700694beae4"
     },
     {
       "path": "Loon/Youku/Youku_Resolve.list",
-      "size": 1492,
-      "sha256": "aaeb5d253e6e1d6e88c47ec6b9eef0237c376087752c9e193649c7ce4fe21913"
+      "size": 1503,
+      "sha256": "2bf3bfcef94362fc3d63317f739ae19b8284e13ddc43aaa5b8e8e3a0ab8cb903"
     },
     {
       "path": "Loon/Youmind/Youmind.list",
@@ -57309,8 +57179,8 @@
     },
     {
       "path": "QuantumultX/AI/AI.list",
-      "size": 8558,
-      "sha256": "cd2eebe9e3887712dad0330e7edf349e666170e5054a0fac816e0486a24be62d"
+      "size": 8585,
+      "sha256": "bbda2ace4c46ec417de00855e5797f597c1e4290dc8e4ff74496d50c77e30acf"
     },
     {
       "path": "QuantumultX/ALJazeera/ALJazeera.list",
@@ -59864,13 +59734,8 @@
     },
     {
       "path": "QuantumultX/Disney/Disney.list",
-      "size": 8785,
-      "sha256": "3a89eba2426f009137ae07bc49850214d6a45a2ce1d6db4e00bf1d53384b8c76"
-    },
-    {
-      "path": "QuantumultX/Disneyplus/Disneyplus.list",
-      "size": 997,
-      "sha256": "b794aab780c006dd028c338b75c5170665b0e7adbda80a3fd3acb74aafc82f84"
+      "size": 8794,
+      "sha256": "2cc657e2447226615f9cce391e1697791b84d15c24f426049c3b6b7c7e113b70"
     },
     {
       "path": "QuantumultX/Disqus/Disqus.list",
@@ -62063,19 +61928,14 @@
       "sha256": "6dba241a8fc90dd784660776078ab176761c5bbd75a45b49547796bbb427f188"
     },
     {
-      "path": "QuantumultX/Kugou&kuwo/Kugou&kuwo.list",
-      "size": 3981,
-      "sha256": "1b81c273dda0fde7c6e47c697bc73e1805f2a9766ba4de52b504451324837ee3"
-    },
-    {
       "path": "QuantumultX/Kugou/Kugou.list",
       "size": 683,
       "sha256": "ae68fc79da36b5b0d921b0435ec4c090bca1ebec94875c143ef889196c55903e"
     },
     {
       "path": "QuantumultX/KugouKuwo/KugouKuwo.list",
-      "size": 4029,
-      "sha256": "4ac90583b4c174bb8b8051788c90781fdfcf237c833951660f31c8a2ef788288"
+      "size": 4040,
+      "sha256": "15551d2d0cc28ce2a7f2f453283f1a551b805a00581ec0dad050752e66767b1d"
     },
     {
       "path": "QuantumultX/Kurogames/Kurogames.list",
@@ -63758,9 +63618,9 @@
       "sha256": "a4ec2b918a66c87b55b5193ffd30b205cde1cfa9ad6475f88e0755942ec9b079"
     },
     {
-      "path": "QuantumultX/Proxygfwlist/Proxygfwlist.list",
+      "path": "QuantumultX/ProxyGFWlist/ProxyGFWlist.list",
       "size": 168690,
-      "sha256": "e59da66c16a856fa30d6be294bddb3edefe857f540fbf52ad96c045b3d2050b9"
+      "sha256": "31bdc6c6d59cb8484f752e6f2038805740ab986ad609ed15177777f745bd10d5"
     },
     {
       "path": "QuantumultX/Pstorage/Pstorage.list",
@@ -65349,8 +65209,8 @@
     },
     {
       "path": "QuantumultX/Twitter/Twitter.list",
-      "size": 1521,
-      "sha256": "b98ca5130458e69ca51e593cdbfb3129a2f6e38ea1e228c3973ed8c6a4c04502"
+      "size": 1613,
+      "sha256": "4aaea1f741336ca26b8f67e30f6fe00738f7f205f17a6da95dba2cbe234571e0"
     },
     {
       "path": "QuantumultX/Typekit/Typekit.list",
@@ -65998,11 +65858,6 @@
       "sha256": "5618aac44b79c5333abe5abd48c871b8f5aca6ad7b96f8f61988af8171d03a3c"
     },
     {
-      "path": "QuantumultX/X/X.list",
-      "size": 929,
-      "sha256": "11ccf0139eff1ee7f7f353e20cd307826c530257ae017d82c8f3dedcbf61adf0"
-    },
-    {
       "path": "QuantumultX/X5/X5.list",
       "size": 975,
       "sha256": "c8d71ba0a3f16f35bdbbc441a91a16fba6156aa69d292b461949f9854dc4b75a"
@@ -66233,14 +66088,9 @@
       "sha256": "9103678986fe7054f504a04393c0b9c80cef5051b65d063cdb550080e7a2c99a"
     },
     {
-      "path": "QuantumultX/Youku&tudou/Youku&tudou.list",
-      "size": 1529,
-      "sha256": "678e52b3a90344f6beb476c33dac2d0b893fa28ec3ff5e54268f4173e6e38ce7"
-    },
-    {
       "path": "QuantumultX/Youku/Youku.list",
-      "size": 1658,
-      "sha256": "5f9ee955d09a1ae28aa7917156e8a8ff8630636b18b877101d27fe94135d209f"
+      "size": 1669,
+      "sha256": "d1495a2a34bc7b321212576908126d207743db495cfc2cc88b40539e29d052f8"
     },
     {
       "path": "QuantumultX/Youmind/Youmind.list",
@@ -66525,7 +66375,7 @@
     {
       "path": "README.md",
       "size": 1233,
-      "sha256": "6d80a65f9f6a4210fdd79ec7bbc9cd5594a76353e83aaaebbfd3549e1e98adba"
+      "sha256": "6e544f2f1f34a5e0602819d38772e0b4395131ead442071977fccc498330cc42"
     },
     {
       "path": "Shadowrocket/0x0/0x0.list",
@@ -66714,13 +66564,13 @@
     },
     {
       "path": "Shadowrocket/AI/AI.list",
-      "size": 8332,
-      "sha256": "a6475fdbe5c6f0518f49534e52ed52f095e467fd1eca1f29c82804c1ac17078c"
+      "size": 8358,
+      "sha256": "650cded0c7e99db1c7dd2ed7131233d199966f513a3217cb1093d17f35f80ad9"
     },
     {
       "path": "Shadowrocket/AI/AI_Resolve.list",
-      "size": 8277,
-      "sha256": "b772122da5ce03c089044b921120dc7f68fce24f04b33ad0446104f2fc359a6b"
+      "size": 8303,
+      "sha256": "8be4d22b379d1aba101f391f894e3d5f7796b9a6791ef89012a9d43c650eefd3"
     },
     {
       "path": "Shadowrocket/ALJazeera/ALJazeera.list",
@@ -69424,13 +69274,8 @@
     },
     {
       "path": "Shadowrocket/Disney/Disney.list",
-      "size": 7603,
-      "sha256": "3ba6e816fc9fd23dbec03dc4c717a7bbdb25fad715257e92ae4747b25a44a355"
-    },
-    {
-      "path": "Shadowrocket/Disneyplus/Disneyplus.list",
-      "size": 828,
-      "sha256": "97b72afa861d0ad0f4d607871a1dbba9b9a9db4d61ad06cd9aef1b2d3e89795e"
+      "size": 7612,
+      "sha256": "b72d275857a4f4d0e5ec3dca5f785a9bf7fbe2eeabf4d80cdc78aa45fec2e20e"
     },
     {
       "path": "Shadowrocket/Disqus/Disqus.list",
@@ -71713,29 +71558,19 @@
       "sha256": "dc5fedb6f26538571a50d2367d0dd85e6ad225024d2fafc356172b974de53501"
     },
     {
-      "path": "Shadowrocket/Kugou&kuwo/Kugou&kuwo.list",
-      "size": 3812,
-      "sha256": "9d6ca7ad9eea85a55ba003c021d8f4be4eb0f7d1ee08f150390f0def9929b2b8"
-    },
-    {
-      "path": "Shadowrocket/Kugou&kuwo/Kugou&kuwo_Resolve.list",
-      "size": 2822,
-      "sha256": "8f39db49f31d0aa0f7d08db80f9637ef7c3f64cd6623b1c8873154952301fd09"
-    },
-    {
       "path": "Shadowrocket/Kugou/Kugou.list",
       "size": 621,
       "sha256": "1ecf86bfb2e03f6aba0943c290d8b47ea2ef3d9b34b0e545c653e0bda20725d2"
     },
     {
       "path": "Shadowrocket/KugouKuwo/KugouKuwo.list",
-      "size": 3969,
-      "sha256": "f4c2d25111a996235a46cb212f8861a0c056d70cdbf34b3191e68ac5ff05717e"
+      "size": 3980,
+      "sha256": "d4b8ff9cb25aa9f2354279312f03c2501a8b560c33a5712ad4a4a4f04c6b409f"
     },
     {
       "path": "Shadowrocket/KugouKuwo/KugouKuwo_Resolve.list",
-      "size": 2979,
-      "sha256": "08596c5d7bb9d32f4649fcba54e96db39a13bb6204551844a69864ff7193182c"
+      "size": 2990,
+      "sha256": "96c91569daf59b4ca8e8ec9186cc297fd02515cf15011266bff192658687dca7"
     },
     {
       "path": "Shadowrocket/Kurogames/Kurogames.list",
@@ -73513,9 +73348,9 @@
       "sha256": "87f2f17b6d57706e27bcf98e6be3b2ea05ef90e41d25414c4536ce26abd32df7"
     },
     {
-      "path": "Shadowrocket/Proxygfwlist/Proxygfwlist.list",
+      "path": "Shadowrocket/ProxyGFWlist/ProxyGFWlist.list",
       "size": 120402,
-      "sha256": "7da3f908d2cc747efcdc9f99044ae206369d397f2dfe3c7dc4a53b39c9ce9e87"
+      "sha256": "970c5a27a1dc9057004b83a4a1cd5119ceb00235d7728c3609373337ae8be565"
     },
     {
       "path": "Shadowrocket/Pstorage/Pstorage.list",
@@ -75189,13 +75024,13 @@
     },
     {
       "path": "Shadowrocket/Twitter/Twitter.list",
-      "size": 1375,
-      "sha256": "8be60c135d5a49d1d80b5878e4083fc6e523dc04fb2487755279ecd029dcd907"
+      "size": 1449,
+      "sha256": "ecd3103422cb8c77640b32a68c0500608292b95dcd169484b1ef4159975cec9a"
     },
     {
       "path": "Shadowrocket/Twitter/Twitter_Resolve.list",
-      "size": 1309,
-      "sha256": "c604c4be802b216d7292c02a921fe67f618842552c286f111a74e9b8aa700f12"
+      "size": 1383,
+      "sha256": "1dce408aa40fa65c323ffad88e6f2571a9812f19a21a98096a30654e2e3ad05f"
     },
     {
       "path": "Shadowrocket/Typekit/Typekit.list",
@@ -75868,11 +75703,6 @@
       "sha256": "d09ecbc19bf72d43f2acbb0cb78c9f643358f2d1167609b67a6368f5cb1be76e"
     },
     {
-      "path": "Shadowrocket/X/X.list",
-      "size": 931,
-      "sha256": "5309a052cb52b1299a98c30fad0ef870ad5c8f518c82237e5f334ab00432fadd"
-    },
-    {
       "path": "Shadowrocket/X5/X5.list",
       "size": 945,
       "sha256": "a66cbe769288e3186e7943cd34eb79a12a27bd693615928375bed633983e29e6"
@@ -76118,19 +75948,14 @@
       "sha256": "b01af0149aed5a89408d651ecdc1f0fb3e3f49f718a8beeb3b96f6cd6641e5d6"
     },
     {
-      "path": "Shadowrocket/Youku&tudou/Youku&tudou.list",
-      "size": 1167,
-      "sha256": "1c54d3d151d419e673ce62820c85e1b5de1b7b60a20a8ef364e9c15ac2d07ebc"
-    },
-    {
       "path": "Shadowrocket/Youku/Youku.list",
-      "size": 1503,
-      "sha256": "1ac378c73148fb72dd49fd6c812dc6d12713fd945c5c1cfaa6ac4cd67215f03c"
+      "size": 1514,
+      "sha256": "1dc61993991235270012749b43cfa906dfc1ad454db87d08c99a39134d12a552"
     },
     {
       "path": "Shadowrocket/Youku/Youku_Resolve.list",
-      "size": 1492,
-      "sha256": "a8401e65b4946c42b9afa502a540a28267fca333f8ce4729a259df4aba0f6085"
+      "size": 1503,
+      "sha256": "c0f8c68d0b1b3402d7a7d440f828f18908316042270bba27c98496476e81a8d8"
     },
     {
       "path": "Shadowrocket/Youmind/Youmind.list",
@@ -76614,8 +76439,8 @@
     },
     {
       "path": "SingBox/AI/AI.json",
-      "size": 7653,
-      "sha256": "82ab0641eb61416ab3f8c7f462c64f388fbbd5cc06cae5e13fc39a0b95c63b21"
+      "size": 7676,
+      "sha256": "6fc0abb75b638945c0c5a64eca4370ef321a08302b2f803ff0dc9bfa2168364a"
     },
     {
       "path": "SingBox/ALJazeera/ALJazeera.json",
@@ -79168,11 +78993,6 @@
       "sha256": "808093c2ec7d7d357d5ece6975422a4da87753c1909551e92caa022c01473296"
     },
     {
-      "path": "SingBox/Disneyplus/Disneyplus.json",
-      "size": 663,
-      "sha256": "97c326c41a510cf913675985e64e13872163ac77714e8ccf9dc2554f2b551ba6"
-    },
-    {
       "path": "SingBox/Disqus/Disqus.json",
       "size": 176,
       "sha256": "5458ac324d2f16810904e483097602f6c2af0fb327cefa3c29ca0001bfe6ebb4"
@@ -81363,11 +81183,6 @@
       "sha256": "f9ba6827a7d0f75b45a1f2b2991bb6b9f03469a40cf3b5147c4d444b6a117dd9"
     },
     {
-      "path": "SingBox/Kugou&kuwo/Kugou&kuwo.json",
-      "size": 2937,
-      "sha256": "70a816521c8a1651a4d50ca9b6018b7e175d0f2914ea68758fc10f24f8b01fce"
-    },
-    {
       "path": "SingBox/Kugou/Kugou.json",
       "size": 474,
       "sha256": "076c5819f56c58cef49f1395baa5823cd1c19e9c2dc3b9f88ec24fc72dbaadf8"
@@ -83053,7 +82868,7 @@
       "sha256": "5144ab53d5f75e39e4bea705ae9830a819a1a646772077e5850a0c01ed9fa8e3"
     },
     {
-      "path": "SingBox/Proxygfwlist/Proxygfwlist.json",
+      "path": "SingBox/ProxyGFWlist/ProxyGFWlist.json",
       "size": 107118,
       "sha256": "92f24ec91d0de9cf68b909a127c11b785ac9b2d97280ef9033e9613ea2f4f353"
     },
@@ -84649,8 +84464,8 @@
     },
     {
       "path": "SingBox/Twitter/Twitter.json",
-      "size": 971,
-      "sha256": "dd115436c3a7d931d2068d3448ead88930558f16fa56ed1799e0b897838f62d3"
+      "size": 1036,
+      "sha256": "f3993e02516ea5b37e259aed56116ff5519555f62f4cea39837e8ea7367adbc2"
     },
     {
       "path": "SingBox/Typekit/Typekit.json",
@@ -85298,11 +85113,6 @@
       "sha256": "98082bd26679cb62871ea41080ffae28c41234c3a585c5c4fa90f1a02a35dfe6"
     },
     {
-      "path": "SingBox/X/X.json",
-      "size": 752,
-      "sha256": "572d210e687c4175e4b21cd1080084253750696a83b1449f64e39f2f549b37e3"
-    },
-    {
       "path": "SingBox/X5/X5.json",
       "size": 753,
       "sha256": "85f74913765ec20ee3e3cbc46f156f3150abb9d37d19d28a7f69fad484087128"
@@ -85531,11 +85341,6 @@
       "path": "SingBox/Youjizz/Youjizz.json",
       "size": 137,
       "sha256": "e78d343f7bdf057bd70e3cde7691a46eece6d63b7e33723922b52d3dd4d43385"
-    },
-    {
-      "path": "SingBox/Youku&tudou/Youku&tudou.json",
-      "size": 889,
-      "sha256": "bec6b9024d2f2c50102a9f37d72cf057746c3d0f2dfe3a51feb838af6600e4f2"
     },
     {
       "path": "SingBox/Youku/Youku.json",
@@ -86009,8 +85814,8 @@
     },
     {
       "path": "Stash/AI/AI.yaml",
-      "size": 9230,
-      "sha256": "2b94eb3190c3d5bea28850c02a115d039beb63045e84d539d586952f6da6e4b4"
+      "size": 9260,
+      "sha256": "99522af8b0aa3c2af10c5596a7f5ba0ba91c7626eeba8d905eaf67ca683055df"
     },
     {
       "path": "Stash/ALJazeera/ALJazeera.yaml",
@@ -88564,13 +88369,8 @@
     },
     {
       "path": "Stash/Disney/Disney.yaml",
-      "size": 8591,
-      "sha256": "d9f7eef612eab4ae6e28db6e84972c593374d803a9fac2c6713f543a60e8f4d7"
-    },
-    {
-      "path": "Stash/Disneyplus/Disneyplus.yaml",
-      "size": 913,
-      "sha256": "dcd9f31ce1b7e288856c60f98f0aa9243e7d7c8332d2844bdd9f853dba1748c4"
+      "size": 8600,
+      "sha256": "e567dcc1fa1bcedce64cc7dfc87b127212ce4df6860a278d70bf21798e4f0a9e"
     },
     {
       "path": "Stash/Disqus/Disqus.yaml",
@@ -90763,19 +90563,14 @@
       "sha256": "7dbc12d089e2a516937d98af028f33231a2d0f05dcaabd6db55d2e3c99b94bcb"
     },
     {
-      "path": "Stash/Kugou&kuwo/Kugou&kuwo.yaml",
-      "size": 3267,
-      "sha256": "6ce6cce793d65f8c86b03f4912c4899edf1780b2704a957ce6a218a264425668"
-    },
-    {
       "path": "Stash/Kugou/Kugou.yaml",
       "size": 694,
       "sha256": "4427eb68be5d62ded8fab2ccf80d8ffc8ab704747640ae4d1b5268ff1b8f71fd"
     },
     {
       "path": "Stash/KugouKuwo/KugouKuwo.yaml",
-      "size": 3424,
-      "sha256": "19db0796841c95935d79dc216ed2a2b9bf8d586a5655f71fdf31c50aba7c7766"
+      "size": 3435,
+      "sha256": "e25700d1ff1ad9f9d75a5f1fc0a7c4bd27792833726c31a6c9307d77de9b5b2c"
     },
     {
       "path": "Stash/Kurogames/Kurogames.yaml",
@@ -92458,9 +92253,9 @@
       "sha256": "e8fee6e2f8ca2a622c65245e6e8cbf97412e5c505874587be68bd613c6619133"
     },
     {
-      "path": "Stash/Proxygfwlist/Proxygfwlist.yaml",
+      "path": "Stash/ProxyGFWlist/ProxyGFWlist.yaml",
       "size": 137971,
-      "sha256": "08900768e36078e6cc9ae0528db229d1e8b513b34d81a97ad67e53b89eb4ae03"
+      "sha256": "1b59c11a6c34111ca57b10b4ed942186207a230e453804fc75caf22e9619a1e9"
     },
     {
       "path": "Stash/Pstorage/Pstorage.yaml",
@@ -94054,8 +93849,8 @@
     },
     {
       "path": "Stash/Twitter/Twitter.yaml",
-      "size": 1454,
-      "sha256": "fffec2e64aff72c504fa76caecc1d31886026241422e6d515b9f2e5523bcdcb4"
+      "size": 1540,
+      "sha256": "e55a38cfbf5b4f0fa5a49b2cb3703935a7aa2122422221e4346203c4d509c315"
     },
     {
       "path": "Stash/Typekit/Typekit.yaml",
@@ -94703,11 +94498,6 @@
       "sha256": "380c8b0f9fd070e153a799db73f1383e766499204b4f971601a893a799f135a8"
     },
     {
-      "path": "Stash/X/X.yaml",
-      "size": 1052,
-      "sha256": "caed7db405f0acbc84046e7d79d54f5128f05f003b93ee7f53cb8826b68d0452"
-    },
-    {
       "path": "Stash/X5/X5.yaml",
       "size": 1082,
       "sha256": "d2bb2eaaf879360faa79022981c54860f2893c57c05bc061e2ee6f2a7dac347d"
@@ -94938,14 +94728,9 @@
       "sha256": "2249db20d305d09d0b82335d6954be4b141e40c62210d1ac404c6dc9acd9755a"
     },
     {
-      "path": "Stash/Youku&tudou/Youku&tudou.yaml",
-      "size": 1320,
-      "sha256": "4aa8dc99a2494c0440861baabd14145316e898ce28cadfa3c4f2f005acf1f438"
-    },
-    {
       "path": "Stash/Youku/Youku.yaml",
-      "size": 1665,
-      "sha256": "12321bf81142d572baadc684ee9eab59e127a0731b4542425f3c7977f1cc8bc5"
+      "size": 1676,
+      "sha256": "1cf74526c2052fcacef70c7e8ecc7472a8c5196dd63ee3b1b8db8679a58021e5"
     },
     {
       "path": "Stash/Youmind/Youmind.yaml",
@@ -95414,13 +95199,13 @@
     },
     {
       "path": "Surge/AI/AI.list",
-      "size": 8347,
-      "sha256": "f56bf64768b937258ab797c44db5de6f6217d22701f6bd74e0502ba88eb2d0ab"
+      "size": 8373,
+      "sha256": "8d30ff40dd4f7ad2189adcf69bdc059ab748923392c328da6004239b0ed9509d"
     },
     {
       "path": "Surge/AI/AI_Resolve.list",
-      "size": 8292,
-      "sha256": "8d391047d02d31c4933a4cfa411050e51266c85d5b3e2d3f34e3c180e211b413"
+      "size": 8318,
+      "sha256": "70fcacea8789e83de92745ab9e6449415791c6ed167fffbec48574739b6fa933"
     },
     {
       "path": "Surge/ALJazeera/ALJazeera.list",
@@ -97369,13 +97154,13 @@
     },
     {
       "path": "Surge/ChinaASN/ChinaASN.list",
-      "size": 27018,
-      "sha256": "6c915d065b242d0f927779d8164903d8338712cccd58b118ebbb57332e284075"
+      "size": 25005,
+      "sha256": "480444ac246d557c95b7857a51aa2f87e6d84f9b6e9a39cd962b0150c17a9c56"
     },
     {
       "path": "Surge/ChinaASN/ChinaASN_Resolve.list",
-      "size": 15919,
-      "sha256": "f3af2ac822fee11fbd53f418ed793ead828c883d5a60bec7c1903c1fa92e29aa"
+      "size": 13906,
+      "sha256": "ffb0fd4debc8bef4599f08a1633495bd993e906ce5591f579b6463e1524e271f"
     },
     {
       "path": "Surge/ChinaDNS/ChinaDNS.list",
@@ -98124,13 +97909,8 @@
     },
     {
       "path": "Surge/Disney/Disney.list",
-      "size": 7712,
-      "sha256": "6720f9a494a23760fbea98f5ea82212e23fcc0225e41b2efffe0cb802465a303"
-    },
-    {
-      "path": "Surge/Disneyplus/Disneyplus.list",
-      "size": 828,
-      "sha256": "97b72afa861d0ad0f4d607871a1dbba9b9a9db4d61ad06cd9aef1b2d3e89795e"
+      "size": 7721,
+      "sha256": "29fad8fcbb63b1aa91b126c669858e2a79bcbb5e9d2e42e1b8b72f5a35dc4b97"
     },
     {
       "path": "Surge/Disqus/Disqus.list",
@@ -100413,29 +100193,19 @@
       "sha256": "dc5fedb6f26538571a50d2367d0dd85e6ad225024d2fafc356172b974de53501"
     },
     {
-      "path": "Surge/Kugou&kuwo/Kugou&kuwo.list",
-      "size": 3812,
-      "sha256": "9d6ca7ad9eea85a55ba003c021d8f4be4eb0f7d1ee08f150390f0def9929b2b8"
-    },
-    {
-      "path": "Surge/Kugou&kuwo/Kugou&kuwo_Resolve.list",
-      "size": 2822,
-      "sha256": "8f39db49f31d0aa0f7d08db80f9637ef7c3f64cd6623b1c8873154952301fd09"
-    },
-    {
       "path": "Surge/Kugou/Kugou.list",
       "size": 621,
       "sha256": "1ecf86bfb2e03f6aba0943c290d8b47ea2ef3d9b34b0e545c653e0bda20725d2"
     },
     {
       "path": "Surge/KugouKuwo/KugouKuwo.list",
-      "size": 3969,
-      "sha256": "f4c2d25111a996235a46cb212f8861a0c056d70cdbf34b3191e68ac5ff05717e"
+      "size": 3980,
+      "sha256": "d4b8ff9cb25aa9f2354279312f03c2501a8b560c33a5712ad4a4a4f04c6b409f"
     },
     {
       "path": "Surge/KugouKuwo/KugouKuwo_Resolve.list",
-      "size": 2979,
-      "sha256": "08596c5d7bb9d32f4649fcba54e96db39a13bb6204551844a69864ff7193182c"
+      "size": 2990,
+      "sha256": "96c91569daf59b4ca8e8ec9186cc297fd02515cf15011266bff192658687dca7"
     },
     {
       "path": "Surge/Kurogames/Kurogames.list",
@@ -102213,9 +101983,9 @@
       "sha256": "74a632c8ca7bb139ed7259c028be9d2430dab8c135e8a8c953e22815f91c9ff0"
     },
     {
-      "path": "Surge/Proxygfwlist/Proxygfwlist.list",
+      "path": "Surge/ProxyGFWlist/ProxyGFWlist.list",
       "size": 120402,
-      "sha256": "7da3f908d2cc747efcdc9f99044ae206369d397f2dfe3c7dc4a53b39c9ce9e87"
+      "sha256": "970c5a27a1dc9057004b83a4a1cd5119ceb00235d7728c3609373337ae8be565"
     },
     {
       "path": "Surge/Pstorage/Pstorage.list",
@@ -103894,13 +103664,13 @@
     },
     {
       "path": "Surge/Twitter/Twitter.list",
-      "size": 1375,
-      "sha256": "8be60c135d5a49d1d80b5878e4083fc6e523dc04fb2487755279ecd029dcd907"
+      "size": 1449,
+      "sha256": "ecd3103422cb8c77640b32a68c0500608292b95dcd169484b1ef4159975cec9a"
     },
     {
       "path": "Surge/Twitter/Twitter_Resolve.list",
-      "size": 1309,
-      "sha256": "c604c4be802b216d7292c02a921fe67f618842552c286f111a74e9b8aa700f12"
+      "size": 1383,
+      "sha256": "1dce408aa40fa65c323ffad88e6f2571a9812f19a21a98096a30654e2e3ad05f"
     },
     {
       "path": "Surge/Typekit/Typekit.list",
@@ -104573,11 +104343,6 @@
       "sha256": "d09ecbc19bf72d43f2acbb0cb78c9f643358f2d1167609b67a6368f5cb1be76e"
     },
     {
-      "path": "Surge/X/X.list",
-      "size": 931,
-      "sha256": "5309a052cb52b1299a98c30fad0ef870ad5c8f518c82237e5f334ab00432fadd"
-    },
-    {
       "path": "Surge/X5/X5.list",
       "size": 945,
       "sha256": "a66cbe769288e3186e7943cd34eb79a12a27bd693615928375bed633983e29e6"
@@ -104823,19 +104588,14 @@
       "sha256": "b01af0149aed5a89408d651ecdc1f0fb3e3f49f718a8beeb3b96f6cd6641e5d6"
     },
     {
-      "path": "Surge/Youku&tudou/Youku&tudou.list",
-      "size": 1167,
-      "sha256": "1c54d3d151d419e673ce62820c85e1b5de1b7b60a20a8ef364e9c15ac2d07ebc"
-    },
-    {
       "path": "Surge/Youku/Youku.list",
-      "size": 1503,
-      "sha256": "a477b830394e3aa5c89076d5ee62017d177a1392606eb02cfe854143bd3dc594"
+      "size": 1514,
+      "sha256": "66c7baf8d035afabd15cb18620d7adfc383c76e8043abf8bf99b5700694beae4"
     },
     {
       "path": "Surge/Youku/Youku_Resolve.list",
-      "size": 1492,
-      "sha256": "aaeb5d253e6e1d6e88c47ec6b9eef0237c376087752c9e193649c7ce4fe21913"
+      "size": 1503,
+      "sha256": "2bf3bfcef94362fc3d63317f739ae19b8284e13ddc43aaa5b8e8e3a0ab8cb903"
     },
     {
       "path": "Surge/Youmind/Youmind.list",
@@ -105154,8 +104914,8 @@
     },
     {
       "path": "index-D.md",
-      "size": 84299,
-      "sha256": "e5708ecfcae5f4efe343d153a1f2015aff338bb92d5969ed8af8ec592fb5619e"
+      "size": 83361,
+      "sha256": "cb22615a9f6f5b02e7ff4462da17e0c0ba435ef92dc71fc855939b2f2048c143"
     },
     {
       "path": "index-E.md",
@@ -105189,8 +104949,8 @@
     },
     {
       "path": "index-K.md",
-      "size": 45005,
-      "sha256": "427e2465544807feed8fcc3c90fa78a24d8a54b540b796833dd0e1c921f2513d"
+      "size": 44035,
+      "sha256": "ba68d489102bad3f86a3d672026f45e104aa26bfbff4d1f4af1beded7743ed7a"
     },
     {
       "path": "index-L.md",
@@ -105215,7 +104975,7 @@
     {
       "path": "index-P.md",
       "size": 73444,
-      "sha256": "9f864eee2dbdd8b6ad5f94704d40640a3ac8c1c68df519723d442e09324f51be"
+      "sha256": "2cc592487c8b74645e33bb2ed445f2bab6ac0f1a77c9f01df0d2c7695332bb9b"
     },
     {
       "path": "index-Q.md",
@@ -105254,13 +105014,13 @@
     },
     {
       "path": "index-X.md",
-      "size": 28580,
-      "sha256": "2ac7054a1aeb5518ea45c3c689796026a1388b6bcf70673c77d1d048865ee65c"
+      "size": 27795,
+      "sha256": "2924753c89784fd478258eebddf521f64fa01382c89c9eb6a5fe11a7438bcf2e"
     },
     {
       "path": "index-Y.md",
-      "size": 31922,
-      "sha256": "0e344989ef25b88faa1794ae3579bc37dec3e68cbe20a987b8a26d38c5c377bc"
+      "size": 30935,
+      "sha256": "ec0e32b01bad131b3983ba26cca9ce12d71a33423a285196fa633ec212dc817d"
     },
     {
       "path": "index-Z.md",

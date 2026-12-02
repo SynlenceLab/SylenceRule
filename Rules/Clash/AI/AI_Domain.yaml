@@ -4,8 +4,8 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN: 50
-# DOMAIN-SUFFIX: 202
-# TOTAL: 252
+# DOMAIN-SUFFIX: 203
+# TOTAL: 253
 # SOURCES: acl4ssr, dlc, fmz200, fork, handmade
 payload:
   - 'ai.google.dev'
@@ -90,6 +90,7 @@ payload:
   - '+.cici.com'
   - '+.ciciai.com'
   - '+.ciciaicdn.com'
+  - '+.civitai.com'
   - '+.clau.de'
   - '+.claude.ai'
   - '+.claude.app'

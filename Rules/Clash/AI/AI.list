@@ -5,11 +5,11 @@
 # UPSTREAM: 2026-12-02
 # DOMAIN: 50
 # DOMAIN-KEYWORD: 2
-# DOMAIN-SUFFIX: 202
+# DOMAIN-SUFFIX: 203
 # IP-ASN: 1
 # IP-CIDR: 3
 # IP-CIDR6: 1
-# TOTAL: 259
+# TOTAL: 260
 # SOURCES: acl4ssr, dlc, fmz200, fork, handmade
 DOMAIN,ai.google.dev
 DOMAIN,alkalicore-pa.clients6.google.com
@@ -93,6 +93,7 @@ DOMAIN-SUFFIX,chutes.ai
 DOMAIN-SUFFIX,cici.com
 DOMAIN-SUFFIX,ciciai.com
 DOMAIN-SUFFIX,ciciaicdn.com
+DOMAIN-SUFFIX,civitai.com
 DOMAIN-SUFFIX,clau.de
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claude.app

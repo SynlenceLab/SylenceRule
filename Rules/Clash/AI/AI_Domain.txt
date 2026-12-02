@@ -30,6 +30,7 @@
 +.cici.com
 +.ciciai.com
 +.ciciaicdn.com
++.civitai.com
 +.clau.de
 +.claude.ai
 +.claude.app

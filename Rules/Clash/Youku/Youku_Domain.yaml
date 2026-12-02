@@ -7,7 +7,7 @@
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 37
 # TOTAL: 38
-# SOURCES: acl4ssr, dlc, fork
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - 'ykimg.alicdn.com'
   - '+.0co3geye.cn'

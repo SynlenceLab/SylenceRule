@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-12-02
 # DOMAIN-SUFFIX: 234
 # TOTAL: 234
-# SOURCES: dlc, fork, lmfirefly
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 payload:
   - '+.112263.com'
   - '+.20thcenturystudios.com'

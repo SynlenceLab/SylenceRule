@@ -4,13 +4,15 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/f3/63/6ef36335-2b31-75ae-bc96-e4b7d193ffc0/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN-SUFFIX: 27
-# TOTAL: 27
+# DOMAIN-SUFFIX: 30
+# TOTAL: 30
 # SOURCES: acl4ssr, dlc, fork
 payload:
   - '+.ads-twitter.com'
   - '+.cms-twdigitalassets.com'
   - '+.grok.com'
+  - '+.grokbot.com'
+  - '+.grokipedia.com'
   - '+.periscope.tv'
   - '+.pscp.tv'
   - '+.t.co'
@@ -34,4 +36,5 @@ payload:
   - '+.twttr.net'
   - '+.twvid.com'
   - '+.vine.co'
+  - '+.x.ai'
   - '+.x.com'

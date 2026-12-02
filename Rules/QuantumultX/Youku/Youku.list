@@ -9,7 +9,7 @@
 # IP-CIDR: 1
 # USER-AGENT: 2
 # TOTAL: 41
-# SOURCES: acl4ssr, dlc, fork
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 HOST,ykimg.alicdn.com,Youku
 HOST-SUFFIX,0co3geye.cn,Youku
 HOST-SUFFIX,2isbbess.cn,Youku

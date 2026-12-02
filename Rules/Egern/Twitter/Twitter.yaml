@@ -5,15 +5,17 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 27
+# DOMAIN-SUFFIX: 30
 # IP-CIDR: 6
-# TOTAL: 34
+# TOTAL: 37
 # SOURCES: acl4ssr, dlc, fork
 no_resolve: true
 domain_suffix_set:
   - ads-twitter.com
   - cms-twdigitalassets.com
   - grok.com
+  - grokbot.com
+  - grokipedia.com
   - periscope.tv
   - pscp.tv
   - t.co
@@ -37,6 +39,7 @@ domain_suffix_set:
   - twttr.net
   - twvid.com
   - vine.co
+  - x.ai
   - x.com
 domain_keyword_set:
   - twitter

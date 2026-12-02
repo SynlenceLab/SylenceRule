@@ -5,13 +5,15 @@
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
 # HOST-KEYWORD: 1
-# HOST-SUFFIX: 27
+# HOST-SUFFIX: 30
 # IP-CIDR: 6
-# TOTAL: 34
+# TOTAL: 37
 # SOURCES: acl4ssr, dlc, fork
 HOST-SUFFIX,ads-twitter.com,Twitter
 HOST-SUFFIX,cms-twdigitalassets.com,Twitter
 HOST-SUFFIX,grok.com,Twitter
+HOST-SUFFIX,grokbot.com,Twitter
+HOST-SUFFIX,grokipedia.com,Twitter
 HOST-SUFFIX,periscope.tv,Twitter
 HOST-SUFFIX,pscp.tv,Twitter
 HOST-SUFFIX,t.co,Twitter
@@ -35,6 +37,7 @@ HOST-SUFFIX,twttr.com,Twitter
 HOST-SUFFIX,twttr.net,Twitter
 HOST-SUFFIX,twvid.com,Twitter
 HOST-SUFFIX,vine.co,Twitter
+HOST-SUFFIX,x.ai,Twitter
 HOST-SUFFIX,x.com,Twitter
 HOST-KEYWORD,twitter,Twitter
 IP-CIDR,69.195.160.0/19,Twitter

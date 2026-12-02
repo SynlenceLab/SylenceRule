@@ -9,7 +9,7 @@
 # IP-CIDR: 1
 # USER-AGENT: 2
 # TOTAL: 41
-# SOURCES: acl4ssr, dlc, fork
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
 no_resolve: true
 domain_set:
   - ykimg.alicdn.com
