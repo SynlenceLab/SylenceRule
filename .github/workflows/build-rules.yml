@@ -92,15 +92,29 @@ jobs:
           ls skeleton/geosite/shadowrocket | head -5
 
       - name: Fetch refinement sources
+        timeout-minutes: 15
         run: |
           mkdir -p refine/acl4ssr refine/loyalsoldier refine/sukkaw \
                    refine/quixoticheart refine/gfwlist \
                    refine/fmz200 refine/lmfirefly \
                    watch/ai/iab0x00 watch/ai/ddgksf2013 watch/ai/fmz200
 
+          # git clone has no --retry flag; loop instead (3 attempts,
+          # fail fast so a dead upstream blocks the build visibly).
+          clone_retry() { # $1 = repo URL, $2 = dest dir
+            local n=0
+            until git clone --depth 1 --filter=blob:none --sparse "$1" "$2"; do
+              n=$((n + 1))
+              if [ "$n" -ge 3 ]; then
+                echo "::error::git clone failed after 3 attempts: $1"
+                return 1
+              fi
+              sleep 3
+            done
+          }
+
           # ACL4SSR per-service lists (Clash/Ruleset/*.list)
-          git clone --depth 1 --filter=blob:none --sparse \
-            https://github.com/ACL4SSR/ACL4SSR.git acl4ssr-src
+          clone_retry https://github.com/ACL4SSR/ACL4SSR.git acl4ssr-src
           cd acl4ssr-src && git sparse-checkout set Clash/Ruleset && cd ..
           cp acl4ssr-src/Clash/Ruleset/*.list refine/acl4ssr/
 
@@ -113,14 +127,12 @@ jobs:
           done
 
           # SukkaW rulesets (mirror repo, List/domainset/*.conf)
-          git clone --depth 1 --filter=blob:none --sparse \
-            https://github.com/SukkaLab/ruleset.skk.moe.git sukkaw-src
+          clone_retry https://github.com/SukkaLab/ruleset.skk.moe.git sukkaw-src
           cd sukkaw-src && git sparse-checkout set List/domainset && cd ..
           cp sukkaw-src/List/domainset/*.conf refine/sukkaw/
 
           # QuixoticHeart rule-set (custom/*.list, QuantumultX-ready)
-          git clone --depth 1 --filter=blob:none --sparse \
-            https://github.com/QuixoticHeart/rule-set.git qx-src
+          clone_retry https://github.com/QuixoticHeart/rule-set.git qx-src
           cd qx-src && git sparse-checkout set custom && cd ..
           cp qx-src/custom/*.list refine/quixoticheart/
 
@@ -158,8 +170,7 @@ jobs:
           # LM-Firefly per-service lists: preserve category subdirectories
           # under refine/lmfirefly/ so identically named files across
           # categories never overwrite each other.
-          if git clone --depth 1 --filter=blob:none --sparse \
-            https://github.com/LM-Firefly/Rules.git lmfirefly-src 2>/dev/null; then
+          if clone_retry https://github.com/LM-Firefly/Rules.git lmfirefly-src 2>/dev/null; then
             (cd lmfirefly-src && git sparse-checkout set Domestic-Services Global-Services Game Apple Special)
             for dir in Domestic-Services Global-Services Game Apple Special; do
               if [ -d "lmfirefly-src/$dir" ]; then
