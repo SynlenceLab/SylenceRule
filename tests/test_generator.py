@@ -53,18 +53,72 @@ def test_sniff_domainset_and_domain_chars():
     assert gen.Rule("DOMAIN-SUFFIX", "windows.net") in rules3
 
 
-def test_sukkaw_watermarks():
-    for wm in (
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-        "7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe",
-        "7h15_ru1353t_1s_m4d3_by_5ukk4w.skk.moe",
-        "7h1s_rul35et_i5_mad3_by_5ukk4w-ruleset.skk.moe",
-        "th1s_rule5et_1s_m4d3_by_5ukk4w_ruleset.skk.moe",
-        "this_ruleset_is_made_by_sukkaw.ruleset.skk.moe",
-    ):
-        assert gen.make_rule("DOMAIN", wm) is None, f"watermark leaked: {wm}"
-    for legit in ("cdn.skk.moe", "ruleset.skk.moe", "latency-test.skk.moe"):
-        assert gen.make_rule("DOMAIN-SUFFIX", legit) is not None
+def test_sukkaw_removal_exemption():
+    """B3-03: one-time exemption for the intentional SukkaW removal
+    (2026-12-03, accepted loss of 10,214 rules). The four services whose
+    rules were mostly SukkaW-only (CDN, Download, Speedtest, Gamedownload)
+    pass the regression check exactly once -- on the rebuild where the
+    old build still lists sukkaw and the new one does not. A
+    non-exempted service with the same drop still fails, and the
+    exemption stops firing once sukkaw is gone from the old build too."""
+    tmp = tempfile.mkdtemp(prefix="sukkaw-removal-")
+    try:
+        old_dir = os.path.join(tmp, "old")
+        new_dir = os.path.join(tmp, "new")
+        # (service, old_total, new_total, old_sources, new_sources)
+        cases = [
+            ("CDN", 4701, 3, "quixoticheart, sukkaw", "quixoticheart"),
+            ("Download", 1984, 14, "acl4ssr, fork, lmfirefly, sukkaw",
+             "acl4ssr, fork, lmfirefly"),
+            ("Speedtest", 3580, 71, "dlc, fork, quixoticheart, sukkaw",
+             "dlc, fork, quixoticheart"),
+            ("Gamedownload", 55, 20, "acl4ssr, sukkaw", "acl4ssr"),
+            # Control: same >50% drop, no sukkaw involved -- must fail.
+            ("Victim", 100, 10, "acl4ssr", "acl4ssr"),
+        ]
+        for service, old_total, new_total, old_src, new_src in cases:
+            _write_lines(
+                os.path.join(old_dir, "Shadowrocket", service,
+                             f"{service}.list"),
+                [f"# NAME: {service}", f"# TOTAL: {old_total}",
+                 f"# SOURCES: {old_src}",
+                 "DOMAIN-SUFFIX,example.com"])
+            _write_lines(
+                os.path.join(new_dir, "Shadowrocket", service,
+                             f"{service}.list"),
+                [f"# NAME: {service}", f"# TOTAL: {new_total}",
+                 f"# SOURCES: {new_src}",
+                 "DOMAIN-SUFFIX,example.com"])
+        failures, report = ver.check_regression(new_dir, old_dir)
+        assert len(failures) == 1, f"expected exactly 1 failure: {failures}"
+        assert "Victim" in failures[0], \
+            f"control service not flagged: {failures}"
+        for service in ("CDN", "Download", "Speedtest", "Gamedownload"):
+            assert service not in failures[0], \
+                f"{service} wrongly flagged: {failures}"
+        joined = "\n".join(report)
+        for service in ("CDN", "Download", "Speedtest", "Gamedownload"):
+            assert service in joined, \
+                f"{service} exemption not reported"
+
+        # Second rebuild: sukkaw already gone from the old build, so the
+        # exemption must NOT fire again -- a further drop fails.
+        old2_dir = os.path.join(tmp, "old2")
+        new2_dir = os.path.join(tmp, "new2")
+        _write_lines(
+            os.path.join(old2_dir, "Shadowrocket", "CDN", "CDN.list"),
+            ["# NAME: CDN", "# TOTAL: 3", "# SOURCES: quixoticheart",
+             "DOMAIN-SUFFIX,example.com"])
+        _write_lines(
+            os.path.join(new2_dir, "Shadowrocket", "CDN", "CDN.list"),
+            ["# NAME: CDN", "# TOTAL: 1", "# SOURCES: quixoticheart",
+             "DOMAIN-SUFFIX,example.com"])
+        failures2, _report2 = ver.check_regression(new2_dir, old2_dir)
+        assert failures2, "exemption fired twice -- must be one-time"
+        assert "CDN" in failures2[0], \
+            f"CDN drop not flagged on second rebuild: {failures2}"
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
 
 
 def test_parse_list_text():
@@ -159,10 +213,119 @@ def test_surge_asn_threshold_and_clash_wildcard():
     assert gen.Rule("DOMAIN-WILDCARD", "*.example.com") in out
 
 
+def test_wildcard_to_domain_regex():
+    import re
+    cases = {
+        # TLD wildcard (note: `*` crosses dots, as in the original glob,
+        # so apple.com.evil.org.evil also matches -- same as Shadowrocket)
+        "apple.*": (r"^apple\..*$", ["apple.com", "apple.co.uk"],
+                    ["xapple.com"]),
+        "amazon.*": (r"^amazon\..*$", ["amazon.cn"], ["amazon"]),
+        "youtube.*": (r"^youtube\..*$", ["youtube.com"], ["youtube"]),
+        # Infix wildcard
+        "*-content.icloud.com.cn": (
+            r"^.*\-content\.icloud\.com\.cn$",
+            ["a-content.icloud.com.cn"],
+            ["content.icloud.com.cn", "a-content.icloud.com"]),
+        # Single-character wildcard
+        "dc?livedazn.akamaized.net": (
+            r"^dc.livedazn\.akamaized\.net$",
+            ["dc1livedazn.akamaized.net"],
+            ["dclivedazn.akamaized.net", "dc12livedazn.akamaized.net"]),
+        # Prefix wildcard inside a label
+        "init*.push.apple.com": (
+            r"^init.*\.push\.apple\.com$",
+            ["init1.push.apple.com", "init.push.apple.com"],
+            ["xinit.push.apple.com", "init.push.apple.com.evil"]),
+        "aboutamazon*": (r"^aboutamazon.*$", ["aboutamazon.com"],
+                         ["xaboutamazon.com"]),
+        "netflixdnstest*.com": (
+            r"^netflixdnstest.*\.com$",
+            ["netflixdnstest1.com", "netflixdnstest.com"],
+            ["netflixdnstest.org"]),
+        # Mid-label / multi-wildcard
+        "appleworldwidedeveloper.*.net": (
+            r"^appleworldwidedeveloper\..*\.net$",
+            ["appleworldwidedeveloper.foo.net"],
+            ["appleworldwidedeveloper.net"]),
+        "apple.com.*": (r"^apple\.com\..*$", ["apple.com.au"],
+                        ["apple.com", "apple.org"]),
+        "youtube.*.*": (r"^youtube\..*\..*$",
+                        ["youtube.a.b", "youtube.co.uk"],
+                        ["youtube.com"]),
+        "windows-*.net": (r"^windows\-.*\.net$",
+                          ["windows-11.net"], ["windows.net"]),
+        "youtubego.co.*": (r"^youtubego\.co\..*$",
+                           ["youtubego.co.jp"], ["youtubego.com"]),
+    }
+    for pattern, (expected, should_match, should_not_match) in cases.items():
+        got = gen.wildcard_to_domain_regex(pattern)
+        assert got == expected, f"{pattern}: got {got}, want {expected}"
+        rx = re.compile(got)
+        for dom in should_match:
+            assert rx.match(dom), f"{got} should match {dom}"
+        for dom in should_not_match:
+            assert not rx.match(dom), f"{got} should not match {dom}"
+
+
+def test_emit_singbox_json_wildcard():
+    import json
+    rules = {
+        gen.Rule("DOMAIN", "example.com"),
+        gen.Rule("DOMAIN-WILDCARD", "apple.*"),
+        gen.Rule("DOMAIN-WILDCARD", "dc?livedazn.akamaized.net"),
+        gen.Rule("URL-REGEX", r"^https?://ads\."),
+        gen.Rule("IP-ASN", "4134"),
+    }
+    lines = gen.emit_singbox_json(rules, "Test")
+    data = json.loads("\n".join(lines))
+    assert data["version"] == 1
+    rule = data["rules"][0]
+    assert rule["domain"] == ["example.com"]
+    assert rule["domain_regex"] == [
+        "^apple\\..*$", "^dc.livedazn\\.akamaized\\.net$"]
+    assert "ip_cidr" not in rule  # IP-ASN still dropped
+    # URL-REGEX is still dropped; a wildcard-only service still emits
+    only_wild = {gen.Rule("DOMAIN-WILDCARD", "youtube.*")}
+    lines2 = gen.emit_singbox_json(only_wild, "Test2")
+    data2 = json.loads("\n".join(lines2))
+    assert data2["rules"][0]["domain_regex"] == ["^youtube\\..*$"]
+
+
 def test_sample_limit():
     assert ver._sample_limit(100) == 300
     assert ver._sample_limit(110629) == 1106
     assert ver._sample_limit(500000) == 3000
+
+
+def test_verify_singbox_domain_regex():
+    import json
+    tmp = tempfile.mkdtemp(prefix="synlence_verify_regex_")
+    try:
+        # Minimal fixture: one service with a Shadowrocket list + a
+        # SingBox JSON. A bad domain_regex must be flagged (B3-02);
+        # a good one must pass Check 4 silently.
+        _write_lines(os.path.join(tmp, "Shadowrocket/Svc/Svc.list"), [
+            "# NAME: Svc", "# TOTAL: 1", "# SOURCES: test",
+            "DOMAIN-SUFFIX,example.com",
+        ])
+        good = {"version": 1, "rules": [{"domain": ["example.com"],
+                                          "domain_regex": ["^apple\\..*$"]}]}
+        os.makedirs(os.path.join(tmp, "SingBox/Svc"), exist_ok=True)
+        with open(os.path.join(tmp, "SingBox/Svc/Svc.json"), "w",
+                  encoding="utf-8") as fh:
+            json.dump(good, fh)
+        failures, _report = ver.check_platform_integrity(tmp)
+        assert not [f for f in failures if "SingBox" in f], failures
+        bad = {"version": 1, "rules": [{"domain_regex": ["^(unclosed"]}]}
+        with open(os.path.join(tmp, "SingBox/Svc/Svc.json"), "w",
+                  encoding="utf-8") as fh:
+            json.dump(bad, fh)
+        failures2, _report2 = ver.check_platform_integrity(tmp)
+        assert any("SingBox" in f and "domain_regex" in f
+                   for f in failures2), failures2
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
 
 
 def test_end_to_end_pipeline_and_verifier():
@@ -259,6 +422,8 @@ def test_end_to_end_pipeline_and_verifier():
             "steam": ["DOMAIN-SUFFIX,steampowered.com"],
             "paypal": ["DOMAIN-SUFFIX,paypal.com"],
             "test": ["DOMAIN,test.example.com"],
+            # 0x0 (B3-03 follow-up): single DLC rule, must be excluded.
+            "0x0": ["DOMAIN-SUFFIX,0x0.st"],
         }
         for cat, lines in canary_dlc.items():
             _write_lines(os.path.join(skel_dir, f"geosite/shadowrocket/{cat}.list"), lines)
@@ -289,10 +454,6 @@ def test_end_to_end_pipeline_and_verifier():
             ".qoder.com",
         ])
         _write_lines(os.path.join(refine_dir, "loyalsoldier/gfw.txt"), [".google.com"])
-        _write_lines(os.path.join(refine_dir, "sukkaw/apple_cdn.conf"), [
-            "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-            ".aaplimg.com",
-        ])
         _write_lines(os.path.join(refine_dir, "quixoticheart/direct-need-to-remove.list"), [
             "HOST-SUFFIX,bad-example.com",
         ])
@@ -396,7 +557,7 @@ def test_end_to_end_pipeline_and_verifier():
         assert "DOMAIN-SUFFIX,moonshot.cn" in china_txt
 
         # Excluded junk & cold GeoIP absent
-        for dropped in ("DirectNeedToRemove", "Test", "ChinaTest", "AD", "ZA"):
+        for dropped in ("DirectNeedToRemove", "Test", "ChinaTest", "AD", "ZA", "0x0"):
             assert not os.path.exists(os.path.join(out_dir, "Shadowrocket", dropped)), dropped
         # Whitelisted GeoIP kept, without empty _Domain.txt
         for kept_geo in ("CN", "HK", "US"):
@@ -443,12 +604,15 @@ def test_end_to_end_pipeline_and_verifier():
 
 if __name__ == "__main__":
     test_sniff_domainset_and_domain_chars()
-    test_sukkaw_watermarks()
+    test_sukkaw_removal_exemption()
     test_parse_list_text()
     test_parse_qx_text()
     test_china_denylist()
     test_service_name_normalization()
     test_surge_asn_threshold_and_clash_wildcard()
+    test_wildcard_to_domain_regex()
+    test_emit_singbox_json_wildcard()
+    test_verify_singbox_domain_regex()
     test_sample_limit()
     test_end_to_end_pipeline_and_verifier()
     print("ALL TESTS PASSED")
