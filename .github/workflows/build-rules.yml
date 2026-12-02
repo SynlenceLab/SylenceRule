@@ -5,7 +5,7 @@
 #   NOT blackmatrix7/ios_rule_script, which was archived by its author
 #   on 2026-11-28 and is read-only.
 # Updates: v2fly domain-list-community + geoip (via ddranic rulegen),
-#   ACL4SSR, Loyalsoldier surge-rules, SukkaW rulesets, QuixoticHeart
+#   ACL4SSR, Loyalsoldier surge-rules, QuixoticHeart
 #   rule-set, LM-Firefly Rules, iab0x00 / ddgksf2013 / fmz200 AI lists,
 #   gfwlist, and the handmade source/ lists in this repository.
 #
@@ -41,13 +41,13 @@ jobs:
       RULEGEN_COMMIT: "5dbab7423b520231d2685174c804af9808eb8a9f"
     steps:
       - name: Check out SynlenceRule main branch
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7.0.1
         with:
           ref: main
           path: synlencerule
 
       - name: Check out the fork as the base (pinned commit)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7.0.1
         with:
           repository: SynlenceLab/ios_rule_script
           ref: ${{ env.BASE_FORK_COMMIT }}
@@ -56,7 +56,7 @@ jobs:
             rule
 
       - name: Set up Go
-        uses: actions/setup-go@v5
+        uses: actions/setup-go@v7.1.0
         with:
           go-version: stable
 
@@ -76,7 +76,15 @@ jobs:
           fi
           ls -l dlc.dat geoip.dat
 
+      - name: Restore cached rulegen binary
+        id: cache-rulegen
+        uses: actions/cache@v4
+        with:
+          path: /tmp/rulegen
+          key: rulegen-${{ env.RULEGEN_COMMIT }}
+
       - name: Build rulegen (pinned commit)
+        if: steps.cache-rulegen.outputs.cache-hit != 'true'
         run: |
           mkdir -p rulegen-src
           git -C rulegen-src init -q
@@ -94,7 +102,7 @@ jobs:
       - name: Fetch refinement sources
         timeout-minutes: 15
         run: |
-          mkdir -p refine/acl4ssr refine/loyalsoldier refine/sukkaw \
+          mkdir -p refine/acl4ssr refine/loyalsoldier \
                    refine/quixoticheart refine/gfwlist \
                    refine/fmz200 refine/lmfirefly \
                    watch/ai/iab0x00 watch/ai/ddgksf2013 watch/ai/fmz200
@@ -125,11 +133,6 @@ jobs:
               -o "refine/loyalsoldier/${name}.txt" \
               "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/${name}.txt"
           done
-
-          # SukkaW rulesets (mirror repo, List/domainset/*.conf)
-          clone_retry https://github.com/SukkaLab/ruleset.skk.moe.git sukkaw-src
-          cd sukkaw-src && git sparse-checkout set List/domainset && cd ..
-          cp sukkaw-src/List/domainset/*.conf refine/sukkaw/
 
           # QuixoticHeart rule-set (custom/*.list, QuantumultX-ready)
           clone_retry https://github.com/QuixoticHeart/rule-set.git qx-src
@@ -186,15 +189,13 @@ jobs:
         run: |
           BASE_DATE=$(git -C base log -1 --format=%cs)
           echo "BASE_DATE=$BASE_DATE" >> "$GITHUB_ENV"
-          META_ARGS="--meta-file synlencerule/tools/meta.json"
-          if curl -fsSL --retry 2 --retry-delay 3 --max-time 60 -o magicrule-index.json \
-              https://magicrule.pages.dev/data/index/Shadowrocket.json; then
-            python3 -c "import json; d=json.load(open('magicrule-index.json')); meta={r['name'].lower(): {'chinese_name': r.get('chinese_name') or '', 'icon_url': r.get('icon_url') or ''} for r in d.get('rules', [])}; json.dump(meta, open('meta.json','w'), ensure_ascii=False); print('metadata services:', len(meta))"
-            META_ARGS="--meta-file meta.json"
-          else
-            echo "::warning::MagicRule index fetch failed, using repo metadata snapshot"
-          fi
-          echo "META_ARGS=$META_ARGS" >> "$GITHUB_ENV"
+          # Service metadata (Chinese names + icons) comes only from the
+          # in-repo tools/meta.json (B3-04). The live MagicRule index is
+          # no longer fetched at build time: it rate-limits (HTTP 429)
+          # and its coverage differs from the snapshot, which used to
+          # flip `# ICON:` lines between builds. Refresh the snapshot
+          # via the update-meta workflow (monthly + manual) instead.
+          echo "META_ARGS=--meta-file synlencerule/tools/meta.json" >> "$GITHUB_ENV"
 
       - name: Run generator self-tests
         run: python3 synlencerule/tests/test_generator.py
@@ -210,6 +211,26 @@ jobs:
             --old-dir synlencerule/Rules \
             --base-date "$BASE_DATE" \
             $META_ARGS
+
+      - name: Compile SingBox .srs rule-sets (B3-02)
+        run: |
+          SINGBOX_VERSION="1.14.7"
+          curl -fsSL --retry 3 --retry-delay 3 --max-time 120 \
+            -o sing-box.tar.gz \
+            "https://github.com/SagerNet/sing-box/releases/download/v${SINGBOX_VERSION}/sing-box-${SINGBOX_VERSION}-linux-amd64.tar.gz"
+          tar -xzf sing-box.tar.gz "sing-box-${SINGBOX_VERSION}-linux-amd64/sing-box"
+          SB="$PWD/sing-box-${SINGBOX_VERSION}-linux-amd64/sing-box"
+          "$SB" version
+          compiled=0
+          for f in /tmp/Rules-new/SingBox/*/*.json; do
+            "$SB" rule-set compile --output "${f%.json}.srs" "$f"
+            compiled=$((compiled + 1))
+          done
+          echo "compiled $compiled .srs files"
+          # state.json was written by the generator before the .srs
+          # files existed; refresh it so it lists them (verify.py
+          # Check 4 requires the manifest to match the directory).
+          python3 synlencerule/tools/refresh-state.py /tmp/Rules-new synlencerule/Rules
 
       - name: Cross-verify against live upstreams and all 8 platforms
         run: |
