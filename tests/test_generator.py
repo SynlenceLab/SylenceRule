@@ -42,6 +42,16 @@ def test_sniff_domainset_and_domain_chars():
     assert gen.Rule("DOMAIN-SUFFIX", "sub0.example.net") in rules2
     assert gen.Rule("DOMAIN", "exact.only.org") in rules2
 
+    # Pure bare-domain _Domain.txt (fork style, no +. lines) routes to
+    # bare_domain, i.e. suffix semantics (F1-02)
+    bare = "example.com\nsub.example.org\n.windows.net\n"
+    fmt3 = gen.sniff_format("China_Domain.txt", bare)
+    assert fmt3 == "bare_domain", f"expected bare_domain, got {fmt3}"
+    rules3 = gen._PARSERS[fmt3](bare, "test", stats)
+    assert gen.Rule("DOMAIN-SUFFIX", "example.com") in rules3
+    assert gen.Rule("DOMAIN-SUFFIX", "sub.example.org") in rules3
+    assert gen.Rule("DOMAIN-SUFFIX", "windows.net") in rules3
+
 
 def test_sukkaw_watermarks():
     for wm in (
@@ -73,7 +83,6 @@ def test_end_to_end_pipeline_and_verifier():
         _write_lines(os.path.join(base_dir, "Shadowrocket/China/China.list"), [
             "DOMAIN-SUFFIX,baidu.com",
             "DOMAIN-SUFFIX,ms",
-            "DOMAIN-SUFFIX,aka.ms",
             "DOMAIN-SUFFIX,microsoft.com",
             "DOMAIN-SUFFIX,windows.net",
             "DOMAIN-KEYWORD,microsoft",
@@ -102,6 +111,9 @@ def test_end_to_end_pipeline_and_verifier():
             "DOMAIN-SUFFIX,apple.com",
             "DOMAIN-SUFFIX,appleid.com",
             "DOMAIN-SUFFIX,icloud.com",
+        ])
+        _write_lines(os.path.join(base_dir, "Shadowrocket/PayPal/PayPal.list"), [
+            "DOMAIN-SUFFIX,paypal.com",
         ])
         _write_lines(os.path.join(base_dir, "Shadowrocket/AppleFirmware/AppleFirmware.list"), [
             "DOMAIN-SUFFIX,appleid.com",
@@ -201,8 +213,14 @@ def test_end_to_end_pipeline_and_verifier():
             "DOMAIN-SUFFIX,appleid.com",
         ])
 
-        # 4. Handmade source/
-        _write_lines(os.path.join(src_dir, "China.list"), ["DOMAIN-SUFFIX,people.com.cn"])
+        # 4. Handmade source/ (F1-01: the three Microsoft shortener suffixes
+        # live here, not in the fork base, so the .ms narrowing keeps them)
+        _write_lines(os.path.join(src_dir, "China.list"), [
+            "DOMAIN-SUFFIX,people.com.cn",
+            "DOMAIN-SUFFIX,aka.ms",
+            "DOMAIN-SUFFIX,1drv.ms",
+            "DOMAIN-SUFFIX,sfx.ms",
+        ])
         _write_lines(os.path.join(src_dir, "GFW.list"), ["DOMAIN-SUFFIX,nytimes.com"])
 
         # 5. Simulate legacy old_dir (bloated AppleFirmware/Hardware, polluted iQIYIIntl,
@@ -274,6 +292,8 @@ def test_end_to_end_pipeline_and_verifier():
         assert "DOMAIN-KEYWORD,microsoft" in china_txt
         assert "DOMAIN-SUFFIX,windows.net" in china_txt
         assert "DOMAIN-SUFFIX,aka.ms" in china_txt
+        assert "DOMAIN-SUFFIX,1drv.ms" in china_txt
+        assert "DOMAIN-SUFFIX,sfx.ms" in china_txt
         assert "DOMAIN-SUFFIX,kimi.com" in china_txt
         assert "DOMAIN-SUFFIX,moonshot.cn" in china_txt
 
