@@ -43,12 +43,30 @@ DROP_THRESHOLD = 0.50       # a service losing more than this fails
 SERVICE_DROP_THRESHOLD = 0.05  # total services dropping more fails
 SAMPLE_PER_SOURCE = 300     # max sampled rules checked per live source
 
+# Core refine sources that must never silently drop out; empty or
+# missing fails Check 1. Best-effort sources (lmfirefly, iab0x00,
+# ddgksf2013, fmz200) emit a prominent ::warning:: when empty, and
+# losing ALL three AI refine sources fails Check 1.
+REQUIRED_REFINE_SOURCES = frozenset({
+    "acl4ssr",
+    "loyalsoldier",
+    "sukkaw",
+    "quixoticheart",
+    "gfwlist",
+})
+AI_REFINE_SOURCES = frozenset({
+    "iab0x00",
+    "ddgksf2013",
+    "fmz200",
+})
+
 # (service, domain) pairs that must be present in the new output.
 CANARIES = [
     ("AI", "openai.com"),
     ("Telegram", "telegram.org"),
     ("Telegram", "t.me"),
     ("Google", "google.com"),
+    ("Google", "youtube.com"),
     ("YouTube", "youtube.com"),
     ("Netflix", "netflix.com"),
     ("GitHub", "github.com"),
@@ -273,6 +291,51 @@ def sample_rules(rules, limit):
 # ---------------------------------------------------------------------------
 # Checks
 # ---------------------------------------------------------------------------
+
+def check_source_health(skeleton_dir, refine_dir, source_dir, live):
+    """Detect empty or missing live upstream sources so a failed fetch
+    never degrades silently behind `if svc:` skipping.
+    - Missing/empty skeleton or handmade dir (when passed) fails.
+    - Missing/empty core refine source fails.
+    - Missing/empty best-effort refine source (e.g. lmfirefly or one AI
+      source) emits a GitHub Actions ::warning:: annotation.
+    - Losing ALL AI refine sources at once fails."""
+    failures = []
+    report = []
+    if skeleton_dir and "skeleton(dlc+geoip)" not in live:
+        failures.append("skeleton(dlc+geoip) loaded 0 rules")
+        report.append("  skeleton(dlc+geoip): EMPTY (0 rules)")
+    if source_dir and "handmade" not in live:
+        failures.append("handmade source/ loaded 0 rules")
+        report.append("  handmade: EMPTY (0 rules)")
+    if refine_dir and os.path.isdir(refine_dir):
+        subdirs = sorted(
+            d for d in os.listdir(refine_dir)
+            if os.path.isdir(os.path.join(refine_dir, d))
+        )
+        # Check every present subdir plus any required source that may
+        # have been omitted entirely.
+        check_names = sorted(set(subdirs) | set(REQUIRED_REFINE_SOURCES))
+        for sub in check_names:
+            label = f"refine/{sub}"
+            if label in live:
+                continue
+            if sub in REQUIRED_REFINE_SOURCES:
+                failures.append(f"required live source {label} is empty")
+                report.append(f"  {label}: EMPTY (REQUIRED -- FAIL)")
+            else:
+                msg = (f"live source {label} is empty "
+                       f"(fetch failed or degraded)")
+                print(f"::warning::{msg}")
+                report.append(f"  {label}: EMPTY (best-effort warning)")
+        ai_present = [s for s in sorted(AI_REFINE_SOURCES)
+                      if s in subdirs]
+        if ai_present and not any(f"refine/{s}" in live for s in ai_present):
+            failures.append(
+                f"all AI refinement sources are empty: "
+                f"{', '.join(ai_present)}")
+    return failures, report
+
 
 def check_coverage(new_dir, live):
     """Check 1: per-live-source sampled coverage in the new output."""
@@ -731,6 +794,11 @@ def main(argv=None):
     print("== Check 1: live upstream coverage ==")
     live = load_live_sources(args.skeleton_dir, args.refine_dir,
                              args.source_dir)
+    sh_failures, sh_report = check_source_health(
+        args.skeleton_dir, args.refine_dir, args.source_dir, live)
+    if sh_report:
+        print("\n".join(sh_report))
+    all_failures += sh_failures
     if not live:
         print("  (no live sources found; coverage check skipped)")
     else:

@@ -36,6 +36,8 @@ jobs:
     timeout-minutes: 30
     env:
       PYTHONDONTWRITEBYTECODE: "1"
+      # Frozen base fork snapshot (identical to blackmatrix7's final commit).
+      BASE_FORK_COMMIT: "0b6897dc17e0c513d25449c935a9694818e32f0c"
       RULEGEN_COMMIT: "5dbab7423b520231d2685174c804af9808eb8a9f"
     steps:
       - name: Check out SynlenceRule main branch
@@ -44,11 +46,11 @@ jobs:
           ref: main
           path: synlencerule
 
-      - name: Check out the fork as the base
+      - name: Check out the fork as the base (pinned commit)
         uses: actions/checkout@v4
         with:
           repository: SynlenceLab/ios_rule_script
-          ref: master
+          ref: ${{ env.BASE_FORK_COMMIT }}
           path: base
           sparse-checkout: |
             rule
@@ -58,12 +60,20 @@ jobs:
         with:
           go-version: stable
 
-      - name: Download dlc.dat and geoip.dat
+      - name: Download dlc.dat and geoip.dat (with Loyalsoldier fallback)
         run: |
-          curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
-            -o dlc.dat https://github.com/v2fly/domain-list-community/releases/latest/download/dlc.dat
-          curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
-            -o geoip.dat https://github.com/v2fly/geoip/releases/latest/download/geoip.dat
+          if ! curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
+            -o dlc.dat https://github.com/v2fly/domain-list-community/releases/latest/download/dlc.dat; then
+            echo "::warning::v2fly dlc.dat fetch failed, falling back to Loyalsoldier geosite.dat"
+            curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
+              -o dlc.dat https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geosite.dat
+          fi
+          if ! curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
+            -o geoip.dat https://github.com/v2fly/geoip/releases/latest/download/geoip.dat; then
+            echo "::warning::v2fly geoip.dat fetch failed, falling back to Loyalsoldier geoip.dat"
+            curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
+              -o geoip.dat https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geoip.dat
+          fi
           ls -l dlc.dat geoip.dat
 
       - name: Build rulegen (pinned commit)
@@ -121,21 +131,22 @@ jobs:
 
           # AI refinement sources (best-effort with retry/timeout so a
           # single third-party outage does not abort the whole build;
-          # verify.py still guards against real coverage/regression drops)
+          # verify.py surfaces ::warning:: on any empty AI source and
+          # fails the build if all three AI sources are empty)
           curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
             -o refine/iab0x00/AI.txt \
             https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/AI.txt \
-            || { rm -f refine/iab0x00/AI.txt; echo "warning: iab0x00 fetch failed"; }
+            || { rm -f refine/iab0x00/AI.txt; echo "::warning::iab0x00 AI.txt fetch failed"; }
 
           curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
             -o refine/ddgksf2013/Ai.yaml \
             https://ddgksf2013.top/filter/Ai.yaml \
-            || { rm -f refine/ddgksf2013/Ai.yaml; echo "warning: ddgksf2013 fetch failed"; }
+            || { rm -f refine/ddgksf2013/Ai.yaml; echo "::warning::ddgksf2013 Ai.yaml fetch failed"; }
 
           curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
             -o refine/fmz200/AI.list \
             https://raw.githubusercontent.com/fmz200/wool_scripts/refs/heads/main/Loon/rule/AI.list \
-            || { rm -f refine/fmz200/AI.list; echo "warning: fmz200 fetch failed"; }
+            || { rm -f refine/fmz200/AI.list; echo "::warning::fmz200 AI.list fetch failed"; }
 
           # LM-Firefly per-service lists: preserve category subdirectories
           # under refine/lmfirefly/ so identically named files across
@@ -150,7 +161,7 @@ jobs:
               fi
             done
           else
-            echo "warning: LM-Firefly clone failed, continuing without it"
+            echo "::warning::LM-Firefly clone failed, continuing without it"
           fi
 
       - name: Prepare base date and service metadata
@@ -163,7 +174,7 @@ jobs:
             python3 -c "import json; d=json.load(open('magicrule-index.json')); meta={r['name'].lower(): {'chinese_name': r.get('chinese_name') or '', 'icon_url': r.get('icon_url') or ''} for r in d.get('rules', [])}; json.dump(meta, open('meta.json','w'), ensure_ascii=False); print('metadata services:', len(meta))"
             META_ARGS="--meta-file meta.json"
           else
-            echo "warning: MagicRule index fetch failed, using repo metadata snapshot"
+            echo "::warning::MagicRule index fetch failed, using repo metadata snapshot"
           fi
           echo "META_ARGS=$META_ARGS" >> "$GITHUB_ENV"
 

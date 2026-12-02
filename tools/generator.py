@@ -911,8 +911,8 @@ def parse_dlc_text(text, source, stats):
                 stats["skipped_regex"] += 1
                 continue
             elif kind == "include":
-                # Includes are resolved by the caller when the target
-                # file is present; here they are only recorded.
+                # Raw DLC include directives are skipped here; the build
+                # pipeline reads rulegen's already-expanded .list output.
                 stats["skipped_include"] += 1
                 continue
             else:
