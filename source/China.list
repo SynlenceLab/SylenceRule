@@ -10,3 +10,8 @@ DOMAIN-SUFFIX,cctv.com
 DOMAIN-SUFFIX,cri.cn
 DOMAIN-SUFFIX,china.org.cn
 DOMAIN-SUFFIX,gmw.cn
+# Microsoft URL shorteners (F1-01): the blanket DOMAIN-SUFFIX,ms was
+# narrowed away, so the three real .ms suffixes are kept explicitly.
+DOMAIN-SUFFIX,aka.ms
+DOMAIN-SUFFIX,1drv.ms
+DOMAIN-SUFFIX,sfx.ms
