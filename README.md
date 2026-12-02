@@ -180,11 +180,10 @@ rules:
 | `Loyalsoldier/surge-rules` | GFW / Proxy / Direct 精修叠加 | GPL-3.0 |
 | `QuixoticHeart/rule-set` | Telegram、Apple 等服务精修叠加 | GPL-3.0 |
 | `LM-Firefly/Rules` | 服务精修叠加（Domestic-Services、Global-Services 等） | 未声明 |
-| `iab0x00/ProxyRules` | AI 服务精修叠加（`AI.txt`） | 未声明 |
-| `ddgksf2013.top` | AI 服务精修叠加（`Ai.yaml`） | 未声明 |
-| `fmz200/wool_scripts` | AI 服务精修叠加（Loon `AI.list`） | 未声明 |
+| `fmz200/wool_scripts` | AI 服务精修叠加（Loon `AI.list`，受防污染护栏约束） | 未声明 |
+| `iab0x00/ProxyRules`、`ddgksf2013.top` | AI 外部哨兵交叉验证源（只做差集巡检提示新域名，不直接合并） | 未声明 |
 | `gfwlist/gfwlist` | GFW 服务精修叠加 | LGPL-2.1 |
-| 本仓库 `source/` 手工清单 | 人工维护的补充条目（China、Proxy、BlackList、GFW） | 与本仓库相同 |
+| 本仓库 `source/` 手工清单 | 人工维护的补充条目（AI、China、Proxy、BlackList、GFW） | 与本仓库相同 |
 
 > 背景：本规则集的方法与基地源自 `blackmatrix7/ios_rule_script`。
 > blackmatrix7 长期维护该仓库，建成按服务分文件、按平台输出的规则集
@@ -204,9 +203,11 @@ rules:
   `UPDATED` / `UPSTREAM` 日期，确保无实际规则变化时零 diff、不产生提交。
   索引的中文名与图标取自 MagicRule 公开索引（失败时回退至 `tools/meta.json`），
   仅作展示元数据，规则本身不取自 MagicRule。
-- 交叉验证 `tools/verify.py`：生成后、替换前，执行 4 项核对——活跃上游
-  覆盖率、与上次构建的回归对比、关键域名抽查、以及全 8 平台语法/头部/
-  YAML/JSON/复合规则不变式校验；任一项不通过即停止，不替换、不提交。
+- 交叉验证 `tools/verify.py`：生成后、替换前，执行 4 项阻断校验——活跃上游
+  覆盖率与空源健康检查、与上次构建的回归对比、关键域名抽查（含主流 AI 厂商）、
+  以及全 8 平台语法/头部/YAML/JSON/复合规则与 AI 防污染不变式校验；任一项
+  不通过即停止，不替换、不提交。另附第 5 项非阻断 AI 哨兵巡检，将 `AI`
+  与 `iab0x00`/`ddgksf2013`/`fmz200` 做去噪差集比对并提示潜在新域名。
 - 工作流 `.github/workflows/build-rules.yml`：每天 04:00 UTC 定时 +
   手动触发；锁定 `rulegen` 提交 SHA，构建在 `/tmp/Rules-new` 暂存，验证
   通过后方替换 `Rules/` 并仅暂存 `Rules/` 提交。

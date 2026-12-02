@@ -44,9 +44,9 @@ SERVICE_DROP_THRESHOLD = 0.05  # total services dropping more fails
 SAMPLE_PER_SOURCE = 300     # max sampled rules checked per live source
 
 # Core refine sources that must never silently drop out; empty or
-# missing fails Check 1. Best-effort sources (lmfirefly, iab0x00,
-# ddgksf2013, fmz200) emit a prominent ::warning:: when empty, and
-# losing ALL three AI refine sources fails Check 1.
+# missing fails Check 1. Best-effort sources (lmfirefly, fmz200) emit
+# a prominent ::warning:: when empty (AI still stays complete via
+# CategoryAi!cn + per-vendor DLC services + source/AI.list).
 REQUIRED_REFINE_SOURCES = frozenset({
     "acl4ssr",
     "loyalsoldier",
@@ -54,15 +54,18 @@ REQUIRED_REFINE_SOURCES = frozenset({
     "quixoticheart",
     "gfwlist",
 })
-AI_REFINE_SOURCES = frozenset({
-    "iab0x00",
-    "ddgksf2013",
-    "fmz200",
-})
 
 # (service, domain) pairs that must be present in the new output.
 CANARIES = [
     ("AI", "openai.com"),
+    ("AI", "chatgpt.com"),
+    ("AI", "anthropic.com"),
+    ("AI", "claude.ai"),
+    ("AI", "gemini.google.com"),
+    ("AI", "x.ai"),
+    ("AI", "grok.com"),
+    ("AI", "perplexity.ai"),
+    ("AI", "cursor.com"),
     ("Telegram", "telegram.org"),
     ("Telegram", "t.me"),
     ("Google", "google.com"),
@@ -297,9 +300,8 @@ def check_source_health(skeleton_dir, refine_dir, source_dir, live):
     never degrades silently behind `if svc:` skipping.
     - Missing/empty skeleton or handmade dir (when passed) fails.
     - Missing/empty core refine source fails.
-    - Missing/empty best-effort refine source (e.g. lmfirefly or one AI
-      source) emits a GitHub Actions ::warning:: annotation.
-    - Losing ALL AI refine sources at once fails."""
+    - Missing/empty best-effort refine source (e.g. lmfirefly, fmz200)
+      emits a GitHub Actions ::warning:: annotation."""
     failures = []
     report = []
     if skeleton_dir and "skeleton(dlc+geoip)" not in live:
@@ -328,12 +330,6 @@ def check_source_health(skeleton_dir, refine_dir, source_dir, live):
                        f"(fetch failed or degraded)")
                 print(f"::warning::{msg}")
                 report.append(f"  {label}: EMPTY (best-effort warning)")
-        ai_present = [s for s in sorted(AI_REFINE_SOURCES)
-                      if s in subdirs]
-        if ai_present and not any(f"refine/{s}" in live for s in ai_present):
-            failures.append(
-                f"all AI refinement sources are empty: "
-                f"{', '.join(ai_present)}")
     return failures, report
 
 
@@ -393,6 +389,8 @@ def check_coverage(new_dir, live):
                                                           "Surge")
             out_surge = surge_cache[resolved]
             for rule in sample_rules(rules, SAMPLE_PER_SOURCE):
+                if gen.is_service_rule_denied(resolved, rule):
+                    continue
                 checked += 1
                 # PROCESS-NAME is not a Shadowrocket rule type (only
                 # Surge and Clash emit it), so check it in Surge.
@@ -729,6 +727,18 @@ def check_platform_integrity(new_dir):
             failures.append(
                 f"ChinaMaxNoIP still contains {ip_cnt} IP/ASN rules")
 
+    # 8b. AI anti-pollution invariant: zero denied infra/noisy rules in AI
+    ai_out = read_output_rules(new_dir, "AI")
+    if ai_out:
+        leaked_ai = sorted(
+            f"{t},{v}" for t, v in ai_out["rules"]
+            if gen.is_service_rule_denied("AI", gen.Rule(t, v))
+        )
+        if leaked_ai:
+            failures.append(
+                f"AI contains {len(leaked_ai)} denied infrastructure/noisy "
+                f"rules (e.g. {leaked_ai[0]})")
+
     # 9. state.json integrity & deterministic sorting
     state_path = os.path.join(new_dir, "state.json")
     if os.path.isfile(state_path):
@@ -760,6 +770,94 @@ def check_platform_integrity(new_dir):
     return failures, report
 
 
+def check_ai_watchlists(new_dir, watch_ai_dir):
+    """Check 5 (Advisory, non-blocking): cross-validate the rebuilt AI
+    service against external community AI lists (e.g. iab0x00, ddgksf2013,
+    fmz200) to surface newly added AI domains without polluting AI or
+    breaking CI on third-party noise/outages."""
+    report = []
+    if not watch_ai_dir or not os.path.isdir(watch_ai_dir):
+        report.append("  (no --watch-ai-dir provided; AI watchlist check skipped)")
+        return report
+    ai_out = read_output_rules(new_dir, "AI")
+    apple_ai_out = read_output_rules(new_dir, "AppleIntelligence")
+    if ai_out is None:
+        report.append("  (AI service missing in output; watchlist check skipped)")
+        return report
+
+    stats = collections.Counter()
+    candidates = collections.defaultdict(list)
+    subdirs = sorted(
+        d for d in os.listdir(watch_ai_dir)
+        if os.path.isdir(os.path.join(watch_ai_dir, d))
+    )
+    if not subdirs:
+        report.append("  (watch-ai-dir has no source subdirectories)")
+        return report
+
+    for sub in subdirs:
+        sdir = os.path.join(watch_ai_dir, sub)
+        rules = set()
+        for root, dirs, files in os.walk(sdir):
+            dirs.sort()
+            for fname in sorted(files):
+                fpath = os.path.join(root, fname)
+                if not os.path.isfile(fpath):
+                    continue
+                try:
+                    rs, _fmt = gen.parse_file(fpath, sub, stats)
+                    rules |= rs
+                except Exception as exc:  # noqa: BLE001
+                    print(f"warning: cannot parse watch file {fpath}: {exc}",
+                          file=sys.stderr)
+        if not rules:
+            report.append(f"  watch/{sub}: EMPTY (fetch failed or unavailable)")
+            continue
+        covered = 0
+        filtered = 0
+        src_cands = []
+        for r in sorted(rules, key=lambda x: (x.rtype, x.value)):
+            if rule_covered(r, ai_out):
+                covered += 1
+            elif (gen.is_service_rule_denied("AI", r)
+                  or (apple_ai_out and rule_covered(r, apple_ai_out))):
+                filtered += 1
+            else:
+                src_cands.append(r)
+                candidates[(r.rtype, r.value)].append(sub)
+        report.append(
+            f"  watch/{sub}: {covered}/{len(rules)} covered in AI, "
+            f"{filtered} filtered (guard/AppleIntelligence), "
+            f"{len(src_cands)} candidate(s)"
+        )
+
+    consensus = sorted(
+        (f"{t},{v}", srcs) for (t, v), srcs in candidates.items()
+        if len(srcs) >= 2
+    )
+    singletons = sorted(
+        (f"{t},{v}", srcs) for (t, v), srcs in candidates.items()
+        if len(srcs) == 1
+    )
+    if consensus:
+        items_str = ", ".join(
+            f"{rule} ({'+'.join(srcs)})" for rule, srcs in consensus[:15])
+        print(f"::notice::AI watchlist consensus (>=2 sources) candidates "
+              f"not in AI: {items_str}")
+        report.append(f"  consensus candidates (>=2 sources): {len(consensus)}")
+        for rule, srcs in consensus[:15]:
+            report.append(f"    * [{', '.join(srcs)}] {rule}")
+    if singletons:
+        report.append(f"  single-source candidates: {len(singletons)}")
+        for rule, srcs in singletons[:25]:
+            report.append(f"    - [{srcs[0]}] {rule}")
+        if len(singletons) > 25:
+            report.append(f"    ... ({len(singletons) - 25} more)")
+    if not consensus and not singletons:
+        report.append("  no uncovered AI candidates across all watch sources")
+    return report
+
+
 # ---------------------------------------------------------------------------
 # Entry
 # ---------------------------------------------------------------------------
@@ -780,6 +878,9 @@ def main(argv=None):
                         help="Refinement sources dir (live upstreams).")
     parser.add_argument("--source-dir", default=None,
                         help="Handmade source/ lists dir.")
+    parser.add_argument("--watch-ai-dir", default=None,
+                        help="Advisory AI cross-validation watchlist dir "
+                             "(e.g. iab0x00, ddgksf2013, fmz200).")
     parser.add_argument("--coverage-threshold", type=float,
                         default=COVERAGE_THRESHOLD)
     parser.add_argument("--drop-threshold", type=float,
@@ -820,6 +921,10 @@ def main(argv=None):
     failures, report = check_platform_integrity(args.new_dir)
     print("\n".join(report))
     all_failures += failures
+
+    print("== Check 5: AI watchlist cross-validation (advisory) ==")
+    w_report = check_ai_watchlists(args.new_dir, args.watch_ai_dir)
+    print("\n".join(w_report))
 
     print()
     if all_failures:

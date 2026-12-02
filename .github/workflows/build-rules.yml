@@ -95,8 +95,8 @@ jobs:
         run: |
           mkdir -p refine/acl4ssr refine/loyalsoldier refine/sukkaw \
                    refine/quixoticheart refine/gfwlist \
-                   refine/iab0x00 refine/ddgksf2013 refine/fmz200 \
-                   refine/lmfirefly
+                   refine/fmz200 refine/lmfirefly \
+                   watch/ai/iab0x00 watch/ai/ddgksf2013 watch/ai/fmz200
 
           # ACL4SSR per-service lists (Clash/Ruleset/*.list)
           git clone --depth 1 --filter=blob:none --sparse \
@@ -129,24 +129,31 @@ jobs:
             -o refine/gfwlist/gfwlist.txt \
             https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt
 
-          # AI refinement sources (best-effort with retry/timeout so a
-          # single third-party outage does not abort the whole build;
-          # verify.py surfaces ::warning:: on any empty AI source and
-          # fails the build if all three AI sources are empty)
-          curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
-            -o refine/iab0x00/AI.txt \
-            https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/AI.txt \
-            || { rm -f refine/iab0x00/AI.txt; echo "::warning::iab0x00 AI.txt fetch failed"; }
-
-          curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
-            -o refine/ddgksf2013/Ai.yaml \
-            https://ddgksf2013.top/filter/Ai.yaml \
-            || { rm -f refine/ddgksf2013/Ai.yaml; echo "::warning::ddgksf2013 Ai.yaml fetch failed"; }
-
-          curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
+          # Clean AI refinement source (fmz200) -> merged into AI under
+          # generator anti-pollution guard, and mirrored into watch/ai/
+          # for unified cross-validation.
+          if curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
             -o refine/fmz200/AI.list \
-            https://raw.githubusercontent.com/fmz200/wool_scripts/refs/heads/main/Loon/rule/AI.list \
-            || { rm -f refine/fmz200/AI.list; echo "::warning::fmz200 AI.list fetch failed"; }
+            https://raw.githubusercontent.com/fmz200/wool_scripts/refs/heads/main/Loon/rule/AI.list; then
+            cp refine/fmz200/AI.list watch/ai/fmz200/AI.list
+          else
+            rm -f refine/fmz200/AI.list
+            echo "::warning::fmz200 AI.list fetch failed"
+          fi
+
+          # Advisory AI watchlist sources (iab0x00, ddgksf2013): fetched
+          # into watch/ai/ ONLY (never merged directly into AI so shared
+          # infrastructure root domains cannot pollute AI.list). verify.py
+          # Check 5 reports any genuinely uncovered AI candidates.
+          curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
+            -o watch/ai/iab0x00/AI.txt \
+            https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/AI.txt \
+            || { rm -f watch/ai/iab0x00/AI.txt; echo "::warning::iab0x00 AI.txt watch fetch failed"; }
+
+          curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
+            -o watch/ai/ddgksf2013/Ai.yaml \
+            https://ddgksf2013.top/filter/Ai.yaml \
+            || { rm -f watch/ai/ddgksf2013/Ai.yaml; echo "::warning::ddgksf2013 Ai.yaml watch fetch failed"; }
 
           # LM-Firefly per-service lists: preserve category subdirectories
           # under refine/lmfirefly/ so identically named files across
@@ -197,7 +204,8 @@ jobs:
             --old-dir synlencerule/Rules \
             --skeleton-dir skeleton \
             --refine-dir refine \
-            --source-dir synlencerule/source
+            --source-dir synlencerule/source \
+            --watch-ai-dir watch/ai
 
       - name: Validate the rebuilt ruleset
         run: |

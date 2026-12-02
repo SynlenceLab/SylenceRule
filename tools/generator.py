@@ -212,7 +212,7 @@ EXCLUDED_SERVICES_LOWER = frozenset(s.lower() for s in EXCLUDED_SERVICES)
 SERVICE_COMPOSITES = {
     "AppleFirmware": ["Apple"],
     "AppleHardware": ["Apple"],
-    "BardAI": ["Gemini"],
+    "BardAI": ["GoogleGemini"],
     "BiliBiliIntl": ["Bilibilihmt"],
     "Bootcss": ["Bootcdn"],
     "CEB": ["Everbright"],
@@ -221,10 +221,13 @@ SERVICE_COMPOSITES = {
     "ChinaMaxNoIP": ["China"],
     "ChinaTest": ["China"],
     "ChunYou": ["4399"],
+    "Claude": ["Anthropic"],
+    "Claudeai": ["Anthropic"],
     "Cryptocurrency": ["Crypto"],
     "DiLianWangLuo": ["Dwion"],
     "Game": ["CategoryGames"],
     "GaoDe": ["Amap"],
+    "Gemini": ["GoogleGemini"],
     "HBOAsia": ["HboGoHkg"],
     "HBOUSA": ["Hbo"],
     "HKOpenTV": ["Cabletv"],
@@ -246,6 +249,117 @@ SERVICE_COMPOSITES = {
     "ZhongGuoShiHua": ["Sinopec"],
     "iQIYIIntl": ["Iqiyi", "Iqiyihmt"],
 }
+
+# Additive service augmentation: unlike SERVICE_COMPOSITES (which replaces
+# a fork snapshot), SERVICE_AUGMENTS preserves the target service's own
+# rules (e.g. fmz200 + source/AI.list for AI, Microsoft Copilot rules for
+# Copilot) and unions the listed live component services into it.
+SERVICE_AUGMENTS = {
+    "AI": [
+        "CategoryAi!cn",
+        "OpenAI",
+        "Anthropic",
+        "GoogleGemini",
+        "Xai",
+        "Perplexity",
+        "Cursor",
+        "GitHubCopilot",
+        "Windsurf",
+        "Huggingface",
+        "Manus",
+        "Poe",
+        "Groq",
+    ],
+    "Copilot": ["GitHubCopilot"],
+}
+
+# Anti-pollution guard for the AI service: blocks shared internet
+# infrastructure root suffixes, non-AI general endpoints, Apple system
+# wildcards (use AppleIntelligence separately), and overly broad/redundant
+# keywords from leaking into AI from any upstream. Exact AI subdomains
+# (e.g. antigravity-pa.googleapis.com, sydney.bing.com, imagine.meta.com,
+# ppl-ai-file-upload.s3.amazonaws.com) are unaffected and preserved.
+AI_DENY_SUFFIXES = frozenset({
+    "algolia.net",
+    "amazonaws.com",
+    "api.microsoftapp.net",
+    "apis.google.com",
+    "apple.com",
+    "arkoselabs.com",
+    "atmeta.com",
+    "auth0.com",
+    "azureedge.net",
+    "bing-shopping.microsoft-falcon.io",
+    "bing.com",
+    "clients4.google.com",
+    "clients6.google.com",
+    "cloudflare.com",
+    "developerprofiles.google.com",
+    "edgeservices.bing.com",
+    "facebook.com",
+    "fbcdn.net",
+    "featuregates.org",
+    "github.com",
+    "githubusercontent.com",
+    "google.com",
+    "googleapis.com",
+    "googleusercontent.com",
+    "gstatic.com",
+    "icloud.com",
+    "identrust.com",
+    "imgix.net",
+    "intercom.io",
+    "intercomcdn.com",
+    "launchdarkly.com",
+    "livekit.cloud",
+    "meta.com",
+    "microsoft.com",
+    "segment.io",
+    "sentry.io",
+    "smoot.apple.com",
+    "statsigapi.net",
+    "stripe.com",
+    "wp.com",
+})
+
+AI_DENY_DOMAINS = frozenset({
+    "api.msn.com",
+    "api.statsig.com",
+    "apple-relay.apple.com",
+    "apple-relay.cloudflare.com",
+    "apple-relay.fastly-edge.com",
+    "assets.msn.com",
+    "cdn.usefathom.com",
+    "connect.facebook.net",
+    "cp4.cloudflare.com",
+    "gateway.bingviz.microsoft.net",
+    "gateway.bingviz.microsoftapp.net",
+    "graph.facebook.com",
+    "gspe1-ssl.ls.apple.com",
+    "guzzoni.apple.com",
+    "in.appcenter.ms",
+    "location.microsoft.com",
+    "odc.officeapps.live.com",
+    "r.bing.com",
+    "self.events.data.microsoft.com",
+    "services.bingapis.com",
+    "static.cloudflareinsights.com",
+    "www.bing.com",
+})
+
+AI_DENY_KEYWORDS = frozenset({
+    "anthropic",
+    "claude",
+    "museai",
+    "openaiapi",
+    "openaicom",
+})
+
+AI_DENY_WILDCARDS = frozenset({
+    "*mask*.apple-dns.net",
+    "*mask*.icloud.com",
+    "*siri*.apple.com",
+})
 
 # Rule types stripped from specific services after composite/difference
 # expansion (e.g. ChinaMaxNoIP must carry zero IP/ASN rules even when
@@ -413,6 +527,76 @@ def apply_differences(services, stats):
         applied.append(target)
     stats["difference_services"] = applied
     return applied
+
+
+def apply_augments(services, stats):
+    """Union component services' rules into each augment target while
+    preserving the target's own rules (e.g. AI keeps fmz200 + source/AI.list
+    and gains CategoryAi!cn + per-vendor overseas AI services)."""
+    lower_map = {}
+    for key in services:
+        lower_map.setdefault(key.lower(), key)
+    applied = []
+    for target, components in sorted(SERVICE_AUGMENTS.items()):
+        actual_target = lower_map.get(target.lower(), target)
+        rules = set()
+        sources = set()
+        missing = []
+        for comp in components:
+            actual = lower_map.get(comp.lower())
+            if actual is not None and actual in services:
+                rules |= services[actual]["rules"]
+                sources |= services[actual]["sources"]
+            else:
+                missing.append(comp)
+        if missing:
+            print(f"warning: augment {target}: missing components "
+                  f"{missing}, using the rest")
+        if not rules and actual_target not in services:
+            continue
+        if actual_target not in services:
+            services[actual_target] = {"rules": set(), "sources": set()}
+            lower_map[actual_target.lower()] = actual_target
+        services[actual_target]["rules"] |= rules
+        services[actual_target]["sources"] |= sources
+        applied.append(actual_target)
+    stats["augmented_services"] = applied
+    return applied
+
+
+def is_service_rule_denied(service, rule):
+    """Return True if `rule` violates a service's anti-pollution guard
+    (currently enforced on the AI service to prevent shared internet
+    infrastructure root domains and Apple system rules from hijacking
+    non-AI traffic onto dedicated AI nodes)."""
+    if not service or service.lower() != "ai":
+        return False
+    if rule.rtype == "DOMAIN-SUFFIX" and rule.value in AI_DENY_SUFFIXES:
+        return True
+    if rule.rtype == "DOMAIN" and rule.value in AI_DENY_DOMAINS:
+        return True
+    if rule.rtype == "DOMAIN-KEYWORD" and rule.value in AI_DENY_KEYWORDS:
+        return True
+    if rule.rtype == "DOMAIN-WILDCARD" and rule.value in AI_DENY_WILDCARDS:
+        return True
+    return False
+
+
+def apply_service_denylists(services, stats):
+    """Strip rules matching `is_service_rule_denied` from protected
+    services (e.g. AI)."""
+    stripped = {}
+    for name, svc in sorted(services.items()):
+        before = len(svc["rules"])
+        svc["rules"] = {
+            r for r in svc["rules"]
+            if not is_service_rule_denied(name, r)
+        }
+        removed = before - len(svc["rules"])
+        if removed:
+            stripped[name] = removed
+    stats["denied_service_rules"] = stripped
+    return stripped
 
 
 def apply_strip_types(services, stats):
@@ -2167,11 +2351,16 @@ def build(services, out_dir, platforms, date, stats, only=None,
     # Composite services: replace each target's fork snapshot with
     # the union of its live component services' rules.
     apply_composites(services, stats)
+    # Augmented services: union live components into target while
+    # preserving target's own rules (e.g. AI, Copilot).
+    apply_augments(services, stats)
     # Difference services: replace each target's fork snapshot with
     # its parent service's rules minus its exclusion services' rules.
     apply_differences(services, stats)
     # Strip disallowed rule types from services such as ChinaMaxNoIP.
     apply_strip_types(services, stats)
+    # Apply anti-pollution denylists (e.g. shared infra guard on AI).
+    apply_service_denylists(services, stats)
     # Run Ops 1-5 dedup BEFORE Op 7 sub-service folding so subset checks
     # compare cleaned, canonical rule sets.
     report = {}

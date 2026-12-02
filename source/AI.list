@@ -1,0 +1,33 @@
+# Handmade list for the AI service (SynlenceRule source/).
+# Precision overseas AI domains and IPs that supplement v2fly DLC
+# (CategoryAi!cn + per-vendor AI services) and fmz200.
+# Keep this list strictly AI-scoped -- never add shared infrastructure
+# root suffixes such as amazonaws.com, cloudflare.com, googleapis.com,
+# facebook.com, stripe.com, or Apple system services (use AppleIntelligence).
+
+# Anthropic official CDN / blog / IP ranges
+DOMAIN,anthropic-com.ghost.io
+DOMAIN,anthropic.com.cdn.cloudflare.net
+IP-CIDR,160.79.104.0/21,no-resolve
+IP-CIDR6,2607:6bc0::/32,no-resolve
+
+# xAI / Grok newer domains
+DOMAIN-SUFFIX,grokcli.io
+DOMAIN-SUFFIX,grokusercontent.com
+
+# Meta AI / Llama precision endpoints (without hijacking facebook.com / meta.com)
+DOMAIN,ar-genai.graph.meta.com
+DOMAIN,genai-hatch-realtime.facebook.com
+DOMAIN,imagine.meta.com
+DOMAIN,meta-ai-realtime.facebook.com
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
+DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,llamameta.net
+
+# Google Colab / Bing Copilot / MuseAI / Zed AI precision endpoints
+DOMAIN,sydney.bing.com
+DOMAIN,production.museai.com
+DOMAIN-SUFFIX,colab.google.com
+DOMAIN-SUFFIX,colab.research.google.com
+DOMAIN-SUFFIX,zed.dev
