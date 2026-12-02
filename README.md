@@ -1,4 +1,4 @@
-![SynlenceRule](https://socialify.git.ci/SynlenceLab/SynlenceRule/image?custom_description=SynlenceLab&description=1&font=Rokkitt&logo=https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/refs/heads/Build/Data/IMG/LOGO-Trans.png&name=1&pattern=Circuit+Board&theme=Dark)
+![SynlenceRule](https://socialify.git.ci/SynlenceLab/SynlenceRule/image?custom_description=SynlenceLab&description=1&font=Rokkitt&logo=https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/refs/heads/main/Data/IMG/LOGO-Trans.png&name=1&pattern=Circuit+Board&theme=Dark)
 
 # SynlenceRule
 
@@ -18,6 +18,7 @@ Automated, deduplicated proxy rulesets with clean &amp; stable links. 静默构�
 - [规则集规模](#规则集规模)
 - [数据来源与许可证](#数据来源与许可证)
 - [构建与更新](#构建与更新)
+- [许可证](#许可证)
 - [常见问题](#常见问题)
 - [致谢](#致谢)
 
@@ -178,14 +179,15 @@ rules:
 | `v2fly/domain-list-community`（经 ddranic `rulegen` 转 `.list`） | 规模骨架分类 | MIT |
 | `v2fly/geoip`（经 ddranic `rulegen` 转 `.list`） | 国家 IP 段骨架（`CN` 等服务） | CC-BY-SA-4.0 |
 | `ACL4SSR/ACL4SSR` | 每服务精修叠加 | CC-BY-SA-4.0 |
-| `SukkaW/ruleset.skk.moe` | 域名集精修叠加 | AGPL-3.0 |
 | `Loyalsoldier/surge-rules` | GFW / Proxy / Direct 精修叠加 | GPL-3.0 |
 | `QuixoticHeart/rule-set` | Telegram、Apple 等服务精修叠加 | GPL-3.0 |
 | `LM-Firefly/Rules` | 服务精修叠加（Domestic-Services、Global-Services 等） | 未声明 |
-| `fmz200/wool_scripts` | AI 服务精修叠加（Loon `AI.list`，受防污染护栏约束） | 未声明 |
+| `fmz200/wool_scripts` | AI 服务精修叠加（Loon `AI.list`，受防污染护栏约束） | GPL-3.0 |
 | `iab0x00/ProxyRules`、`ddgksf2013.top` | AI 外部哨兵交叉验证源（只做差集巡检提示新域名，不直接合并） | 未声明 |
 | `gfwlist/gfwlist` | GFW 服务精修叠加 | LGPL-2.1 |
-| 本仓库 `source/` 手工清单 | 人工维护的补充条目（AI、China、Proxy、BlackList、GFW） | 与本仓库相同 |
+| 本仓库 `source/` 手工清单 | 人工维护的补充条目（AI、China、Proxy、BlackList、GFW） | GPL-3.0（与本仓库相同） |
+
+> 注：`SukkaW/ruleset.skk.moe` 已于 2026-12-03 下线（先生决定接受损失 10,214 条规则），不再作为数据来源；CDN、Download、Speedtest、Gamedownload 四个服务规则大幅减少。
 
 > 背景：本规则集的方法与基地源自 `blackmatrix7/ios_rule_script`。
 > blackmatrix7 长期维护该仓库，建成按服务分文件、按平台输出的规则集
@@ -203,8 +205,8 @@ rules:
   的规则文件、文件头注释、按首字母分表的服务索引与 `state.json` 校验清单。
   构建时比对上一版产物（`--old-dir`）：内容未变化的服务保留原有
   `UPDATED` / `UPSTREAM` 日期，确保无实际规则变化时零 diff、不产生提交。
-  索引的中文名与图标取自 MagicRule 公开索引（失败时回退至 `tools/meta.json`），
-  仅作展示元数据，规则本身不取自 MagicRule。
+  索引的中文名与图标取自仓库内 `tools/meta.json`（由 update-meta 工作流
+  每月从 MagicRule 公开索引刷新一次），仅作展示元数据，规则本身不取自 MagicRule。
 - 交叉验证 `tools/verify.py`：生成后、替换前，执行 4 项阻断校验——活跃上游
   覆盖率与空源健康检查、与上次构建的回归对比、关键域名抽查（含主流 AI 厂商）、
   以及全 8 平台语法/头部/YAML/JSON/复合规则与 AI 防污染不变式校验；任一项
@@ -213,6 +215,28 @@ rules:
 - 工作流 `.github/workflows/build-rules.yml`：每天 04:00 UTC 定时 +
   手动触发；锁定 `rulegen` 提交 SHA，构建在 `/tmp/Rules-new` 暂存，验证
   通过后方替换 `Rules/` 并仅暂存 `Rules/` 提交。
+
+---
+
+## 许可证
+
+本仓库许可证为 **GPL-3.0**（见根目录 `LICENSE`），适用于本仓库新增的
+代码、手工清单与重建输出的组织形式。各上游来源的许可证如下（亦见
+[数据来源与许可证](#数据来源与许可证)一节的上表）：
+
+| 上游 | 许可证 |
+| --- | --- |
+| `SynlenceLab/ios_rule_script`（自有 fork 基地）及 `blackmatrix7/ios_rule_script` | GPL-2.0 |
+| `v2fly/domain-list-community` | MIT |
+| `v2fly/geoip`、`ACL4SSR/ACL4SSR` | CC-BY-SA-4.0 |
+| `Loyalsoldier/surge-rules`、`QuixoticHeart/rule-set`、`fmz200/wool_scripts` | GPL-3.0 |
+| `gfwlist/gfwlist` | LGPL-2.1 |
+| `LM-Firefly/Rules`、`iab0x00/ProxyRules`、`ddgksf2013.top` | 未声明 |
+
+> 兼容性说明：基地 fork 为 GPL-2.0，本仓库新增内容采用 GPL-3.0；
+> GPL-2.0（仅）与 GPL-3.0 之间存在许可兼容性问题，本仓库对此不做
+> 法律判断，使用者应自行评估。基地内容可视为独立的 GPL-2.0 部分；
+> 生成文件的文件头注明各服务来源，便于追溯。
 
 ---
 
@@ -235,7 +259,7 @@ rules:
 
 - [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) —— 本规则集的方法与基地来源；上游已于 2026-11-28 归档。
 - [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community) 与 [v2fly/geoip](https://github.com/v2fly/geoip) —— 规模骨架。
-- [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR)、[SukkaW/ruleset.skk.moe](https://github.com/SukkaLab/ruleset.skk.moe)、[Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules)、[QuixoticHeart/rule-set](https://github.com/QuixoticHeart/rule-set)、[LM-Firefly/Rules](https://github.com/LM-Firefly/Rules)、[gfwlist/gfwlist](https://github.com/gfwlist/gfwlist) —— 精修数据源。
+- [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR)、[Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules)、[QuixoticHeart/rule-set](https://github.com/QuixoticHeart/rule-set)、[LM-Firefly/Rules](https://github.com/LM-Firefly/Rules)、[gfwlist/gfwlist](https://github.com/gfwlist/gfwlist) —— 精修数据源。
 - [ddranic/ios-proxy-rules](https://github.com/ddranic/ios-proxy-rules) —— `rulegen` 骨架生成器。
 
 ---
