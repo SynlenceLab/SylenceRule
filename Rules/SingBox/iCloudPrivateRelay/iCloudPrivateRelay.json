@@ -3,9 +3,7 @@
   "rules": [
     {
       "domain": [
-        "canary.mask.apple-dns.net",
         "mask-api.fe.apple-dns.net",
-        "mask-canary.icloud.com",
         "mask-t.apple-dns.net",
         "mask.apple-dns.net"
       ],

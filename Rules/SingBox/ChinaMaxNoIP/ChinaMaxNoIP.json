@@ -110584,6 +110584,9 @@
         "aliyun",
         "microsoft",
         "officecdn"
+      ],
+      "domain_regex": [
+        "^windows\\-.*\\.net$"
       ]
     }
   ]

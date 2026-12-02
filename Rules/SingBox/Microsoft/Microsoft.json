@@ -773,6 +773,9 @@
         "onedrive",
         "skydrive"
       ],
+      "domain_regex": [
+        "^onedrive\\..*$"
+      ],
       "process_name": [
         "OneDrive",
         "OneDriveUpdater"

@@ -12,7 +12,7 @@
 # IP-CIDR6: 4
 # PROCESS-NAME: 13
 # TOTAL: 1607
-# SOURCES: acl4ssr, dlc, fork, quixoticheart, sukkaw
+# SOURCES: acl4ssr, dlc, fork, quixoticheart
 DOMAIN,notary-submissions-prod.s3-accelerate.amazonaws.com
 DOMAIN,notary-submissions-prod.s3.us-west-2.amazonaws.com
 DOMAIN-SUFFIX,100beatscheap.com

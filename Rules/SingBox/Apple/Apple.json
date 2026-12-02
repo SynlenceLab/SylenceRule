@@ -1573,6 +1573,23 @@
         "smp-device",
         "testflight"
       ],
+      "domain_regex": [
+        "^.*\\-content\\.icloud\\.com\\.cn$",
+        "^apple\\..*$",
+        "^apple\\.com\\..*$",
+        "^appleworldwidedeveloper\\..*\\.net$",
+        "^imac\\..*$",
+        "^init.*\\.push\\-apple\\.com\\.akadns\\.net$",
+        "^init.*\\.push\\.apple\\.com$",
+        "^ipad\\..*$",
+        "^ipadair\\..*$",
+        "^ipadmini\\..*$",
+        "^iphone\\..*$",
+        "^ipod\\..*$",
+        "^macbook\\..*$",
+        "^macbookair\\..*$",
+        "^macbookpro\\..*$"
+      ],
       "ip_cidr": [
         "139.178.128.0/18",
         "144.178.0.0/19",

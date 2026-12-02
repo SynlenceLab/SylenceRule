@@ -1343,6 +1343,18 @@
         "uk-live",
         "voddazn"
       ],
+      "domain_regex": [
+        "^dc.livedazn\\.akamaized\\.net$",
+        "^dc.voddazn\\.akamaized\\.net$",
+        "^netflixdnstest.*\\.com$",
+        "^youtube\\..*$",
+        "^youtube\\..*\\..*$",
+        "^youtube\\.co\\..*$",
+        "^youtube\\.com\\..*$",
+        "^youtubego\\..*$",
+        "^youtubego\\.co\\..*$",
+        "^youtubego\\.com\\..*$"
+      ],
       "ip_cidr": [
         "1.201.0.0/24",
         "1.37.35.6/32",

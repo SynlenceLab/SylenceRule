@@ -1,8 +1,6 @@
 +.mask-api.icloud.com
 +.mask-h2.icloud.com
 +.mask.icloud.com
-canary.mask.apple-dns.net
 mask-api.fe.apple-dns.net
-mask-canary.icloud.com
 mask-t.apple-dns.net
 mask.apple-dns.net

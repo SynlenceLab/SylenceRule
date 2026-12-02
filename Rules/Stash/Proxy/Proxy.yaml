@@ -15254,7 +15254,6 @@ payload:
   - DOMAIN-SUFFIX,l-msedge.net
   - DOMAIN-SUFFIX,la-forum.org
   - DOMAIN-SUFFIX,la-mama.ru
-  - DOMAIN-SUFFIX,lab.skk.moe
   - DOMAIN-SUFFIX,labiennale.org
   - DOMAIN-SUFFIX,labo.wovs.tk
   - DOMAIN-SUFFIX,lacomics.org
@@ -22904,6 +22903,7 @@ payload:
   - DOMAIN-SUFFIX,skimtube.com
   - DOMAIN-SUFFIX,skinstrip.net
   - DOMAIN-SUFFIX,skinswap.com
+  - DOMAIN-SUFFIX,skk.moe
   - DOMAIN-SUFFIX,skokka.com
   - DOMAIN-SUFFIX,sksarab.top
   - DOMAIN-SUFFIX,skunkgirl.cc

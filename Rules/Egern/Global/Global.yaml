@@ -3,17 +3,14 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-10-27
-# DOMAIN: 1
 # DOMAIN-KEYWORD: 34
-# DOMAIN-SUFFIX: 29552
+# DOMAIN-SUFFIX: 29553
 # IP-CIDR: 115
 # IP-CIDR6: 4
 # USER-AGENT: 46
 # TOTAL: 29752
 # SOURCES: fork
 no_resolve: true
-domain_set:
-  - lab.skk.moe
 domain_suffix_set:
   - 000webhost.com
   - 01.org
@@ -23165,6 +23162,7 @@ domain_suffix_set:
   - skillshare.com
   - skimtube.com
   - skinstrip.net
+  - skk.moe
   - skokka.com
   - sksarab.top
   - skunkgirl.cc

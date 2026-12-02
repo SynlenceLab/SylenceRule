@@ -12,7 +12,7 @@
 # IP6-CIDR: 4
 # USER-AGENT: 23
 # TOTAL: 1617
-# SOURCES: acl4ssr, dlc, fork, quixoticheart, sukkaw
+# SOURCES: acl4ssr, dlc, fork, quixoticheart
 HOST,notary-submissions-prod.s3-accelerate.amazonaws.com,Apple
 HOST,notary-submissions-prod.s3.us-west-2.amazonaws.com,Apple
 HOST-SUFFIX,100beatscheap.com,Apple

@@ -3,13 +3,11 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# HOST: 5
+# HOST: 3
 # HOST-SUFFIX: 3
-# TOTAL: 8
-# SOURCES: dlc, fork, sukkaw
-HOST,canary.mask.apple-dns.net,iCloudPrivateRelay
+# TOTAL: 6
+# SOURCES: dlc, fork
 HOST,mask-api.fe.apple-dns.net,iCloudPrivateRelay
-HOST,mask-canary.icloud.com,iCloudPrivateRelay
 HOST,mask-t.apple-dns.net,iCloudPrivateRelay
 HOST,mask.apple-dns.net,iCloudPrivateRelay
 HOST-SUFFIX,mask-api.icloud.com,iCloudPrivateRelay

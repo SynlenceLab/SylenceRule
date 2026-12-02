@@ -249,6 +249,13 @@
       "domain_keyword": [
         "avoddashs"
       ],
+      "domain_regex": [
+        "^aboutamazon.*$",
+        "^amazon\\..*$",
+        "^amazonaws\\..*$",
+        "^kindle\\..*$",
+        "^kindleoasis\\..*$"
+      ],
       "ip_cidr": [
         "13.32.0.0/15",
         "13.35.0.0/17",

@@ -186,6 +186,11 @@
         "yt.be",
         "ytimg.com"
       ],
+      "domain_regex": [
+        "^youtube\\..*$",
+        "^youtube\\..*\\..*$",
+        "^youtube\\.com\\..*$"
+      ],
       "ip_cidr": [
         "172.110.32.0/21",
         "216.73.80.0/20",

@@ -110464,6 +110464,9 @@
         "microsoft",
         "officecdn"
       ],
+      "domain_regex": [
+        "^windows\\-.*\\.net$"
+      ],
       "ip_cidr": [
         "1.0.1.0/24",
         "1.0.2.0/23",
