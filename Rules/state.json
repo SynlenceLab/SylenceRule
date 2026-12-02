@@ -2569,43 +2569,23 @@
     },
     {
       "path": "Clash/AppleTV/AppleTV.list",
-      "size": 610,
-      "sha256": "95937415d065a559427a3e1ab19bfbaaf563e9432b5467c88a1af0667bf2e132"
+      "size": 652,
+      "sha256": "b57ccbbd835b489e56dba2c290776b01d1bc58ed98d687632e721119d019455d"
     },
     {
       "path": "Clash/AppleTV/AppleTV.yaml",
-      "size": 651,
-      "sha256": "7c880fb8476c018fa172d63507dd5541b7f3117ab8d862671205d3a7f60076c6"
+      "size": 697,
+      "sha256": "3c50ed69ab0456f79678ee012388f2c7e3eca86543c9312380a37ac58e2ac575"
     },
     {
       "path": "Clash/AppleTV/AppleTV_Domain.txt",
-      "size": 156,
-      "sha256": "30d413afb3a26d4a77870185f7e01f1c6257dbff25f736e65a7dde75e651e75d"
-    },
-    {
-      "path": "Clash/AppleTV/AppleTV_Domain.yaml",
-      "size": 573,
-      "sha256": "54ab8933d0d31a4093d7fb0073e76268155020d845d2a4211f83c9ab36eeae79"
-    },
-    {
-      "path": "Clash/AppleTvplus/AppleTvplus.list",
-      "size": 443,
-      "sha256": "3b3197eab55bc0d70069008b16c09e3f6c634e6c997f8f539556d7343617cfcd"
-    },
-    {
-      "path": "Clash/AppleTvplus/AppleTvplus.yaml",
-      "size": 484,
-      "sha256": "de4bad4626e1267776cccd1c56ddad747de7eb6a0d6fa71c73b275e21ecdf36d"
-    },
-    {
-      "path": "Clash/AppleTvplus/AppleTvplus_Domain.txt",
       "size": 186,
       "sha256": "727d40802ddd54a97bae10ddf51370535c8746e5befbb537669ce09491ea250d"
     },
     {
-      "path": "Clash/AppleTvplus/AppleTvplus_Domain.yaml",
-      "size": 439,
-      "sha256": "c63ddef06e3d90ab65bf73365f55837f64d1d71f0e8db9f9630c3d5865086e0f"
+      "path": "Clash/AppleTV/AppleTV_Domain.yaml",
+      "size": 614,
+      "sha256": "4ec97a28b7290d4533f2649c45607de3f156d2595987f230b6eaf785e0c02668"
     },
     {
       "path": "Clash/AppleUpdate/AppleUpdate.list",
@@ -38374,13 +38354,8 @@
     },
     {
       "path": "Egern/AppleTV/AppleTV.yaml",
-      "size": 646,
-      "sha256": "475133eab28c71edf8dde623317d4c014c00d899ceef5771f97e277b385ab18e"
-    },
-    {
-      "path": "Egern/AppleTvplus/AppleTvplus.yaml",
-      "size": 443,
-      "sha256": "93365f8c487ab5795e81a1f6ed51917c2deac2897f71848c0eec673cbf2b1073"
+      "size": 686,
+      "sha256": "d5b37d6a13ef76552d01f07487d712c9b165643bd4ea8376520749a64d9a2752"
     },
     {
       "path": "Egern/AppleUpdate/AppleUpdate.yaml",
@@ -47789,13 +47764,8 @@
     },
     {
       "path": "Loon/AppleTV/AppleTV.list",
-      "size": 637,
-      "sha256": "a5f7ca0d00d97356ea25bd07e5a76a29f780946715ee25073d5a8c60834a7857"
-    },
-    {
-      "path": "Loon/AppleTvplus/AppleTvplus.list",
-      "size": 443,
-      "sha256": "3b3197eab55bc0d70069008b16c09e3f6c634e6c997f8f539556d7343617cfcd"
+      "size": 680,
+      "sha256": "d63532bff37c1f5e407b6a03d0036a45c1bf724efa19c88da6f4c5ed229617ab"
     },
     {
       "path": "Loon/AppleUpdate/AppleUpdate.list",
@@ -57629,13 +57599,8 @@
     },
     {
       "path": "QuantumultX/AppleTV/AppleTV.list",
-      "size": 691,
-      "sha256": "31bfad73ece6de8f43d49cc28d9039cac1ddf0566e70fbbafd4e9060bd6a1ae2"
-    },
-    {
-      "path": "QuantumultX/AppleTvplus/AppleTvplus.list",
-      "size": 519,
-      "sha256": "fab685d309b2d02e90097524f89d26f65dc4b52bc18a6a5c1de3e1e2def1efb4"
+      "size": 740,
+      "sha256": "d127722491dc58eddc398c659016105c6a9e9fd383eb8fa70bdbf770ede7de63"
     },
     {
       "path": "QuantumultX/AppleUpdate/AppleUpdate.list",
@@ -66375,7 +66340,7 @@
     {
       "path": "README.md",
       "size": 1233,
-      "sha256": "6e544f2f1f34a5e0602819d38772e0b4395131ead442071977fccc498330cc42"
+      "sha256": "4425c925ebe5021edeb041d61d0ce4a0a87d2bf7bf219aef3d3f6aed09df84d2"
     },
     {
       "path": "Shadowrocket/0x0/0x0.list",
@@ -67049,13 +67014,8 @@
     },
     {
       "path": "Shadowrocket/AppleTV/AppleTV.list",
-      "size": 637,
-      "sha256": "a5f7ca0d00d97356ea25bd07e5a76a29f780946715ee25073d5a8c60834a7857"
-    },
-    {
-      "path": "Shadowrocket/AppleTvplus/AppleTvplus.list",
-      "size": 443,
-      "sha256": "3b3197eab55bc0d70069008b16c09e3f6c634e6c997f8f539556d7343617cfcd"
+      "size": 680,
+      "sha256": "d63532bff37c1f5e407b6a03d0036a45c1bf724efa19c88da6f4c5ed229617ab"
     },
     {
       "path": "Shadowrocket/AppleUpdate/AppleUpdate.list",
@@ -76889,13 +76849,8 @@
     },
     {
       "path": "SingBox/AppleTV/AppleTV.json",
-      "size": 384,
-      "sha256": "7e58ca4afab5035b8bd8ffd5db51260f26a5b15a0d96ee5ab5dcc46b7df6e4a9"
-    },
-    {
-      "path": "SingBox/AppleTvplus/AppleTvplus.json",
-      "size": 379,
-      "sha256": "98ab417d01c892d6b6be4e029776d544b3892e712b63810a56a9c59233aaa133"
+      "size": 425,
+      "sha256": "2003b9ae0a180190540de2fb1de0a84ef22c0bdc5b467cdaabadac77489a7e2f"
     },
     {
       "path": "SingBox/AppleUpdate/AppleUpdate.json",
@@ -86264,13 +86219,8 @@
     },
     {
       "path": "Stash/AppleTV/AppleTV.yaml",
-      "size": 721,
-      "sha256": "ed5eb213302c67ecdb6e54356155b4a57bc3d98888815de9f9c517f2d9673384"
-    },
-    {
-      "path": "Stash/AppleTvplus/AppleTvplus.yaml",
-      "size": 484,
-      "sha256": "de4bad4626e1267776cccd1c56ddad747de7eb6a0d6fa71c73b275e21ecdf36d"
+      "size": 767,
+      "sha256": "2c703b80445b21923d9f444fe2b5b0377c4db9580706d0c2c3d295828ccdc17e"
     },
     {
       "path": "Stash/AppleUpdate/AppleUpdate.yaml",
@@ -95684,13 +95634,8 @@
     },
     {
       "path": "Surge/AppleTV/AppleTV.list",
-      "size": 672,
-      "sha256": "d6835939de536055cc097fb0595edfc9cb74d166fb1c7d35056c943e626d27fe"
-    },
-    {
-      "path": "Surge/AppleTvplus/AppleTvplus.list",
-      "size": 443,
-      "sha256": "3b3197eab55bc0d70069008b16c09e3f6c634e6c997f8f539556d7343617cfcd"
+      "size": 714,
+      "sha256": "1e8605be148ef3d449d900fc9d05920faf21e4dc525859d12d99cff47f584cd0"
     },
     {
       "path": "Surge/AppleUpdate/AppleUpdate.list",
@@ -104899,8 +104844,8 @@
     },
     {
       "path": "index-A.md",
-      "size": 123211,
-      "sha256": "023d6dd3d2a0ef81bcf62cea09bfe39f10fd2a84345c981d719c4208be3cf64c"
+      "size": 122256,
+      "sha256": "c82a3aff0f85e38898e01f22433adc41083aa81b5e798d21e5c88bde4f964c36"
     },
     {
       "path": "index-B.md",
