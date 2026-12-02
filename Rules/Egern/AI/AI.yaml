@@ -3,87 +3,98 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN: 48
-# DOMAIN-KEYWORD: 7
-# DOMAIN-SUFFIX: 120
-# DOMAIN-WILDCARD: 3
-# IP-CIDR: 1
+# DOMAIN: 50
+# DOMAIN-KEYWORD: 2
+# DOMAIN-SUFFIX: 199
+# IP-ASN: 1
+# IP-CIDR: 3
 # IP-CIDR6: 1
-# TOTAL: 180
-# SOURCES: acl4ssr, ddgksf2013, fmz200, iab0x00
+# URL-REGEX: 1
+# TOTAL: 257
+# SOURCES: acl4ssr, dlc, fmz200, fork, handmade
 no_resolve: true
 domain_set:
   - ai.google.dev
-  - aistudio.google.com
+  - alkalicore-pa.clients6.google.com
+  - alkalimakersuite-pa.clients6.google.com
   - anthropic-com.ghost.io
+  - anthropic.auth0.com
   - anthropic.com.cdn.cloudflare.net
-  - api.groq.com
-  - api.msn.com
-  - api.statsig.com
+  - antigravity-pa.googleapis.com
+  - antigravity.googleapis.com
   - api.together.xyz
-  - apple-relay.apple.com
-  - apple-relay.fastly-edge.com
-  - assets.msn.com
+  - appsgenaiserver-pa.clients.google.com
+  - appsgenaiserver-pa.clients6.google.com
+  - appsgenaiserver-pa.googleapis.com
+  - ar-genai.graph.meta.com
   - browser-intake-datadoghq.com
-  - cdn.usefathom.com
-  - connect.facebook.net
-  - console.groq.com
+  - cloudaicompanion.googleapis.com
+  - cloudcode-pa.googleapis.com
   - copilot-proxy.githubusercontent.com
   - copilot-telemetry-service.githubusercontent.com
   - copilot-telemetry.githubusercontent.com
   - copilot-workspace.githubnext.com
   - copilotprodattachments.blob.core.windows.net
-  - gateway.bingviz.microsoft.net
-  - gateway.bingviz.microsoftapp.net
-  - gemini.gstatic.com
+  - daily-cloudcode-pa.googleapis.com
   - geminiweb-pa.clients.google.com
-  - gspe1-ssl.ls.apple.com
-  - guzzoni.apple.com
+  - geminiweb-pa.clients6.google.com
+  - genai-hatch-realtime.facebook.com
   - hatch.ecto1.ai
-  - in.appcenter.ms
-  - jules.google.com
-  - location.microsoft.com
+  - http-intake.logs.us5.datadoghq.com
+  - imagine.meta.com
+  - meta-ai-realtime.facebook.com
   - meta-ohttp-config-prod.fastly-edge.com
   - meta-ohttp-relay-prod.fastly-edge.com
   - node.hatch.one
-  - odc.officeapps.live.com
-  - openai.com.cdn.cloudflare.net
+  - notebooklm-pa.googleapis.com
+  - notebooklm.googleapis.com
+  - o1158394.ingest.us.sentry.io
+  - o33249.ingest.sentry.io
+  - o33249.ingest.us.sentry.io
+  - openai-api.arkoselabs.com
+  - openai.qualtrics.com
   - openaiassets.blob.core.windows.net
   - openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
   - openaicomproductionae4b.blob.core.windows.net
+  - ppl-ai-file-upload.s3.amazonaws.com
   - pplx-res.cloudinary.com
   - production-copilot-host-westus.webpubsub.azure.com
+  - production-openaicom-storage.azureedge.net
   - production.museai.com
-  - r.bing.com
-  - self.events.data.microsoft.com
   - servd-anthropic-website.b-cdn.net
-  - services.bingapis.com
-  - static.cloudflareinsights.com
   - sydney.bing.com
-  - www.bing.com
+  - webchannel-alkalimakersuite-pa.clients6.google.com
 domain_suffix_set:
+  - agentclientprotocol.com
   - ai.azure.com
   - ai.com
   - ai.studio
-  - algolia.net
-  - amazonaws.com
+  - aicode.googleapis.com
+  - aida.googleapis.com
+  - aisandbox-pa.googleapis.com
+  - aistudio.google.com
   - ant.dev
   - anthropic.com
   - anthropic.team
   - antigravity-unleash.goog
   - antigravity.google
   - antspace.dev
-  - api.microsoftapp.net
-  - apis.google.com
-  - arkoselabs.com
-  - atmeta.com
-  - auth0.com
-  - azureedge.net
+  - anythingllm.com
+  - api.statsig.com
+  - arena.ai
+  - artificialanalysis.ai
   - bard.google.com
-  - bing-shopping.microsoft-falcon.io
   - cerebras.ai
+  - challenges.cloudflare.com
   - chat.com
+  - chatbotclaude.com
   - chatgpt.com
+  - chatgpt.livekit.cloud
+  - chatgpt.site
+  - chutes.ai
+  - cici.com
+  - ciciai.com
+  - ciciaicdn.com
   - clau.de
   - claude.ai
   - claude.app
@@ -91,19 +102,36 @@ domain_suffix_set:
   - claude.dev
   - claude.new
   - claude.site
+  - claudeacademy.com
   - claudemcpclient.com
   - claudemcpcontent.com
   - claudepages.dev
+  - claudestudio.com
   - claudeusercontent.com
-  - clients4.google.com
-  - clients6.google.com
-  - cloudflare.com
+  - clawhub.ai
+  - client-api.arkoselabs.com
+  - cline.bot
+  - clipdrop.co
+  - codeium.com
+  - codeiumdata.com
+  - coderabbit.ai
+  - coderabbit.gallery.vsassets.io
+  - cohere.ai
+  - cohere.com
   - colab.google.com
   - colab.research.google.com
+  - comfy.org
+  - comfyci.org
+  - comfyregistry.org
+  - commandcode.ai
+  - context7.com
   - copilot-stg.com
   - copilot.cloud.microsoft
   - copilot.com
   - copilot.microsoft.com
+  - coze.com
+  - crewai.com
+  - crixet.com
   - cursor-cdn.com
   - cursor.com
   - cursor.sh
@@ -112,20 +140,33 @@ domain_suffix_set:
   - customer.prod.willow606.com
   - deepmind.com
   - deepmind.google
-  - developerprofiles.google.com
+  - deepwiki.com
+  - deepwiki.org
+  - devin.ai
+  - diabrowser.com
+  - diabrowser.engineering
   - dify.ai
-  - edgeservices.bing.com
-  - facebook.com
-  - fbcdn.net
-  - featuregates.org
+  - dola.com
+  - dreamgen.com
+  - duck.ai
+  - elevenlabs.com
+  - elevenlabs.io
+  - elevenlabsusercontent.com
+  - envato-static.com
+  - envato.com
+  - envatousercontent.com
+  - events.statsigapi.net
   - flow.google
+  - flow.google.com
+  - gateway.ai.cloudflare.com
+  - geller-pa.googleapis.com
   - gemini.google
   - gemini.google.com
+  - gemini.gstatic.com
   - gemma.ai
   - generativeai.google
+  - generativelanguage.googleapis.com
   - githubcopilot.com
-  - googleapis.com
-  - googleusercontent.com
   - grazie.ai
   - grazie.aws.intellij.net
   - grok.com
@@ -134,67 +175,105 @@ domain_suffix_set:
   - grokcli.io
   - grokipedia.com
   - grokusercontent.com
+  - groq.com
+  - h2o.ai
   - hf.co
   - hf.space
+  - host.livekit.cloud
   - huggingface.co
-  - identrust.com
-  - imgix.net
-  - intercom.io
-  - intercomcdn.com
+  - jasper.ai
   - jetbrains.ai
   - jules.google
+  - jules.google.com
+  - kimi.ai
+  - kiro.dev
   - labs.google
-  - launchdarkly.com
-  - livekit.cloud
+  - labs.google.com
+  - labstailwind.pa.googleapis.com
+  - langchain.com
+  - liveperson.net
   - llama.com
   - llamameta.net
+  - lmstudio.ai
+  - lovart.ai
+  - lpsnmedia.net
+  - magnific.com
   - makersuite.google.com
   - manus.im
   - manuscdn.com
+  - marscode.com
   - meta.ai
-  - meta.com
   - metaaiusercontent.com
   - metaaivm.com
   - midjourney.com
+  - minimax.io
   - mistral.ai
+  - moonshot.ai
+  - mozilla.ai
   - muse.ai
+  - notebook.google
+  - notebook.google.com
   - notebooklm.google
   - notebooklm.google.com
+  - notegpt.io
+  - nousresearch.com
+  - novelai.net
   - oaistatic.com
   - oaistatsig.com
   - oaiusercontent.com
+  - observeit.net
+  - ollama.com
   - opal.google
+  - opal.google.com
   - openai.com
+  - openai.com.cdn.cloudflare.net
   - openai.org
+  - openaiapi-site.azureedge.net
+  - openaicom.imgix.net
+  - openart.ai
+  - openclaw.ai
+  - opencode.ai
   - openrouter.ai
+  - openspec.dev
+  - oystermercury.top
   - perplexity.ai
   - perplexity.com
+  - plannotator.ai
   - poe.com
   - poecdn.net
   - pplx.ai
-  - segment.io
-  - sentry.io
-  - smoot.apple.com
+  - proactivebackend-pa.googleapis.com
+  - qoder.com
+  - robinfrontend-pa.googleapis.com
+  - sider.ai
   - sora.com
-  - statsigapi.net
+  - spicywriter.com
   - stitch.withgoogle.com
-  - stripe.com
-  - wp.com
+  - syntx.ai
+  - talkai.info
+  - tapnow.ai
+  - themeforest.net
+  - trae.ai
+  - tripo3d.ai
+  - turn.livekit.cloud
+  - typesafe.ai
+  - windsurf.build
+  - windsurf.com
   - x.ai
+  - youmind.ai
+  - youmind.com
+  - youmind.site
   - zed.dev
 domain_keyword_set:
-  - anthropic
   - antigravity
-  - claude
-  - museai
   - openai
-  - openaiapi
-  - openaicom
-domain_wildcard_set:
-  - "*mask*.apple-dns.net"
-  - "*mask*.icloud.com"
-  - "*siri*.apple.com"
 ip_cidr_set:
   - 160.79.104.0/21
+  - 24.199.123.28/32
+  - 64.23.132.171/32
 ip_cidr6_set:
   - "2607:6bc0::/32"
+asn_set:
+  - 20473
+url_regex_set:
+  - "^https?://chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com(?::\\d+)?(?:/|$)"

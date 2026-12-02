@@ -3,8 +3,28 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# HOST-SUFFIX: 2
-# TOTAL: 2
-# SOURCES: acl4ssr
+# HOST: 3
+# HOST-SUFFIX: 18
+# TOTAL: 21
+# SOURCES: dlc, fork
+HOST,http-intake.logs.us5.datadoghq.com,Claudeai
+HOST,o1158394.ingest.us.sentry.io,Claudeai
+HOST,servd-anthropic-website.b-cdn.net,Claudeai
+HOST-SUFFIX,ant.dev,Claudeai
 HOST-SUFFIX,anthropic.com,Claudeai
+HOST-SUFFIX,anthropic.team,Claudeai
+HOST-SUFFIX,antspace.dev,Claudeai
+HOST-SUFFIX,chatbotclaude.com,Claudeai
+HOST-SUFFIX,clau.de,Claudeai
 HOST-SUFFIX,claude.ai,Claudeai
+HOST-SUFFIX,claude.app,Claudeai
+HOST-SUFFIX,claude.com,Claudeai
+HOST-SUFFIX,claude.dev,Claudeai
+HOST-SUFFIX,claude.new,Claudeai
+HOST-SUFFIX,claude.site,Claudeai
+HOST-SUFFIX,claudeacademy.com,Claudeai
+HOST-SUFFIX,claudemcpclient.com,Claudeai
+HOST-SUFFIX,claudemcpcontent.com,Claudeai
+HOST-SUFFIX,claudepages.dev,Claudeai
+HOST-SUFFIX,claudestudio.com,Claudeai
+HOST-SUFFIX,claudeusercontent.com,Claudeai

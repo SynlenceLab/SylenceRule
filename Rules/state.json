@@ -1029,28 +1029,28 @@
     },
     {
       "path": "Clash/AI/AI.list",
-      "size": 5620,
-      "sha256": "36db892382748bd0f802da536718b77043cc3e44c42452c29f42b4bb907eb4cb"
+      "size": 8160,
+      "sha256": "fd1cc79a2ebdd5f9b7168edd3fd6cc58be18dc799f930fba2a2255ec3167b6f2"
     },
     {
       "path": "Clash/AI/AI.yaml",
-      "size": 6327,
-      "sha256": "52ca36ebbec64014be62d1a9fcdda89a697a9b89c5eeea70a4137029d02616d6"
+      "size": 9138,
+      "sha256": "7fc3eb6971474aa570f7d1031b545fcca1cb4567b93a302f3ac1464e1378495d"
     },
     {
       "path": "Clash/AI/AI_Domain.txt",
-      "size": 3209,
-      "sha256": "a40fab3ca69b7584dd581821458dbe30ffe251c0839ca1a7769614edb8e983b8"
+      "size": 4923,
+      "sha256": "0dad5da9a64a31ab12a4e26fe842bd2d9951990f895d6ee543170d6bda62dfc8"
     },
     {
       "path": "Clash/AI/AI_Domain.yaml",
-      "size": 4451,
-      "sha256": "4657187d205aabc7867e7c4ee7c0a12461c26ff122ab87148bedcf4384acbb1d"
+      "size": 6651,
+      "sha256": "a82c86674d2a7465dcffc1eabb749b79aaf6b4019c04663b442ee41c3718c189"
     },
     {
       "path": "Clash/AI/AI_No_Resolve.yaml",
-      "size": 6349,
-      "sha256": "b5050f3439d1515e079ecdd7380164cf24092104a68a5a98f07fcac598794a60"
+      "size": 9193,
+      "sha256": "9b31536fb1124393b8bf0882004d4d97d750f4d7fbfc4acebc8d74cbfbc2a93d"
     },
     {
       "path": "Clash/AL/AL.list",
@@ -5279,28 +5279,28 @@
     },
     {
       "path": "Clash/BardAI/BardAI.list",
-      "size": 639,
-      "sha256": "05a20c6b407bb60b6c405eb85d4d674f249b89ace2cc7d1fdc35196644a383f0"
+      "size": 1963,
+      "sha256": "1b44974413ae82ab71f23ade3d7713590cd932115722375490844be1d98a27a6"
     },
     {
       "path": "Clash/BardAI/BardAI.yaml",
-      "size": 700,
-      "sha256": "013313cc28521e505760e098da0c98ccdc21de4252ba52a89d1c8c4655c8e838"
+      "size": 2172,
+      "sha256": "97e3a891f8ad4c787574d1c50b5f0fa05715d98748499dec57cd20df8f293dd2"
     },
     {
       "path": "Clash/BardAI/BardAI_Domain.txt",
-      "size": 224,
-      "sha256": "f30d981f64da415a164bcf6a092e2c944b5f122858308f970cdf9148f17aff66"
+      "size": 1249,
+      "sha256": "7b6731b95bb95a2d4f2e0accb2fe9281eea8a421a1656c03e2be091735278144"
     },
     {
       "path": "Clash/BardAI/BardAI_Domain.yaml",
-      "size": 495,
-      "sha256": "a38eeee7b9398c0ecda62234e8f7d3552da188a1ec9b301efa0169f61fefacd9"
+      "size": 1752,
+      "sha256": "4e0158c074a9bb5f7d1da2da8148579e530c58887e15018d49207d5d816ea80e"
     },
     {
       "path": "Clash/BardAI/BardAI_No_Resolve.yaml",
-      "size": 700,
-      "sha256": "013313cc28521e505760e098da0c98ccdc21de4252ba52a89d1c8c4655c8e838"
+      "size": 2172,
+      "sha256": "97e3a891f8ad4c787574d1c50b5f0fa05715d98748499dec57cd20df8f293dd2"
     },
     {
       "path": "Clash/Barrons/Barrons.list",
@@ -12554,53 +12554,53 @@
     },
     {
       "path": "Clash/Claude/Claude.list",
-      "size": 278,
-      "sha256": "374f006d2b30a1f6ced2f3939730bc7d25174ba5ba9ba2f0c8e3edbb6f96d6dc"
+      "size": 826,
+      "sha256": "c53eb35adcdcc3801783fb73a9885b16e8631cf425a1bfdc1bb18211593b1fdc"
     },
     {
       "path": "Clash/Claude/Claude.yaml",
-      "size": 299,
-      "sha256": "00d4471d71631923afdfecaabd4e8c7d66ab4b3ed5cc9d17ef5765c4b0be056a"
+      "size": 919,
+      "sha256": "f8122833267307e248ef0336a3951ffb3e32da050a74ce53fe7e7c9473d38dd4"
     },
     {
       "path": "Clash/Claude/Claude_Domain.txt",
-      "size": 46,
-      "sha256": "54466ff818ebc6971b7d3b0206da4bfe595cf11ba354072d3067c7c689d3b786"
+      "size": 390,
+      "sha256": "81f3df5978e69cef1a6a68bf282c48f2a044b69589e82e160c2eb5b5cfc1ba67"
     },
     {
       "path": "Clash/Claude/Claude_Domain.yaml",
-      "size": 274,
-      "sha256": "1bdb835b3bb396d30ed1d3082f8906ddace613e005bda2b53ef0d5f570be36d5"
+      "size": 724,
+      "sha256": "6beae184cd7a2664baa241d9c39ef0d837ed139d04691475c35fbf2d22d3151d"
     },
     {
       "path": "Clash/Claude/Claude_No_Resolve.yaml",
-      "size": 299,
-      "sha256": "00d4471d71631923afdfecaabd4e8c7d66ab4b3ed5cc9d17ef5765c4b0be056a"
+      "size": 919,
+      "sha256": "f8122833267307e248ef0336a3951ffb3e32da050a74ce53fe7e7c9473d38dd4"
     },
     {
       "path": "Clash/Claudeai/Claudeai.list",
-      "size": 237,
-      "sha256": "1bcd501ddf6d247eb16d99deb7af04ff0c0977118cd524aef37142215087763a"
+      "size": 828,
+      "sha256": "fc5d7a32c1963ae2dd560f815767efa44fe4e8cd52d6cfab1d8a6302148d7053"
     },
     {
       "path": "Clash/Claudeai/Claudeai.yaml",
-      "size": 254,
-      "sha256": "e56cf8eb2e5e352629486132ce5b655721998da7787b74d06812c358ff99c693"
+      "size": 921,
+      "sha256": "38b5d489e5ec7fb367654cb5c61705b7274b65fd06023429754d0af79f9b133b"
     },
     {
       "path": "Clash/Claudeai/Claudeai_Domain.txt",
-      "size": 28,
-      "sha256": "19b016fb6d935fca8403ed5bfce18e3e5051b723c5ceb956ebca51c0ed8f1b7f"
+      "size": 390,
+      "sha256": "81f3df5978e69cef1a6a68bf282c48f2a044b69589e82e160c2eb5b5cfc1ba67"
     },
     {
       "path": "Clash/Claudeai/Claudeai_Domain.yaml",
-      "size": 234,
-      "sha256": "3c8ae78e4a62807b1e360741c2e0857ea5581d4b8137bf1f2a5be02b96cea4a4"
+      "size": 726,
+      "sha256": "2e0beae5b40d1072f1c43d91b6de54b08816ded757f8354fdf828d435a67598f"
     },
     {
       "path": "Clash/Claudeai/Claudeai_No_Resolve.yaml",
-      "size": 254,
-      "sha256": "e56cf8eb2e5e352629486132ce5b655721998da7787b74d06812c358ff99c693"
+      "size": 921,
+      "sha256": "38b5d489e5ec7fb367654cb5c61705b7274b65fd06023429754d0af79f9b133b"
     },
     {
       "path": "Clash/Clearasil/Clearasil.list",
@@ -13429,28 +13429,28 @@
     },
     {
       "path": "Clash/Copilot/Copilot.list",
-      "size": 2019,
-      "sha256": "e247acc098f7952e6f18980c3db3d5a530b30015af764d3cc3f865b253dc91d8"
+      "size": 2351,
+      "sha256": "c0b3bf7d3af5736fded0ea8f0ff3a0dd1d87e19306fbc74eccaa167cd018e332"
     },
     {
       "path": "Clash/Copilot/Copilot.yaml",
-      "size": 2188,
-      "sha256": "c4e1fcde39576a043d6b98af8197b99ff19e469cc7612bed49fbb363554a5c51"
+      "size": 2548,
+      "sha256": "80c581e1ff68c5b808e070918b56827a11e9f06b0b2198e63d175362b7c9b821"
     },
     {
       "path": "Clash/Copilot/Copilot_Domain.txt",
-      "size": 1005,
-      "sha256": "4b7b46ff1428d36cb3730fc4af22ca9a2b33c2306aecefcffb7181e986638d0f"
+      "size": 1278,
+      "sha256": "3647074714e46222a98345764434d002c20f15507e7162aec8f67c40242fccf5"
     },
     {
       "path": "Clash/Copilot/Copilot_Domain.yaml",
-      "size": 1658,
-      "sha256": "9305725193bdadaf68c9573f357501141a10854bbb10835739d2cdde48894ecc"
+      "size": 1978,
+      "sha256": "e9588479840d76d8d5b6de8f4fb3c2d2abdf6d4d5bb62c6c41d4d328c9261377"
     },
     {
       "path": "Clash/Copilot/Copilot_No_Resolve.yaml",
-      "size": 2232,
-      "sha256": "53c016c8567c4539e54164c5b63ceebf5ad99c3c587f30df9d8281a6256a97c0"
+      "size": 2592,
+      "sha256": "f8c11ef57b3f13befd02eab77eba3492df29e75ab0be6752c5a7f28d75b59909"
     },
     {
       "path": "Clash/Copymanga/Copymanga.list",
@@ -20279,28 +20279,28 @@
     },
     {
       "path": "Clash/Gemini/Gemini.list",
-      "size": 810,
-      "sha256": "f2fcbcb6448c97020abc7bb7cbfce816b7b0d663566524f5b49f54b08b620a8d"
+      "size": 2134,
+      "sha256": "44b5bc00206b4397e32dee2343e841f4d77ddc8f0bbd010c0097f1aae170f9d7"
     },
     {
       "path": "Clash/Gemini/Gemini.yaml",
-      "size": 871,
-      "sha256": "a6d9efeb1253dbb0dc6b7e3baeb3e8788b075d0a94c4bc2e2db27f71d4af6739"
+      "size": 2343,
+      "sha256": "a6c4dcd7538c0fe7a4c2fd554b4ccb3928778fe10d844699cfbb9653d654ddb8"
     },
     {
       "path": "Clash/Gemini/Gemini_Domain.txt",
-      "size": 224,
-      "sha256": "f30d981f64da415a164bcf6a092e2c944b5f122858308f970cdf9148f17aff66"
+      "size": 1249,
+      "sha256": "7b6731b95bb95a2d4f2e0accb2fe9281eea8a421a1656c03e2be091735278144"
     },
     {
       "path": "Clash/Gemini/Gemini_Domain.yaml",
-      "size": 666,
-      "sha256": "4e72fda27730564444f27e695b35eefd0163f775b169298e4bcced9b2864f338"
+      "size": 1923,
+      "sha256": "e471c7b879aba47012857e9f76b0392e42edf4931ec0d3fb2234039755fa4ddc"
     },
     {
       "path": "Clash/Gemini/Gemini_No_Resolve.yaml",
-      "size": 871,
-      "sha256": "a6d9efeb1253dbb0dc6b7e3baeb3e8788b075d0a94c4bc2e2db27f71d4af6739"
+      "size": 2343,
+      "sha256": "a6c4dcd7538c0fe7a4c2fd554b4ccb3928778fe10d844699cfbb9653d654ddb8"
     },
     {
       "path": "Clash/GenotekRu/GenotekRu.list",
@@ -53284,8 +53284,8 @@
     },
     {
       "path": "Egern/AI/AI.yaml",
-      "size": 4256,
-      "sha256": "063797b0993ea56c04b137bd618bbce53a04c981d6ba211f4a1e46dcdad85fa2"
+      "size": 6153,
+      "sha256": "a418544f469d875b07ca7dac103c8bd8063382f894c3efe92e1a5eb03b100be2"
     },
     {
       "path": "Egern/AL/AL.yaml",
@@ -54134,8 +54134,8 @@
     },
     {
       "path": "Egern/BardAI/BardAI.yaml",
-      "size": 578,
-      "sha256": "2fbc3013587049a73f6d8cf568e219fa50fe10e382db35424029f49bedf186e9"
+      "size": 1606,
+      "sha256": "ff3213404ac1c0f97f27cf5b542497379c74b59ca0d879e6403bdd95f8e34d84"
     },
     {
       "path": "Egern/Barrons/Barrons.yaml",
@@ -55589,13 +55589,13 @@
     },
     {
       "path": "Egern/Claude/Claude.yaml",
-      "size": 286,
-      "sha256": "d3791af713e396d8808cd71a9a2f37e8a22ea43ca3637327f71879b84f77b81b"
+      "size": 668,
+      "sha256": "ac34f5405d68959b3119ef7a5f5f2b8186e3212c1cae051ffeb9cf14c5a83194"
     },
     {
       "path": "Egern/Claudeai/Claudeai.yaml",
-      "size": 236,
-      "sha256": "4229195cfc1e8b89fc1669461077a8cf4874c2e7a84dad80b4781ed2dce659b4"
+      "size": 670,
+      "sha256": "9839a82a4a9348eda7ed8893be6c059f05ef27ebbdf9cb1ff79e8752515e234c"
     },
     {
       "path": "Egern/Clearasil/Clearasil.yaml",
@@ -55764,8 +55764,8 @@
     },
     {
       "path": "Egern/Copilot/Copilot.yaml",
-      "size": 1720,
-      "sha256": "37efcc6a24b700291628deffe7e86b23d31eb0ed5ca75f8837d71498574876b4"
+      "size": 2024,
+      "sha256": "39745216a8a85408908a7339ee80725fc1d1a5c14ba477692d84fdff5862aabd"
     },
     {
       "path": "Egern/Copymanga/Copymanga.yaml",
@@ -57134,8 +57134,8 @@
     },
     {
       "path": "Egern/Gemini/Gemini.yaml",
-      "size": 749,
-      "sha256": "73d0805d60a6ad78be6a5870ca99b67a66c60f9810052b0fc7a4a8bc81837958"
+      "size": 1777,
+      "sha256": "14b7cd05b1d189b17e67392bcb65bedfdd35b67f1d2e7885172ee17b2d4e45c8"
     },
     {
       "path": "Egern/GenotekRu/GenotekRu.yaml",
@@ -64104,13 +64104,13 @@
     },
     {
       "path": "Loon/AI/AI.list",
-      "size": 5620,
-      "sha256": "36db892382748bd0f802da536718b77043cc3e44c42452c29f42b4bb907eb4cb"
+      "size": 8267,
+      "sha256": "065a28f634069f62e765d6bcf420674e70c360581e323157d9281e2e84bd192c"
     },
     {
       "path": "Loon/AI/AI_Resolve.list",
-      "size": 5598,
-      "sha256": "8763aa3b8b4434498cbbc02f80b1aa569ba417d2dd49968f729812d48b0ce466"
+      "size": 8212,
+      "sha256": "f2af40b4b1da21363b461ed9b4d2c81cad73cbdc0de15704949f3922148d1d41"
     },
     {
       "path": "Loon/AL/AL.list",
@@ -65804,13 +65804,13 @@
     },
     {
       "path": "Loon/BardAI/BardAI.list",
-      "size": 639,
-      "sha256": "05a20c6b407bb60b6c405eb85d4d674f249b89ace2cc7d1fdc35196644a383f0"
+      "size": 1963,
+      "sha256": "1b44974413ae82ab71f23ade3d7713590cd932115722375490844be1d98a27a6"
     },
     {
       "path": "Loon/BardAI/BardAI_Resolve.list",
-      "size": 639,
-      "sha256": "05a20c6b407bb60b6c405eb85d4d674f249b89ace2cc7d1fdc35196644a383f0"
+      "size": 1963,
+      "sha256": "1b44974413ae82ab71f23ade3d7713590cd932115722375490844be1d98a27a6"
     },
     {
       "path": "Loon/Barrons/Barrons.list",
@@ -68714,23 +68714,23 @@
     },
     {
       "path": "Loon/Claude/Claude.list",
-      "size": 278,
-      "sha256": "374f006d2b30a1f6ced2f3939730bc7d25174ba5ba9ba2f0c8e3edbb6f96d6dc"
+      "size": 826,
+      "sha256": "c53eb35adcdcc3801783fb73a9885b16e8631cf425a1bfdc1bb18211593b1fdc"
     },
     {
       "path": "Loon/Claude/Claude_Resolve.list",
-      "size": 278,
-      "sha256": "374f006d2b30a1f6ced2f3939730bc7d25174ba5ba9ba2f0c8e3edbb6f96d6dc"
+      "size": 826,
+      "sha256": "c53eb35adcdcc3801783fb73a9885b16e8631cf425a1bfdc1bb18211593b1fdc"
     },
     {
       "path": "Loon/Claudeai/Claudeai.list",
-      "size": 237,
-      "sha256": "1bcd501ddf6d247eb16d99deb7af04ff0c0977118cd524aef37142215087763a"
+      "size": 828,
+      "sha256": "fc5d7a32c1963ae2dd560f815767efa44fe4e8cd52d6cfab1d8a6302148d7053"
     },
     {
       "path": "Loon/Claudeai/Claudeai_Resolve.list",
-      "size": 237,
-      "sha256": "1bcd501ddf6d247eb16d99deb7af04ff0c0977118cd524aef37142215087763a"
+      "size": 828,
+      "sha256": "fc5d7a32c1963ae2dd560f815767efa44fe4e8cd52d6cfab1d8a6302148d7053"
     },
     {
       "path": "Loon/Clearasil/Clearasil.list",
@@ -69064,13 +69064,13 @@
     },
     {
       "path": "Loon/Copilot/Copilot.list",
-      "size": 2019,
-      "sha256": "72376a9957006b103661728fdc0ae2eb5d4e50e4eb172e96fcae9dca8bbabcec"
+      "size": 2351,
+      "sha256": "cf5def7595aeaa5460f8d093c9bc6b657672e81755e47fa7b0ab58824a62e0fc"
     },
     {
       "path": "Loon/Copilot/Copilot_Resolve.list",
-      "size": 1975,
-      "sha256": "ee8a6506b1422f6f118aed0552fe88adc4fb61599fe9af38838e93bbad786b4a"
+      "size": 2307,
+      "sha256": "a5e2d73055e911d8c07e8cbee46e974dd6cc647601db1cc9bf26cb689c359e1a"
     },
     {
       "path": "Loon/Copymanga/Copymanga.list",
@@ -71804,13 +71804,13 @@
     },
     {
       "path": "Loon/Gemini/Gemini.list",
-      "size": 810,
-      "sha256": "f2fcbcb6448c97020abc7bb7cbfce816b7b0d663566524f5b49f54b08b620a8d"
+      "size": 2134,
+      "sha256": "44b5bc00206b4397e32dee2343e841f4d77ddc8f0bbd010c0097f1aae170f9d7"
     },
     {
       "path": "Loon/Gemini/Gemini_Resolve.list",
-      "size": 810,
-      "sha256": "f2fcbcb6448c97020abc7bb7cbfce816b7b0d663566524f5b49f54b08b620a8d"
+      "size": 2134,
+      "sha256": "44b5bc00206b4397e32dee2343e841f4d77ddc8f0bbd010c0097f1aae170f9d7"
     },
     {
       "path": "Loon/GenotekRu/GenotekRu.list",
@@ -85129,8 +85129,8 @@
     },
     {
       "path": "QuantumultX/AI/AI.list",
-      "size": 5774,
-      "sha256": "e8b08fb648c997e56ccd74a8505caff4bcc099868fec5cee689c561ec2a5b0e5"
+      "size": 8475,
+      "sha256": "b1ae46849581607b732a877423146c2dc3546b1a75720e3a318c23d63cfdd01c"
     },
     {
       "path": "QuantumultX/AL/AL.list",
@@ -85979,8 +85979,8 @@
     },
     {
       "path": "QuantumultX/BardAI/BardAI.list",
-      "size": 698,
-      "sha256": "c34f7e49bdff6c7464d35a1aa6504c191029b14afb75807ab5350b0a2c5b1c72"
+      "size": 2209,
+      "sha256": "5a92bcba9d8b8d2e92c97ce7906c3a4538d76f17ab7cd80f2932d2ab1532fed9"
     },
     {
       "path": "QuantumultX/Barrons/Barrons.list",
@@ -87434,13 +87434,13 @@
     },
     {
       "path": "QuantumultX/Claude/Claude.list",
-      "size": 289,
-      "sha256": "53a9fcf6da4675d6f4ac00aee2fa96ddc76ff7a8eea9e8c31e2438b65660410f"
+      "size": 927,
+      "sha256": "00339b3a6bec88d10398f4e3810d26a6029778085696c481c86aabdf3c9a3b8f"
     },
     {
       "path": "QuantumultX/Claudeai/Claudeai.list",
-      "size": 249,
-      "sha256": "52998e7910209593e295803dc06c65d68ca408ec5db39e997caf89fe96d34eb2"
+      "size": 971,
+      "sha256": "a93748eb7da0a9b00b4ec621bda1b8732e6e9a22e3f06f49f75b4434373a48dd"
     },
     {
       "path": "QuantumultX/Clearasil/Clearasil.list",
@@ -87609,8 +87609,8 @@
     },
     {
       "path": "QuantumultX/Copilot/Copilot.list",
-      "size": 2283,
-      "sha256": "a2978530a0cc01dc9ae96cc4aff564632ec27f0dd62625cda9798d0ae1868281"
+      "size": 2657,
+      "sha256": "9b36f5904fcf1bfe4c6ecb3190d32cc7c0ca4ab164cea778e1ef9a843910e9b1"
     },
     {
       "path": "QuantumultX/Copymanga/Copymanga.list",
@@ -88979,8 +88979,8 @@
     },
     {
       "path": "QuantumultX/Gemini/Gemini.list",
-      "size": 869,
-      "sha256": "570d597e96a8e13b93c55c018d74250f5b4671acdb79d202237b4a5a0134a99a"
+      "size": 2380,
+      "sha256": "d18ccb4fc6f9109403cf186b15c603789bf6c5af3954ee228c90954e5170fa92"
     },
     {
       "path": "QuantumultX/GenotekRu/GenotekRu.list",
@@ -95954,13 +95954,13 @@
     },
     {
       "path": "Shadowrocket/AI/AI.list",
-      "size": 5605,
-      "sha256": "9be634ca5d63ccaaab0b5706f8403598b2d37d4b9ad4070f9681abb4a8095649"
+      "size": 8252,
+      "sha256": "4a85fb53526512e511517787b5460bed9027c5d3f5c7c32ce2e2efed7e34a2f0"
     },
     {
       "path": "Shadowrocket/AI/AI_Resolve.list",
-      "size": 5583,
-      "sha256": "8e47ab10e81b74537613bea63db237ba02c5d50b5794444d7dd699487fdea021"
+      "size": 8197,
+      "sha256": "56622cf831f994c15163ed6b93fe0d47e3557c78f8c5e6c9e41a473c96c54556"
     },
     {
       "path": "Shadowrocket/AL/AL.list",
@@ -97654,13 +97654,13 @@
     },
     {
       "path": "Shadowrocket/BardAI/BardAI.list",
-      "size": 639,
-      "sha256": "05a20c6b407bb60b6c405eb85d4d674f249b89ace2cc7d1fdc35196644a383f0"
+      "size": 1963,
+      "sha256": "1b44974413ae82ab71f23ade3d7713590cd932115722375490844be1d98a27a6"
     },
     {
       "path": "Shadowrocket/BardAI/BardAI_Resolve.list",
-      "size": 639,
-      "sha256": "05a20c6b407bb60b6c405eb85d4d674f249b89ace2cc7d1fdc35196644a383f0"
+      "size": 1963,
+      "sha256": "1b44974413ae82ab71f23ade3d7713590cd932115722375490844be1d98a27a6"
     },
     {
       "path": "Shadowrocket/Barrons/Barrons.list",
@@ -100564,23 +100564,23 @@
     },
     {
       "path": "Shadowrocket/Claude/Claude.list",
-      "size": 278,
-      "sha256": "374f006d2b30a1f6ced2f3939730bc7d25174ba5ba9ba2f0c8e3edbb6f96d6dc"
+      "size": 826,
+      "sha256": "c53eb35adcdcc3801783fb73a9885b16e8631cf425a1bfdc1bb18211593b1fdc"
     },
     {
       "path": "Shadowrocket/Claude/Claude_Resolve.list",
-      "size": 278,
-      "sha256": "374f006d2b30a1f6ced2f3939730bc7d25174ba5ba9ba2f0c8e3edbb6f96d6dc"
+      "size": 826,
+      "sha256": "c53eb35adcdcc3801783fb73a9885b16e8631cf425a1bfdc1bb18211593b1fdc"
     },
     {
       "path": "Shadowrocket/Claudeai/Claudeai.list",
-      "size": 237,
-      "sha256": "1bcd501ddf6d247eb16d99deb7af04ff0c0977118cd524aef37142215087763a"
+      "size": 828,
+      "sha256": "fc5d7a32c1963ae2dd560f815767efa44fe4e8cd52d6cfab1d8a6302148d7053"
     },
     {
       "path": "Shadowrocket/Claudeai/Claudeai_Resolve.list",
-      "size": 237,
-      "sha256": "1bcd501ddf6d247eb16d99deb7af04ff0c0977118cd524aef37142215087763a"
+      "size": 828,
+      "sha256": "fc5d7a32c1963ae2dd560f815767efa44fe4e8cd52d6cfab1d8a6302148d7053"
     },
     {
       "path": "Shadowrocket/Clearasil/Clearasil.list",
@@ -100914,13 +100914,13 @@
     },
     {
       "path": "Shadowrocket/Copilot/Copilot.list",
-      "size": 2019,
-      "sha256": "e247acc098f7952e6f18980c3db3d5a530b30015af764d3cc3f865b253dc91d8"
+      "size": 2351,
+      "sha256": "c0b3bf7d3af5736fded0ea8f0ff3a0dd1d87e19306fbc74eccaa167cd018e332"
     },
     {
       "path": "Shadowrocket/Copilot/Copilot_Resolve.list",
-      "size": 1975,
-      "sha256": "5a121e195b8c52989de5d3331a32ee96c4c82bb170b79839fd640d2d5ae6ea56"
+      "size": 2307,
+      "sha256": "a88665f94d66d0f81a12ea07c00ce0f0fcaf7c9e889ee13c22cb5a1e9a0e9d0f"
     },
     {
       "path": "Shadowrocket/Copymanga/Copymanga.list",
@@ -103654,13 +103654,13 @@
     },
     {
       "path": "Shadowrocket/Gemini/Gemini.list",
-      "size": 810,
-      "sha256": "f2fcbcb6448c97020abc7bb7cbfce816b7b0d663566524f5b49f54b08b620a8d"
+      "size": 2134,
+      "sha256": "44b5bc00206b4397e32dee2343e841f4d77ddc8f0bbd010c0097f1aae170f9d7"
     },
     {
       "path": "Shadowrocket/Gemini/Gemini_Resolve.list",
-      "size": 810,
-      "sha256": "f2fcbcb6448c97020abc7bb7cbfce816b7b0d663566524f5b49f54b08b620a8d"
+      "size": 2134,
+      "sha256": "44b5bc00206b4397e32dee2343e841f4d77ddc8f0bbd010c0097f1aae170f9d7"
     },
     {
       "path": "Shadowrocket/GenotekRu/GenotekRu.list",
@@ -116979,8 +116979,8 @@
     },
     {
       "path": "SingBox/AI/AI.json",
-      "size": 5178,
-      "sha256": "9190efa9e9cf1608cb9e1594cbab3d8ba7ce52faa8ca13f21092b97c5f60db4b"
+      "size": 7582,
+      "sha256": "ddeb80fd7947b42b682a41ef37b8a1965206f79dd442d7d4333490c34496ae64"
     },
     {
       "path": "SingBox/AL/AL.json",
@@ -117829,8 +117829,8 @@
     },
     {
       "path": "SingBox/BardAI/BardAI.json",
-      "size": 537,
-      "sha256": "b77beaa30c9f9280587a7e4cf87b966e0324d69b3a06e0f52edb8824eb05883b"
+      "size": 1838,
+      "sha256": "361b12719cfdb9edc300ad009c37aad90ae764694215bce19113a85c26ad1694"
     },
     {
       "path": "SingBox/Barrons/Barrons.json",
@@ -119284,13 +119284,13 @@
     },
     {
       "path": "SingBox/Claude/Claude.json",
-      "size": 182,
-      "sha256": "46a4dac8f5c277fbb2137d740e69da5c18a1e092262493fc0a4587e4b6d40a5e"
+      "size": 692,
+      "sha256": "c5e69462a2e6fb6ec7254010086901ae1ba14431e927395b6350863ca11b9ab3"
     },
     {
       "path": "SingBox/Claudeai/Claudeai.json",
-      "size": 127,
-      "sha256": "fd3a6d8b06285246aabbc508a823bf0e2f726a8082f8debfe4ff00da456aba79"
+      "size": 692,
+      "sha256": "c5e69462a2e6fb6ec7254010086901ae1ba14431e927395b6350863ca11b9ab3"
     },
     {
       "path": "SingBox/Clearasil/Clearasil.json",
@@ -119459,8 +119459,8 @@
     },
     {
       "path": "SingBox/Copilot/Copilot.json",
-      "size": 1708,
-      "sha256": "c80fccc6fd9d9acad6fa15433b9d1d2038914ee657cede917f95182ab53939ad"
+      "size": 2056,
+      "sha256": "991dfc34a31544d1da21c22bc2511249281551800ea03dc5b4c3ffefec6c1dc1"
     },
     {
       "path": "SingBox/Copymanga/Copymanga.json",
@@ -120829,8 +120829,8 @@
     },
     {
       "path": "SingBox/Gemini/Gemini.json",
-      "size": 537,
-      "sha256": "b77beaa30c9f9280587a7e4cf87b966e0324d69b3a06e0f52edb8824eb05883b"
+      "size": 1838,
+      "sha256": "361b12719cfdb9edc300ad009c37aad90ae764694215bce19113a85c26ad1694"
     },
     {
       "path": "SingBox/GenotekRu/GenotekRu.json",
@@ -127594,8 +127594,8 @@
     },
     {
       "path": "Stash/AI/AI.yaml",
-      "size": 6327,
-      "sha256": "52ca36ebbec64014be62d1a9fcdda89a697a9b89c5eeea70a4137029d02616d6"
+      "size": 9138,
+      "sha256": "7fc3eb6971474aa570f7d1031b545fcca1cb4567b93a302f3ac1464e1378495d"
     },
     {
       "path": "Stash/AL/AL.yaml",
@@ -128444,8 +128444,8 @@
     },
     {
       "path": "Stash/BardAI/BardAI.yaml",
-      "size": 700,
-      "sha256": "013313cc28521e505760e098da0c98ccdc21de4252ba52a89d1c8c4655c8e838"
+      "size": 2172,
+      "sha256": "97e3a891f8ad4c787574d1c50b5f0fa05715d98748499dec57cd20df8f293dd2"
     },
     {
       "path": "Stash/Barrons/Barrons.yaml",
@@ -129899,13 +129899,13 @@
     },
     {
       "path": "Stash/Claude/Claude.yaml",
-      "size": 299,
-      "sha256": "00d4471d71631923afdfecaabd4e8c7d66ab4b3ed5cc9d17ef5765c4b0be056a"
+      "size": 919,
+      "sha256": "f8122833267307e248ef0336a3951ffb3e32da050a74ce53fe7e7c9473d38dd4"
     },
     {
       "path": "Stash/Claudeai/Claudeai.yaml",
-      "size": 254,
-      "sha256": "e56cf8eb2e5e352629486132ce5b655721998da7787b74d06812c358ff99c693"
+      "size": 921,
+      "sha256": "38b5d489e5ec7fb367654cb5c61705b7274b65fd06023429754d0af79f9b133b"
     },
     {
       "path": "Stash/Clearasil/Clearasil.yaml",
@@ -130074,8 +130074,8 @@
     },
     {
       "path": "Stash/Copilot/Copilot.yaml",
-      "size": 2188,
-      "sha256": "c4e1fcde39576a043d6b98af8197b99ff19e469cc7612bed49fbb363554a5c51"
+      "size": 2548,
+      "sha256": "80c581e1ff68c5b808e070918b56827a11e9f06b0b2198e63d175362b7c9b821"
     },
     {
       "path": "Stash/Copymanga/Copymanga.yaml",
@@ -131444,8 +131444,8 @@
     },
     {
       "path": "Stash/Gemini/Gemini.yaml",
-      "size": 871,
-      "sha256": "a6d9efeb1253dbb0dc6b7e3baeb3e8788b075d0a94c4bc2e2db27f71d4af6739"
+      "size": 2343,
+      "sha256": "a6c4dcd7538c0fe7a4c2fd554b4ccb3928778fe10d844699cfbb9653d654ddb8"
     },
     {
       "path": "Stash/GenotekRu/GenotekRu.yaml",
@@ -138414,13 +138414,13 @@
     },
     {
       "path": "Surge/AI/AI.list",
-      "size": 5620,
-      "sha256": "36db892382748bd0f802da536718b77043cc3e44c42452c29f42b4bb907eb4cb"
+      "size": 8267,
+      "sha256": "ad8e9c35e4ef1b83a7e92bc21f257df038ef67658a669070295b5b44800232ae"
     },
     {
       "path": "Surge/AI/AI_Resolve.list",
-      "size": 5598,
-      "sha256": "8763aa3b8b4434498cbbc02f80b1aa569ba417d2dd49968f729812d48b0ce466"
+      "size": 8212,
+      "sha256": "5d1b425f51132a425885dd28b509dc386f5c2bf8cf7af85cd15a3b46d53369b4"
     },
     {
       "path": "Surge/AL/AL.list",
@@ -140114,13 +140114,13 @@
     },
     {
       "path": "Surge/BardAI/BardAI.list",
-      "size": 639,
-      "sha256": "05a20c6b407bb60b6c405eb85d4d674f249b89ace2cc7d1fdc35196644a383f0"
+      "size": 1963,
+      "sha256": "1b44974413ae82ab71f23ade3d7713590cd932115722375490844be1d98a27a6"
     },
     {
       "path": "Surge/BardAI/BardAI_Resolve.list",
-      "size": 639,
-      "sha256": "05a20c6b407bb60b6c405eb85d4d674f249b89ace2cc7d1fdc35196644a383f0"
+      "size": 1963,
+      "sha256": "1b44974413ae82ab71f23ade3d7713590cd932115722375490844be1d98a27a6"
     },
     {
       "path": "Surge/Barrons/Barrons.list",
@@ -143024,23 +143024,23 @@
     },
     {
       "path": "Surge/Claude/Claude.list",
-      "size": 278,
-      "sha256": "374f006d2b30a1f6ced2f3939730bc7d25174ba5ba9ba2f0c8e3edbb6f96d6dc"
+      "size": 826,
+      "sha256": "c53eb35adcdcc3801783fb73a9885b16e8631cf425a1bfdc1bb18211593b1fdc"
     },
     {
       "path": "Surge/Claude/Claude_Resolve.list",
-      "size": 278,
-      "sha256": "374f006d2b30a1f6ced2f3939730bc7d25174ba5ba9ba2f0c8e3edbb6f96d6dc"
+      "size": 826,
+      "sha256": "c53eb35adcdcc3801783fb73a9885b16e8631cf425a1bfdc1bb18211593b1fdc"
     },
     {
       "path": "Surge/Claudeai/Claudeai.list",
-      "size": 237,
-      "sha256": "1bcd501ddf6d247eb16d99deb7af04ff0c0977118cd524aef37142215087763a"
+      "size": 828,
+      "sha256": "fc5d7a32c1963ae2dd560f815767efa44fe4e8cd52d6cfab1d8a6302148d7053"
     },
     {
       "path": "Surge/Claudeai/Claudeai_Resolve.list",
-      "size": 237,
-      "sha256": "1bcd501ddf6d247eb16d99deb7af04ff0c0977118cd524aef37142215087763a"
+      "size": 828,
+      "sha256": "fc5d7a32c1963ae2dd560f815767efa44fe4e8cd52d6cfab1d8a6302148d7053"
     },
     {
       "path": "Surge/Clearasil/Clearasil.list",
@@ -143374,13 +143374,13 @@
     },
     {
       "path": "Surge/Copilot/Copilot.list",
-      "size": 2024,
-      "sha256": "7edcc310fbdd83f752bdfd27a59f1f1c03dda9cd989769e147bafcd2ead758e9"
+      "size": 2356,
+      "sha256": "0ed504fc23ea048c6d08a9fb8dad143b4e339101d499c878283604dcd2bf6533"
     },
     {
       "path": "Surge/Copilot/Copilot_Resolve.list",
-      "size": 1980,
-      "sha256": "aa5e2336b78699e445895d827f9815ee82938e104750bb7412fd0dcd36df3057"
+      "size": 2312,
+      "sha256": "e314c2529d640293419db32fdf6a938f8075d6aeb67375e97b75b8deac666b59"
     },
     {
       "path": "Surge/Copymanga/Copymanga.list",
@@ -146114,13 +146114,13 @@
     },
     {
       "path": "Surge/Gemini/Gemini.list",
-      "size": 810,
-      "sha256": "f2fcbcb6448c97020abc7bb7cbfce816b7b0d663566524f5b49f54b08b620a8d"
+      "size": 2134,
+      "sha256": "44b5bc00206b4397e32dee2343e841f4d77ddc8f0bbd010c0097f1aae170f9d7"
     },
     {
       "path": "Surge/Gemini/Gemini_Resolve.list",
-      "size": 810,
-      "sha256": "f2fcbcb6448c97020abc7bb7cbfce816b7b0d663566524f5b49f54b08b620a8d"
+      "size": 2134,
+      "sha256": "44b5bc00206b4397e32dee2343e841f4d77ddc8f0bbd010c0097f1aae170f9d7"
     },
     {
       "path": "Surge/GenotekRu/GenotekRu.list",

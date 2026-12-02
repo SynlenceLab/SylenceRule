@@ -3,14 +3,14 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/35/f0/cc/35f0cc51-ca9c-f54d-2653-b44a8359fd38/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-02
-# UPSTREAM: 2026-10-27
-# DOMAIN: 20
+# UPSTREAM: 2026-12-02
+# DOMAIN: 26
 # DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 26
+# DOMAIN-SUFFIX: 27
 # IP-ASN: 2
 # IP-CIDR: 2
-# TOTAL: 51
-# SOURCES: fork
+# TOTAL: 58
+# SOURCES: dlc, fork
 no_resolve: true
 domain_set:
   - api.msn.com
@@ -18,7 +18,12 @@ domain_set:
   - assets.msn.com
   - browser-intake-datadoghq.com
   - chat.openai.com.cdn.cloudflare.net
+  - copilot-proxy.githubusercontent.com
+  - copilot-telemetry-service.githubusercontent.com
+  - copilot-telemetry.githubusercontent.com
+  - copilot-workspace.githubnext.com
   - copilot.microsoft.com
+  - copilotprodattachments.blob.core.windows.net
   - gateway.bingviz.microsoft.net
   - gateway.bingviz.microsoftapp.net
   - in.appcenter.ms
@@ -26,6 +31,7 @@ domain_set:
   - odc.officeapps.live.com
   - openai-api.arkoselabs.com
   - openaicomproductionae4b.blob.core.windows.net
+  - production-copilot-host-westus.webpubsub.azure.com
   - production-openaicom-storage.azureedge.net
   - r.bing.com
   - self.events.data.microsoft.com
@@ -45,6 +51,7 @@ domain_suffix_set:
   - edgeservices.bing.com
   - events.statsigapi.net
   - featuregates.org
+  - githubcopilot.com
   - host.livekit.cloud
   - identrust.com
   - intercom.io

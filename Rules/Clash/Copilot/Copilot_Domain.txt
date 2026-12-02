@@ -9,6 +9,7 @@
 +.edgeservices.bing.com
 +.events.statsigapi.net
 +.featuregates.org
++.githubcopilot.com
 +.host.livekit.cloud
 +.identrust.com
 +.intercom.io
@@ -29,7 +30,12 @@ api.statsig.com
 assets.msn.com
 browser-intake-datadoghq.com
 chat.openai.com.cdn.cloudflare.net
+copilot-proxy.githubusercontent.com
+copilot-telemetry-service.githubusercontent.com
+copilot-telemetry.githubusercontent.com
+copilot-workspace.githubnext.com
 copilot.microsoft.com
+copilotprodattachments.blob.core.windows.net
 gateway.bingviz.microsoft.net
 gateway.bingviz.microsoftapp.net
 in.appcenter.ms
@@ -37,6 +43,7 @@ location.microsoft.com
 odc.officeapps.live.com
 openai-api.arkoselabs.com
 openaicomproductionae4b.blob.core.windows.net
+production-copilot-host-westus.webpubsub.azure.com
 production-openaicom-storage.azureedge.net
 r.bing.com
 self.events.data.microsoft.com

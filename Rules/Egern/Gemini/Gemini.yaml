@@ -4,24 +4,59 @@
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/80/0e/5b800ea1-ebf7-1965-b447-2f5657f14dc0/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg
 # UPDATED: 2026-12-02
 # UPSTREAM: 2026-12-02
-# DOMAIN: 3
-# DOMAIN-KEYWORD: 3
-# DOMAIN-SUFFIX: 7
-# TOTAL: 13
-# SOURCES: acl4ssr, fork
+# DOMAIN: 16
+# DOMAIN-SUFFIX: 34
+# TOTAL: 50
+# SOURCES: dlc
 domain_set:
   - ai.google.dev
+  - alkalicore-pa.clients6.google.com
   - alkalimakersuite-pa.clients6.google.com
-  - makersuite.google.com
+  - antigravity-pa.googleapis.com
+  - antigravity.googleapis.com
+  - appsgenaiserver-pa.clients.google.com
+  - appsgenaiserver-pa.clients6.google.com
+  - appsgenaiserver-pa.googleapis.com
+  - cloudaicompanion.googleapis.com
+  - cloudcode-pa.googleapis.com
+  - daily-cloudcode-pa.googleapis.com
+  - geminiweb-pa.clients.google.com
+  - geminiweb-pa.clients6.google.com
+  - notebooklm-pa.googleapis.com
+  - notebooklm.googleapis.com
+  - webchannel-alkalimakersuite-pa.clients6.google.com
 domain_suffix_set:
-  - apis.google.com
+  - ai.studio
+  - aicode.googleapis.com
+  - aida.googleapis.com
+  - aisandbox-pa.googleapis.com
+  - aistudio.google.com
+  - antigravity-unleash.goog
+  - antigravity.google
   - bard.google.com
   - deepmind.com
   - deepmind.google
+  - flow.google
+  - flow.google.com
+  - geller-pa.googleapis.com
+  - gemini.google
   - gemini.google.com
+  - gemini.gstatic.com
+  - gemma.ai
   - generativeai.google
+  - generativelanguage.googleapis.com
+  - jules.google
+  - jules.google.com
+  - labs.google
+  - labs.google.com
+  - labstailwind.pa.googleapis.com
+  - makersuite.google.com
+  - notebook.google
+  - notebook.google.com
+  - notebooklm.google
+  - notebooklm.google.com
+  - opal.google
+  - opal.google.com
   - proactivebackend-pa.googleapis.com
-domain_keyword_set:
-  - colab
-  - developerprofiles
-  - generativelanguage
+  - robinfrontend-pa.googleapis.com
+  - stitch.withgoogle.com
