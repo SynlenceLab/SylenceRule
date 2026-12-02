@@ -41,15 +41,20 @@ Conventions verified against blackmatrix7's files (2026-12-01):
 - Default .list files carry `,no-resolve` on IP-CIDR/IP-CIDR6/IP-ASN lines;
   the `_Resolve` variant omits it. Clash is the opposite: the default
   `.yaml` omits no-resolve and `_No_Resolve.yaml` adds it.
+  QuantumultX is the exception: its IP lines carry no `,no-resolve`
+  (the fork's own format, `IP-CIDR,ip,policy` with three fields; QX
+  takes no-resolve only as an optional fourth field, which this repo
+  does not emit).
   The `_Resolve` / `_No_Resolve` variants are only emitted for services
   that actually have IP rules (2026-12-02 decision: no indiscriminate
   generation); for a domain-only service the variant would be byte-identical
   to the default file.
 - .list files write IPv6 CIDRs as `IP-CIDR` (no IP-CIDR6 type);
   Surge/Loon/Clash/QX split IP-CIDR and IP-CIDR6.
-- Surge merges multiple IP-ASN into one trailing
+- Surge merges 2-15 IP-ASN into one trailing
   `OR,((IP-ASN,1,no-resolve),(IP-ASN,2,no-resolve),...)` line (replacing
-  the individual IP-ASN lines instead of duplicating them).
+  the individual IP-ASN lines instead of duplicating them); a larger
+  set stays as individual lines.
 - PROCESS-NAME appears only in Surge, Clash, Stash and SingBox output.
 - Header counts are alphabetical by type name; TOTAL counts the rule
   lines of the service (not the header).
@@ -283,6 +288,7 @@ SERVICE_AUGMENTS = {
         "Manus",
         "Poe",
         "Groq",
+        "Civitai",
     ],
     "Copilot": ["GitHubCopilot"],
     "iQIYIIntl": ["Iqiyihmt"],
@@ -703,6 +709,13 @@ SERVICE_ALIASES = {
     "br": "Brazil",
     "au": "Australia",
     "ca": "Canada",
+    # Canonical renames for merged services (keys are lowercased names).
+    "youku&tudou": "Youku",
+    "youkutudou": "Youku",
+    "appletvplus": "AppleTV",
+    "disneyplus": "Disney",
+    "x": "Twitter",
+    "proxygfwlist": "ProxyGFWlist",
 }
 
 # Two-letter country suffixes used to detect sub-services
@@ -730,6 +743,7 @@ REFINE_FILENAME_MAP = {
     "cdn": "CDN",
     "download": "Download",
     "speedtest": "Speedtest",
+    "proxygfwlist": "ProxyGFWlist",
 }
 
 # GeoIP country-code files become their own services (uppercase code),
@@ -887,7 +901,7 @@ def normalize_service(name):
         return SERVICE_ALIASES[key]
     # Strip a leading dot (DOMAIN-SET style) and any extension.
     key = key.lstrip(".")
-    parts = re.split(r"[-_\s]+", key)
+    parts = re.split(r"[-_\s&]+", key)
     out = "".join(
         WORD_FIXES.get(p, p[:1].upper() + p[1:]) for p in parts if p)
     return out or None
@@ -940,7 +954,7 @@ QX_TYPE_MAP = {
 # `,no-resolve` and any trailing `,PolicyName` (or `,Policy,no-resolve`).
 _SINGLE_FIELD_TYPES = frozenset({
     "DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD",
-    "IP-CIDR", "IP-CIDR6", "IP-ASN",
+    "IP-CIDR", "IP-CIDR6", "IP-ASN", "PROCESS-NAME",
 })
 
 # A QuantumultX trailing policy name (for URL-REGEX / USER-AGENT lines
@@ -953,10 +967,10 @@ _POLICY_RE = re.compile(
 
 def _split_list_line(line):
     """Split a `TYPE,value[,...]` line. Returns (type, value).
-    For single-field types (domains, CIDRs, ASN), takes only the field
-    between the first and second comma so `,no-resolve` and any trailing
-    policy name are stripped cleanly. For URL-REGEX / USER-AGENT /
-    PROCESS-NAME, preserves everything after the first comma."""
+    For single-field types (domains, CIDRs, ASN, PROCESS-NAME), takes
+    only the field between the first and second comma so `,no-resolve`
+    and any trailing policy name are stripped cleanly. For URL-REGEX /
+    USER-AGENT, preserves everything after the first comma."""
     if "," not in line:
         return None, None
     rtype, value = line.split(",", 1)
@@ -995,7 +1009,12 @@ def parse_list_text(text, source, stats):
             continue
         rtype, value = _split_list_line(line)
         if rtype is None:
-            # A bare domain line (DOMAIN-SET style) is a suffix.
+            # A bare domain line (DOMAIN-SET style) is a suffix, but
+            # only if it looks like a domain (contains a dot); a bare
+            # word without a dot is a stray label, not a rule.
+            if "." not in line:
+                stats["skipped"] += 1
+                continue
             rule = make_rule("DOMAIN-SUFFIX", line)
             if rule:
                 rules.add(rule)
@@ -1033,6 +1052,13 @@ def parse_qx_text(text, source, stats):
         line = raw.strip()
         if not line or line.startswith("#") or line.startswith("//"):
             continue
+        # Strip a trailing inline comment (" # ..."). A bare "#" inside
+        # a URL-REGEX pattern is preserved (only " #" starts a comment).
+        if " #" in line:
+            line = line.split(" #", 1)[0].rstrip()
+            if not line:
+                stats["skipped"] += 1
+                continue
         parts = [p.strip() for p in line.split(",")]
         if len(parts) < 2:
             stats["skipped"] += 1
@@ -1048,6 +1074,15 @@ def parse_qx_text(text, source, stats):
             value = ",".join(parts[1:-1])
         else:
             value = ",".join(parts[1:])
+        if rtype == "URL-REGEX":
+            # Pre-validate the pattern: an invalid regex is dropped
+            # instead of being emitted verbatim into every platform.
+            try:
+                re.compile(value)
+            except re.error:
+                stats["skipped"] += 1
+                stats["skipped_regex"] += 1
+                continue
         rule = make_rule(rtype, value)
         if rule:
             rules.add(rule)
@@ -1581,22 +1616,11 @@ def _yaml_quote(value):
 
 
 def _normalize_clash_rules(rules, supported):
-    """Filter rules for Clash/Stash and convert pure `*.domain` wildcards
-    into DOMAIN-SUFFIX before header counting and emission. Wildcards
-    with inner/trailing `*` or `?` stay DOMAIN-WILDCARD (supported by
-    Mihomo and Stash) rather than becoming invalid DOMAIN-SUFFIX entries."""
-    out = set()
-    for r in rules:
-        if r.rtype not in supported:
-            continue
-        if (r.rtype == "DOMAIN-WILDCARD"
-                and r.value.startswith("*.")
-                and "*" not in r.value[2:]
-                and "?" not in r.value[2:]):
-            out.add(Rule("DOMAIN-SUFFIX", r.value[2:]))
-        else:
-            out.add(r)
-    return out
+    """Filter rules for Clash/Stash. DOMAIN-WILDCARD entries (including
+    pure `*.domain`) are kept as-is: Mihomo and Stash both support
+    DOMAIN-WILDCARD, and converting `*.domain` to DOMAIN-SUFFIX would
+    widen the match to the bare domain as well."""
+    return {r for r in rules if r.rtype in supported}
 
 
 def _header_counts(rules, platform):
@@ -1604,9 +1628,12 @@ def _header_counts(rules, platform):
     type names. Shadowrocket merges IP-CIDR6 into IP-CIDR; Surge merges
     multiple IP-ASN into one OR rule (replacing individual IP-ASN lines)."""
     counts = collections.Counter()
+    # Surge merges 2-15 IP-ASN into one OR rule; a larger set (e.g.
+    # ChinaASN's 1,009) stays as individual lines so the file remains
+    # readable and the OR line does not grow unbounded.
     surge_merge_asn = (
         platform == "Surge"
-        and sum(1 for r in rules if r.rtype == "IP-ASN") > 1
+        and 1 < sum(1 for r in rules if r.rtype == "IP-ASN") <= 15
     )
     for rule in rules:
         if surge_merge_asn and rule.rtype == "IP-ASN":
@@ -1680,7 +1707,7 @@ def emit_list(rules, service, platform, resolve, date, sources,
     asns = sorted(
         (r for r in usable if r.rtype == "IP-ASN"),
         key=lambda r: int(r.value))
-    surge_merge_asn = platform == "Surge" and len(asns) > 1
+    surge_merge_asn = platform == "Surge" and 1 < len(asns) <= 15
     for rule in sort_rules(usable, order):
         if surge_merge_asn and rule.rtype == "IP-ASN":
             continue
