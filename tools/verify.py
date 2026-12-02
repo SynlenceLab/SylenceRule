@@ -70,6 +70,7 @@ CANARIES = [
     ("Telegram", "t.me"),
     ("Google", "google.com"),
     ("Google", "youtube.com"),
+    ("Google", "googlevideo.com"),
     ("YouTube", "youtube.com"),
     ("Netflix", "netflix.com"),
     ("GitHub", "github.com"),
@@ -310,7 +311,11 @@ def check_source_health(skeleton_dir, refine_dir, source_dir, live):
     if source_dir and "handmade" not in live:
         failures.append("handmade source/ loaded 0 rules")
         report.append("  handmade: EMPTY (0 rules)")
-    if refine_dir and os.path.isdir(refine_dir):
+    if refine_dir:
+        if not os.path.isdir(refine_dir):
+            failures.append(f"refine_dir does not exist: {refine_dir}")
+            report.append(f"  refine/: MISSING DIRECTORY ({refine_dir})")
+            return failures, report
         subdirs = sorted(
             d for d in os.listdir(refine_dir)
             if os.path.isdir(os.path.join(refine_dir, d))

@@ -190,12 +190,12 @@ EXCLUDED_SERVICES = frozenset({
     # to Proxy instead.
     "ProxyLite",
     # DmcaSensitive, VideoCrack (2026-12-01, user decision: remove
-    # both LM-Firefly services). DmcaSensitive is download-tool
-    # PROCESS-NAME rules (Xunlei, uTorrent, qBittorrent, aria2c, ...)
-    # plus Xunlei domains (1,118 lines); VideoCrack is video-parsing
-    # / paywall-bypass site domains (72 lines). Neither fits the
-    # rule set; the LM-Firefly source stays connected for its other
-    # 12 new services.
+    # both LM-Firefly services). DmcaSensitive is an LM-Firefly catch-all
+    # bundle overlapping with Download/Xunlei/Direct (whose desktop
+    # PROCESS-NAME rules are intentionally kept for P2P/BT direct routing
+    # and omitted on mobile platforms); VideoCrack is video-parsing /
+    # paywall-bypass site domains (72 lines). Neither fits the rule set;
+    # the LM-Firefly source stays connected for its other services.
     "DmcaSensitive",
     "VideoCrack",
 })
