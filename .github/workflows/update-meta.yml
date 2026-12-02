@@ -1,0 +1,41 @@
+# Refresh tools/meta.json from the MagicRule public index (B3-04).
+#
+# The build never fetches this index live anymore (it rate-limits with
+# HTTP 429 and its coverage differs from the snapshot, which used to
+# flip `# ICON:` lines between builds). This workflow refreshes the
+# in-repo snapshot once a month (or on demand); a failed fetch leaves
+# the file untouched, so a bad month simply keeps the old snapshot.
+name: Update service metadata
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 5 1 * *"
+
+permissions:
+  contents: write
+
+jobs:
+  update-meta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out SynlenceRule main branch
+        uses: actions/checkout@v7.0.1
+        with:
+          ref: main
+
+      - name: Refresh tools/meta.json from MagicRule index
+        run: python3 tools/update-meta.py
+
+      - name: Commit only if changed
+        run: |
+          git config user.name "SynlenceLab"
+          git config user.email "synlencelab@gmail.com"
+          git add tools/meta.json
+          if git diff --cached --quiet; then
+            echo "meta.json unchanged."
+            exit 0
+          fi
+          git commit -m "Update tools/meta.json from MagicRule index"
+          git push origin main
