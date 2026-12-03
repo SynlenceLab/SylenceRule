@@ -775,6 +775,75 @@ def test_dates_follow_rules_not_header():
         shutil.rmtree(tmp, ignore_errors=True)
 
 
+def test_rules_hash_folds_v6():
+    a = {gen.Rule("IP-CIDR6", "2001:db8::/32"),
+         gen.Rule("DOMAIN-SUFFIX", "a.com")}
+    b = {gen.Rule("IP-CIDR", "2001:db8::/32"),
+         gen.Rule("DOMAIN-SUFFIX", "a.com")}
+    assert gen._rules_hash(a) == gen._rules_hash(b)
+    c = {gen.Rule("IP-CIDR6", "2001:db8::/32"),
+         gen.Rule("DOMAIN-SUFFIX", "b.com")}
+    assert gen._rules_hash(a) != gen._rules_hash(c)
+
+
+def test_dates_file_preserves_accurate_dates():
+    tmp = tempfile.mkdtemp()
+    try:
+        def svc():
+            return {"Alpha": {"rules": {gen.Rule("DOMAIN-SUFFIX", "a.com")},
+                              "sources": {"dlc"}}}
+        stats = collections.Counter()
+        d1 = os.path.join(tmp, "d1")
+        gen.build(svc(), d1, ["Shadowrocket"], "2026-12-01", stats,
+                  base_date="2026-10-27", meta={})
+        # Seed a dates file with an accurate (old) date + the real hash.
+        import json
+        h = gen._rules_hash({gen.Rule("DOMAIN-SUFFIX", "a.com")})
+        dates_path = os.path.join(tmp, "dates.json")
+        with open(dates_path, "w", encoding="utf-8") as fh:
+            json.dump({"Alpha": {"updated": "2026-11-15",
+                                 "upstream": "2026-06-02",
+                                 "rules_hash": h}}, fh)
+        # Header-only change (new DESC) on a later day: the stored
+        # accurate dates survive, and the file is rewritten unchanged.
+        gen.SERVICE_DESCRIPTIONS["Alpha"] = "a new description"
+        try:
+            d2 = os.path.join(tmp, "d2")
+            out2 = os.path.join(tmp, "dates2.json")
+            gen.build(svc(), d2, ["Shadowrocket"], "2026-12-03", stats,
+                      base_date="2026-10-27", meta={},
+                      dates_file=dates_path, dates_out=out2)
+            txt2 = open(os.path.join(d2, "Shadowrocket/Alpha/Alpha.list"),
+                        encoding="utf-8").read()
+            assert "# UPDATED: 2026-11-15" in txt2
+            assert "# UPSTREAM: 2026-06-02" in txt2
+            kept = json.load(open(out2, encoding="utf-8"))
+            assert kept["Alpha"]["updated"] == "2026-11-15"
+            assert kept["Alpha"]["rules_hash"] == h
+            # A real rule change refreshes both dates to the build date.
+            def svc2():
+                return {"Alpha": {
+                    "rules": {gen.Rule("DOMAIN-SUFFIX", "a.com"),
+                              gen.Rule("DOMAIN-SUFFIX", "b.com")},
+                    "sources": {"dlc"}}}
+            d3 = os.path.join(tmp, "d3")
+            out3 = os.path.join(tmp, "dates3.json")
+            gen.build(svc2(), d3, ["Shadowrocket"], "2026-12-04", stats,
+                      base_date="2026-10-27", meta={},
+                      dates_file=out2, dates_out=out3)
+            txt3 = open(os.path.join(d3, "Shadowrocket/Alpha/Alpha.list"),
+                        encoding="utf-8").read()
+            assert "# UPDATED: 2026-12-04" in txt3
+            assert "# UPSTREAM: 2026-12-04" in txt3
+            refreshed = json.load(open(out3, encoding="utf-8"))
+            assert refreshed["Alpha"]["updated"] == "2026-12-04"
+            assert refreshed["Alpha"]["rules_hash"] != h
+        finally:
+            gen.SERVICE_DESCRIPTIONS.pop("Alpha", None)
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
 def test_header_blank_line():
     rules = {gen.Rule("DOMAIN-SUFFIX", "example.com")}
     lines = gen.emit_list(rules, "Gemini", "Shadowrocket", False,
@@ -919,6 +988,8 @@ if __name__ == "__main__":
     test_service_desc()
     test_rules_match_ignores_header()
     test_dates_follow_rules_not_header()
+    test_rules_hash_folds_v6()
+    test_dates_file_preserves_accurate_dates()
     test_header_blank_line()
     test_verify_regression_rename()
     test_verify_no_duplicate_services()
