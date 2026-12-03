@@ -375,7 +375,7 @@ SERVICE_DESCRIPTIONS = {
     "Porn": "合并自 CategoryPorn（完整域名清单）与 Porn（关键词规则）",
     "Speedtest": "合并自 CategorySpeedtest（各地测速节点）与 Speedtest（主流测速）",
     "STUN": "合并自 CategoryStun 与 STUN（两份 STUN 服务器清单）",
-    "CDN": "合并自 CategoryCdn!cn（CDN 厂商域名）与 CDN（代理镜像域名）",
+    "Cdn": "合并自 CategoryCdn!cn（CDN 厂商域名）与 CDN（代理镜像域名）",
     "Scholar": "合并自 CategoryScholar!cn（学术域名全集）与 Scholar（精修学术清单）",
     # Renamed "!cn" services (old name kept here for reference).
     "Games": "原 CategoryGames!cn（DLC @cn 属性分类：游戏）",
@@ -798,6 +798,8 @@ SERVICE_ALIASES = {
     "de": "Germany",
     "fr": "France",
     "ru": "Russia",
+    "ir": "Iran",
+    "tm": "Turkmenistan",
     "in": "India",
     "br": "Brazil",
     "au": "Australia",
@@ -1047,7 +1049,11 @@ def normalize_service(name):
     # and the ad rules (removed 2026-12-01) would come back.
     if out and out.lower() not in EXCLUDED_SERVICES_LOWER:
         if out.startswith("Category") and len(out) > len("Category"):
+            # The remainder starts a new service name, so capitalise
+            # its first letter: a joined input "CategoryAcg" joins to
+            # "Categoryacg", and stripping must yield "Acg", not "acg".
             out = out[len("Category"):]
+            out = out[:1].upper() + out[1:]
         if out.endswith("!cn"):
             out = out[: -len("!cn")]
         # Re-check aliases after stripping: e.g. CategoryCryptocurrency
