@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 2
 # TOTAL: 3
 # SOURCES: dlc
+
 HOST,flightsimulator.azureedge.net,Asobo
 HOST-SUFFIX,asobostudio.com,Asobo
 HOST-SUFFIX,flightsimulator.com,Asobo

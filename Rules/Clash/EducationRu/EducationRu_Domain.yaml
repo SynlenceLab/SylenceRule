@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 20
 # TOTAL: 20
 # SOURCES: dlc
+
 payload:
   - '+.altaiobr04.ru'
   - '+.chelyabinsk-sgo-edu-74.ru'

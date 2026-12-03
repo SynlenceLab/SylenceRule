@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 22
 # TOTAL: 22
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,cityu.hk
   - DOMAIN-SUFFIX,cuhk.hk

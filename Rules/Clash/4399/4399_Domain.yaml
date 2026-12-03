@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 63
 # TOTAL: 63
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 payload:
   - '+.3304399.com'
   - '+.3304399.net'

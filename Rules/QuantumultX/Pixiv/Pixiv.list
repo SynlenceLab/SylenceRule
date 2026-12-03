@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 12
 # TOTAL: 12
 # SOURCES: acl4ssr, dlc, fork
+
 HOST-SUFFIX,ads-pixiv.net,Pixiv
 HOST-SUFFIX,booth.pm,Pixiv
 HOST-SUFFIX,fanbox.cc,Pixiv

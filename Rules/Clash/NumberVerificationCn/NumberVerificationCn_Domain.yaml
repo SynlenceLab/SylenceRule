@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 1
 # TOTAL: 6
 # SOURCES: dlc
+
 payload:
   - 'enrichgw.10010.com'
   - 'hap.10010.com'

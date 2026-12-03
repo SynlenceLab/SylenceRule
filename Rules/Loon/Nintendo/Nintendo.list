@@ -8,6 +8,7 @@
 # IP-CIDR: 1
 # TOTAL: 130
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 DOMAIN-SUFFIX,100classicbooks.com
 DOMAIN-SUFFIX,ac-pocketcamp.com
 DOMAIN-SUFFIX,amiibo.com

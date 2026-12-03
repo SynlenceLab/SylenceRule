@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 2
 # TOTAL: 3
 # SOURCES: dlc
+
 payload:
   - 'flightsimulator.azureedge.net'
   - '+.asobostudio.com'

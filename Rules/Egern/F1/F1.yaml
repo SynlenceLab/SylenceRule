@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 37
 # TOTAL: 39
 # SOURCES: acl4ssr
+
 domain_set:
   - d2n9h2wits23hf.cloudfront.net
   - f1prodlive.akamaized.net

@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 18
 # TOTAL: 18
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,ccb-life.com.cn
   - DOMAIN-SUFFIX,ccb.cn

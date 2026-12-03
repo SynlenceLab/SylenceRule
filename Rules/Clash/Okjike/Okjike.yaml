@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 5
 # TOTAL: 5
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,jike.city
   - DOMAIN-SUFFIX,jikecdn.com

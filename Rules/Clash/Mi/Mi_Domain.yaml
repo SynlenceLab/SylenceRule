@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 7
 # TOTAL: 7
 # SOURCES: acl4ssr
+
 payload:
   - '+.duokan.com'
   - '+.mi-img.com'

@@ -9,6 +9,7 @@
 # HOST-SUFFIX: 7
 # TOTAL: 8
 # SOURCES: dlc, fork
+
 HOST,http-inputs-notion.splunkcloud.com,Notion
 HOST-SUFFIX,notion-static.com,Notion
 HOST-SUFFIX,notion-status.com,Notion

@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 2
 # TOTAL: 20
 # SOURCES: acl4ssr
+
 payload:
   - DOMAIN,assets1.xboxlive.com
   - DOMAIN,assets2.xboxlive.com

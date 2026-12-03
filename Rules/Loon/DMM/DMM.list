@@ -9,6 +9,7 @@
 # IP-CIDR: 2
 # TOTAL: 31
 # SOURCES: acl4ssr, dlc, fork
+
 DOMAIN-SUFFIX,akabeesoft2.com
 DOMAIN-SUFFIX,akabeesoft3.com
 DOMAIN-SUFFIX,akatsukiworks.com

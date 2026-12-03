@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 9
 # TOTAL: 9
 # SOURCES: dlc, fork
+
 HOST-SUFFIX,pm.me,Protonmail
 HOST-SUFFIX,proton.me,Protonmail
 HOST-SUFFIX,protonmail.ch,Protonmail

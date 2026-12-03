@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 9
 # TOTAL: 9
 # SOURCES: acl4ssr, dlc, fork
+
 domain_suffix_set:
   - tap.io
   - tapapks.com

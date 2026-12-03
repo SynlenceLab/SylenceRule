@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 1061
 # TOTAL: 1069
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 payload:
   - 'bytedance.map.fastly.net'
   - 'lf16-effectcdn.byteeffecttos-g.com'

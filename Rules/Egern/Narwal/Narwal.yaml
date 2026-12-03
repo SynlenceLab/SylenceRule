@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 2
 # TOTAL: 2
 # SOURCES: dlc
+
 domain_suffix_set:
   - narwal.com
   - narwaltech.com

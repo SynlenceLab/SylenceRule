@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 26
 # TOTAL: 26
 # SOURCES: fork, lmfirefly
+
 payload:
   - '+.0101cdn.com'
   - '+.hiveshared.com'

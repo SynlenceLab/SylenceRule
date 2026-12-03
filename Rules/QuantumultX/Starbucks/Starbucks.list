@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 67
 # TOTAL: 67
 # SOURCES: dlc, fork
+
 HOST-SUFFIX,sbux.com.my,Starbucks
 HOST-SUFFIX,sbuxcard.com,Starbucks
 HOST-SUFFIX,starbucks-stars.com,Starbucks

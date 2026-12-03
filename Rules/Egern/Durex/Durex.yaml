@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 62
 # TOTAL: 62
 # SOURCES: dlc
+
 domain_suffix_set:
   - dewitwithdurex.com
   - dotherex.com

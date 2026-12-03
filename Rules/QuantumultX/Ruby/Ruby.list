@@ -7,5 +7,6 @@
 # HOST-SUFFIX: 2
 # TOTAL: 2
 # SOURCES: dlc
+
 HOST-SUFFIX,ruby-lang.org,Ruby
 HOST-SUFFIX,rubygems.org,Ruby

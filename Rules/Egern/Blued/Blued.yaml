@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 33
 # TOTAL: 33
 # SOURCES: fork
+
 domain_suffix_set:
   - bf99.com
   - bldimg.com

@@ -9,5 +9,6 @@
 # DOMAIN-SUFFIX: 1
 # TOTAL: 2
 # SOURCES: acl4ssr, fork, lmfirefly
+
 DOMAIN,hamifans.emome.net
 DOMAIN-SUFFIX,skyking.com.tw

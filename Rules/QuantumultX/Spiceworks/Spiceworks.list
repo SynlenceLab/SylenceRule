@@ -7,5 +7,6 @@
 # HOST-SUFFIX: 2
 # TOTAL: 2
 # SOURCES: dlc
+
 HOST-SUFFIX,spiceworks.com,Spiceworks
 HOST-SUFFIX,spiceworksstatic.com,Spiceworks

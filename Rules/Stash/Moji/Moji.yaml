@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 6
 # TOTAL: 6
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,airnut.com
   - DOMAIN-SUFFIX,moji.com

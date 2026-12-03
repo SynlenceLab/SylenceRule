@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 12
 # TOTAL: 12
 # SOURCES: dlc
+
 HOST-SUFFIX,cash.app,Squareup
 HOST-SUFFIX,cashbycashapp.com,Squareup
 HOST-SUFFIX,gosq.co,Squareup

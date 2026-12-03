@@ -10,6 +10,7 @@
 # IP-CIDR6: 1
 # TOTAL: 1414
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 DOMAIN-SUFFIX,10029.com
 DOMAIN-SUFFIX,11222.cn
 DOMAIN-SUFFIX,1688.com

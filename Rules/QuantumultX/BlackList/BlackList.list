@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 4
 # TOTAL: 5
 # SOURCES: handmade
+
 HOST,taboola.com,BlackList
 HOST-SUFFIX,adnxs.com,BlackList
 HOST-SUFFIX,criteo.com,BlackList

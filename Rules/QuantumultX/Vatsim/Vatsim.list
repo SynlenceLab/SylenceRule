@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 25
 # TOTAL: 25
 # SOURCES: dlc
+
 HOST-SUFFIX,vat-apac.com,Vatsim
 HOST-SUFFIX,vatca.org,Vatsim
 HOST-SUFFIX,vatcan.ca,Vatsim

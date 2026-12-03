@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 20
 # TOTAL: 20
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,11183.com.cn
   - DOMAIN-SUFFIX,11185.cn

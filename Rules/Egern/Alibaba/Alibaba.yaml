@@ -10,6 +10,7 @@
 # IP-CIDR6: 1
 # TOTAL: 1414
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 no_resolve: true
 domain_suffix_set:
   - 10029.com

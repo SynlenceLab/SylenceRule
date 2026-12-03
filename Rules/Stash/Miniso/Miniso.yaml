@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 36
 # TOTAL: 36
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,loveminiso.com.br
   - DOMAIN-SUFFIX,miniso-au.com

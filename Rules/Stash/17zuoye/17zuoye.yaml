@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 33
 # TOTAL: 33
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,17beijiang.com
   - DOMAIN-SUFFIX,17huayuan.com

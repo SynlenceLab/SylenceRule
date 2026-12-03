@@ -8,6 +8,7 @@
 # USER-AGENT: 1
 # TOTAL: 7
 # SOURCES: dlc, fork, lmfirefly
+
 DOMAIN-SUFFIX,dogatch.jp
 DOMAIN-SUFFIX,edge.api.brightcove.com
 DOMAIN-SUFFIX,gorin.jp

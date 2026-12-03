@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 4
 # TOTAL: 4
 # SOURCES: dlc, fork
+
 domain_suffix_set:
   - arphic.com
   - arphic.com.cn

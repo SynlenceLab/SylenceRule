@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 24
 # TOTAL: 24
 # SOURCES: fork, lmfirefly
+
 payload:
   - '+.caing.cn'
   - '+.caing.com'

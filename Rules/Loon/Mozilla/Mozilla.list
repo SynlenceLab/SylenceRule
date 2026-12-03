@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 72
 # TOTAL: 74
 # SOURCES: dlc, fork
+
 DOMAIN,mozilla-ohttp.fastly-edge.com
 DOMAIN,mozilla.map.fastly.net
 DOMAIN-SUFFIX,allizom.net

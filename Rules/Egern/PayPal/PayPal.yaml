@@ -9,6 +9,7 @@
 # USER-AGENT: 1
 # TOTAL: 248
 # SOURCES: dlc, fork
+
 domain_suffix_set:
   - account-paypal.info
   - account-paypal.net

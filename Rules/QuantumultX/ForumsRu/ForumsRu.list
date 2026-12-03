@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 11
 # TOTAL: 11
 # SOURCES: dlc
+
 HOST-SUFFIX,dtf.ru,ForumsRu
 HOST-SUFFIX,joyreactor.cc,ForumsRu
 HOST-SUFFIX,opennet.dev,ForumsRu

@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 3
 # TOTAL: 5
 # SOURCES: dlc
+
 DOMAIN,kp-config-smart-tv.akamaized.net
 DOMAIN,kp-configs-smart-tv.s3.eu-central-1.amazonaws.com
 DOMAIN-SUFFIX,kinopoisk-ru.clstorage.net

@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 12
 # TOTAL: 12
 # SOURCES: dlc, fork, lmfirefly
+
 HOST-SUFFIX,genshinimpact.com,HoYoverse
 HOST-SUFFIX,honkaiimpact3.com,HoYoverse
 HOST-SUFFIX,honkaistarrail.com,HoYoverse

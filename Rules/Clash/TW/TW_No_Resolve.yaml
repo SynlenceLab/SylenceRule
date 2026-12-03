@@ -8,6 +8,7 @@
 # IP-CIDR6: 1941
 # TOTAL: 10823
 # SOURCES: geoip
+
 payload:
   - IP-CIDR,1.32.199.0/24,no-resolve
   - IP-CIDR,1.32.208.0/23,no-resolve

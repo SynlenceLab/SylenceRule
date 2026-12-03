@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 9
 # TOTAL: 9
 # SOURCES: dlc, fork, lmfirefly
+
 DOMAIN-SUFFIX,chinanews.com
 DOMAIN-SUFFIX,chinanews.com.cn
 DOMAIN-SUFFIX,chinaqw.com

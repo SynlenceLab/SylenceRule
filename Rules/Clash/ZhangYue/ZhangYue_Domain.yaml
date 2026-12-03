@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 26
 # TOTAL: 26
 # SOURCES: fork, lmfirefly
+
 payload:
   - '+.corp3g.cn'
   - '+.ireader.com'

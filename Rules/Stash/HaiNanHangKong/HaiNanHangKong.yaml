@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 5
 # TOTAL: 6
 # SOURCES: fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,10044.cn
   - DOMAIN-SUFFIX,hainanairlines.com

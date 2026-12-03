@@ -11,6 +11,7 @@
 # USER-AGENT: 2
 # TOTAL: 9
 # SOURCES: acl4ssr, fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,i-joox.com
   - DOMAIN-SUFFIX,joox.com

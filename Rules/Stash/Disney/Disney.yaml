@@ -10,6 +10,7 @@
 # USER-AGENT: 1
 # TOTAL: 237
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,112263.com
   - DOMAIN-SUFFIX,20thcenturystudios.com

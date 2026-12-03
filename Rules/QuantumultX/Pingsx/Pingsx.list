@@ -8,5 +8,6 @@
 # HOST-SUFFIX: 1
 # TOTAL: 2
 # SOURCES: dlc
+
 HOST,public-us-pingsx.api.clonoth.com,Pingsx
 HOST-SUFFIX,ping.sx,Pingsx

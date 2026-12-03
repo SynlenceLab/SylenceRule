@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 67
 # TOTAL: 67
 # SOURCES: dlc
+
 payload:
   - '+.bjctyiptv.cn'
   - '+.cqctyiptv.cn'

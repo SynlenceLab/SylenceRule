@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 152
 # TOTAL: 152
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,1degree.com.au
   - DOMAIN-SUFFIX,adelaidenow.com.au

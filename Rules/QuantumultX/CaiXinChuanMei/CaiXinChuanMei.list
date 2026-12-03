@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 24
 # TOTAL: 24
 # SOURCES: fork, lmfirefly
+
 HOST-SUFFIX,caing.cn,CaiXinChuanMei
 HOST-SUFFIX,caing.com,CaiXinChuanMei
 HOST-SUFFIX,caixin.com,CaiXinChuanMei

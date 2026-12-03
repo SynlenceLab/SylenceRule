@@ -8,6 +8,7 @@
 # IP-CIDR: 6
 # TOTAL: 15
 # SOURCES: acl4ssr, fork
+
 no_resolve: true
 domain_suffix_set:
   - daum.net

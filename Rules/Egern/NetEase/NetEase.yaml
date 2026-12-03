@@ -10,6 +10,7 @@
 # IP-CIDR: 28
 # TOTAL: 166
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 no_resolve: true
 domain_set:
   - netease.ugcvideoss.ourdvs.com

@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 3
 # TOTAL: 8
 # SOURCES: fork
+
 HOST,blizzard.nefficient.co.kr,Battle
 HOST,blzddist1-a.akamaihd.net,Battle
 HOST,blzddistkr1-a.akamaihd.net,Battle

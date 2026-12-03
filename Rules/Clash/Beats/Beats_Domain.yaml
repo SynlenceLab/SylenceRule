@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 716
 # TOTAL: 716
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - '+.100beatscheap.com'
   - '+.1monsterbeatsbydreus.com'

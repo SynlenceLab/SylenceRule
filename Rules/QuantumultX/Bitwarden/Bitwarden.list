@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 5
 # TOTAL: 5
 # SOURCES: dlc
+
 HOST-SUFFIX,bitwarden.com,Bitwarden
 HOST-SUFFIX,bitwarden.eu,Bitwarden
 HOST-SUFFIX,bitwarden.net,Bitwarden

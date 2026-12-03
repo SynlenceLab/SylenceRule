@@ -10,6 +10,7 @@
 # USER-AGENT: 2
 # TOTAL: 24
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - DOMAIN,bcbolt446c5271-a.akamaihd.net
   - DOMAIN,edge.api.brightcove.com

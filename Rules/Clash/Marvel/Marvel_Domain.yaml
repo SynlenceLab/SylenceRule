@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 10
 # TOTAL: 10
 # SOURCES: dlc
+
 payload:
   - '+.marvel.com'
   - '+.marvel10thanniversary.com'

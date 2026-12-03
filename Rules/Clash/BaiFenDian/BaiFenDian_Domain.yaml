@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 10
 # TOTAL: 10
 # SOURCES: fork, lmfirefly
+
 payload:
   - '+.baifendian.com'
   - '+.bfdcdn.com'

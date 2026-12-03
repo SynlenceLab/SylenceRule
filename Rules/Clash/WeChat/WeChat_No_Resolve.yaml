@@ -13,6 +13,7 @@
 # IP-CIDR6: 64
 # TOTAL: 340
 # SOURCES: acl4ssr, fork
+
 payload:
   - DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net
   - DOMAIN,btrace.qq.com

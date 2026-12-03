@@ -15,6 +15,7 @@
 # USER-AGENT: 1
 # TOTAL: 1162
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 HOST,e13252.dscg.akamaiedge.net,Netflix
 HOST,h-netflix.online-metrix.net,Netflix
 HOST-SUFFIX,cookielaw.org,Netflix

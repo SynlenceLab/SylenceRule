@@ -8,6 +8,7 @@
 # IP-CIDR6: 120469
 # TOTAL: 271874
 # SOURCES: geoip
+
 no_resolve: true
 ip_cidr_set:
   - 1.178.0.0/23

@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 4
 # TOTAL: 4
 # SOURCES: dlc
+
 HOST-SUFFIX,dcard.cc,Dcard
 HOST-SUFFIX,dcard.io,Dcard
 HOST-SUFFIX,dcard.link,Dcard

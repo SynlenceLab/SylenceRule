@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 2
 # TOTAL: 4
 # SOURCES: dlc
+
 domain_set:
   - standchartbank.sc.omtrdc.net
   - standchartbank.tt.omtrdc.net

@@ -15,6 +15,7 @@
 # USER-AGENT: 1
 # TOTAL: 1162
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 no_resolve: true
 domain_set:
   - e13252.dscg.akamaiedge.net

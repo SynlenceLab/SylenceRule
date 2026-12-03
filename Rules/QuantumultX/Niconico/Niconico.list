@@ -8,6 +8,7 @@
 # USER-AGENT: 1
 # TOTAL: 12
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 HOST-SUFFIX,nico,Niconico
 HOST-SUFFIX,nico.ms,Niconico
 HOST-SUFFIX,nicochannel.jp,Niconico

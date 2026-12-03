@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 33
 # TOTAL: 35
 # SOURCES: dlc
+
 HOST,kp-config-smart-tv.akamaized.net,EntertainmentRu
 HOST,kp-configs-smart-tv.s3.eu-central-1.amazonaws.com,EntertainmentRu
 HOST-SUFFIX,24h.tv,EntertainmentRu

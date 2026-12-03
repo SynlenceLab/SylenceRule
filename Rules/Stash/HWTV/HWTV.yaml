@@ -8,6 +8,7 @@
 # USER-AGENT: 1
 # TOTAL: 3
 # SOURCES: acl4ssr, fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,5itv.tv
   - DOMAIN-SUFFIX,ocnttv.com

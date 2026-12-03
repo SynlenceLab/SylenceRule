@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 5
 # TOTAL: 5
 # SOURCES: dlc
+
 HOST-SUFFIX,godaddy,Godaddy
 HOST-SUFFIX,godaddy.com,Godaddy
 HOST-SUFFIX,godaddy.net,Godaddy

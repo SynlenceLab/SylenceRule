@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 81
 # TOTAL: 81
 # SOURCES: dlc
+
 payload:
   - '+.adash.man.aliyuncs.com'
   - '+.alibabadns.com'

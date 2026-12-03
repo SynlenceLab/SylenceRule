@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 13
 # TOTAL: 13
 # SOURCES: fork, lmfirefly
+
 domain_suffix_set:
   - 51ckjr.com
   - ckjr001.cn

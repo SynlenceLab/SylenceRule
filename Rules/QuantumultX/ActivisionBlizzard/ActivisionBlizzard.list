@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 43
 # TOTAL: 52
 # SOURCES: dlc
+
 HOST,blizzard.nefficient.co.kr,ActivisionBlizzard
 HOST,blizzcon-a.akamaihd.net,ActivisionBlizzard
 HOST,blzddist1-a.akamaihd.net,ActivisionBlizzard

@@ -13,6 +13,7 @@
 # USER-AGENT: 27
 # TOTAL: 125681
 # SOURCES: acl4ssr, dlc, fork, geoip, handmade, loyalsoldier, minus ChinaMedia, quixoticheart
+
 payload:
   - DOMAIN,2mdn-cn.net
   - DOMAIN,2mdn.net

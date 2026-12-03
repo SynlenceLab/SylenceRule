@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 12
 # TOTAL: 12
 # SOURCES: acl4ssr, fork
+
 payload:
   - '+.mediawiki.org'
   - '+.wikibooks.org'

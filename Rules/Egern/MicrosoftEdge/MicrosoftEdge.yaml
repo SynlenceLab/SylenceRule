@@ -8,6 +8,7 @@
 # DOMAIN: 4
 # TOTAL: 4
 # SOURCES: fork
+
 domain_set:
   - edge.activity.windows.com
   - edge.microsoft.com

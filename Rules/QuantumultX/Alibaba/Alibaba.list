@@ -10,6 +10,7 @@
 # IP6-CIDR: 1
 # TOTAL: 1414
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 HOST-SUFFIX,10029.com,Alibaba
 HOST-SUFFIX,11222.cn,Alibaba
 HOST-SUFFIX,1688.com,Alibaba

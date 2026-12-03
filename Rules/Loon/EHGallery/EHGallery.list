@@ -8,6 +8,7 @@
 # IP-CIDR: 1
 # TOTAL: 7
 # SOURCES: acl4ssr, fork, lmfirefly
+
 DOMAIN-SUFFIX,e-hentai.org
 DOMAIN-SUFFIX,ehgt.org
 DOMAIN-SUFFIX,ehwiki.org

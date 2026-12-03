@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 20
 # TOTAL: 20
 # SOURCES: dlc
+
 HOST-SUFFIX,kindle,Kindle
 HOST-SUFFIX,kindle.cn,Kindle
 HOST-SUFFIX,kindle.co.jp,Kindle

@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 37
 # TOTAL: 37
 # SOURCES: dlc
+
 payload:
   - '+.at.ua'
   - '+.narod.ru'

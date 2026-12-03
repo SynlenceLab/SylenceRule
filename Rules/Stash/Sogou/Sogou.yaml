@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 32
 # TOTAL: 32
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,binglianhuajianzhan.com
   - DOMAIN-SUFFIX,ggoplay.com

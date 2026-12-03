@@ -10,6 +10,7 @@
 # IP-CIDR6: 7
 # TOTAL: 17
 # SOURCES: dlc, fork
+
 no_resolve: true
 domain_suffix_set:
   - mega.co.nz

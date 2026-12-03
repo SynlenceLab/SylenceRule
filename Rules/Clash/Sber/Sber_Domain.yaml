@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 92
 # TOTAL: 93
 # SOURCES: dlc
+
 payload:
   - 'sberpro.vedomosti.ru'
   - '+.21-school.ru'

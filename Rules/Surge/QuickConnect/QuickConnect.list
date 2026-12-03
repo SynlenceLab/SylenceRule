@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 3
 # TOTAL: 6
 # SOURCES: fork
+
 DOMAIN,account.synology.com
 DOMAIN,global.quickconnect.cn
 DOMAIN,sns.synology.com

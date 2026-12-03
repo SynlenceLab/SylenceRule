@@ -8,6 +8,7 @@
 # IP-CIDR6: 2
 # TOTAL: 5
 # SOURCES: fork
+
 no_resolve: true
 ip_cidr_set:
   - 149.154.160.0/20

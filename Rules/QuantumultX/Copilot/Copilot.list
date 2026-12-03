@@ -12,6 +12,7 @@
 # IP-CIDR: 2
 # TOTAL: 58
 # SOURCES: dlc, fork
+
 HOST,api.msn.com,Copilot
 HOST,api.statsig.com,Copilot
 HOST,assets.msn.com,Copilot

@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 48
 # TOTAL: 48
 # SOURCES: acl4ssr, dlc, fork
+
 payload:
   - DOMAIN-SUFFIX,aibixby.com.cn
   - DOMAIN-SUFFIX,anrdoezrs.net

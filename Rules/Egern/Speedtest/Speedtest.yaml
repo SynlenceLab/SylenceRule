@@ -12,6 +12,7 @@
 # USER-AGENT: 1
 # TOTAL: 376
 # SOURCES: dlc, fork, quixoticheart
+
 domain_set:
   - cdn.ziffstatic.com
   - hk-global-bgp.hkg.speedtest.yecaoyun.com

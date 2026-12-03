@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 5
 # TOTAL: 8
 # SOURCES: dlc, fork, lmfirefly
+
 domain_set:
   - gog-cdn-lumen.secure2.footprint.net
   - gog-cdn.akamaized.net

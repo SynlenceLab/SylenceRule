@@ -10,6 +10,7 @@
 # DOMAIN-SUFFIX: 12
 # TOTAL: 14
 # SOURCES: dlc, fork
+
 domain_set:
   - o4504926511693824.ingest.sentry.io
 domain_suffix_set:

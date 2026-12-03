@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 2
 # TOTAL: 20
 # SOURCES: acl4ssr
+
 HOST,assets1.xboxlive.com,Gamedownload
 HOST,assets2.xboxlive.com,Gamedownload
 HOST,client.hikarifield.co.jp,Gamedownload

@@ -8,6 +8,7 @@
 # URL-REGEX: 1
 # TOTAL: 10
 # SOURCES: dlc
+
 HOST-SUFFIX,azurecr.io,Container
 HOST-SUFFIX,docker.io,Container
 HOST-SUFFIX,ecr.aws,Container

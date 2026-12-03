@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 7
 # TOTAL: 7
 # SOURCES: dlc, fork, lmfirefly
+
 domain_suffix_set:
   - bbtv.cn
   - bestv.com.cn

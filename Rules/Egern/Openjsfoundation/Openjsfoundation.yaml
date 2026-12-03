@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 11
 # TOTAL: 12
 # SOURCES: dlc
+
 domain_set:
   - amp.akamaized.net
 domain_suffix_set:

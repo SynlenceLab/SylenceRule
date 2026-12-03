@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 11
 # TOTAL: 28
 # SOURCES: dlc
+
 domain_set:
   - conn1.oppomobile.com
   - conn2.oppomobile.com

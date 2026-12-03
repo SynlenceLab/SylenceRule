@@ -7,5 +7,6 @@
 # HOST-SUFFIX: 2
 # TOTAL: 2
 # SOURCES: dlc
+
 HOST-SUFFIX,librewolf.dev,Librewolf
 HOST-SUFFIX,librewolf.net,Librewolf

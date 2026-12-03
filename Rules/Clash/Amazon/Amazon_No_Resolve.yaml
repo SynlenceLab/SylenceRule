@@ -12,6 +12,7 @@
 # PROCESS-NAME: 1
 # TOTAL: 264
 # SOURCES: acl4ssr, dlc, fork
+
 payload:
   - DOMAIN-SUFFIX,a2z.com
   - DOMAIN-SUFFIX,a2z.org.cn

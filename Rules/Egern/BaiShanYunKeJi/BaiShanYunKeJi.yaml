@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 59
 # TOTAL: 59
 # SOURCES: fork, lmfirefly
+
 domain_suffix_set:
   - 5gcdnx.com
   - baicdnx.com

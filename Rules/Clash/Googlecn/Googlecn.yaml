@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 48
 # TOTAL: 48
 # SOURCES: acl4ssr
+
 payload:
   - DOMAIN-SUFFIX,265.com
   - DOMAIN-SUFFIX,2mdn.net

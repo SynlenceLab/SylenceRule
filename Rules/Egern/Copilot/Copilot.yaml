@@ -12,6 +12,7 @@
 # IP-CIDR: 2
 # TOTAL: 58
 # SOURCES: dlc, fork
+
 no_resolve: true
 domain_set:
   - api.msn.com

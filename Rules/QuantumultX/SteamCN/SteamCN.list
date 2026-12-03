@@ -9,6 +9,7 @@
 # HOST-SUFFIX: 5
 # TOTAL: 18
 # SOURCES: acl4ssr, fork
+
 HOST,csgo.wmsj.cn,SteamCN
 HOST,dl.steam.clngaa.com,SteamCN
 HOST,dl.steam.ksyna.com,SteamCN

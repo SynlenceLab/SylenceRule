@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 14
 # TOTAL: 15
 # SOURCES: dlc
+
 payload:
   - DOMAIN,1password.drift.click
   - DOMAIN-SUFFIX,1infra.net

@@ -10,6 +10,7 @@
 # IP-CIDR6: 1
 # TOTAL: 9
 # SOURCES: dlc, fork
+
 payload:
   - DOMAIN-SUFFIX,laiyagushi.com
   - DOMAIN-SUFFIX,vzuu.com

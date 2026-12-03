@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 19
 # TOTAL: 24
 # SOURCES: fork, lmfirefly
+
 payload:
   - 'd1v5ir2lpwr8os.cloudfront.net'
   - 'd22qjgkvxw22r6.cloudfront.net'

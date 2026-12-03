@@ -14,6 +14,7 @@
 # USER-AGENT: 27
 # TOTAL: 110502
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, minus ChinaMedia, quixoticheart
+
 HOST,2mdn-cn.net,ChinaNoMedia
 HOST,2mdn.net,ChinaNoMedia
 HOST,activate.activation-v2.kaspersky.com,ChinaNoMedia

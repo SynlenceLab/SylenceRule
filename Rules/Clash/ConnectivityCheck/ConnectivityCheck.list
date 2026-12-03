@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 11
 # TOTAL: 28
 # SOURCES: dlc
+
 DOMAIN,conn1.oppomobile.com
 DOMAIN,conn2.oppomobile.com
 DOMAIN,connect.rom.miui.com

@@ -8,5 +8,6 @@
 # DOMAIN-SUFFIX: 1
 # TOTAL: 1
 # SOURCES: dlc
+
 domain_suffix_set:
   - temp-mail.org

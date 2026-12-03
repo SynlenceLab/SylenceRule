@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 19
 # TOTAL: 20
 # SOURCES: dlc, fork
+
 domain_set:
   - cdn.globalsigncdn.com.cdn.cloudflare.net
 domain_suffix_set:

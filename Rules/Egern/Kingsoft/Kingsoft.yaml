@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 264
 # TOTAL: 264
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 domain_suffix_set:
   - 35go.cn
   - 35go.net

@@ -12,6 +12,7 @@
 # USER-AGENT: 2
 # TOTAL: 28
 # SOURCES: fork, lmfirefly
+
 payload:
   - DOMAIN,d1v5ir2lpwr8os.cloudfront.net
   - DOMAIN,d22qjgkvxw22r6.cloudfront.net

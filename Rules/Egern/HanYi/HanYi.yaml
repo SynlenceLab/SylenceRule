@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 8
 # TOTAL: 10
 # SOURCES: dlc, fork, lmfirefly
+
 domain_set:
   - hellofontpreview.oss-cn-beijing.aliyuncs.com
   - hellowebfonts.oss-cn-beijing.aliyuncs.com

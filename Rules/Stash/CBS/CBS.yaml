@@ -11,6 +11,7 @@
 # USER-AGENT: 1
 # TOTAL: 39
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - DOMAIN,link.theplatform.com
   - DOMAIN-SUFFIX,amlg.io

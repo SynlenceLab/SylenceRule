@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 6
 # TOTAL: 6
 # SOURCES: dlc
+
 payload:
   - '+.glitchwave.com'
   - '+.rateyourmusic.com'

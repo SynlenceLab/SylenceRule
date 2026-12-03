@@ -8,5 +8,6 @@
 # HOST-SUFFIX: 1
 # TOTAL: 2
 # SOURCES: dlc
+
 HOST,deribit.cdn.prismic.io,Deribit
 HOST-SUFFIX,deribit.com,Deribit

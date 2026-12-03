@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 558
 # TOTAL: 558
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,123dapp.com
   - DOMAIN-SUFFIX,123dappipad.com

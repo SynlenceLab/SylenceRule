@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 18
 # TOTAL: 18
 # SOURCES: dlc, fork, lmfirefly
+
 domain_suffix_set:
   - ccb-life.com.cn
   - ccb.cn

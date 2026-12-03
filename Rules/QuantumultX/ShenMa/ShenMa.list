@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 13
 # TOTAL: 13
 # SOURCES: fork, lmfirefly
+
 HOST-SUFFIX,shenma-inc.com,ShenMa
 HOST-SUFFIX,sm.cn,ShenMa
 HOST-SUFFIX,smapi.cn,ShenMa

@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 34
 # TOTAL: 34
 # SOURCES: dlc
+
 domain_suffix_set:
   - 9ineverse.com
   - buicha.social

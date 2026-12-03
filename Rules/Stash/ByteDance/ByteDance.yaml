@@ -13,6 +13,7 @@
 # USER-AGENT: 1
 # TOTAL: 1073
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 payload:
   - DOMAIN,bytedance.map.fastly.net
   - DOMAIN,lf16-effectcdn.byteeffecttos-g.com

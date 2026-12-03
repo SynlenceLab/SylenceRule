@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 39
 # TOTAL: 39
 # SOURCES: dlc
+
 domain_suffix_set:
   - c-ctrip.com
   - colinker.com

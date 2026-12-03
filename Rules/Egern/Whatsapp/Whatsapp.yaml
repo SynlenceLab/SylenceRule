@@ -11,6 +11,7 @@
 # IP-CIDR: 15
 # TOTAL: 30
 # SOURCES: acl4ssr, dlc, fork
+
 no_resolve: true
 domain_set:
   - graph.facebook.com

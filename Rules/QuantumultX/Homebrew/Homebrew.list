@@ -8,5 +8,6 @@
 # HOST-SUFFIX: 1
 # TOTAL: 2
 # SOURCES: dlc
+
 HOST,homebrew.bintray.com,Homebrew
 HOST-SUFFIX,brew.sh,Homebrew

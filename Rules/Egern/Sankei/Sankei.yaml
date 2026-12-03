@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 30
 # TOTAL: 30
 # SOURCES: dlc
+
 domain_suffix_set:
   - business-i.jp
   - ign.jp

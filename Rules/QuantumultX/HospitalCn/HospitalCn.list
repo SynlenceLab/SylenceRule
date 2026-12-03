@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 9
 # TOTAL: 11
 # SOURCES: dlc
+
 HOST,hospital.pku.edu.cn,HospitalCn
 HOST,ss.bjmu.edu.cn,HospitalCn
 HOST-SUFFIX,ba-hospital.com,HospitalCn

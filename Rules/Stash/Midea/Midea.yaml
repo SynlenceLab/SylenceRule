@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 13
 # TOTAL: 13
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,hualingdq.com.cn
   - DOMAIN-SUFFIX,irsnp.com

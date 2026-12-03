@@ -15,6 +15,7 @@
 # USER-AGENT: 1
 # TOTAL: 1159
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 payload:
   - DOMAIN,e13252.dscg.akamaiedge.net
   - DOMAIN,h-netflix.online-metrix.net

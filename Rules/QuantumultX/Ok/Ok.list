@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 17
 # TOTAL: 19
 # SOURCES: dlc
+
 HOST,st-ok-pts.cdn-vk.ru,Ok
 HOST,st-ok.cdn-vk.ru,Ok
 HOST-SUFFIX,apiok.ru,Ok

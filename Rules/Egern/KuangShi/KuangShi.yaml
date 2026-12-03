@@ -8,6 +8,7 @@
 # IP-CIDR: 2
 # TOTAL: 25
 # SOURCES: fork, lmfirefly
+
 no_resolve: true
 domain_suffix_set:
   - brainplusplus.com.cn

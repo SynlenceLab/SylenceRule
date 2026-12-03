@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 19
 # TOTAL: 19
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,51hr.com
   - DOMAIN-SUFFIX,51ideal.com

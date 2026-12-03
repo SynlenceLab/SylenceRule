@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 22
 # TOTAL: 22
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,6655.com
   - DOMAIN-SUFFIX,cike.cn

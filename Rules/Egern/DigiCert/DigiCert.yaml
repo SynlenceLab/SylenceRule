@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 74
 # TOTAL: 74
 # SOURCES: dlc, fork
+
 domain_suffix_set:
   - adobe-crl.verisign.com
   - certipath-aia.verisign.com

@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 22
 # TOTAL: 22
 # SOURCES: dlc
+
 domain_suffix_set:
   - bxexpress.com.cn
   - cr-cts.com

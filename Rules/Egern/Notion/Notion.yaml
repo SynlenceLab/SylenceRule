@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 7
 # TOTAL: 8
 # SOURCES: dlc, fork
+
 domain_set:
   - http-inputs-notion.splunkcloud.com
 domain_suffix_set:

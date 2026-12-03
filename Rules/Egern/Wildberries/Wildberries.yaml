@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 99
 # TOTAL: 99
 # SOURCES: dlc
+
 domain_suffix_set:
   - digital-wb.ru
   - digitalwb.ru

@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 19
 # TOTAL: 19
 # SOURCES: dlc, fork, lmfirefly
+
 domain_suffix_set:
   - 51hr.com
   - 51ideal.com

@@ -7,6 +7,7 @@
 # HOST: 17
 # TOTAL: 17
 # SOURCES: acl4ssr
+
 HOST,ext1-hkg1.steamserver.net,Steamregioncheck
 HOST,ext1-lax1.steamserver.net,Steamregioncheck
 HOST,ext1-sgp1.steamserver.net,Steamregioncheck

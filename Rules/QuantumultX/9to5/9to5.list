@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 7
 # TOTAL: 7
 # SOURCES: dlc, fork
+
 HOST-SUFFIX,9to5google.com,9to5
 HOST-SUFFIX,9to5mac.com,9to5
 HOST-SUFFIX,9to5terminal.com,9to5

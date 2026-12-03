@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 58
 # TOTAL: 78
 # SOURCES: dlc
+
 payload:
   - DOMAIN,az764295.vo.msecnd.net
   - DOMAIN,bingsettingssearch.trafficmanager.net

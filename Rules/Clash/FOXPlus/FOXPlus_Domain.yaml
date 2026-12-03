@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 1
 # TOTAL: 7
 # SOURCES: fork
+
 payload:
   - 'cdn-fox-networks-group-green.akamaized.net'
   - 'd3cv4a9a9wh0bt.cloudfront.net'

@@ -9,6 +9,7 @@
 # IP-CIDR: 2
 # TOTAL: 31
 # SOURCES: acl4ssr, dlc, fork
+
 HOST-SUFFIX,akabeesoft2.com,DMM
 HOST-SUFFIX,akabeesoft3.com,DMM
 HOST-SUFFIX,akatsukiworks.com,DMM

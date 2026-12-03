@@ -8,6 +8,7 @@
 # DOMAIN: 93
 # TOTAL: 93
 # SOURCES: fork, lmfirefly
+
 payload:
   - '1dot1dot1dot1.cloudflare-dns.com'
   - '8888.google'

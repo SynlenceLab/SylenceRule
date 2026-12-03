@@ -8,6 +8,7 @@
 # IP6-CIDR: 4261
 # TOTAL: 11775
 # SOURCES: fork
+
 IP-CIDR,1.0.1.0/24,ChinaIPs
 IP-CIDR,1.0.2.0/23,ChinaIPs
 IP-CIDR,1.0.8.0/21,ChinaIPs

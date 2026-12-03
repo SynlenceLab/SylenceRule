@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 11
 # TOTAL: 11
 # SOURCES: lmfirefly
+
 payload:
   - '+.kimi-bot.com'
   - '+.kimi-chat.com'

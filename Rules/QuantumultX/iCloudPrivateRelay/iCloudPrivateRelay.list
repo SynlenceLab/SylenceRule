@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 3
 # TOTAL: 6
 # SOURCES: dlc, fork
+
 HOST,mask-api.fe.apple-dns.net,iCloudPrivateRelay
 HOST,mask-t.apple-dns.net,iCloudPrivateRelay
 HOST,mask.apple-dns.net,iCloudPrivateRelay

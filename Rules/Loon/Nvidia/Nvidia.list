@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 65
 # TOTAL: 66
 # SOURCES: dlc, fork
+
 DOMAIN,nvidia.custhelp.com
 DOMAIN-SUFFIX,geforce.cn
 DOMAIN-SUFFIX,geforce.co.kr

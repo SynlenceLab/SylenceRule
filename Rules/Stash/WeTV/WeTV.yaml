@@ -11,6 +11,7 @@
 # USER-AGENT: 1
 # TOTAL: 10
 # SOURCES: fork, lmfirefly
+
 payload:
   - DOMAIN,wetv.qq.com
   - DOMAIN-SUFFIX,iflix-images.akamaized.net

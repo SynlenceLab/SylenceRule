@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 13
 # TOTAL: 13
 # SOURCES: acl4ssr, fork, lmfirefly
+
 domain_suffix_set:
   - le.com
   - lecloud.com

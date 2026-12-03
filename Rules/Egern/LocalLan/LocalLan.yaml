@@ -9,6 +9,7 @@
 # IP-CIDR6: 6
 # TOTAL: 139
 # SOURCES: lmfirefly
+
 no_resolve: true
 domain_suffix_set:
   - 0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa

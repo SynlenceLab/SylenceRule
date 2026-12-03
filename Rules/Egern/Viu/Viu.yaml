@@ -10,6 +10,7 @@
 # URL-REGEX: 1
 # TOTAL: 7
 # SOURCES: dlc
+
 domain_set:
   - api.viu.now.com
   - d1k2us671qcoau.cloudfront.net

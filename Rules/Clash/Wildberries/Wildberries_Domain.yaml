@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 99
 # TOTAL: 99
 # SOURCES: dlc
+
 payload:
   - '+.digital-wb.ru'
   - '+.digitalwb.ru'

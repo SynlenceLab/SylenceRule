@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 4390
 # TOTAL: 4390
 # SOURCES: acl4ssr
+
 domain_suffix_set:
   - 000webhost.com
   - 0rz.tw

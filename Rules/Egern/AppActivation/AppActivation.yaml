@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 134
 # TOTAL: 146
 # SOURCES: lmfirefly
+
 domain_set:
   - analytics.ff.avast.com
   - ccleaner.com

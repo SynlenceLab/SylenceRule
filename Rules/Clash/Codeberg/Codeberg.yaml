@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 2
 # TOTAL: 2
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,codeberg.org
   - DOMAIN-SUFFIX,codeberg.page

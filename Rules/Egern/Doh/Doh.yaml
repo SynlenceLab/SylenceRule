@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 3
 # TOTAL: 127
 # SOURCES: dlc
+
 domain_set:
   - 5u35p8m9i7.cloudflare-gateway.com
   - ada.openbld.net

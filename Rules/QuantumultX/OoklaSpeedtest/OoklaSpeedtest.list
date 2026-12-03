@@ -9,6 +9,7 @@
 # URL-REGEX: 1
 # TOTAL: 21
 # SOURCES: dlc
+
 HOST,www.speedtest.net.cdn.cloudflare.net,OoklaSpeedtest
 HOST-SUFFIX,cdnst.net,OoklaSpeedtest
 HOST-SUFFIX,cellmaps.com,OoklaSpeedtest

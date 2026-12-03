@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 9
 # TOTAL: 10
 # SOURCES: acl4ssr, dlc, fork
+
 payload:
   - DOMAIN-SUFFIX,link.com
   - DOMAIN-SUFFIX,stripe-terminal-local-reader.net

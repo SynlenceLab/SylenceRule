@@ -7,5 +7,6 @@
 # HOST-SUFFIX: 2
 # TOTAL: 2
 # SOURCES: acl4ssr, fork
+
 HOST-SUFFIX,dubox.com,Dubox
 HOST-SUFFIX,duboxcdn.com,Dubox

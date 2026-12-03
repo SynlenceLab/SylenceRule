@@ -14,6 +14,7 @@
 # USER-AGENT: 3
 # TOTAL: 893
 # SOURCES: acl4ssr, dlc, fork
+
 no_resolve: true
 domain_set:
   - google-ohttp-relay-safebrowsing.fastly-edge.com

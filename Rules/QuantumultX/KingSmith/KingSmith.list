@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 4
 # TOTAL: 4
 # SOURCES: fork, lmfirefly
+
 HOST-SUFFIX,kingsmith.cn,KingSmith
 HOST-SUFFIX,kingsmith.com.cn,KingSmith
 HOST-SUFFIX,walkingpad.cn,KingSmith

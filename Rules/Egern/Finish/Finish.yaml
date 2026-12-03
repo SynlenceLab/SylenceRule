@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 41
 # TOTAL: 41
 # SOURCES: dlc
+
 domain_suffix_set:
   - dishwashingexpert.com.cn
   - finish.at

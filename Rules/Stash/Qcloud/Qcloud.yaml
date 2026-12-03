@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 287
 # TOTAL: 287
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,acctdns.com
   - DOMAIN-SUFFIX,acctdns.net

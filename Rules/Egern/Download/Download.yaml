@@ -9,6 +9,7 @@
 # URL-REGEX: 7
 # TOTAL: 14
 # SOURCES: acl4ssr, fork, lmfirefly
+
 domain_suffix_set:
   - qbittorrent.org
   - smtp

@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 16
 # TOTAL: 16
 # SOURCES: fork, lmfirefly
+
 domain_suffix_set:
   - 91huayi.cn
   - 91huayi.com

@@ -11,6 +11,7 @@
 # USER-AGENT: 1
 # TOTAL: 37
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 payload:
   - DOMAIN,aod-dash-uk-live.akamaized.net
   - DOMAIN,aod-hls-uk-live.akamaized.net

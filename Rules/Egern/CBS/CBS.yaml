@@ -10,6 +10,7 @@
 # USER-AGENT: 1
 # TOTAL: 37
 # SOURCES: dlc, fork, lmfirefly
+
 domain_set:
   - link.theplatform.com
 domain_suffix_set:

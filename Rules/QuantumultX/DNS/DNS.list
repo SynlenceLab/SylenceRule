@@ -9,6 +9,7 @@
 # IP-CIDR: 26
 # TOTAL: 119
 # SOURCES: fork, lmfirefly
+
 HOST,1dot1dot1dot1.cloudflare-dns.com,DNS
 HOST,8888.google,DNS
 HOST,adblock.mydns.network,DNS

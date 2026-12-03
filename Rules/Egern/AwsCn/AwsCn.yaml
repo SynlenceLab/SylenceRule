@@ -8,6 +8,7 @@
 # URL-REGEX: 2
 # TOTAL: 28
 # SOURCES: dlc
+
 domain_suffix_set:
   - a2z.org.cn
   - amazonaws.cn

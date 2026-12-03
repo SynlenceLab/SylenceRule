@@ -10,6 +10,7 @@
 # USER-AGENT: 1
 # TOTAL: 63
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 HOST,lf16-effectcdn.byteeffecttos-g.com,TikTok
 HOST,lf16-pkgcdn.pitaya-clientai.com,TikTok
 HOST,p16-tiktokcdn-com.akamaized.net,TikTok

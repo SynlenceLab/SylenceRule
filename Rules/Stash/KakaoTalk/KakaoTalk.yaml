@@ -8,6 +8,7 @@
 # IP-CIDR: 6
 # TOTAL: 15
 # SOURCES: acl4ssr, fork
+
 payload:
   - DOMAIN-SUFFIX,daum.net
   - DOMAIN-SUFFIX,daumcdn.net

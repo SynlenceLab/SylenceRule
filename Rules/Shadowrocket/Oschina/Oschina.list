@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 4
 # TOTAL: 4
 # SOURCES: dlc
+
 DOMAIN-SUFFIX,gitee.com
 DOMAIN-SUFFIX,gitee.io
 DOMAIN-SUFFIX,giteeusercontent.com

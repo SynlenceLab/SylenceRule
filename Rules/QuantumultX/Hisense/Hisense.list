@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 8
 # TOTAL: 8
 # SOURCES: dlc
+
 HOST-SUFFIX,hisense-home.com,Hisense
 HOST-SUFFIX,hisense.com,Hisense
 HOST-SUFFIX,hisensehitachi.com,Hisense

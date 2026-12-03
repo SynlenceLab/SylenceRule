@@ -8,6 +8,7 @@
 # USER-AGENT: 1
 # TOTAL: 9
 # SOURCES: fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,91q.com
   - DOMAIN-SUFFIX,dmhmusic.com

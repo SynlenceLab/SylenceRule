@@ -8,6 +8,7 @@
 # IP-CIDR: 1307
 # TOTAL: 2297
 # SOURCES: fork
+
 payload:
   - DOMAIN,1-fss24-s0.streamhoster.com
   - DOMAIN,1.cache.applinzi.com

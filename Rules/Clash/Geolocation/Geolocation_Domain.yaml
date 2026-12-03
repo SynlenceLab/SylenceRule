@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 24088
 # TOTAL: 24225
 # SOURCES: dlc
+
 payload:
   - '1password.drift.click'
   - 'a4e8s8k3.map2.ssl.hwcdn.net'

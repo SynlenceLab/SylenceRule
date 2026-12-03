@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 13
 # TOTAL: 13
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,95311.com
   - DOMAIN-SUFFIX,izto.com

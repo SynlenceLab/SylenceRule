@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 1
 # TOTAL: 7
 # SOURCES: dlc
+
 HOST,copilot-proxy.githubusercontent.com,GitHubCopilot
 HOST,copilot-telemetry-service.githubusercontent.com,GitHubCopilot
 HOST,copilot-telemetry.githubusercontent.com,GitHubCopilot

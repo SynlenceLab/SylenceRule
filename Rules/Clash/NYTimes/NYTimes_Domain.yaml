@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 16
 # TOTAL: 16
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - '+.d1f1eryiqyjs0r.cloudfront.net'
   - '+.d3lar09xbwlsge.cloudfront.net'

@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 23
 # TOTAL: 23
 # SOURCES: dlc
+
 domain_suffix_set:
   - bisheng.cn
   - bishengcompiler.cn

@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 7
 # TOTAL: 7
 # SOURCES: dlc
+
 HOST-SUFFIX,casarte.com,Haier
 HOST-SUFFIX,ehaier.com,Haier
 HOST-SUFFIX,haier.com,Haier

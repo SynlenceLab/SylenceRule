@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 2
 # TOTAL: 2
 # SOURCES: dlc, fork
+
 payload:
   - DOMAIN-SUFFIX,duolingo.cn
   - DOMAIN-SUFFIX,duolingo.com

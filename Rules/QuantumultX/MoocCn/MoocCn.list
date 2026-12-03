@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 8
 # TOTAL: 11
 # SOURCES: dlc
+
 HOST,moocs.unipus.cn,MoocCn
 HOST,opencourse.pku.edu.cn,MoocCn
 HOST,study.163.com,MoocCn

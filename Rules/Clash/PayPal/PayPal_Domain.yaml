@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 246
 # TOTAL: 246
 # SOURCES: dlc, fork
+
 payload:
   - '+.account-paypal.info'
   - '+.account-paypal.net'

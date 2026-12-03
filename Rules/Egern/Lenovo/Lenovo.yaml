@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 63
 # TOTAL: 63
 # SOURCES: dlc, fork, lmfirefly
+
 domain_suffix_set:
   - baiying.cn
   - baiying.com.cn

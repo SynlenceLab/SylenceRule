@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 689
 # TOTAL: 689
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 domain_suffix_set:
   - 00y9334535.com
   - 027g3nkf40.com

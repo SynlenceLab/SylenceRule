@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 7
 # TOTAL: 10
 # SOURCES: dlc
+
 domain_set:
   - acd89244c803f7181.awsglobalaccelerator.com
   - afa7f374f51cc8991.awsglobalaccelerator.com

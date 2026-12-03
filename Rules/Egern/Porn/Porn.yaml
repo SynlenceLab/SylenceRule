@@ -9,6 +9,7 @@
 # URL-REGEX: 140
 # TOTAL: 6660
 # SOURCES: acl4ssr, dlc
+
 domain_set:
   - anime-rule34-world.b-cdn.net
   - misa-prod.s3.ap-northeast-1.amazonaws.com

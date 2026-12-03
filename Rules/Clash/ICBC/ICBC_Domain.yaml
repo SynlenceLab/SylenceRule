@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 58
 # TOTAL: 58
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - '+.95588.com'
   - '+.95588.com.cn'

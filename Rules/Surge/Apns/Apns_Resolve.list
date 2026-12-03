@@ -11,6 +11,7 @@
 # IP-CIDR6: 4
 # TOTAL: 13
 # SOURCES: quixoticheart
+
 DOMAIN,identity.apple.com
 DOMAIN-SUFFIX,akadns.net
 DOMAIN-SUFFIX,push.apple.com

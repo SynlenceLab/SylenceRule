@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 2
 # TOTAL: 491
 # SOURCES: dlc
+
 HOST,akamai.cdn.steampipe.steamcontent.com,GamePlatformsDownload
 HOST,alibaba.cdn.steampipe.steamcontent.com,GamePlatformsDownload
 HOST,ares.secure.dyn.riotcdn.net,GamePlatformsDownload

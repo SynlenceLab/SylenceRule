@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 16
 # TOTAL: 16
 # SOURCES: acl4ssr, dlc, lmfirefly
+
 domain_suffix_set:
   - 9nali.com
   - conchdate.com

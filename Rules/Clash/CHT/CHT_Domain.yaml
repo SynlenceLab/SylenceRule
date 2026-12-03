@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 9
 # TOTAL: 9
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 payload:
   - '+.cht.com.tw'
   - '+.chtf.org.tw'

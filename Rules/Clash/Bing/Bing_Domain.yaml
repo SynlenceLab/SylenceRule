@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 34
 # TOTAL: 35
 # SOURCES: acl4ssr, dlc, fork
+
 payload:
   - 'location.microsoft.com'
   - '+.bing'

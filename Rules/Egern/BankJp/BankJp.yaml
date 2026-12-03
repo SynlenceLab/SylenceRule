@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 84
 # TOTAL: 84
 # SOURCES: dlc
+
 domain_suffix_set:
   - 114bank.co.jp
   - 77bank.co.jp

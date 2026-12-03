@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 38
 # TOTAL: 38
 # SOURCES: dlc, fork
+
 payload:
   - DOMAIN-SUFFIX,cdn-vk.net
   - DOMAIN-SUFFIX,cdn-vk.ru

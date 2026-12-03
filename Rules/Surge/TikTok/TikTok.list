@@ -11,6 +11,7 @@
 # USER-AGENT: 1
 # TOTAL: 64
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 DOMAIN,lf16-effectcdn.byteeffecttos-g.com
 DOMAIN,lf16-pkgcdn.pitaya-clientai.com
 DOMAIN,p16-tiktokcdn-com.akamaized.net

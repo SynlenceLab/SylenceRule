@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 7
 # TOTAL: 7
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,bandwagonhost.com
   - DOMAIN-SUFFIX,bwh1.net

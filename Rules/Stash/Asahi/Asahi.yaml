@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 6
 # TOTAL: 7
 # SOURCES: dlc, fork
+
 payload:
   - DOMAIN,asahishimbun.sc.omtrdc.net
   - DOMAIN-SUFFIX,aiasahi.jp

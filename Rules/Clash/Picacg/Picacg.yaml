@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 11
 # TOTAL: 11
 # SOURCES: dlc, fork
+
 payload:
   - DOMAIN-SUFFIX,bikaa.xyz
   - DOMAIN-SUFFIX,bikac.xyz

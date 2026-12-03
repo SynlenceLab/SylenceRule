@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 879
 # TOTAL: 880
 # SOURCES: acl4ssr, dlc, fork
+
 payload:
   - 'google-ohttp-relay-safebrowsing.fastly-edge.com'
   - '+.0emm.com'

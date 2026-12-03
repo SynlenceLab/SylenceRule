@@ -7,5 +7,6 @@
 # DOMAIN-SUFFIX: 1
 # TOTAL: 1
 # SOURCES: fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,vidol.tv

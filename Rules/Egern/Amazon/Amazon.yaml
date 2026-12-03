@@ -13,6 +13,7 @@
 # USER-AGENT: 2
 # TOTAL: 269
 # SOURCES: acl4ssr, dlc, fork
+
 no_resolve: true
 domain_suffix_set:
   - a2z.com

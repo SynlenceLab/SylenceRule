@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 51
 # TOTAL: 51
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 HOST-SUFFIX,cctv.cn,CCTV
 HOST-SUFFIX,cctv.com,CCTV
 HOST-SUFFIX,cctv.com.cn,CCTV

@@ -9,6 +9,7 @@
 # URL-REGEX: 1
 # TOTAL: 312
 # SOURCES: dlc
+
 DOMAIN,end-api.shallow.ink
 DOMAIN,end.shallow.ink
 DOMAIN-SUFFIX,123u.com

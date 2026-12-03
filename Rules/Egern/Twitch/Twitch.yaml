@@ -12,6 +12,7 @@
 # IP-CIDR6: 1
 # TOTAL: 49
 # SOURCES: acl4ssr, dlc, fork
+
 no_resolve: true
 domain_set:
   - d1g1f25tn8m2e6.cloudfront.net

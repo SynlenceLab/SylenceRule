@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 3
 # TOTAL: 19
 # SOURCES: acl4ssr
+
 payload:
   - DOMAIN,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
   - DOMAIN,bcbolthboa-a.akamaihd.net

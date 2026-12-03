@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 2
 # TOTAL: 2
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 payload:
   - '+.deezer.com'
   - '+.dzcdn.net'

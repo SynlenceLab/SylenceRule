@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 2
 # TOTAL: 2
 # SOURCES: fork, lmfirefly
+
 domain_suffix_set:
   - moov.hk
   - mtg.now.com

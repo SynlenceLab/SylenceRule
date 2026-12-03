@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 15
 # TOTAL: 15
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,doservice.com
   - DOMAIN-SUFFIX,ele.me

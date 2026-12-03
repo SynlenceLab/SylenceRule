@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 93
 # TOTAL: 93
 # SOURCES: dlc
+
 domain_suffix_set:
   - activelearnprimary.co.uk
   - activelearnprimary.com.au

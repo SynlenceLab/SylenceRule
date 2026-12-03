@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 25
 # TOTAL: 25
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,114blog.com
   - DOMAIN-SUFFIX,4thworkshop.cn

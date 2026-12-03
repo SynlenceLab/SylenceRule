@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 6
 # TOTAL: 6
 # SOURCES: fork, lmfirefly
+
 domain_suffix_set:
   - 95559.com.cn
   - 95559.sh.cn

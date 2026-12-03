@@ -8,6 +8,7 @@
 # IP-CIDR: 1
 # TOTAL: 130
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 no_resolve: true
 domain_suffix_set:
   - 100classicbooks.com

@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 28
 # TOTAL: 29
 # SOURCES: dlc, fork
+
 payload:
   - DOMAIN,d2anahhhmp1ffz.cloudfront.net
   - DOMAIN-SUFFIX,1010.com.hk

@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 35
 # TOTAL: 37
 # SOURCES: dlc
+
 domain_set:
   - mozilla-ohttp.fastly-edge.com
   - mozilla.map.fastly.net

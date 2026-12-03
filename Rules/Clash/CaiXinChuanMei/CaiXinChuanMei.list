@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 24
 # TOTAL: 24
 # SOURCES: fork, lmfirefly
+
 DOMAIN-SUFFIX,caing.cn
 DOMAIN-SUFFIX,caing.com
 DOMAIN-SUFFIX,caixin.com

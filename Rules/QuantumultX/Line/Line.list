@@ -9,6 +9,7 @@
 # IP-CIDR: 16
 # TOTAL: 36
 # SOURCES: acl4ssr, dlc, fork
+
 HOST-SUFFIX,gcld-line.com,Line
 HOST-SUFFIX,lin.ee,Line
 HOST-SUFFIX,line-apps-beta.com,Line

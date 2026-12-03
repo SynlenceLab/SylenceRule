@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 44
 # TOTAL: 44
 # SOURCES: dlc, fork
+
 payload:
   - DOMAIN-SUFFIX,cispaletter.com
   - DOMAIN-SUFFIX,cispaletter.org

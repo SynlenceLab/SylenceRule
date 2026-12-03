@@ -13,6 +13,7 @@
 # URL-REGEX: 1
 # TOTAL: 261
 # SOURCES: acl4ssr, dlc, fmz200, fork, handmade
+
 no_resolve: true
 domain_set:
   - ai.google.dev

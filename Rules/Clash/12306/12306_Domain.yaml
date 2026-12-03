@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 15
 # TOTAL: 15
 # SOURCES: fork, lmfirefly
+
 payload:
   - '+.12306.cn'
   - '+.95306.cn'

@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 16
 # TOTAL: 16
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,51changxie.com
   - DOMAIN-SUFFIX,51jianxie.cn

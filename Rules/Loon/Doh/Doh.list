@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 3
 # TOTAL: 127
 # SOURCES: dlc
+
 DOMAIN,5u35p8m9i7.cloudflare-gateway.com
 DOMAIN,ada.openbld.net
 DOMAIN,adblock.dns.mullvad.net

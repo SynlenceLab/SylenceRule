@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 75
 # TOTAL: 75
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,58.com
   - DOMAIN-SUFFIX,58.com.cn

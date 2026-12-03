@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 7
 # TOTAL: 7
 # SOURCES: dlc, fork
+
 HOST-SUFFIX,aorus.com,Gigabyte
 HOST-SUFFIX,aoruszone.cn,Gigabyte
 HOST-SUFFIX,gigabyte.cn,Gigabyte

@@ -8,6 +8,7 @@
 # USER-AGENT: 1
 # TOTAL: 4
 # SOURCES: dlc, fork
+
 HOST-SUFFIX,lastpass.com,LastPass
 HOST-SUFFIX,lastpass.eu,LastPass
 HOST-SUFFIX,lputil.com,LastPass

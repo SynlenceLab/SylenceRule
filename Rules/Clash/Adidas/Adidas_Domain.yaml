@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 90
 # TOTAL: 90
 # SOURCES: dlc, fork
+
 payload:
   - '+.adidas-archive.org'
   - '+.adidas-group.ca'

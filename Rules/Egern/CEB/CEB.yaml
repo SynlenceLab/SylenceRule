@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 15
 # TOTAL: 15
 # SOURCES: dlc
+
 domain_suffix_set:
   - cebbank.com
   - ceblease.com

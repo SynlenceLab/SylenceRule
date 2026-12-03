@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 6
 # TOTAL: 6
 # SOURCES: dlc
+
 domain_suffix_set:
   - 91q.com
   - dmhmusic.com

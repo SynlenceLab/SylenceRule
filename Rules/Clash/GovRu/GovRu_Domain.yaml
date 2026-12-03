@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 409
 # TOTAL: 409
 # SOURCES: dlc
+
 payload:
   - '+.49gov.ru'
   - '+.adm-achinsk.ru'

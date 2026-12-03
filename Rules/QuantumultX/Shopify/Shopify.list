@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 8
 # TOTAL: 8
 # SOURCES: dlc, fork
+
 HOST-SUFFIX,myshopify.com,Shopify
 HOST-SUFFIX,shop.app,Shopify
 HOST-SUFFIX,shopify.com,Shopify

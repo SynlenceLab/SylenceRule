@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 1
 # TOTAL: 7
 # SOURCES: dlc
+
 payload:
   - 'copilot-proxy.githubusercontent.com'
   - 'copilot-telemetry-service.githubusercontent.com'

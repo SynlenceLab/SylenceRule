@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 12
 # TOTAL: 39
 # SOURCES: fork
+
 payload:
   - 'api-glb-sea.smoot.apple.com'
   - 'apple.comscoreresearch.com'

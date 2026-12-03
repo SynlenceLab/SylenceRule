@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 7
 # TOTAL: 7
 # SOURCES: dlc, fork
+
 HOST-SUFFIX,pddcdn.com,Pinduoduo
 HOST-SUFFIX,pddim.com,Pinduoduo
 HOST-SUFFIX,pddpic.com,Pinduoduo

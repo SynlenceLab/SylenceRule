@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 92
 # TOTAL: 93
 # SOURCES: dlc
+
 HOST,sberpro.vedomosti.ru,Sber
 HOST-SUFFIX,21-school.ru,Sber
 HOST-SUFFIX,2gis.ae,Sber

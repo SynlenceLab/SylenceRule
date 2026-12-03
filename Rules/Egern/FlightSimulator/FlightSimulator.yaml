@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 79
 # TOTAL: 81
 # SOURCES: dlc
+
 domain_set:
   - flightsimulator.azureedge.net
   - fsdt.virtuali.s3.amazonaws.com

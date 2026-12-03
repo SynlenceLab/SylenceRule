@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 3
 # TOTAL: 3
 # SOURCES: dlc
+
 HOST-SUFFIX,faceit-cdn.net,Faceit
 HOST-SUFFIX,faceit.com,Faceit
 HOST-SUFFIX,fce.gg,Faceit

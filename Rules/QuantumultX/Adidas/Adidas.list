@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 90
 # TOTAL: 90
 # SOURCES: dlc, fork
+
 HOST-SUFFIX,adidas-archive.org,Adidas
 HOST-SUFFIX,adidas-group.ca,Adidas
 HOST-SUFFIX,adidas-group.com,Adidas

@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 3
 # TOTAL: 12
 # SOURCES: fork
+
 HOST,apple.imap.mail.yahoo.com,Mail
 HOST,apple.smtp.mail.yahoo.com,Mail
 HOST,imap-mail.outlook.com,Mail

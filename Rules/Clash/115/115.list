@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 14
 # TOTAL: 15
 # SOURCES: dlc, fork, lmfirefly
+
 DOMAIN,fhnfile.oss-cn-shenzhen.aliyuncs.com
 DOMAIN-SUFFIX,115.com
 DOMAIN-SUFFIX,115cdn.com

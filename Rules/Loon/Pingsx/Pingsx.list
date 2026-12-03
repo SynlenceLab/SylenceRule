@@ -8,5 +8,6 @@
 # DOMAIN-SUFFIX: 1
 # TOTAL: 2
 # SOURCES: dlc
+
 DOMAIN,public-us-pingsx.api.clonoth.com
 DOMAIN-SUFFIX,ping.sx

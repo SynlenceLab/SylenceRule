@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 10
 # TOTAL: 10
 # SOURCES: dlc
+
 HOST-SUFFIX,marvel.com,Marvel
 HOST-SUFFIX,marvel10thanniversary.com,Marvel
 HOST-SUFFIX,marveldimensionofheroes.com,Marvel

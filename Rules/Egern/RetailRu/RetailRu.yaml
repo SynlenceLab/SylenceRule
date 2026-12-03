@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 78
 # TOTAL: 79
 # SOURCES: dlc
+
 domain_set:
   - mvideo.edna.io
 domain_suffix_set:

@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 13
 # TOTAL: 13
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 payload:
   - '+.bytefcdnrd.com'
   - '+.douyu.com'

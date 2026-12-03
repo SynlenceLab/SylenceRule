@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 13
 # TOTAL: 13
 # SOURCES: dlc, fork
+
 payload:
   - DOMAIN-SUFFIX,askdiandian.com
   - DOMAIN-SUFFIX,diandianlife.top

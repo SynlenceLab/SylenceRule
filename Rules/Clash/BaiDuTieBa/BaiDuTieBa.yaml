@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 1
 # TOTAL: 32
 # SOURCES: fork
+
 payload:
   - DOMAIN,als.baidu.com
   - DOMAIN,cdn.hiphotos.baidu.com

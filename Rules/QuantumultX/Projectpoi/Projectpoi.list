@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 4
 # TOTAL: 4
 # SOURCES: dlc
+
 HOST-SUFFIX,poi.icu,Projectpoi
 HOST-SUFFIX,poi6.net,Projectpoi
 HOST-SUFFIX,poihub.com,Projectpoi

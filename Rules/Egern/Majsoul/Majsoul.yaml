@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 11
 # TOTAL: 11
 # SOURCES: fork
+
 domain_suffix_set:
   - game.maj-soul.com
   - gateway-cdn.maj-soul.com

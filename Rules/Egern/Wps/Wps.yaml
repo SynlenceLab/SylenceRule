@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 13
 # TOTAL: 13
 # SOURCES: dlc
+
 domain_suffix_set:
   - 51dzt.com
   - docer.com

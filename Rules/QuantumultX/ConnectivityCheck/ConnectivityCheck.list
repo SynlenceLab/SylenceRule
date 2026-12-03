@@ -9,6 +9,7 @@
 # HOST-SUFFIX: 11
 # TOTAL: 28
 # SOURCES: dlc
+
 HOST,conn1.oppomobile.com,ConnectivityCheck
 HOST,conn2.oppomobile.com,ConnectivityCheck
 HOST,connect.rom.miui.com,ConnectivityCheck

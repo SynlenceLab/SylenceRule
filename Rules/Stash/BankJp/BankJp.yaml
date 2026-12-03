@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 84
 # TOTAL: 84
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,114bank.co.jp
   - DOMAIN-SUFFIX,77bank.co.jp

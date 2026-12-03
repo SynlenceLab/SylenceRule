@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 6
 # TOTAL: 11
 # SOURCES: acl4ssr, dlc, fork
+
 domain_set:
   - cloudsync-prod.s3.amazonaws.com
   - eaasserts-a.akamaihd.net

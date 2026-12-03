@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 6
 # TOTAL: 6
 # SOURCES: dlc, fork, lmfirefly
+
 HOST-SUFFIX,nikkei-cnbc.co.jp,Nikkei
 HOST-SUFFIX,nikkei.co.jp,Nikkei
 HOST-SUFFIX,nikkei.com,Nikkei

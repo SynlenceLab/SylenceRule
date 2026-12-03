@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 23
 # TOTAL: 23
 # SOURCES: dlc, fork
+
 payload:
   - DOMAIN-SUFFIX,1cooldns.com
   - DOMAIN-SUFFIX,4cloud.click

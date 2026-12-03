@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 1
 # TOTAL: 2
 # SOURCES: dlc
+
 domain_set:
   - dqd0jw5gvbchn.cloudfront.net
 domain_suffix_set:

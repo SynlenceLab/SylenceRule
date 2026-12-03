@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 9
 # TOTAL: 9
 # SOURCES: dlc, fork, lmfirefly
+
 domain_suffix_set:
   - cnn.com
   - cnn.io

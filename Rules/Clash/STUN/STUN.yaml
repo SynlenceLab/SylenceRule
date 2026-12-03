@@ -9,6 +9,7 @@
 # IP-CIDR6: 16
 # TOTAL: 535
 # SOURCES: dlc, fork
+
 payload:
   - DOMAIN,iphone-stun.strato-iphone.de
   - DOMAIN,numb.viagenie.ca

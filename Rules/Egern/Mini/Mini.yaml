@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 214
 # TOTAL: 214
 # SOURCES: dlc
+
 domain_suffix_set:
   - 4myminicard.com
   - aboutyourmini.com

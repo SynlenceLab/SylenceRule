@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 38
 # TOTAL: 38
 # SOURCES: dlc, fork, lmfirefly
+
 domain_suffix_set:
   - 1010-0000.com
   - 172.com

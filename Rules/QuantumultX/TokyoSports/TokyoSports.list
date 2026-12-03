@@ -7,5 +7,6 @@
 # HOST-SUFFIX: 2
 # TOTAL: 2
 # SOURCES: dlc
+
 HOST-SUFFIX,tokyo-sports.co.jp,TokyoSports
 HOST-SUFFIX,tospo-keiba.jp,TokyoSports

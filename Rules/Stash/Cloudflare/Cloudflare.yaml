@@ -10,6 +10,7 @@
 # IP-CIDR6: 7
 # TOTAL: 98
 # SOURCES: dlc, fork
+
 payload:
   - DOMAIN-SUFFIX,argotunnel.com
   - DOMAIN-SUFFIX,browser.run

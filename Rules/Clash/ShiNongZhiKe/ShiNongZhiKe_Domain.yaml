@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 3
 # TOTAL: 3
 # SOURCES: fork, lmfirefly
+
 payload:
   - '+.senseagro.cn'
   - '+.senseagro.com'

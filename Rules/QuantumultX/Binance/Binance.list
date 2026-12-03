@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 47
 # TOTAL: 49
 # SOURCES: acl4ssr, dlc, fork
+
 HOST,zftksc.cdn-settings.appsflyersdk.com,Binance
 HOST,zftksc.launches.appsflyersdk.com,Binance
 HOST-SUFFIX,appsflayer.com,Binance

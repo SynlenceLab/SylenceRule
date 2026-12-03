@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 36
 # TOTAL: 36
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,01hub.com
   - DOMAIN-SUFFIX,app.so

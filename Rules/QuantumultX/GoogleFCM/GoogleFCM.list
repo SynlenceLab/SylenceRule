@@ -8,6 +8,7 @@
 # IP-CIDR: 26
 # TOTAL: 50
 # SOURCES: acl4ssr, dlc, fork
+
 HOST,alt1-mtalk.google.com,GoogleFCM
 HOST,alt1.mobile-gtalk.l.google.com,GoogleFCM
 HOST,alt2-mtalk.google.com,GoogleFCM

@@ -9,6 +9,7 @@
 # IP-CIDR: 13
 # TOTAL: 46
 # SOURCES: acl4ssr, fork
+
 HOST-SUFFIX,3322.net,NaSDDNS
 HOST-SUFFIX,3322.org,NaSDDNS
 HOST-SUFFIX,account.synology.com,NaSDDNS

@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 21
 # TOTAL: 21
 # SOURCES: fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,alipay
   - DOMAIN-SUFFIX,alipay-corp.com

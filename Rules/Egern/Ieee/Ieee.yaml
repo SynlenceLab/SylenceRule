@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 54
 # TOTAL: 54
 # SOURCES: dlc
+
 domain_suffix_set:
   - computer.org
   - comsoc.org

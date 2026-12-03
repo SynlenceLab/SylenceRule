@@ -12,6 +12,7 @@
 # USER-AGENT: 31
 # TOTAL: 110612
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, quixoticheart
+
 domain_set:
   - 2mdn-cn.net
   - 2mdn.net

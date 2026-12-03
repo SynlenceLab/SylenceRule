@@ -9,6 +9,7 @@
 # HOST-SUFFIX: 14
 # TOTAL: 16
 # SOURCES: dlc
+
 HOST,bybit-exchange.github.io,Bybit
 HOST,bybit.ada.support,Bybit
 HOST-SUFFIX,byabcde.com,Bybit

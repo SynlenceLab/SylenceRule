@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 22
 # TOTAL: 22
 # SOURCES: fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,91ruyu.com
   - DOMAIN-SUFFIX,bibikan.cn

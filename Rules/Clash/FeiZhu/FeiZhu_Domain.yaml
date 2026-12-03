@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 20
 # TOTAL: 20
 # SOURCES: fork, lmfirefly
+
 payload:
   - '+.alitrip.com'
   - '+.asczwa.com'

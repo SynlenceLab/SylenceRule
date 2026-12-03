@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 34
 # TOTAL: 34
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,3dnews.ru
   - DOMAIN-SUFFIX,cnconf.ru

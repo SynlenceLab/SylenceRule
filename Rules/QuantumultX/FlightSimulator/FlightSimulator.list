@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 79
 # TOTAL: 81
 # SOURCES: dlc
+
 HOST,flightsimulator.azureedge.net,FlightSimulator
 HOST,fsdt.virtuali.s3.amazonaws.com,FlightSimulator
 HOST-SUFFIX,a2asimulations.com,FlightSimulator

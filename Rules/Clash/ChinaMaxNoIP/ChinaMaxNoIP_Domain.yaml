@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 110263
 # TOTAL: 110572
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, quixoticheart
+
 payload:
   - '2mdn-cn.net'
   - '2mdn.net'

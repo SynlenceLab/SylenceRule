@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 65
 # TOTAL: 66
 # SOURCES: dlc, fork
+
 payload:
   - 'nvidia.custhelp.com'
   - '+.geforce.cn'

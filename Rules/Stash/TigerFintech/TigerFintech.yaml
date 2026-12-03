@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 19
 # TOTAL: 19
 # SOURCES: fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,ftfast.com
   - DOMAIN-SUFFIX,iotaskyt.com

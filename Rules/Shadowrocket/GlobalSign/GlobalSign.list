@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 19
 # TOTAL: 20
 # SOURCES: dlc, fork
+
 DOMAIN,cdn.globalsigncdn.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,alphassl.com
 DOMAIN-SUFFIX,easy-signing.com

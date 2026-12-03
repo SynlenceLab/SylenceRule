@@ -8,6 +8,7 @@
 # USER-AGENT: 1
 # TOTAL: 3
 # SOURCES: fork, lmfirefly
+
 DOMAIN-SUFFIX,naver.com
 DOMAIN-SUFFIX,smartmediarep.com
 USER-AGENT,Naver%20TV*

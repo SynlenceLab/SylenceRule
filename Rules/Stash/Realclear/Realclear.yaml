@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 17
 # TOTAL: 17
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,realclear.com
   - DOMAIN-SUFFIX,realclearbooks.com

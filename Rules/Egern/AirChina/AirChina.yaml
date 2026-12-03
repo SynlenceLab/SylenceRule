@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 40
 # TOTAL: 40
 # SOURCES: dlc, fork
+
 domain_suffix_set:
   - airchina.ae
   - airchina.at

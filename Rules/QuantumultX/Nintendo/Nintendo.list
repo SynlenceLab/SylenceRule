@@ -8,6 +8,7 @@
 # IP-CIDR: 1
 # TOTAL: 130
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 HOST-SUFFIX,100classicbooks.com,Nintendo
 HOST-SUFFIX,ac-pocketcamp.com,Nintendo
 HOST-SUFFIX,amiibo.com,Nintendo

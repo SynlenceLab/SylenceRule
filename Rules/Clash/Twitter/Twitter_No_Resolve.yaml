@@ -10,6 +10,7 @@
 # IP-CIDR: 6
 # TOTAL: 37
 # SOURCES: acl4ssr, dlc, fork
+
 payload:
   - DOMAIN-SUFFIX,ads-twitter.com
   - DOMAIN-SUFFIX,cms-twdigitalassets.com

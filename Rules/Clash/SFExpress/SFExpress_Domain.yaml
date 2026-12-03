@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 22
 # TOTAL: 22
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - '+.feng1.com'
   - '+.fslinker.com'

@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 10
 # TOTAL: 10
 # SOURCES: dlc, fork
+
 domain_suffix_set:
   - multiplay.cn
   - unity.cn

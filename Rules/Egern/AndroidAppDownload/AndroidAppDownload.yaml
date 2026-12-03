@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 10
 # TOTAL: 11
 # SOURCES: dlc
+
 domain_set:
   - apkmirror.disqus.com
 domain_suffix_set:

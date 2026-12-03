@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 56
 # TOTAL: 56
 # SOURCES: acl4ssr, fork
+
 payload:
   - '+.4009997658.com'
   - '+.abbyychina.com'

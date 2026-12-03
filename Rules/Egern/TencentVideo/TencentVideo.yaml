@@ -11,6 +11,7 @@
 # IP-CIDR6: 29
 # TOTAL: 51
 # SOURCES: acl4ssr, fork
+
 no_resolve: true
 domain_set:
   - 00713915daab0be43def5c338c02c80b.dlied1.cdntips.net

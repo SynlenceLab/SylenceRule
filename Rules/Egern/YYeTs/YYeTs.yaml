@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 21
 # TOTAL: 21
 # SOURCES: acl4ssr, fork, lmfirefly
+
 domain_suffix_set:
   - got001.com
   - got002.com

@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 7
 # TOTAL: 7
 # SOURCES: dlc, fork
+
 payload:
   - DOMAIN-SUFFIX,2k.com
   - DOMAIN-SUFFIX,2kcoretech.online

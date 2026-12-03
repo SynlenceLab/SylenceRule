@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 81
 # TOTAL: 81
 # SOURCES: dlc, fork
+
 domain_suffix_set:
   - accdn.com.cn
   - ak1.net

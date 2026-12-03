@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 9
 # TOTAL: 9
 # SOURCES: dlc, fork, lmfirefly
+
 HOST-SUFFIX,chinanews.com,ChinaNews
 HOST-SUFFIX,chinanews.com.cn,ChinaNews
 HOST-SUFFIX,chinaqw.com,ChinaNews

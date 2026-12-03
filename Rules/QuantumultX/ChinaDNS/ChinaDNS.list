@@ -8,6 +8,7 @@
 # IP-CIDR: 1
 # TOTAL: 4
 # SOURCES: acl4ssr, fork
+
 HOST-SUFFIX,dns.alidns.com,ChinaDNS
 HOST-SUFFIX,doh.360.cn,ChinaDNS
 HOST-SUFFIX,doh.pub,ChinaDNS

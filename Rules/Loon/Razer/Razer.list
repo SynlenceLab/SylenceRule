@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 9
 # TOTAL: 9
 # SOURCES: dlc, fork
+
 DOMAIN-SUFFIX,razer.com
 DOMAIN-SUFFIX,razerapi.com
 DOMAIN-SUFFIX,razerofficial.com

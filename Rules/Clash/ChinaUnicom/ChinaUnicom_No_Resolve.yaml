@@ -9,6 +9,7 @@
 # IP-CIDR: 1
 # TOTAL: 48
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,10010.cn
   - DOMAIN-SUFFIX,10010.com

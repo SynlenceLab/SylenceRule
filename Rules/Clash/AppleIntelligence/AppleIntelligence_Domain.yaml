@@ -7,6 +7,7 @@
 # DOMAIN: 6
 # TOTAL: 6
 # SOURCES: dlc, quixoticheart
+
 payload:
   - 'apple-relay.apple.com'
   - 'apple-relay.cloudflare.com'

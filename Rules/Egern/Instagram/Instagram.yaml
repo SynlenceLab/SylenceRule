@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 73
 # TOTAL: 74
 # SOURCES: acl4ssr, dlc, fork
+
 domain_suffix_set:
   - achat-followers-instagram.com
   - acheter-followers-instagram.com

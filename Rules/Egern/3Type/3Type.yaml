@@ -7,5 +7,6 @@
 # DOMAIN-SUFFIX: 1
 # TOTAL: 1
 # SOURCES: fork
+
 domain_suffix_set:
   - 3type.cn

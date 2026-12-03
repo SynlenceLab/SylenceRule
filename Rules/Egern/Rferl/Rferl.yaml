@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 30
 # TOTAL: 30
 # SOURCES: dlc
+
 domain_suffix_set:
   - azadiradio.com
   - azadliq.org

@@ -10,6 +10,7 @@
 # IP-CIDR: 28
 # TOTAL: 166
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 payload:
   - DOMAIN,netease.ugcvideoss.ourdvs.com
   - DOMAIN-SUFFIX,126.am

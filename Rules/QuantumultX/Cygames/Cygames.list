@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 6
 # TOTAL: 6
 # SOURCES: dlc
+
 HOST-SUFFIX,cygames.co.jp,Cygames
 HOST-SUFFIX,cygames.com,Cygames
 HOST-SUFFIX,cygames.jp,Cygames

@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 9
 # TOTAL: 10
 # SOURCES: acl4ssr, dlc, fork
+
 HOST-SUFFIX,link.com,Stripe
 HOST-SUFFIX,stripe-terminal-local-reader.net,Stripe
 HOST-SUFFIX,stripe.com,Stripe

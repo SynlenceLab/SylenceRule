@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 22
 # TOTAL: 30
 # SOURCES: acl4ssr, fork
+
 payload:
   - 'apd-pcdnwxlogin.teg.tencent-cloud.net'
   - 'btrace.qq.com'

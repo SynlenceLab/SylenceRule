@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 5
 # TOTAL: 8
 # SOURCES: dlc, fork, lmfirefly
+
 HOST,gog-cdn-lumen.secure2.footprint.net,Gog
 HOST,gog-cdn.akamaized.net,Gog
 HOST,gog.salesmanago.com,Gog

@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 16
 # TOTAL: 16
 # SOURCES: dlc
+
 HOST-SUFFIX,aval.ua,Raiffeisenbank
 HOST-SUFFIX,priorbank.by,Raiffeisenbank
 HOST-SUFFIX,raiffeisen-kosovo.com,Raiffeisenbank

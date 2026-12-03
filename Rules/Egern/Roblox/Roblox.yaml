@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 44
 # TOTAL: 51
 # SOURCES: dlc
+
 domain_set:
   - d1unuk07s6td74.cloudfront.net
   - d348twzf7a8p5.cloudfront.net

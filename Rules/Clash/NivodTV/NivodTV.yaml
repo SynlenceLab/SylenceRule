@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 10
 # TOTAL: 11
 # SOURCES: acl4ssr, fork
+
 payload:
   - DOMAIN-SUFFIX,biggggg.com
   - DOMAIN-SUFFIX,mudvod.tv

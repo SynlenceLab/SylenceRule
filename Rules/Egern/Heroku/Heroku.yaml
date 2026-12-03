@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 12
 # TOTAL: 12
 # SOURCES: dlc, fork
+
 domain_suffix_set:
   - codei.sh
   - codeish.co

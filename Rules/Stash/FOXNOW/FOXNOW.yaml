@@ -8,6 +8,7 @@
 # USER-AGENT: 1
 # TOTAL: 4
 # SOURCES: acl4ssr, fork
+
 payload:
   - DOMAIN-SUFFIX,fox.com
   - DOMAIN-SUFFIX,foxdcg.com

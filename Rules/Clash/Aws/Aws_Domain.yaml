@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 77
 # TOTAL: 77
 # SOURCES: dlc
+
 payload:
   - '+.a2z.org.cn'
   - '+.acmvalidations.com'

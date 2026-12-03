@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 2
 # TOTAL: 491
 # SOURCES: dlc
+
 DOMAIN,akamai.cdn.steampipe.steamcontent.com
 DOMAIN,alibaba.cdn.steampipe.steamcontent.com
 DOMAIN,ares.secure.dyn.riotcdn.net

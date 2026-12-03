@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 51
 # TOTAL: 51
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,cctv.cn
   - DOMAIN-SUFFIX,cctv.com

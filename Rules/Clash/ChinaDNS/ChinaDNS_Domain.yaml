@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 3
 # TOTAL: 3
 # SOURCES: acl4ssr, fork
+
 payload:
   - '+.dns.alidns.com'
   - '+.doh.360.cn'

@@ -8,5 +8,6 @@
 # HOST-SUFFIX: 2
 # TOTAL: 2
 # SOURCES: dlc, fork
+
 HOST-SUFFIX,accuweather.com,Accuweather
 HOST-SUFFIX,awxcdn.com,Accuweather

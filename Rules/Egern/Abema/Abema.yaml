@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 16
 # TOTAL: 21
 # SOURCES: dlc, fork
+
 domain_set:
   - abematv.akamaized.net
   - ds-linear-abematv.akamaized.net

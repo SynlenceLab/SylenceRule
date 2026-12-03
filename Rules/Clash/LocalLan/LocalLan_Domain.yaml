@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 119
 # TOTAL: 119
 # SOURCES: lmfirefly
+
 payload:
   - '+.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa'
   - '+.0.in-addr.arpa'

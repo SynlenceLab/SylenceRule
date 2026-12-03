@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 163
 # TOTAL: 165
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - DOMAIN,eaasserts-a.akamaihd.net
   - DOMAIN,originasserts.akamaized.net

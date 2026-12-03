@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 5
 # TOTAL: 5
 # SOURCES: fork, lmfirefly
+
 domain_suffix_set:
   - gdfgq.club
   - jianguopuzi.com

@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 1
 # TOTAL: 5
 # SOURCES: acl4ssr, fork
+
 payload:
   - 'bcbolt446c5271-a.akamaihd.net'
   - 'content.jwplatform.com'

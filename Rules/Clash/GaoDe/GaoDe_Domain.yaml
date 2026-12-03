@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 11
 # TOTAL: 11
 # SOURCES: dlc
+
 payload:
   - '+.a-map.cn'
   - '+.a-map.co'

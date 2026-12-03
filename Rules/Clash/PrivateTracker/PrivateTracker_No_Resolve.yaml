@@ -10,6 +10,7 @@
 # IP-CIDR: 3
 # TOTAL: 250
 # SOURCES: acl4ssr, fork
+
 payload:
   - DOMAIN,004430.xyz
   - DOMAIN,021912.xyz

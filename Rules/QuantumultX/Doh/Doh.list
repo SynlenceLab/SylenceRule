@@ -9,6 +9,7 @@
 # HOST-SUFFIX: 3
 # TOTAL: 127
 # SOURCES: dlc
+
 HOST,5u35p8m9i7.cloudflare-gateway.com,Doh
 HOST,ada.openbld.net,Doh
 HOST,adblock.dns.mullvad.net,Doh

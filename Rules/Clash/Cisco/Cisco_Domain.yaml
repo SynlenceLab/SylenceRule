@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 121
 # TOTAL: 121
 # SOURCES: dlc, fork
+
 payload:
   - '+.academynetriders.com'
   - '+.app-dynamics.com'

@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 92
 # TOTAL: 93
 # SOURCES: dlc
+
 domain_set:
   - sberpro.vedomosti.ru
 domain_suffix_set:

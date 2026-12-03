@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 5
 # TOTAL: 5
 # SOURCES: dlc
+
 DOMAIN-SUFFIX,hotstar-cdn.net
 DOMAIN-SUFFIX,hotstar-labs.com
 DOMAIN-SUFFIX,hotstar.com

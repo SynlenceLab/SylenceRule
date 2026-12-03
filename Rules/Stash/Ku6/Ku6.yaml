@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 11
 # TOTAL: 11
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,feedsp.com
   - DOMAIN-SUFFIX,juchang.cn

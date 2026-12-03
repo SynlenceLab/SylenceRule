@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 72
 # TOTAL: 74
 # SOURCES: dlc, fork
+
 payload:
   - 'mozilla-ohttp.fastly-edge.com'
   - 'mozilla.map.fastly.net'

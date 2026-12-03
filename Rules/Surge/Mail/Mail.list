@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 3
 # TOTAL: 12
 # SOURCES: fork
+
 DOMAIN,apple.imap.mail.yahoo.com
 DOMAIN,apple.smtp.mail.yahoo.com
 DOMAIN,imap-mail.outlook.com

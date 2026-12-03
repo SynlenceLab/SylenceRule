@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 250
 # TOTAL: 251
 # SOURCES: acl4ssr
+
 domain_set:
   - cn.download.nvidia.com
 domain_suffix_set:

@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 78
 # TOTAL: 79
 # SOURCES: dlc
+
 payload:
   - 'mvideo.edna.io'
   - '+.5ka.ru'

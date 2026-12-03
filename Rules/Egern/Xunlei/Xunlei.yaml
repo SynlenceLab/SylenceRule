@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 35
 # TOTAL: 35
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 domain_suffix_set:
   - 00cdn.com
   - 155.com

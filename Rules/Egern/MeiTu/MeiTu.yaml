@@ -9,6 +9,7 @@
 # IP-CIDR: 2
 # TOTAL: 119
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 no_resolve: true
 domain_suffix_set:
   - 52hxw.com

@@ -9,6 +9,7 @@
 # IP-CIDR: 22
 # TOTAL: 45
 # SOURCES: dlc, fork
+
 no_resolve: true
 domain_set:
   - supercell.helpshift.com

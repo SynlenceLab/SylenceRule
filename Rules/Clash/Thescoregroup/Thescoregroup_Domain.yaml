@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 111
 # TOTAL: 111
 # SOURCES: dlc
+
 payload:
   - '+.18eighteen.com'
   - '+.40somethingmag.com'

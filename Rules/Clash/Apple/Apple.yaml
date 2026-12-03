@@ -14,6 +14,7 @@
 # PROCESS-NAME: 13
 # TOTAL: 1607
 # SOURCES: acl4ssr, dlc, fork, quixoticheart
+
 payload:
   - DOMAIN,notary-submissions-prod.s3-accelerate.amazonaws.com
   - DOMAIN,notary-submissions-prod.s3.us-west-2.amazonaws.com

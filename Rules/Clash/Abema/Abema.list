@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 16
 # TOTAL: 21
 # SOURCES: dlc, fork
+
 DOMAIN,abematv.akamaized.net
 DOMAIN,ds-linear-abematv.akamaized.net
 DOMAIN,ds-vod-abematv.akamaized.net

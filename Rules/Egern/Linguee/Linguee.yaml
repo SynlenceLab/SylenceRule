@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 2
 # TOTAL: 2
 # SOURCES: dlc, fork
+
 domain_suffix_set:
   - deepl.com
   - linguee.com

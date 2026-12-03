@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 20
 # TOTAL: 20
 # SOURCES: dlc, fork
+
 DOMAIN-SUFFIX,mediawiki.org
 DOMAIN-SUFFIX,toolforge.org
 DOMAIN-SUFFIX,w.wiki

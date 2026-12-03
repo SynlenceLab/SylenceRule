@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 12
 # TOTAL: 13
 # SOURCES: dlc
+
 domain_set:
   - nix-community.github.io
 domain_suffix_set:

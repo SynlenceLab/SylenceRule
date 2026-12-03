@@ -8,6 +8,7 @@
 # IP-CIDR: 12
 # TOTAL: 20
 # SOURCES: acl4ssr, lmfirefly
+
 DOMAIN-SUFFIX,acgvideo.com
 DOMAIN-SUFFIX,bilibili.com
 DOMAIN-SUFFIX,bilibili.tv

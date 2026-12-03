@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 49
 # TOTAL: 49
 # SOURCES: dlc, fork
+
 domain_suffix_set:
   - airgonetworks.com
   - berkanawireless.com

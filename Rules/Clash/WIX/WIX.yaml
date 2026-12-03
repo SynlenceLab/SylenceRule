@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 9
 # TOTAL: 9
 # SOURCES: dlc, fork
+
 payload:
   - DOMAIN-SUFFIX,editorx.com
   - DOMAIN-SUFFIX,parastorage.com

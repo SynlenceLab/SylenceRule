@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 9
 # TOTAL: 9
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 domain_suffix_set:
   - cht.com.tw
   - chtf.org.tw

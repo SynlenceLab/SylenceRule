@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 174
 # TOTAL: 175
 # SOURCES: dlc
+
 payload:
   - DOMAIN,cdn.js7k.com
   - DOMAIN-SUFFIX,aolcdn.com

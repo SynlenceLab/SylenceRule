@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 4
 # TOTAL: 4
 # SOURCES: acl4ssr
+
 HOST-SUFFIX,appsimg.com,VipShop
 HOST-SUFFIX,appvipshop.com,VipShop
 HOST-SUFFIX,vip.com,VipShop

@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 16
 # TOTAL: 16
 # SOURCES: fork, lmfirefly
+
 domain_suffix_set:
   - aicdn.com
   - aicdn2.com

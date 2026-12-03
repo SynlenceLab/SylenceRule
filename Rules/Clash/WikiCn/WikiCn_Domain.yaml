@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 13
 # TOTAL: 15
 # SOURCES: dlc
+
 payload:
   - 'app.moegirl.org.cn'
   - 'storage.moegirl.org.cn'

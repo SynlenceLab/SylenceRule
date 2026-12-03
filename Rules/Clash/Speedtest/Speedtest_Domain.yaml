@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 363
 # TOTAL: 368
 # SOURCES: dlc, fork, quixoticheart
+
 payload:
   - 'cdn.ziffstatic.com'
   - 'hk-global-bgp.hkg.speedtest.yecaoyun.com'

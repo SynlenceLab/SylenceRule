@@ -9,6 +9,7 @@
 # IP-CIDR: 26
 # TOTAL: 119
 # SOURCES: fork, lmfirefly
+
 no_resolve: true
 domain_set:
   - 1dot1dot1dot1.cloudflare-dns.com

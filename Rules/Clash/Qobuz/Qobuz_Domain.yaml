@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 31
 # TOTAL: 31
 # SOURCES: acl4ssr, fork, lmfirefly
+
 payload:
   - '+.cobeuz.fr'
   - '+.cobuz.fr'

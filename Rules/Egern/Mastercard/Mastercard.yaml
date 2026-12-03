@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 184
 # TOTAL: 184
 # SOURCES: dlc
+
 domain_suffix_set:
   - 53world.com
   - 53worldsweeps.com

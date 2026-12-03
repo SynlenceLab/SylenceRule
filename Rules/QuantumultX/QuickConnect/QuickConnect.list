@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 3
 # TOTAL: 6
 # SOURCES: fork
+
 HOST,account.synology.com,QuickConnect
 HOST,global.quickconnect.cn,QuickConnect
 HOST,sns.synology.com,QuickConnect

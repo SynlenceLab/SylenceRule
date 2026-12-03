@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 76
 # TOTAL: 78
 # SOURCES: dlc, fork
+
 payload:
   - 'lf3-static.bytednsdoc.com'
   - 'v5-dy-o-abtest.zjcdn.com'

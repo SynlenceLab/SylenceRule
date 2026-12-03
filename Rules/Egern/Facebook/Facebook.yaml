@@ -11,6 +11,7 @@
 # IP-CIDR: 33
 # TOTAL: 584
 # SOURCES: acl4ssr, dlc, fork
+
 no_resolve: true
 domain_suffix_set:
   - aboutfacebook.com

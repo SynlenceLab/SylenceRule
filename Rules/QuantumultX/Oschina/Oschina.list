@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 4
 # TOTAL: 4
 # SOURCES: dlc
+
 HOST-SUFFIX,gitee.com,Oschina
 HOST-SUFFIX,gitee.io,Oschina
 HOST-SUFFIX,giteeusercontent.com,Oschina

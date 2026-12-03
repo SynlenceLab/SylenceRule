@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 14
 # TOTAL: 16
 # SOURCES: dlc
+
 domain_set:
   - bybit-exchange.github.io
   - bybit.ada.support

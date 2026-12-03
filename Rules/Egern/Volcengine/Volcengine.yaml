@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 279
 # TOTAL: 279
 # SOURCES: dlc
+
 domain_suffix_set:
   - ai-guardrail.com
   - ai-guardrail.com.cn

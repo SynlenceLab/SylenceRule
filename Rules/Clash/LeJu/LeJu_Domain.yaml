@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 23
 # TOTAL: 23
 # SOURCES: fork, lmfirefly
+
 payload:
   - '+.91leju.cn'
   - '+.91leju.com.cn'

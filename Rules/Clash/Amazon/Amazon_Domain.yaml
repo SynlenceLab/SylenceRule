@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 242
 # TOTAL: 242
 # SOURCES: acl4ssr, dlc, fork
+
 payload:
   - '+.a2z.com'
   - '+.a2z.org.cn'

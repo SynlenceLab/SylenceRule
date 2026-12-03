@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 22
 # TOTAL: 22
 # SOURCES: dlc, fork, lmfirefly
+
 DOMAIN-SUFFIX,bank-of-china.com
 DOMAIN-SUFFIX,bankofchina.com
 DOMAIN-SUFFIX,boc.cn

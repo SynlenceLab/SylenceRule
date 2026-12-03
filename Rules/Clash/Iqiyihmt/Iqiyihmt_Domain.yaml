@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 1
 # TOTAL: 2
 # SOURCES: acl4ssr
+
 payload:
   - 'cache.video.iqiyi.com'
   - '+.iq.com'

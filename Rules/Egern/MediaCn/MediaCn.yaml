@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 445
 # TOTAL: 446
 # SOURCES: dlc
+
 domain_set:
   - ctdsb.clouddiffuse.xyz
 domain_suffix_set:

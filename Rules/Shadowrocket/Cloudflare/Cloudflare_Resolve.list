@@ -9,6 +9,7 @@
 # IP-CIDR: 22
 # TOTAL: 98
 # SOURCES: dlc, fork
+
 DOMAIN-SUFFIX,argotunnel.com
 DOMAIN-SUFFIX,browser.run
 DOMAIN-SUFFIX,cf-china.info

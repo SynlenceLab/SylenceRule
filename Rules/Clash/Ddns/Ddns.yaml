@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 111
 # TOTAL: 111
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,1cooldns.com
   - DOMAIN-SUFFIX,3utilities.com

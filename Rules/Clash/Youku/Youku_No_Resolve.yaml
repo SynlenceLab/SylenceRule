@@ -10,6 +10,7 @@
 # IP-CIDR: 1
 # TOTAL: 39
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 payload:
   - DOMAIN,ykimg.alicdn.com
   - DOMAIN-SUFFIX,0co3geye.cn

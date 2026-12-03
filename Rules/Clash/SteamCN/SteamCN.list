@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 5
 # TOTAL: 18
 # SOURCES: acl4ssr, fork
+
 DOMAIN,csgo.wmsj.cn
 DOMAIN,dl.steam.clngaa.com
 DOMAIN,dl.steam.ksyna.com

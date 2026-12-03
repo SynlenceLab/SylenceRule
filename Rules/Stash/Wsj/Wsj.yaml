@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 13
 # TOTAL: 13
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,careerjournal.com
   - DOMAIN-SUFFIX,collegejournal.com

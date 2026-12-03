@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 23
 # TOTAL: 23
 # SOURCES: dlc, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,12322app.com
   - DOMAIN-SUFFIX,abeacon.cn

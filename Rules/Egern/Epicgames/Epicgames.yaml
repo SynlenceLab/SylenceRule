@@ -8,6 +8,7 @@
 # URL-REGEX: 3
 # TOTAL: 34
 # SOURCES: dlc, lmfirefly
+
 domain_suffix_set:
   - 3lateral.com
   - artstation.com

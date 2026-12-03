@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 87
 # TOTAL: 87
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,17roco.com
   - DOMAIN-SUFFIX,anticheatexpert.com

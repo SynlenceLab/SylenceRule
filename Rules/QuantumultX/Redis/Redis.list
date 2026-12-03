@@ -8,5 +8,6 @@
 # HOST-SUFFIX: 2
 # TOTAL: 2
 # SOURCES: dlc
+
 HOST-SUFFIX,redis.io,Redis
 HOST-SUFFIX,redislabs.com,Redis

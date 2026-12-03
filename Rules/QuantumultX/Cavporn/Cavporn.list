@@ -8,6 +8,7 @@
 # URL-REGEX: 1
 # TOTAL: 3
 # SOURCES: dlc
+
 HOST-SUFFIX,cavporn.com,Cavporn
 HOST-SUFFIX,cavporn.github.io,Cavporn
 URL-REGEX,^https?://[^/:]*(^|\.)cav1(0[2-9]|1[0-9])\.com(?::\d+)?(?:/|$),Cavporn

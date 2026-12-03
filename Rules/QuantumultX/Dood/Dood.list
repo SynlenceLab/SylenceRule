@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 3
 # TOTAL: 3
 # SOURCES: fork
+
 HOST-SUFFIX,dood.so,Dood
 HOST-SUFFIX,dood.video,Dood
 HOST-SUFFIX,doodcdn.com,Dood

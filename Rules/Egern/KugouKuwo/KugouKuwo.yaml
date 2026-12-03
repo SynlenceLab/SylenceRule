@@ -9,6 +9,7 @@
 # IP-CIDR: 90
 # TOTAL: 109
 # SOURCES: fork, lmfirefly
+
 no_resolve: true
 domain_suffix_set:
   - 2496.cn

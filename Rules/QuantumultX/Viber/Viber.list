@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 6
 # TOTAL: 6
 # SOURCES: dlc
+
 HOST-SUFFIX,s-bid.rmp.rakuten.com,Viber
 HOST-SUFFIX,vbcdn.com,Viber
 HOST-SUFFIX,vbcdn.net,Viber

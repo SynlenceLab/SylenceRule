@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 17
 # TOTAL: 17
 # SOURCES: fork, lmfirefly
+
 payload:
   - '+.birdpaper.cn'
   - '+.dualspace.com'

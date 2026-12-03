@@ -8,6 +8,7 @@
 # USER-AGENT: 1
 # TOTAL: 9
 # SOURCES: acl4ssr, fork, lmfirefly
+
 domain_suffix_set:
   - cognito-identity.us-east-1.amazonaws.com
   - d1k2us671qcoau.cloudfront.net

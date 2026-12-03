@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 15
 # TOTAL: 15
 # SOURCES: dlc, fork, lmfirefly
+
 domain_suffix_set:
   - doservice.com
   - ele.me

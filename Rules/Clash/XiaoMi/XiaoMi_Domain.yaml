@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 155
 # TOTAL: 155
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - '+.408399.com'
   - '+.408399.net'

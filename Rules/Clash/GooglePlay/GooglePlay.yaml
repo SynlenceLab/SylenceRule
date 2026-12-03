@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 7
 # TOTAL: 7
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,googleplay.com
   - DOMAIN-SUFFIX,play-fe.googleapis.com

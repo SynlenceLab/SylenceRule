@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 79
 # TOTAL: 81
 # SOURCES: dlc
+
 DOMAIN,flightsimulator.azureedge.net
 DOMAIN,fsdt.virtuali.s3.amazonaws.com
 DOMAIN-SUFFIX,a2asimulations.com

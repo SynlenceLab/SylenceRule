@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 353
 # TOTAL: 353
 # SOURCES: dlc
+
 domain_suffix_set:
   - 2w.ru
   - 4c.ru

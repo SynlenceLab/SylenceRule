@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 112
 # TOTAL: 112
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,001wifi.com
   - DOMAIN-SUFFIX,1kapp.com

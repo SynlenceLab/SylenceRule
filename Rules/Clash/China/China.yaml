@@ -12,6 +12,7 @@
 # IP-CIDR6: 4
 # TOTAL: 110593
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, quixoticheart
+
 payload:
   - DOMAIN,2mdn-cn.net
   - DOMAIN,2mdn.net

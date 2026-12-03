@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 14
 # TOTAL: 14
 # SOURCES: fork
+
 payload:
   - '+.1npq4.tk'
   - '+.coastbyopera.com'

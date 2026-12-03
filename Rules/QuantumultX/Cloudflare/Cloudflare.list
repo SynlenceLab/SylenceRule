@@ -10,6 +10,7 @@
 # IP6-CIDR: 7
 # TOTAL: 98
 # SOURCES: dlc, fork
+
 HOST-SUFFIX,argotunnel.com,Cloudflare
 HOST-SUFFIX,browser.run,Cloudflare
 HOST-SUFFIX,cf-china.info,Cloudflare

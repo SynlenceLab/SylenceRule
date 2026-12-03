@@ -8,6 +8,7 @@
 # IP-CIDR: 26
 # TOTAL: 50
 # SOURCES: acl4ssr, dlc, fork
+
 no_resolve: true
 domain_set:
   - alt1-mtalk.google.com

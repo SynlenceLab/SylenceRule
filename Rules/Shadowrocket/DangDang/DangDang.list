@@ -8,5 +8,6 @@
 # DOMAIN-SUFFIX: 2
 # TOTAL: 2
 # SOURCES: dlc, fork, lmfirefly
+
 DOMAIN-SUFFIX,dangdang.com
 DOMAIN-SUFFIX,ddimg.cn

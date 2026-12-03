@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 4
 # TOTAL: 5
 # SOURCES: handmade
+
 domain_set:
   - taboola.com
 domain_suffix_set:

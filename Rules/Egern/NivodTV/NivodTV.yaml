@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 10
 # TOTAL: 11
 # SOURCES: acl4ssr, fork
+
 domain_suffix_set:
   - biggggg.com
   - mudvod.tv

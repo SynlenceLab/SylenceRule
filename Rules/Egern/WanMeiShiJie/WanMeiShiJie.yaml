@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 11
 # TOTAL: 11
 # SOURCES: fork, lmfirefly
+
 domain_suffix_set:
   - counter-strike.cn
   - counter-strike.com.cn

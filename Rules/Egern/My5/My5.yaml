@@ -9,6 +9,7 @@
 # USER-AGENT: 1
 # TOTAL: 4
 # SOURCES: acl4ssr, fork, lmfirefly
+
 domain_set:
   - d349g9zuie06uo.cloudfront.net
 domain_suffix_set:

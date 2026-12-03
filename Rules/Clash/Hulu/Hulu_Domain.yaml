@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 57
 # TOTAL: 58
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 payload:
   - 'live-mediashield-ava-hulustream-com.akamaized.net'
   - '+.112263.com'

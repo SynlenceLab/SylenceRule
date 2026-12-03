@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 12
 # TOTAL: 13
 # SOURCES: dlc, fork
+
 payload:
   - 'lgelectronics.122.2o7.net'
   - '+.dacom.co.kr'

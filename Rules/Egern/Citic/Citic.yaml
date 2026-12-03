@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 28
 # TOTAL: 28
 # SOURCES: dlc, lmfirefly
+
 domain_suffix_set:
   - cfc108.com
   - chinaamc.com

@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 98
 # TOTAL: 98
 # SOURCES: dlc
+
 domain_suffix_set:
   - bandag.cc
   - bandag.com

@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 3
 # TOTAL: 4
 # SOURCES: dlc, fork
+
 domain_set:
   - d29vzk4ow07wi7.cloudfront.net
 domain_suffix_set:

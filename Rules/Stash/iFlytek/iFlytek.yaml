@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 152
 # TOTAL: 152
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,4006806555.com
   - DOMAIN-SUFFIX,51diyring.com

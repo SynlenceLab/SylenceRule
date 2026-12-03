@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 36
 # TOTAL: 36
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,ip6.ro
   - DOMAIN-SUFFIX,ipv6.uz

@@ -7,5 +7,6 @@
 # HOST-SUFFIX: 2
 # TOTAL: 2
 # SOURCES: dlc
+
 HOST-SUFFIX,kraken.com,Kraken
 HOST-SUFFIX,kraken.onl,Kraken

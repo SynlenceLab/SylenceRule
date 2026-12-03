@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 892
 # TOTAL: 895
 # SOURCES: dlc
+
 HOST,kp-config-smart-tv.akamaized.net,Russia
 HOST,kp-configs-smart-tv.s3.eu-central-1.amazonaws.com,Russia
 HOST,mvideo.edna.io,Russia

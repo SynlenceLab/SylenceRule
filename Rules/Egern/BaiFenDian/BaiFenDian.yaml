@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 10
 # TOTAL: 10
 # SOURCES: fork, lmfirefly
+
 domain_suffix_set:
   - baifendian.com
   - bfdcdn.com

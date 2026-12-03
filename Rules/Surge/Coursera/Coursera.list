@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 4
 # TOTAL: 4
 # SOURCES: dlc
+
 DOMAIN-SUFFIX,coursera-for-business.org
 DOMAIN-SUFFIX,coursera.community
 DOMAIN-SUFFIX,coursera.help

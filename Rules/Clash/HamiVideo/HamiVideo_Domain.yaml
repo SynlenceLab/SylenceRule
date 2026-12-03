@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 6
 # TOTAL: 20
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - 'chatscc-hamivideo2.cdn.hinet.net'
   - 'efe8f8a4-abd5-44c9-bf5c-cd217442c52f.t.ssp.hinet.net'

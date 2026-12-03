@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 3
 # TOTAL: 4
 # SOURCES: dlc
+
 payload:
   - 'pubg1.battleye.com'
   - '+.kraftonde.com'

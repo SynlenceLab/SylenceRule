@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 10
 # TOTAL: 10
 # SOURCES: acl4ssr
+
 HOST-SUFFIX,go2map.com,Sohusogo
 HOST-SUFFIX,sogo.com,Sohusogo
 HOST-SUFFIX,sogou.com,Sohusogo

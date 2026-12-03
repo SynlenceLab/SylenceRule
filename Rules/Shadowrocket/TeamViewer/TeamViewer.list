@@ -10,6 +10,7 @@
 # IP-CIDR: 8
 # TOTAL: 13
 # SOURCES: acl4ssr, dlc, fork
+
 DOMAIN,client-teamviewer-com.trafficmanager.net
 DOMAIN,teamviewer.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,teamviewer.cn

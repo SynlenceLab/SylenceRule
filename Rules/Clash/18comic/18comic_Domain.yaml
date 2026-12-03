@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 52
 # TOTAL: 52
 # SOURCES: dlc
+
 payload:
   - '+.18comic-god.cc'
   - '+.18comic-god.club'

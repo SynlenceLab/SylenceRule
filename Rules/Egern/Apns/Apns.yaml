@@ -11,6 +11,7 @@
 # IP-CIDR6: 4
 # TOTAL: 13
 # SOURCES: quixoticheart
+
 no_resolve: true
 domain_set:
   - identity.apple.com

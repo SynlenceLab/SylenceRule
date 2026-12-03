@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 160
 # TOTAL: 160
 # SOURCES: dlc, fork
+
 domain_suffix_set:
   - connaissancesfinancierespratiques.ca
   - dnsvisa.com

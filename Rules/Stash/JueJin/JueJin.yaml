@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 12
 # TOTAL: 12
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,juejin.cn
   - DOMAIN-SUFFIX,juejin.im

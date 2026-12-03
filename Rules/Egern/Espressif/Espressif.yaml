@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 7
 # TOTAL: 7
 # SOURCES: dlc
+
 domain_suffix_set:
   - esp32.com
   - esp8266.cn

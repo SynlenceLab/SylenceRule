@@ -8,5 +8,6 @@
 # DOMAIN-SUFFIX: 1
 # TOTAL: 2
 # SOURCES: dlc
+
 DOMAIN,homebrew.bintray.com
 DOMAIN-SUFFIX,brew.sh

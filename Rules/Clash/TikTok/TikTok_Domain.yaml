@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 51
 # TOTAL: 59
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 payload:
   - 'lf16-effectcdn.byteeffecttos-g.com'
   - 'lf16-pkgcdn.pitaya-clientai.com'

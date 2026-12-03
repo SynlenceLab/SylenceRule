@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 5
 # TOTAL: 5
 # SOURCES: dlc
+
 DOMAIN-SUFFIX,corel.com
 DOMAIN-SUFFIX,corel.net
 DOMAIN-SUFFIX,coreldraw.app

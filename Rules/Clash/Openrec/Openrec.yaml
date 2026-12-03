@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 1
 # TOTAL: 2
 # SOURCES: dlc
+
 payload:
   - DOMAIN,dqd0jw5gvbchn.cloudfront.net
   - DOMAIN-SUFFIX,openrec.tv

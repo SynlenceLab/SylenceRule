@@ -12,6 +12,7 @@
 # USER-AGENT: 1
 # TOTAL: 376
 # SOURCES: dlc, fork, quixoticheart
+
 HOST,cdn.ziffstatic.com,Speedtest
 HOST,hk-global-bgp.hkg.speedtest.yecaoyun.com,Speedtest
 HOST,ipv4.duiadns.net,Speedtest

@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 32
 # TOTAL: 32
 # SOURCES: dlc, fork
+
 payload:
   - DOMAIN-SUFFIX,aranzadi.es
   - DOMAIN-SUFFIX,corepublishingsolutions.com

@@ -8,5 +8,6 @@
 # URL-REGEX: 1
 # TOTAL: 2
 # SOURCES: dlc
+
 DOMAIN-SUFFIX,okaapps.com
 URL-REGEX,^https?://(.+\.)*zh\.okaapps\.com(?::\d+)?(?:/|$)

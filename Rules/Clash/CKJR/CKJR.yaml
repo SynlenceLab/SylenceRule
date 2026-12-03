@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 13
 # TOTAL: 13
 # SOURCES: fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,51ckjr.com
   - DOMAIN-SUFFIX,ckjr001.cn

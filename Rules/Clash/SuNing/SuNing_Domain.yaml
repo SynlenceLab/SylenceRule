@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 31
 # TOTAL: 31
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - '+.10035.com.cn'
   - '+.chinadzfp.com'

@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 40
 # TOTAL: 40
 # SOURCES: dlc, fork, lmfirefly
+
 domain_suffix_set:
   - apple-cloudkit.com
   - apple-mapkit.com

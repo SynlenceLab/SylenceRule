@@ -9,6 +9,7 @@
 # IP-CIDR: 14
 # TOTAL: 20
 # SOURCES: acl4ssr, fork, lmfirefly
+
 no_resolve: true
 domain_set:
   - cache.video.iqiyi.com

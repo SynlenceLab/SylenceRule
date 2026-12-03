@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 92
 # TOTAL: 92
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - '+.52ml.net'
   - '+.banmaaike.com'

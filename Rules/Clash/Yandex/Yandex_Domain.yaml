@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 120
 # TOTAL: 123
 # SOURCES: dlc, fork
+
 payload:
   - 'kp-config-smart-tv.akamaized.net'
   - 'kp-configs-smart-tv.s3.eu-central-1.amazonaws.com'

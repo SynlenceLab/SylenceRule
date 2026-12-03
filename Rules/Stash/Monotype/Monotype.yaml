@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 13
 # TOTAL: 14
 # SOURCES: dlc
+
 payload:
   - DOMAIN,fontshop-prod-responsive-images.s3.amazonaws.com
   - DOMAIN-SUFFIX,bitstream.com

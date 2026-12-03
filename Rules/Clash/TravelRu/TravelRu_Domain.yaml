@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 18
 # TOTAL: 25
 # SOURCES: dlc
+
 payload:
   - 'arenda.yandex.ru'
   - 'bilet.nspk.ru'

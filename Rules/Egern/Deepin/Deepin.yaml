@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 16
 # TOTAL: 16
 # SOURCES: dlc, fork, lmfirefly
+
 domain_suffix_set:
   - 51changxie.com
   - 51jianxie.cn

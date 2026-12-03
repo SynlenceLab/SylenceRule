@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 35
 # TOTAL: 35
 # SOURCES: dlc
+
 domain_suffix_set:
   - 16q.cn
   - 5read.com

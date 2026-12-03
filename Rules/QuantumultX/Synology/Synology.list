@@ -10,6 +10,7 @@
 # HOST-SUFFIX: 30
 # TOTAL: 32
 # SOURCES: dlc, fork, lmfirefly
+
 HOST,d2f0395ykn6hxb.cloudfront.net,Synology
 HOST-SUFFIX,diskstation.me,Synology
 HOST-SUFFIX,dscloud.biz,Synology

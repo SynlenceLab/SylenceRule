@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 56
 # TOTAL: 56
 # SOURCES: acl4ssr, fork
+
 domain_suffix_set:
   - 4009997658.com
   - abbyychina.com

@@ -13,6 +13,7 @@
 # USER-AGENT: 2
 # TOTAL: 269
 # SOURCES: acl4ssr, dlc, fork
+
 DOMAIN-SUFFIX,a2z.com
 DOMAIN-SUFFIX,a2z.org.cn
 DOMAIN-SUFFIX,aboutamazon.cn

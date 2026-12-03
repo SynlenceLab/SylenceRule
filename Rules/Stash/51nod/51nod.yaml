@@ -7,5 +7,6 @@
 # DOMAIN-SUFFIX: 1
 # TOTAL: 1
 # SOURCES: fork
+
 payload:
   - DOMAIN-SUFFIX,51nod.com

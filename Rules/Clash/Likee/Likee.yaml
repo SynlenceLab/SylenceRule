@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 12
 # TOTAL: 35
 # SOURCES: dlc
+
 payload:
   - DOMAIN,agb9r0ad.qllfkl.com
   - DOMAIN,d1d0w7op819ely.cloudfront.net

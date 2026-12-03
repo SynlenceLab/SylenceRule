@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 189
 # TOTAL: 189
 # SOURCES: fork, lmfirefly
+
 payload:
   - '+.51cdn.com'
   - '+.8686c.com'

@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 4
 # TOTAL: 4
 # SOURCES: dlc
+
 domain_suffix_set:
   - newcoder.com
   - nowcoder.com

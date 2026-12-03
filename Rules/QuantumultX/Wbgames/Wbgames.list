@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 4
 # TOTAL: 6
 # SOURCES: dlc
+
 HOST,datarouter.apps.netherrealm.com,Wbgames
 HOST,wb-agora-hydra-file-storage-k1.s3.amazonaws.com,Wbgames
 HOST-SUFFIX,warnerbrosgames.com,Wbgames

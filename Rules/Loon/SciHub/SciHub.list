@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 6
 # TOTAL: 6
 # SOURCES: dlc
+
 DOMAIN-SUFFIX,sci-hub.ee
 DOMAIN-SUFFIX,sci-hub.it.nf
 DOMAIN-SUFFIX,sci-hub.mksa.top

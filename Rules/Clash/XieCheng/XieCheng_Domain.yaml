@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 39
 # TOTAL: 39
 # SOURCES: dlc
+
 payload:
   - '+.c-ctrip.com'
   - '+.colinker.com'

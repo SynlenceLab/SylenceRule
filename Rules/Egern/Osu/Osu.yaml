@@ -7,6 +7,7 @@
 # DOMAIN: 9
 # TOTAL: 9
 # SOURCES: dlc
+
 domain_set:
   - a.ppy.sh
   - assets.ppy.sh

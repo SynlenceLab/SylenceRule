@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 5
 # TOTAL: 5
 # SOURCES: dlc, fork
+
 HOST-SUFFIX,buypass-ssl.com,Buypass
 HOST-SUFFIX,buypass.com,Buypass
 HOST-SUFFIX,buypass.no,Buypass

@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 11
 # TOTAL: 11
 # SOURCES: acl4ssr, dlc, lmfirefly
+
 payload:
   - '+.gaytube.com'
   - '+.phncdn.com'

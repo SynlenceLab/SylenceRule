@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 18
 # TOTAL: 18
 # SOURCES: dlc
+
 HOST-SUFFIX,battleye.com,EnhanceGaming
 HOST-SUFFIX,bluestacks.com,EnhanceGaming
 HOST-SUFFIX,fflogs.com,EnhanceGaming

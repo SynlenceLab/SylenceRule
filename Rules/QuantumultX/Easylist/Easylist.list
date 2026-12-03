@@ -7,5 +7,6 @@
 # HOST-SUFFIX: 2
 # TOTAL: 2
 # SOURCES: dlc
+
 HOST-SUFFIX,easylist.to,Easylist
 HOST-SUFFIX,lanik.us,Easylist

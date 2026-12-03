@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 19
 # TOTAL: 19
 # SOURCES: dlc
+
 HOST-SUFFIX,51nod.com,OlympiadInInformatics
 HOST-SUFFIX,acwing.com,OlympiadInInformatics
 HOST-SUFFIX,adacpp.com,OlympiadInInformatics

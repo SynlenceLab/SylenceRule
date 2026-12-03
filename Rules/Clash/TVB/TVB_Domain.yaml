@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 19
 # TOTAL: 22
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - 'bcbolt446c5271-a.akamaihd.net'
   - 'edge.api.brightcove.com'

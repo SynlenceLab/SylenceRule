@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 12
 # TOTAL: 12
 # SOURCES: dlc
+
 domain_suffix_set:
   - doudou.com
   - marscode.cn

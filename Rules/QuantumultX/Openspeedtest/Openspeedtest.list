@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 4
 # TOTAL: 4
 # SOURCES: dlc
+
 HOST-SUFFIX,open.cachefly.net,Openspeedtest
 HOST-SUFFIX,openspeedtest.com,Openspeedtest
 HOST-SUFFIX,openspeedtest.in,Openspeedtest

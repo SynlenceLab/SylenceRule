@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 45
 # TOTAL: 45
 # SOURCES: dlc, fork
+
 payload:
   - DOMAIN-SUFFIX,4008-517-517.cn
   - DOMAIN-SUFFIX,aboutmcdonalds.com

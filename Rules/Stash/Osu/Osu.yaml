@@ -7,6 +7,7 @@
 # DOMAIN: 9
 # TOTAL: 9
 # SOURCES: dlc
+
 payload:
   - DOMAIN,a.ppy.sh
   - DOMAIN,assets.ppy.sh

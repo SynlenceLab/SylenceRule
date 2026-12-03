@@ -8,6 +8,7 @@
 # URL-REGEX: 1
 # TOTAL: 6
 # SOURCES: dlc
+
 domain_suffix_set:
   - hotstar-cdn.net
   - hotstar-labs.com

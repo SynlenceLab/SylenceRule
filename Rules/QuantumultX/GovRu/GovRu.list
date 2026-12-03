@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 409
 # TOTAL: 409
 # SOURCES: dlc
+
 HOST-SUFFIX,49gov.ru,GovRu
 HOST-SUFFIX,adm-achinsk.ru,GovRu
 HOST-SUFFIX,adm-nao.ru,GovRu

@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 18
 # TOTAL: 25
 # SOURCES: dlc
+
 HOST,arenda.yandex.ru,TravelRu
 HOST,bilet.nspk.ru,TravelRu
 HOST,metro.spb.ru,TravelRu

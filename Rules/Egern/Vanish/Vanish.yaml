@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 47
 # TOTAL: 47
 # SOURCES: dlc
+
 domain_suffix_set:
   - o2action.co.kr
   - powerofresolve.ca

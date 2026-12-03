@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 716
 # TOTAL: 716
 # SOURCES: dlc, fork, lmfirefly
+
 domain_suffix_set:
   - 100beatscheap.com
   - 1monsterbeatsbydreus.com

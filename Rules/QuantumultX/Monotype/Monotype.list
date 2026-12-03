@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 13
 # TOTAL: 14
 # SOURCES: dlc
+
 HOST,fontshop-prod-responsive-images.s3.amazonaws.com,Monotype
 HOST-SUFFIX,bitstream.com,Monotype
 HOST-SUFFIX,fontbook.com,Monotype

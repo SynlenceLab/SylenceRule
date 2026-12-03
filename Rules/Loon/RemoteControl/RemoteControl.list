@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 6
 # TOTAL: 8
 # SOURCES: dlc
+
 DOMAIN,client-teamviewer-com.trafficmanager.net
 DOMAIN,teamviewer.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,anydesk.com

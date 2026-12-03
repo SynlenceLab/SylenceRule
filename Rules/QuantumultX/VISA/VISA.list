@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 160
 # TOTAL: 160
 # SOURCES: dlc, fork
+
 HOST-SUFFIX,connaissancesfinancierespratiques.ca,VISA
 HOST-SUFFIX,dnsvisa.com,VISA
 HOST-SUFFIX,eubluecardvisa.com,VISA

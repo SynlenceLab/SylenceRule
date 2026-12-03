@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 14
 # TOTAL: 14
 # SOURCES: dlc
+
 payload:
   - '+.111.com'
   - '+.88.com'

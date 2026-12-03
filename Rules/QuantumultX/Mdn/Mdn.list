@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 8
 # TOTAL: 9
 # SOURCES: dlc
+
 HOST,mdn.mozillademos.org,Mdn
 HOST-SUFFIX,developer.allizom.org,Mdn
 HOST-SUFFIX,developer.mozilla.org,Mdn

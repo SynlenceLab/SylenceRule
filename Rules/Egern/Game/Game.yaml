@@ -10,6 +10,7 @@
 # URL-REGEX: 4
 # TOTAL: 1192
 # SOURCES: dlc
+
 domain_set:
   - a.ppy.sh
   - a4e8s8k3.map2.ssl.hwcdn.net

@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 4
 # TOTAL: 4
 # SOURCES: dlc
+
 DOMAIN-SUFFIX,newcoder.com
 DOMAIN-SUFFIX,nowcoder.com
 DOMAIN-SUFFIX,nowcoder.net

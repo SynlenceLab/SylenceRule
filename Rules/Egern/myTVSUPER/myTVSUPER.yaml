@@ -11,6 +11,7 @@
 # USER-AGENT: 1
 # TOTAL: 7
 # SOURCES: acl4ssr, dlc, fork
+
 domain_set:
   - mytvsuperlimited.hb.omtrdc.net
   - mytvsuperlimited.sc.omtrdc.net

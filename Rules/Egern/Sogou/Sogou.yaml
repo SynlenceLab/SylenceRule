@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 32
 # TOTAL: 32
 # SOURCES: dlc
+
 domain_suffix_set:
   - binglianhuajianzhan.com
   - ggoplay.com

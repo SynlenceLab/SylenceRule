@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 17
 # TOTAL: 19
 # SOURCES: dlc
+
 DOMAIN,st-ok-pts.cdn-vk.ru
 DOMAIN,st-ok.cdn-vk.ru
 DOMAIN-SUFFIX,apiok.ru

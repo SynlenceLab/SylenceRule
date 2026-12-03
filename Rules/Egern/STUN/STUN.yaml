@@ -9,6 +9,7 @@
 # IP-CIDR6: 16
 # TOTAL: 535
 # SOURCES: dlc, fork
+
 no_resolve: true
 domain_set:
   - iphone-stun.strato-iphone.de

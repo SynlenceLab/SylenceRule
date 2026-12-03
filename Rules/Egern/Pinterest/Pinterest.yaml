@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 52
 # TOTAL: 52
 # SOURCES: dlc, fork
+
 domain_suffix_set:
   - pin.it
   - pinimg.com

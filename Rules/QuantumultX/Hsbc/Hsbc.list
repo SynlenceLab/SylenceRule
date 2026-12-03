@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 48
 # TOTAL: 48
 # SOURCES: dlc
+
 HOST-SUFFIX,hsbc,Hsbc
 HOST-SUFFIX,hsbc-alternatives.de,Hsbc
 HOST-SUFFIX,hsbc-transactionservices.de,Hsbc

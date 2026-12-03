@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 2
 # TOTAL: 3
 # SOURCES: acl4ssr, fork, lmfirefly
+
 payload:
   - 'd349g9zuie06uo.cloudfront.net'
   - '+.channel5.com'

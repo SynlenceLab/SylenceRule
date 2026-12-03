@@ -11,6 +11,7 @@
 # IP6-CIDR: 4
 # TOTAL: 42
 # SOURCES: dlc, fork
+
 HOST,lgelectronics.122.2o7.net,LG
 HOST-SUFFIX,dacom.co.kr,LG
 HOST-SUFFIX,kidc.net,LG

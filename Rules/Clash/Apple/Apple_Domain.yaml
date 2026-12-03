@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 1557
 # TOTAL: 1559
 # SOURCES: acl4ssr, dlc, fork, quixoticheart
+
 payload:
   - 'notary-submissions-prod.s3-accelerate.amazonaws.com'
   - 'notary-submissions-prod.s3.us-west-2.amazonaws.com'

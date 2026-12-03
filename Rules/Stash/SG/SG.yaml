@@ -8,6 +8,7 @@
 # IP-CIDR6: 51711
 # TOTAL: 62692
 # SOURCES: geoip
+
 payload:
   - IP-CIDR,1.32.128.0/18
   - IP-CIDR,1.32.195.0/24

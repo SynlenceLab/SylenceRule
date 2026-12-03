@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 892
 # TOTAL: 895
 # SOURCES: dlc
+
 payload:
   - 'kp-config-smart-tv.akamaized.net'
   - 'kp-configs-smart-tv.s3.eu-central-1.amazonaws.com'

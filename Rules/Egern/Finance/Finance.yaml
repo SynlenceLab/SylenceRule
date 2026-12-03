@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 656
 # TOTAL: 658
 # SOURCES: dlc
+
 domain_set:
   - standchartbank.sc.omtrdc.net
   - standchartbank.tt.omtrdc.net

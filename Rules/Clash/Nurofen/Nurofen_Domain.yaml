@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 27
 # TOTAL: 28
 # SOURCES: dlc
+
 payload:
   - 'nurofensk-prod-env.eu-west-1.elasticbeanstalk.com'
   - '+.nurofen.at'

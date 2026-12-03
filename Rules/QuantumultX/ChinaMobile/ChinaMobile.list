@@ -9,6 +9,7 @@
 # IP-CIDR: 1
 # TOTAL: 54
 # SOURCES: dlc, fork, lmfirefly
+
 HOST-SUFFIX,10086.cn,ChinaMobile
 HOST-SUFFIX,10086kuaixiu.com,ChinaMobile
 HOST-SUFFIX,12530.com,ChinaMobile

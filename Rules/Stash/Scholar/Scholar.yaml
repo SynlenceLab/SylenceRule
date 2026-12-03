@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 411
 # TOTAL: 497
 # SOURCES: acl4ssr, dlc, fork
+
 payload:
   - DOMAIN,angle.com.tw
   - DOMAIN,beck-online.beck.de

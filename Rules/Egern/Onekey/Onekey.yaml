@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 3
 # TOTAL: 4
 # SOURCES: dlc
+
 domain_set:
   - onekey.zendesk.com
 domain_suffix_set:

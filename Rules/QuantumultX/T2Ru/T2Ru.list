@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 3
 # TOTAL: 3
 # SOURCES: dlc
+
 HOST-SUFFIX,b2c-digest.ru,T2Ru
 HOST-SUFFIX,t2.ru,T2Ru
 HOST-SUFFIX,tele2.ru,T2Ru

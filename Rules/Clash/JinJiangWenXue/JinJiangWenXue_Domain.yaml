@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 7
 # TOTAL: 7
 # SOURCES: fork, lmfirefly
+
 payload:
   - '+.chaba123.com'
   - '+.jjwxc.cn'

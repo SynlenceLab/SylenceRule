@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 18
 # TOTAL: 18
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,bbf.org.cn
   - DOMAIN-SUFFIX,bjsbnet.com

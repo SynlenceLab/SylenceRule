@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 558
 # TOTAL: 558
 # SOURCES: dlc
+
 domain_suffix_set:
   - 123dapp.com
   - 123dappipad.com

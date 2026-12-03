@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 4
 # TOTAL: 5
 # SOURCES: dlc
+
 domain_set:
   - misa-prod.s3.ap-northeast-1.amazonaws.com
 domain_suffix_set:

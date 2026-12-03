@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 9
 # TOTAL: 11
 # SOURCES: dlc
+
 domain_set:
   - hospital.pku.edu.cn
   - ss.bjmu.edu.cn

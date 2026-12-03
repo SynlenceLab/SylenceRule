@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 4
 # TOTAL: 4
 # SOURCES: dlc
+
 HOST-SUFFIX,coursera-for-business.org,Coursera
 HOST-SUFFIX,coursera.community,Coursera
 HOST-SUFFIX,coursera.help,Coursera

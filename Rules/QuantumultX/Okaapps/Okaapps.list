@@ -8,5 +8,6 @@
 # URL-REGEX: 1
 # TOTAL: 2
 # SOURCES: dlc
+
 HOST-SUFFIX,okaapps.com,Okaapps
 URL-REGEX,^https?://(.+\.)*zh\.okaapps\.com(?::\d+)?(?:/|$),Okaapps

@@ -9,6 +9,7 @@
 # HOST-SUFFIX: 1290
 # TOTAL: 1294
 # SOURCES: dlc
+
 HOST,api-p.videomarket.jp,Ecommerce
 HOST,ebay-25-assets.s3-us-west-1.amazonaws.com,Ecommerce
 HOST,ecapi-pchome.cdn.hinet.net,Ecommerce

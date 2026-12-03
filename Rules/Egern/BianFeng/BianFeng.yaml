@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 100
 # TOTAL: 100
 # SOURCES: fork, lmfirefly
+
 domain_suffix_set:
   - 17et.com
   - 2133.com

@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 11
 # TOTAL: 11
 # SOURCES: fork, lmfirefly
+
 HOST-SUFFIX,counter-strike.cn,WanMeiShiJie
 HOST-SUFFIX,counter-strike.com.cn,WanMeiShiJie
 HOST-SUFFIX,csgo.com.cn,WanMeiShiJie

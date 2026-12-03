@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 149
 # TOTAL: 151
 # SOURCES: dlc
+
 payload:
   - 'azure.microsoft.com'
   - 'azuremarketplace.microsoft.com'

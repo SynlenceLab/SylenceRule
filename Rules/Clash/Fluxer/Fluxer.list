@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 11
 # TOTAL: 11
 # SOURCES: dlc
+
 DOMAIN-SUFFIX,fluxer.app
 DOMAIN-SUFFIX,fluxer.com
 DOMAIN-SUFFIX,fluxer.dev

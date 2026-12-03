@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 45
 # TOTAL: 45
 # SOURCES: dlc
+
 domain_suffix_set:
   - ewisdom.us.kg
   - o-courier.ru

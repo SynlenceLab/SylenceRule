@@ -14,6 +14,7 @@
 # USER-AGENT: 3
 # TOTAL: 897
 # SOURCES: acl4ssr, dlc, fork
+
 payload:
   - DOMAIN,google-ohttp-relay-safebrowsing.fastly-edge.com
   - DOMAIN-SUFFIX,0emm.com

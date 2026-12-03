@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 35
 # TOTAL: 37
 # SOURCES: dlc
+
 HOST,mozilla-ohttp.fastly-edge.com,Browser
 HOST,mozilla.map.fastly.net,Browser
 HOST-SUFFIX,basilisk-browser.org,Browser

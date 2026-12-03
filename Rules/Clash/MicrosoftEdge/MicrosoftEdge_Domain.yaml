@@ -8,6 +8,7 @@
 # DOMAIN: 4
 # TOTAL: 4
 # SOURCES: fork
+
 payload:
   - 'edge.activity.windows.com'
   - 'edge.microsoft.com'

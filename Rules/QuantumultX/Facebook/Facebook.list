@@ -11,6 +11,7 @@
 # IP-CIDR: 33
 # TOTAL: 584
 # SOURCES: acl4ssr, dlc, fork
+
 HOST-SUFFIX,aboutfacebook.com,Facebook
 HOST-SUFFIX,accessfacebookfromschool.com,Facebook
 HOST-SUFFIX,accountkit.com,Facebook

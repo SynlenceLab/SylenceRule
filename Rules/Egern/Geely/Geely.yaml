@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 50
 # TOTAL: 50
 # SOURCES: fork, lmfirefly
+
 domain_suffix_set:
   - 51caocao.cn
   - 51caocao.net

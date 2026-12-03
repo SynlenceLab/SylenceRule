@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 5
 # TOTAL: 5
 # SOURCES: dlc
+
 HOST-SUFFIX,hero.com,Herogame
 HOST-SUFFIX,heroesports.com,Herogame
 HOST-SUFFIX,herogame.com,Herogame

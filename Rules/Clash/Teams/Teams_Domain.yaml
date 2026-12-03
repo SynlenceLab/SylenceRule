@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 3
 # TOTAL: 4
 # SOURCES: fork
+
 payload:
   - 'teams.events.data.microsoft.com'
   - '+.teams.cdn.live.net'

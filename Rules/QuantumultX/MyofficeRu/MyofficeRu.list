@@ -7,5 +7,6 @@
 # HOST-SUFFIX: 2
 # TOTAL: 2
 # SOURCES: dlc
+
 HOST-SUFFIX,myoffice.ru,MyofficeRu
 HOST-SUFFIX,myoffice.team,MyofficeRu

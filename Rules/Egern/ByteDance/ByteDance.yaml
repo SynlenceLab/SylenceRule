@@ -12,6 +12,7 @@
 # USER-AGENT: 1
 # TOTAL: 1072
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 no_resolve: true
 domain_set:
   - bytedance.map.fastly.net

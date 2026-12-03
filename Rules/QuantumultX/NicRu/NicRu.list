@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 4
 # TOTAL: 4
 # SOURCES: dlc
+
 HOST-SUFFIX,nic.ru,NicRu
 HOST-SUFFIX,nichost.ru,NicRu
 HOST-SUFFIX,r01.ru,NicRu

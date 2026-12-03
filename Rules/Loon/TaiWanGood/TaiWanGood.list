@@ -10,6 +10,7 @@
 # USER-AGENT: 1
 # TOTAL: 3
 # SOURCES: acl4ssr, fork, lmfirefly
+
 DOMAIN,hamifans.emome.net
 DOMAIN-SUFFIX,skyking.com.tw
 USER-AGENT,TaiwanGood*

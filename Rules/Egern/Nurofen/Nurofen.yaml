@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 27
 # TOTAL: 28
 # SOURCES: dlc
+
 domain_set:
   - nurofensk-prod-env.eu-west-1.elasticbeanstalk.com
 domain_suffix_set:

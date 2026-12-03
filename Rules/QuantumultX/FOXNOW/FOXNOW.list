@@ -8,6 +8,7 @@
 # USER-AGENT: 1
 # TOTAL: 4
 # SOURCES: acl4ssr, fork
+
 HOST-SUFFIX,fox.com,FOXNOW
 HOST-SUFFIX,foxdcg.com,FOXNOW
 HOST-SUFFIX,uplynk.com,FOXNOW

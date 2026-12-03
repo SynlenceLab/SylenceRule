@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 1360
 # TOTAL: 1360
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 payload:
   - '+.10029.com'
   - '+.11222.cn'

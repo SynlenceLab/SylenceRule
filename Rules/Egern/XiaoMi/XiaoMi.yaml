@@ -9,6 +9,7 @@
 # IP-CIDR: 9
 # TOTAL: 164
 # SOURCES: dlc, fork, lmfirefly
+
 no_resolve: true
 domain_suffix_set:
   - 408399.com

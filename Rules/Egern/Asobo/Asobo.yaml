@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 2
 # TOTAL: 3
 # SOURCES: dlc
+
 domain_set:
   - flightsimulator.azureedge.net
 domain_suffix_set:

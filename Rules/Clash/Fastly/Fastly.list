@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 9
 # TOTAL: 9
 # SOURCES: dlc
+
 DOMAIN-SUFFIX,fastly-edge.com
 DOMAIN-SUFFIX,fastly-insights.com
 DOMAIN-SUFFIX,fastly-terrarium.com

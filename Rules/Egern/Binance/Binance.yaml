@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 47
 # TOTAL: 49
 # SOURCES: acl4ssr, dlc, fork
+
 domain_set:
   - zftksc.cdn-settings.appsflyersdk.com
   - zftksc.launches.appsflyersdk.com

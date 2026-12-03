@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 5
 # TOTAL: 5
 # SOURCES: dlc
+
 HOST-SUFFIX,corel.com,Corel
 HOST-SUFFIX,corel.net,Corel
 HOST-SUFFIX,coreldraw.app,Corel

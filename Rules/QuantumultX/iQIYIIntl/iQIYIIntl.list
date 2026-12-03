@@ -9,6 +9,7 @@
 # IP-CIDR: 14
 # TOTAL: 20
 # SOURCES: acl4ssr, fork, lmfirefly
+
 HOST,cache.video.iqiyi.com,iQIYIIntl
 HOST-SUFFIX,inter.iqiyi.com,iQIYIIntl
 HOST-SUFFIX,intl-rcd.iqiyi.com,iQIYIIntl

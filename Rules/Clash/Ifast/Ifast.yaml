@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 14
 # TOTAL: 14
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,fsmone.com
   - DOMAIN-SUFFIX,fsmone.com.hk

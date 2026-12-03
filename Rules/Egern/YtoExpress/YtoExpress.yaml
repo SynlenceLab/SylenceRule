@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 43
 # TOTAL: 43
 # SOURCES: dlc
+
 domain_suffix_set:
   - gpall.cn
   - gpall.net

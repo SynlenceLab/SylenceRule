@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 7
 # TOTAL: 7
 # SOURCES: dlc
+
 HOST-SUFFIX,woolite.ca,Woolite
 HOST-SUFFIX,woolite.cn,Woolite
 HOST-SUFFIX,woolite.com,Woolite

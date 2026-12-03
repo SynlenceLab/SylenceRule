@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 31
 # TOTAL: 31
 # SOURCES: dlc, fork, lmfirefly
+
 domain_suffix_set:
   - 10035.com.cn
   - chinadzfp.com

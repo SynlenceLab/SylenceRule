@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 183
 # TOTAL: 183
 # SOURCES: dlc, fork
+
 domain_suffix_set:
   - advertising.com
   - aol.co.uk

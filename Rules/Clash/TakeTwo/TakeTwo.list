@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 14
 # TOTAL: 17
 # SOURCES: dlc
+
 DOMAIN,gamedownloads-rockstargames-com.akamaized.net
 DOMAIN,media-rockstargames-com.akamaized.net
 DOMAIN,videos-rockstargames-com.akamaized.net

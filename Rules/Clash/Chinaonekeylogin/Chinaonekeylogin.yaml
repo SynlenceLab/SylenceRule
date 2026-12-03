@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 5
 # TOTAL: 13
 # SOURCES: acl4ssr
+
 payload:
   - DOMAIN,auth.wosms.cn
   - DOMAIN,enrichgw.10010.com

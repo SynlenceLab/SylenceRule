@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 82
 # TOTAL: 82
 # SOURCES: fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,cn.ntp.org.cn
   - DOMAIN-SUFFIX,de.ntp.org.cn

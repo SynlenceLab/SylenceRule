@@ -10,6 +10,7 @@
 # IP6-CIDR: 7
 # TOTAL: 17
 # SOURCES: dlc, fork
+
 HOST-SUFFIX,mega.co.nz,MEGA
 HOST-SUFFIX,mega.io,MEGA
 HOST-SUFFIX,mega.nz,MEGA

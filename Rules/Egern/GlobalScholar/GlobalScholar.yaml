@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 229
 # TOTAL: 230
 # SOURCES: fork
+
 domain_set:
   - scholar.google.com
 domain_suffix_set:

@@ -9,6 +9,7 @@
 # URL-REGEX: 3
 # TOTAL: 80
 # SOURCES: dlc
+
 domain_suffix_set:
   - a2z.org.cn
   - acmvalidations.com

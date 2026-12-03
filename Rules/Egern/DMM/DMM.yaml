@@ -9,6 +9,7 @@
 # IP-CIDR: 2
 # TOTAL: 31
 # SOURCES: acl4ssr, dlc, fork
+
 no_resolve: true
 domain_suffix_set:
   - akabeesoft2.com

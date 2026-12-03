@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 785
 # TOTAL: 879
 # SOURCES: dlc
+
 payload:
   - 'a.ppy.sh'
   - 'a4e8s8k3.map2.ssl.hwcdn.net'

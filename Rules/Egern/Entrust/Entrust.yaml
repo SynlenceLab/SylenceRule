@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 9
 # TOTAL: 9
 # SOURCES: dlc, fork
+
 domain_suffix_set:
   - affirmtrust.com
   - atos.net

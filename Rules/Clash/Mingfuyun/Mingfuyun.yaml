@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 54
 # TOTAL: 54
 # SOURCES: lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,123242.com
   - DOMAIN-SUFFIX,123245.com

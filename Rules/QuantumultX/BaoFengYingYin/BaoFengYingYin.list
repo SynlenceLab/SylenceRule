@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 16
 # TOTAL: 16
 # SOURCES: fork, lmfirefly
+
 HOST-SUFFIX,baofeng.com,BaoFengYingYin
 HOST-SUFFIX,baofeng.mobi,BaoFengYingYin
 HOST-SUFFIX,baofeng.net,BaoFengYingYin

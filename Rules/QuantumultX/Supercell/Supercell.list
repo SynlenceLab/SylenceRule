@@ -9,6 +9,7 @@
 # IP-CIDR: 22
 # TOTAL: 45
 # SOURCES: dlc, fork
+
 HOST,supercell.helpshift.com,Supercell
 HOST,supercell.zendesk.com,Supercell
 HOST-SUFFIX,boombeach.com,Supercell

@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 76
 # TOTAL: 76
 # SOURCES: dlc
+
 domain_suffix_set:
   - blogblog.com
   - blogger.com

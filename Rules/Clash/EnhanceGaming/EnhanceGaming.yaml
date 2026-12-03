@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 18
 # TOTAL: 18
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,battleye.com
   - DOMAIN-SUFFIX,bluestacks.com

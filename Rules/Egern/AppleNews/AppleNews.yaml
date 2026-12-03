@@ -8,6 +8,7 @@
 # DOMAIN: 2
 # TOTAL: 2
 # SOURCES: acl4ssr, fork
+
 domain_set:
   - gspe1-ssl.ls.apple.com
   - news-client-search.apple.com

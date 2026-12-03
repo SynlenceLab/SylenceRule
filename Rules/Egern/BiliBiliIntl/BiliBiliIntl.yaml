@@ -8,6 +8,7 @@
 # IP-CIDR: 12
 # TOTAL: 20
 # SOURCES: acl4ssr, lmfirefly
+
 no_resolve: true
 domain_suffix_set:
   - acgvideo.com

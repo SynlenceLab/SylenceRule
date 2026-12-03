@@ -8,5 +8,6 @@
 # HOST-SUFFIX: 2
 # TOTAL: 2
 # SOURCES: dlc
+
 HOST-SUFFIX,wallhaven.cc,Wallhaven
 HOST-SUFFIX,whvn.cc,Wallhaven

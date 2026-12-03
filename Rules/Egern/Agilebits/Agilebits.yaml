@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 14
 # TOTAL: 15
 # SOURCES: dlc
+
 domain_set:
   - 1password.drift.click
 domain_suffix_set:

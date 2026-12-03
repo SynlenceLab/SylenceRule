@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 30
 # TOTAL: 39
 # SOURCES: dlc
+
 payload:
   - 'ads3-normal-hl.zijieapi.com'
   - 'ads3-normal.zijieapi.com'

@@ -10,6 +10,7 @@
 # IP-CIDR: 3
 # TOTAL: 250
 # SOURCES: acl4ssr, fork
+
 no_resolve: true
 domain_set:
   - 004430.xyz

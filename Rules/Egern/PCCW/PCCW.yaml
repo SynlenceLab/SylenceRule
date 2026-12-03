@@ -9,6 +9,7 @@
 # URL-REGEX: 1
 # TOTAL: 30
 # SOURCES: dlc, fork
+
 domain_set:
   - d2anahhhmp1ffz.cloudfront.net
 domain_suffix_set:

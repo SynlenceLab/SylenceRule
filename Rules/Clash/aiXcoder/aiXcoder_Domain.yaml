@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 2
 # TOTAL: 2
 # SOURCES: dlc, fork
+
 payload:
   - '+.aixcoder.com'
   - '+.nnthink.com'

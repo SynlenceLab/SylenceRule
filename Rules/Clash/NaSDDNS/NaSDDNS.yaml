@@ -9,6 +9,7 @@
 # IP-CIDR: 13
 # TOTAL: 46
 # SOURCES: acl4ssr, fork
+
 payload:
   - DOMAIN-SUFFIX,3322.net
   - DOMAIN-SUFFIX,3322.org

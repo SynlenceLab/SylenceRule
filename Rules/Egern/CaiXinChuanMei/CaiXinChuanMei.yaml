@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 24
 # TOTAL: 24
 # SOURCES: fork, lmfirefly
+
 domain_suffix_set:
   - caing.cn
   - caing.com

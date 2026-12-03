@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 16
 # TOTAL: 16
 # SOURCES: fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,aicdn.com
   - DOMAIN-SUFFIX,aicdn2.com

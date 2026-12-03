@@ -9,6 +9,7 @@
 # IP-CIDR: 2
 # TOTAL: 33
 # SOURCES: acl4ssr, fork, lmfirefly
+
 DOMAIN-SUFFIX,cobeuz.fr
 DOMAIN-SUFFIX,cobuz.fr
 DOMAIN-SUFFIX,cobuzz.fr

@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 67
 # TOTAL: 120
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 payload:
   - '0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com'
   - '0gr4uqmtt8y41hcjsgrzdrc3s.ourdvsss.com'

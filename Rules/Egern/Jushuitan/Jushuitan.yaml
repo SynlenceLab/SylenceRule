@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 24
 # TOTAL: 24
 # SOURCES: dlc
+
 domain_suffix_set:
   - 315dian.com
   - doucang.cn

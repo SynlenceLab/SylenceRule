@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 76
 # TOTAL: 76
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,blogblog.com
   - DOMAIN-SUFFIX,blogger.com

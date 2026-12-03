@@ -12,6 +12,7 @@
 # USER-AGENT: 6
 # TOTAL: 64
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 no_resolve: true
 domain_suffix_set:
   - 71.am

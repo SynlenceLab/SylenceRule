@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 234
 # TOTAL: 234
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 payload:
   - '+.112263.com'
   - '+.20thcenturystudios.com'

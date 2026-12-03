@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 43
 # TOTAL: 52
 # SOURCES: dlc
+
 payload:
   - 'blizzard.nefficient.co.kr'
   - 'blizzcon-a.akamaihd.net'

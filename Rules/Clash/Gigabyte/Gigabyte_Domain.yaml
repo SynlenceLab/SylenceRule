@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 7
 # TOTAL: 7
 # SOURCES: dlc, fork
+
 payload:
   - '+.aorus.com'
   - '+.aoruszone.cn'

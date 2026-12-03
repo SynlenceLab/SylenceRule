@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 62
 # TOTAL: 62
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,dewitwithdurex.com
   - DOMAIN-SUFFIX,dotherex.com

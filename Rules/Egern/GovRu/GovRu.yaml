@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 409
 # TOTAL: 409
 # SOURCES: dlc
+
 domain_suffix_set:
   - 49gov.ru
   - adm-achinsk.ru

@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 21
 # TOTAL: 21
 # SOURCES: dlc, fork
+
 payload:
   - DOMAIN-SUFFIX,shopee.cl
   - DOMAIN-SUFFIX,shopee.cn

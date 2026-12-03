@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 111
 # TOTAL: 111
 # SOURCES: dlc
+
 HOST-SUFFIX,1cooldns.com,Ddns
 HOST-SUFFIX,3utilities.com,Ddns
 HOST-SUFFIX,4cloud.click,Ddns

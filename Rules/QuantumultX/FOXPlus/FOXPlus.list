@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 1
 # TOTAL: 7
 # SOURCES: fork
+
 HOST,cdn-fox-networks-group-green.akamaized.net,FOXPlus
 HOST,d3cv4a9a9wh0bt.cloudfront.net,FOXPlus
 HOST,foxsports01-i.akamaihd.net,FOXPlus

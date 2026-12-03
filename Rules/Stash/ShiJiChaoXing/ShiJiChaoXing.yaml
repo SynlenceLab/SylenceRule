@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 35
 # TOTAL: 35
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,16q.cn
   - DOMAIN-SUFFIX,5read.com

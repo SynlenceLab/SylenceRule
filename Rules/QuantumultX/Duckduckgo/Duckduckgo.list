@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 44
 # TOTAL: 44
 # SOURCES: dlc, fork
+
 HOST-SUFFIX,cispaletter.com,Duckduckgo
 HOST-SUFFIX,cispaletter.org,Duckduckgo
 HOST-SUFFIX,cometotheduckside.com,Duckduckgo

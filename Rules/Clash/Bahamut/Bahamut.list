@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 7
 # TOTAL: 7
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 DOMAIN-SUFFIX,bahamut.akamaized.net
 DOMAIN-SUFFIX,bahamut.com.tw
 DOMAIN-SUFFIX,digicert.com

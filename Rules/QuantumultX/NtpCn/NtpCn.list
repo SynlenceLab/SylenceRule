@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 4
 # TOTAL: 23
 # SOURCES: dlc
+
 HOST,izattime.qcomgeo2.com,NtpCn
 HOST,ntp.aliyun.com,NtpCn
 HOST,ntp.tencent.com,NtpCn

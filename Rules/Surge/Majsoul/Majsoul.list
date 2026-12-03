@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 11
 # TOTAL: 11
 # SOURCES: fork
+
 DOMAIN-SUFFIX,game.maj-soul.com
 DOMAIN-SUFFIX,gateway-cdn.maj-soul.com
 DOMAIN-SUFFIX,gateway-hw.maj-soul.com

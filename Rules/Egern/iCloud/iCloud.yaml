@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 61
 # TOTAL: 61
 # SOURCES: dlc, fork
+
 domain_suffix_set:
   - apple-cloudkit.com
   - apple-icloud.cn

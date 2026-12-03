@@ -7,5 +7,6 @@
 # HOST-SUFFIX: 2
 # TOTAL: 2
 # SOURCES: fork
+
 HOST-SUFFIX,flipboard.com,FlipBoard
 HOST-SUFFIX,flipchina.cn,FlipBoard

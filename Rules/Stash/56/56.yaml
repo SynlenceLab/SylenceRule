@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 10
 # TOTAL: 10
 # SOURCES: fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,56.com
   - DOMAIN-SUFFIX,56img.com

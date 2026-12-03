@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 17
 # TOTAL: 17
 # SOURCES: fork, lmfirefly
+
 payload:
   - '+.51kanmanhua.com'
   - '+.mkdata.top'

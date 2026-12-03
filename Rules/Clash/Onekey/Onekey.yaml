@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 3
 # TOTAL: 4
 # SOURCES: dlc
+
 payload:
   - DOMAIN,onekey.zendesk.com
   - DOMAIN-SUFFIX,onekey-asset.com

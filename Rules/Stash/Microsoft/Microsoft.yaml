@@ -13,6 +13,7 @@
 # USER-AGENT: 3
 # TOTAL: 771
 # SOURCES: acl4ssr, dlc, fork, quixoticheart
+
 payload:
   - DOMAIN,aurora-customization-usw2.lithium.com
   - DOMAIN,github-api.arkoselabs.com

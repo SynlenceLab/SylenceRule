@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 12
 # TOTAL: 12
 # SOURCES: fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,freshhema.com
   - DOMAIN-SUFFIX,hemaapi.cn

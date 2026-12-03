@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 6
 # TOTAL: 6
 # SOURCES: dlc, fork
+
 domain_suffix_set:
   - digitalocean-ui.com
   - digitalocean.com

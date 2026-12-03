@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 4
 # TOTAL: 4
 # SOURCES: fork
+
 domain_suffix_set:
   - aol.ca
   - aol.co.uk

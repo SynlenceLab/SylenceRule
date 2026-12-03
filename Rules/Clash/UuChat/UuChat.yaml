@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 22
 # TOTAL: 22
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,uug22.com
   - DOMAIN-SUFFIX,uug23.com

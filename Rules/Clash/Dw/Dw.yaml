@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 1
 # TOTAL: 2
 # SOURCES: dlc
+
 payload:
   - DOMAIN,deutschewelle.h-cdn.com
   - DOMAIN-SUFFIX,dw.com

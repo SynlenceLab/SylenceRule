@@ -13,6 +13,7 @@
 # IP-CIDR6: 4
 # TOTAL: 50
 # SOURCES: acl4ssr, dlc, fork, quixoticheart
+
 no_resolve: true
 domain_set:
   - api.imem.app

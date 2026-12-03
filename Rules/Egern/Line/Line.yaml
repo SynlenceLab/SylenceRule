@@ -9,6 +9,7 @@
 # IP-CIDR: 16
 # TOTAL: 36
 # SOURCES: acl4ssr, dlc, fork
+
 no_resolve: true
 domain_suffix_set:
   - gcld-line.com

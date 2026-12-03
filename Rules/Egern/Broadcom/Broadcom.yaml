@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 104
 # TOTAL: 105
 # SOURCES: dlc
+
 domain_set:
   - vmware.tt.omtrdc.net
 domain_suffix_set:

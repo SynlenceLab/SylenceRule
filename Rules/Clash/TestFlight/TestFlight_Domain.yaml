@@ -8,6 +8,7 @@
 # DOMAIN: 2
 # TOTAL: 2
 # SOURCES: fork
+
 payload:
   - 'beta.apple.com'
   - 'testflight.apple.com'

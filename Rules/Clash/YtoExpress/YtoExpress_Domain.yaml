@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 43
 # TOTAL: 43
 # SOURCES: dlc
+
 payload:
   - '+.gpall.cn'
   - '+.gpall.net'

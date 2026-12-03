@@ -8,6 +8,7 @@
 # URL-REGEX: 1
 # TOTAL: 6
 # SOURCES: dlc
+
 DOMAIN-SUFFIX,hotstar-cdn.net
 DOMAIN-SUFFIX,hotstar-labs.com
 DOMAIN-SUFFIX,hotstar.com

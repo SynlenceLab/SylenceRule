@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 11
 # TOTAL: 11
 # SOURCES: dlc
+
 domain_suffix_set:
   - cnzz.com
   - mobmore.com

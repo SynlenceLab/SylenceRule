@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 52
 # TOTAL: 52
 # SOURCES: dlc, fork
+
 HOST-SUFFIX,pin.it,Pinterest
 HOST-SUFFIX,pinimg.com,Pinterest
 HOST-SUFFIX,pinimg.com.cdn.cloudflare.net,Pinterest

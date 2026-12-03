@@ -7,5 +7,6 @@
 # HOST-SUFFIX: 2
 # TOTAL: 2
 # SOURCES: fork
+
 HOST-SUFFIX,nowe.com,NowE
 HOST-SUFFIX,nowestatic.com,NowE

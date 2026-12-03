@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 13
 # TOTAL: 13
 # SOURCES: acl4ssr, fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,le.com
   - DOMAIN-SUFFIX,lecloud.com

@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 2
 # TOTAL: 3
 # SOURCES: dlc
+
 DOMAIN,mvideo.edna.io
 DOMAIN-SUFFIX,acmvid.com
 DOMAIN-SUFFIX,mvideo.ru

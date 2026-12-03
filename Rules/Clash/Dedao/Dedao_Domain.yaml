@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 10
 # TOTAL: 10
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - '+.biji.com'
   - '+.ddmogo.com'

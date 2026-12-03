@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 2
 # TOTAL: 2
 # SOURCES: dlc
+
 payload:
   - '+.poe.com'
   - '+.poecdn.net'

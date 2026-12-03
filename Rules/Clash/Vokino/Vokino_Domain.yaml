@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 27
 # TOTAL: 27
 # SOURCES: dlc
+
 payload:
   - '+.85b6b2.ws'
   - '+.ashdi.vip'

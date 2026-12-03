@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 34
 # TOTAL: 35
 # SOURCES: acl4ssr, dlc, fork
+
 domain_set:
   - location.microsoft.com
 domain_suffix_set:

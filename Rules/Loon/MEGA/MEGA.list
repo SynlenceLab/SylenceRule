@@ -10,6 +10,7 @@
 # IP-CIDR6: 7
 # TOTAL: 17
 # SOURCES: dlc, fork
+
 DOMAIN-SUFFIX,mega.co.nz
 DOMAIN-SUFFIX,mega.io
 DOMAIN-SUFFIX,mega.nz

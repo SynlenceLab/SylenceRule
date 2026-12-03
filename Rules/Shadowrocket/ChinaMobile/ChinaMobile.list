@@ -9,6 +9,7 @@
 # IP-CIDR: 1
 # TOTAL: 54
 # SOURCES: dlc, fork, lmfirefly
+
 DOMAIN-SUFFIX,10086.cn
 DOMAIN-SUFFIX,10086kuaixiu.com
 DOMAIN-SUFFIX,12530.com

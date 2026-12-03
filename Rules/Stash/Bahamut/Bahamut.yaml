@@ -9,6 +9,7 @@
 # USER-AGENT: 1
 # TOTAL: 8
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,bahamut.akamaized.net
   - DOMAIN-SUFFIX,bahamut.com.tw

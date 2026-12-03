@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 7
 # TOTAL: 7
 # SOURCES: dlc
+
 HOST-SUFFIX,nubia.cn,Zte
 HOST-SUFFIX,nubia.com,Zte
 HOST-SUFFIX,redmagic.com,Zte

@@ -10,6 +10,7 @@
 # DOMAIN-WILDCARD: 1
 # TOTAL: 110578
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, quixoticheart
+
 payload:
   - DOMAIN,2mdn-cn.net
   - DOMAIN,2mdn.net

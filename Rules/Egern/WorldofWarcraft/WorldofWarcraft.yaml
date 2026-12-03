@@ -7,6 +7,7 @@
 # IP-CIDR: 8
 # TOTAL: 8
 # SOURCES: fork
+
 no_resolve: true
 ip_cidr_set:
   - 103.4.115.248/32

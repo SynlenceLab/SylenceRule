@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 82
 # TOTAL: 82
 # SOURCES: fork, lmfirefly
+
 domain_suffix_set:
   - cn.ntp.org.cn
   - de.ntp.org.cn

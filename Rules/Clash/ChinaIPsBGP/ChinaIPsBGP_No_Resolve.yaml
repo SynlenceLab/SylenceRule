@@ -7,6 +7,7 @@
 # IP-CIDR: 3916
 # TOTAL: 3916
 # SOURCES: fork
+
 payload:
   - IP-CIDR,1.1.8.0/24,no-resolve
   - IP-CIDR,1.2.4.0/24,no-resolve

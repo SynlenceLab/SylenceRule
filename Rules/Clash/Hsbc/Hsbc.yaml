@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 48
 # TOTAL: 48
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,hsbc
   - DOMAIN-SUFFIX,hsbc-alternatives.de

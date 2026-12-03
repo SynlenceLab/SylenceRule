@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 11
 # TOTAL: 11
 # SOURCES: fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,counter-strike.cn
   - DOMAIN-SUFFIX,counter-strike.com.cn

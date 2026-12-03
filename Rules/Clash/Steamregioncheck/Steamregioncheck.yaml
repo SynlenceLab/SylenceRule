@@ -7,6 +7,7 @@
 # DOMAIN: 17
 # TOTAL: 17
 # SOURCES: acl4ssr
+
 payload:
   - DOMAIN,ext1-hkg1.steamserver.net
   - DOMAIN,ext1-lax1.steamserver.net

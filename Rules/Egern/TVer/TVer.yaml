@@ -8,6 +8,7 @@
 # USER-AGENT: 1
 # TOTAL: 7
 # SOURCES: dlc, fork, lmfirefly
+
 domain_suffix_set:
   - dogatch.jp
   - edge.api.brightcove.com

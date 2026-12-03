@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 32
 # TOTAL: 32
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,cdndns2.cn
   - DOMAIN-SUFFIX,cdndns2.net

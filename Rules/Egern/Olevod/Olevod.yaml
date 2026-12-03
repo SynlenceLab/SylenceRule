@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 9
 # TOTAL: 10
 # SOURCES: acl4ssr, dlc, fork
+
 domain_suffix_set:
   - haiwaikan.com
   - iole.tv

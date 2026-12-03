@@ -9,6 +9,7 @@
 # USER-AGENT: 1
 # TOTAL: 8
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 domain_suffix_set:
   - bahamut.akamaized.net
   - bahamut.com.tw

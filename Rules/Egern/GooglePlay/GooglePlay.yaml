@@ -9,6 +9,7 @@
 # URL-REGEX: 2
 # TOTAL: 9
 # SOURCES: dlc
+
 domain_suffix_set:
   - googleplay.com
   - play-fe.googleapis.com

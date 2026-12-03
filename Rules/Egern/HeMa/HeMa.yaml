@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 12
 # TOTAL: 12
 # SOURCES: fork, lmfirefly
+
 domain_suffix_set:
   - freshhema.com
   - hemaapi.cn

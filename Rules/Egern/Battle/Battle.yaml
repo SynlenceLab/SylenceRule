@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 3
 # TOTAL: 8
 # SOURCES: fork
+
 domain_set:
   - blizzard.nefficient.co.kr
   - blzddist1-a.akamaihd.net

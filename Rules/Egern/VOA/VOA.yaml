@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 48
 # TOTAL: 48
 # SOURCES: dlc
+
 domain_suffix_set:
   - amerikaninsesi.com
   - amerikaninsesi.org

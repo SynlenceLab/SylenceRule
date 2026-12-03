@@ -10,6 +10,7 @@
 # USER-AGENT: 2
 # TOTAL: 286
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 payload:
   - DOMAIN,link.theplatform.com
   - DOMAIN,live-mediashield-ava-hulustream-com.akamaized.net

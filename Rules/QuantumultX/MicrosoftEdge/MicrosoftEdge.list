@@ -8,6 +8,7 @@
 # HOST: 4
 # TOTAL: 4
 # SOURCES: fork
+
 HOST,edge.activity.windows.com,MicrosoftEdge
 HOST,edge.microsoft.com,MicrosoftEdge
 HOST,iecvlist.microsoft.com,MicrosoftEdge

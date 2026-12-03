@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 31
 # TOTAL: 31
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,bebepremium3.com.bo
   - DOMAIN-SUFFIX,enfa.co.id

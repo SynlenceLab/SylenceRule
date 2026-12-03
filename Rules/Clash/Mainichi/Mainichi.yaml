@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 10
 # TOTAL: 10
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,machigoto.jp
   - DOMAIN-SUFFIX,mainichi-athletepartners.jp

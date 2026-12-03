@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 33
 # TOTAL: 33
 # SOURCES: dlc, fork, lmfirefly
+
 domain_suffix_set:
   - 1234567.com.cn
   - 18.cn

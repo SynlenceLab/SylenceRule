@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 4
 # TOTAL: 23
 # SOURCES: dlc
+
 domain_set:
   - izattime.qcomgeo2.com
   - ntp.aliyun.com

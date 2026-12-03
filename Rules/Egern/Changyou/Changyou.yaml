@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 9
 # TOTAL: 9
 # SOURCES: dlc
+
 domain_suffix_set:
   - 17173.com
   - 17173cdn.com

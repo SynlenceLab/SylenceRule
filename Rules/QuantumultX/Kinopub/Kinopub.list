@@ -8,6 +8,7 @@
 # URL-REGEX: 1
 # TOTAL: 19
 # SOURCES: dlc
+
 HOST-SUFFIX,ahc.ovh,Kinopub
 HOST-SUFFIX,api.alador.space,Kinopub
 HOST-SUFFIX,cdn-service.space,Kinopub

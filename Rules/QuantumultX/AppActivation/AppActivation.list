@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 134
 # TOTAL: 146
 # SOURCES: lmfirefly
+
 HOST,analytics.ff.avast.com,AppActivation
 HOST,ccleaner.com,AppActivation
 HOST,docs.autodesk.com,AppActivation

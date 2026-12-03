@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 247
 # TOTAL: 247
 # SOURCES: acl4ssr, dlc
+
 payload:
   - DOMAIN-SUFFIX,1huizhan.com
   - DOMAIN-SUFFIX,3.cn

@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 8
 # TOTAL: 8
 # SOURCES: fork, lmfirefly
+
 HOST-SUFFIX,360in.com,Camera360
 HOST-SUFFIX,52photo.com,Camera360
 HOST-SUFFIX,c360dn.com,Camera360

@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 6
 # TOTAL: 6
 # SOURCES: acl4ssr
+
 payload:
   - DOMAIN-SUFFIX,happyon.jp
   - DOMAIN-SUFFIX,hjholdings.jp

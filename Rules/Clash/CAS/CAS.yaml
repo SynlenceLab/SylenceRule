@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 276
 # TOTAL: 295
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - DOMAIN,cdn.globalsigncdn.com.cdn.cloudflare.net
   - DOMAIN,certs-lb.apple.com.akadns.net

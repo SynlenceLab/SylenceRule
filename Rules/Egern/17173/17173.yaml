@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 57
 # TOTAL: 57
 # SOURCES: fork, lmfirefly
+
 domain_suffix_set:
   - 168kaifu.com
   - 17173-inc.com

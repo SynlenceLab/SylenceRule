@@ -12,6 +12,7 @@
 # USER-AGENT: 8
 # TOTAL: 29330
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
+
 no_resolve: true
 domain_set:
   - 1password.drift.click

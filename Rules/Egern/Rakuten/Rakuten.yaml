@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 36
 # TOTAL: 36
 # SOURCES: dlc, fork
+
 domain_suffix_set:
   - bfads.net
   - buyservices.com

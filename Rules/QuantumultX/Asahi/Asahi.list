@@ -9,6 +9,7 @@
 # HOST-SUFFIX: 6
 # TOTAL: 7
 # SOURCES: dlc, fork
+
 HOST,asahishimbun.sc.omtrdc.net,Asahi
 HOST-SUFFIX,aiasahi.jp,Asahi
 HOST-SUFFIX,asagaku.com,Asahi

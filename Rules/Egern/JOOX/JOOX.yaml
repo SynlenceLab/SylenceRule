@@ -10,6 +10,7 @@
 # USER-AGENT: 2
 # TOTAL: 8
 # SOURCES: acl4ssr, fork, lmfirefly
+
 no_resolve: true
 domain_suffix_set:
   - i-joox.com

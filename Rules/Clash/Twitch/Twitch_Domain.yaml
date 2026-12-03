@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 9
 # TOTAL: 36
 # SOURCES: acl4ssr, dlc, fork
+
 payload:
   - 'd1g1f25tn8m2e6.cloudfront.net'
   - 'd1m7jfoe9zdc1j.cloudfront.net'

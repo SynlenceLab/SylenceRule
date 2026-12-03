@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 1583
 # TOTAL: 1703
 # SOURCES: dlc
+
 HOST,2ip.kamensky-lab.ru,IpGeoDetect
 HOST,2ip.telecom24.link,IpGeoDetect
 HOST,am.i.mullvad.net,IpGeoDetect

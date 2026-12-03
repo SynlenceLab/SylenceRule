@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 15
 # TOTAL: 15
 # SOURCES: dlc
+
 payload:
   - '+.digi-kala.com'
   - '+.digikala.com'

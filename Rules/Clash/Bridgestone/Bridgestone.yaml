@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 98
 # TOTAL: 98
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,bandag.cc
   - DOMAIN-SUFFIX,bandag.com

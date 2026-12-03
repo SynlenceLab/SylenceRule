@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 6
 # TOTAL: 6
 # SOURCES: dlc, fork
+
 payload:
   - DOMAIN-SUFFIX,pics.ee
   - DOMAIN-SUFFIX,picsee.co

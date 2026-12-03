@@ -9,6 +9,7 @@
 # IP-CIDR: 23
 # TOTAL: 64
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,battle.net
   - DOMAIN-SUFFIX,battlenet.com

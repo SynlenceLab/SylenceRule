@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 6
 # TOTAL: 6
 # SOURCES: dlc
+
 HOST-SUFFIX,fury.blog,Gemfury
 HOST-SUFFIX,fury.co,Gemfury
 HOST-SUFFIX,fury.dev,Gemfury

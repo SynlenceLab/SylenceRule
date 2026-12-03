@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 126
 # TOTAL: 126
 # SOURCES: dlc
+
 payload:
   - '+.1ptba.com'
   - '+.52dic.vip'

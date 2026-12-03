@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 5
 # TOTAL: 5
 # SOURCES: dlc
+
 domain_suffix_set:
   - hf-aw.cn
   - hf-aw.com

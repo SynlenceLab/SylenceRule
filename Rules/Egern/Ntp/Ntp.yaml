@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 40
 # TOTAL: 115
 # SOURCES: dlc
+
 domain_set:
   - izattime.qcomgeo2.com
   - ntp-b.nist.gov

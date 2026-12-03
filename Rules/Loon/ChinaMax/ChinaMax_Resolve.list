@@ -14,6 +14,7 @@
 # USER-AGENT: 31
 # TOTAL: 125813
 # SOURCES: acl4ssr, dlc, fork, geoip, handmade, loyalsoldier, quixoticheart
+
 DOMAIN,2mdn-cn.net
 DOMAIN,2mdn.net
 DOMAIN,activate.activation-v2.kaspersky.com

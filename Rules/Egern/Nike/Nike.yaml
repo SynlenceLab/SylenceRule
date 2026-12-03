@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 196
 # TOTAL: 196
 # SOURCES: dlc, fork
+
 domain_suffix_set:
   - air-nike-shoes.com
   - airmax360.com

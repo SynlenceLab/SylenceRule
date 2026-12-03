@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 4
 # TOTAL: 4
 # SOURCES: lmfirefly
+
 payload:
   - '+.antpcdn.com'
   - '+.dyp365.com'

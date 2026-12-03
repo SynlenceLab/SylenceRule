@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 2
 # TOTAL: 491
 # SOURCES: dlc
+
 domain_set:
   - akamai.cdn.steampipe.steamcontent.com
   - alibaba.cdn.steampipe.steamcontent.com

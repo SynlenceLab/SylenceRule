@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 214
 # TOTAL: 214
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,4myminicard.com
   - DOMAIN-SUFFIX,aboutyourmini.com

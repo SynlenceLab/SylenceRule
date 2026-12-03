@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 1
 # TOTAL: 6
 # SOURCES: dlc
+
 domain_set:
   - clients1.google.com
   - pki-goog.l.google.com

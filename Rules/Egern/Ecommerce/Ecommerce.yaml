@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 1290
 # TOTAL: 1294
 # SOURCES: dlc
+
 domain_set:
   - api-p.videomarket.jp
   - ebay-25-assets.s3-us-west-1.amazonaws.com

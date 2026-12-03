@@ -9,6 +9,7 @@
 # USER-AGENT: 1
 # TOTAL: 248
 # SOURCES: dlc, fork
+
 payload:
   - DOMAIN-SUFFIX,account-paypal.info
   - DOMAIN-SUFFIX,account-paypal.net

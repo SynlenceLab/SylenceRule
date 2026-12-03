@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 10
 # TOTAL: 10
 # SOURCES: dlc
+
 domain_suffix_set:
   - done.ir
   - faradars.org

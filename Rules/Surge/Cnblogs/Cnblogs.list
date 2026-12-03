@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 8
 # TOTAL: 8
 # SOURCES: dlc
+
 DOMAIN-SUFFIX,blogjava.net
 DOMAIN-SUFFIX,cnblogs.com
 DOMAIN-SUFFIX,cnblogs.vip

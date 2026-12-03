@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 15
 # TOTAL: 16
 # SOURCES: dlc, fork, lmfirefly
+
 domain_set:
   - dlgarenanow-a.akamaihd.net
 domain_suffix_set:

@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 7
 # TOTAL: 7
 # SOURCES: dlc
+
 HOST-SUFFIX,gismeteo.by,Gismeteo
 HOST-SUFFIX,gismeteo.com,Gismeteo
 HOST-SUFFIX,gismeteo.net,Gismeteo

@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 111
 # TOTAL: 111
 # SOURCES: dlc
+
 domain_suffix_set:
   - 1cooldns.com
   - 3utilities.com

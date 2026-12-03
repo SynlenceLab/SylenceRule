@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 15
 # TOTAL: 16
 # SOURCES: dlc
+
 payload:
   - 'amp.akamaized.net'
   - '+.amp.dev'

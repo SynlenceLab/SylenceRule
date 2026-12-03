@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 16
 # TOTAL: 16
 # SOURCES: dlc, fork, lmfirefly
+
 domain_suffix_set:
   - cstatic.net
   - curbed.com

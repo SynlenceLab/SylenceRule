@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 50
 # TOTAL: 50
 # SOURCES: fork, lmfirefly
+
 payload:
   - '+.6pilot.cn'
   - '+.apac.cn'

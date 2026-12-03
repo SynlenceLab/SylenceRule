@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 12
 # TOTAL: 12
 # SOURCES: dlc, fork, lmfirefly
+
 domain_suffix_set:
   - genshinimpact.com
   - honkaiimpact3.com

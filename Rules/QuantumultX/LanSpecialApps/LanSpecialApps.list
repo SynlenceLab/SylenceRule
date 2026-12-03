@@ -7,4 +7,5 @@
 # IP-CIDR: 1
 # TOTAL: 1
 # SOURCES: lmfirefly
+
 IP-CIDR,224.0.0.0/24,LanSpecialApps

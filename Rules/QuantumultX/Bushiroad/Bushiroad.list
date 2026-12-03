@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 32
 # TOTAL: 32
 # SOURCES: dlc
+
 HOST-SUFFIX,argo-bdp.com,Bushiroad
 HOST-SUFFIX,bang-dream.com,Bushiroad
 HOST-SUFFIX,bushi-navi.com,Bushiroad

@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 20
 # TOTAL: 20
 # SOURCES: dlc
+
 HOST-SUFFIX,sb-mobile.jp,Softbank
 HOST-SUFFIX,sb-telecom.net,Softbank
 HOST-SUFFIX,softbank,Softbank

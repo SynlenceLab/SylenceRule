@@ -7,5 +7,6 @@
 # HOST-SUFFIX: 2
 # TOTAL: 2
 # SOURCES: dlc
+
 HOST-SUFFIX,codeberg.org,Codeberg
 HOST-SUFFIX,codeberg.page,Codeberg

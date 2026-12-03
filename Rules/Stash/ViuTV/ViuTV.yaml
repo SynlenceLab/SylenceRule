@@ -9,6 +9,7 @@
 # USER-AGENT: 1
 # TOTAL: 12
 # SOURCES: acl4ssr, fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,cognito-identity.us-east-1.amazonaws.com
   - DOMAIN-SUFFIX,d1k2us671qcoau.cloudfront.net

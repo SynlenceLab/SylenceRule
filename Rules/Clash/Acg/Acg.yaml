@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 9
 # TOTAL: 9
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,bestdori.com
   - DOMAIN-SUFFIX,bowlroll.net

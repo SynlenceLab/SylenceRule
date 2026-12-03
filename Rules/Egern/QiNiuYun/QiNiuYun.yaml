@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 53
 # TOTAL: 53
 # SOURCES: fork, lmfirefly
+
 domain_suffix_set:
   - atlab.ai
   - cdnhub.net

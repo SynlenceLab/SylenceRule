@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 34
 # TOTAL: 35
 # SOURCES: acl4ssr, dlc, fork
+
 DOMAIN,location.microsoft.com
 DOMAIN-SUFFIX,bing
 DOMAIN-SUFFIX,bing.com

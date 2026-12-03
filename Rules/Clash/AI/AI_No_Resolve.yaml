@@ -12,6 +12,7 @@
 # IP-CIDR6: 1
 # TOTAL: 260
 # SOURCES: acl4ssr, dlc, fmz200, fork, handmade
+
 payload:
   - DOMAIN,ai.google.dev
   - DOMAIN,alkalicore-pa.clients6.google.com

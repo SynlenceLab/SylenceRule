@@ -9,6 +9,7 @@
 # HOST-SUFFIX: 3
 # TOTAL: 4
 # SOURCES: dlc
+
 HOST,onekey.zendesk.com,Onekey
 HOST-SUFFIX,onekey-asset.com,Onekey
 HOST-SUFFIX,onekey.so,Onekey

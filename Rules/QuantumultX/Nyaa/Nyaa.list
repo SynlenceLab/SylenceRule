@@ -7,5 +7,6 @@
 # HOST-SUFFIX: 2
 # TOTAL: 2
 # SOURCES: dlc
+
 HOST-SUFFIX,nyaa.net,Nyaa
 HOST-SUFFIX,nyaa.si,Nyaa

@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 656
 # TOTAL: 658
 # SOURCES: dlc
+
 HOST,standchartbank.sc.omtrdc.net,Finance
 HOST,standchartbank.tt.omtrdc.net,Finance
 HOST-SUFFIX,114bank.co.jp,Finance

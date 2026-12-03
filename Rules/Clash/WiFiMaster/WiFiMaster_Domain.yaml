@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 62
 # TOTAL: 62
 # SOURCES: fork, lmfirefly
+
 payload:
   - '+.51huitu.cn'
   - '+.51lstt.com'

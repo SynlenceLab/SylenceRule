@@ -9,6 +9,7 @@
 # IP6-CIDR: 6
 # TOTAL: 139
 # SOURCES: lmfirefly
+
 HOST-SUFFIX,0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa,LocalLan
 HOST-SUFFIX,0.in-addr.arpa,LocalLan
 HOST-SUFFIX,1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa,LocalLan

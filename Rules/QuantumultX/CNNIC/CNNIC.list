@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 50
 # TOTAL: 50
 # SOURCES: fork, lmfirefly
+
 HOST-SUFFIX,6pilot.cn,CNNIC
 HOST-SUFFIX,apac.cn,CNNIC
 HOST-SUFFIX,apac.org.cn,CNNIC

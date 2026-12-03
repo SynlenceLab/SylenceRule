@@ -8,6 +8,7 @@
 # USER-AGENT: 1
 # TOTAL: 12
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 domain_suffix_set:
   - nico
   - nico.ms

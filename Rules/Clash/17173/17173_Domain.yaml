@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 57
 # TOTAL: 57
 # SOURCES: fork, lmfirefly
+
 payload:
   - '+.168kaifu.com'
   - '+.17173-inc.com'

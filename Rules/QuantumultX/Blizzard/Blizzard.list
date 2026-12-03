@@ -9,6 +9,7 @@
 # IP-CIDR: 23
 # TOTAL: 64
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 HOST-SUFFIX,battle.net,Blizzard
 HOST-SUFFIX,battlenet.com,Blizzard
 HOST-SUFFIX,battlenet.com.cn,Blizzard

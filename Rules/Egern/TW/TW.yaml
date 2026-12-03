@@ -8,6 +8,7 @@
 # IP-CIDR6: 1941
 # TOTAL: 10823
 # SOURCES: geoip
+
 no_resolve: true
 ip_cidr_set:
   - 1.160.0.0/12

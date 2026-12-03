@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 3
 # TOTAL: 3
 # SOURCES: fork, lmfirefly
+
 HOST-SUFFIX,kuke.com,KuKeMusic
 HOST-SUFFIX,kukey.com.cn,KuKeMusic
 HOST-SUFFIX,naxos.cn,KuKeMusic

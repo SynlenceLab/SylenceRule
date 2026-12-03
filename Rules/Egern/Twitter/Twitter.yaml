@@ -10,6 +10,7 @@
 # IP-CIDR: 6
 # TOTAL: 37
 # SOURCES: acl4ssr, dlc, fork
+
 no_resolve: true
 domain_suffix_set:
   - ads-twitter.com

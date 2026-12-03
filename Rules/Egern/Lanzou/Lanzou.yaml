@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 28
 # TOTAL: 28
 # SOURCES: dlc
+
 domain_suffix_set:
   - baidupan.com
   - ilanzou.com

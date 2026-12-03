@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 3
 # TOTAL: 6
 # SOURCES: dlc, fork
+
 domain_set:
   - mask-api.fe.apple-dns.net
   - mask-t.apple-dns.net

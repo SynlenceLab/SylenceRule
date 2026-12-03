@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 603
 # TOTAL: 607
 # SOURCES: dlc
+
 payload:
   - DOMAIN,e122475.dscg.akamaiedge.net
   - DOMAIN,fbcdn-a.akamaihd.net

@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 8
 # TOTAL: 8
 # SOURCES: fork
+
 HOST-SUFFIX,blogdns.org,DynDNS
 HOST-SUFFIX,dyn.com,DynDNS
 HOST-SUFFIX,dyndns-ip.com,DynDNS

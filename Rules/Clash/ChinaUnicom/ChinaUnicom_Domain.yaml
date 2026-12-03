@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 47
 # TOTAL: 47
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - '+.10010.cn'
   - '+.10010.com'

@@ -11,6 +11,7 @@
 # IP-CIDR6: 4
 # TOTAL: 13
 # SOURCES: acl4ssr, dlc, fork
+
 payload:
   - DOMAIN,client-teamviewer-com.trafficmanager.net
   - DOMAIN,teamviewer.com.cdn.cloudflare.net

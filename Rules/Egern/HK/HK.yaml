@@ -8,6 +8,7 @@
 # IP-CIDR6: 6842
 # TOTAL: 18572
 # SOURCES: geoip
+
 no_resolve: true
 ip_cidr_set:
   - 1.118.0.0/19

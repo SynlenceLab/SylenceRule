@@ -9,6 +9,7 @@
 # URL-REGEX: 1
 # TOTAL: 312
 # SOURCES: dlc
+
 HOST,end-api.shallow.ink,GamesCn
 HOST,end.shallow.ink,GamesCn
 HOST-SUFFIX,123u.com,GamesCn

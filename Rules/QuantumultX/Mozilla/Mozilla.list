@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 72
 # TOTAL: 74
 # SOURCES: dlc, fork
+
 HOST,mozilla-ohttp.fastly-edge.com,Mozilla
 HOST,mozilla.map.fastly.net,Mozilla
 HOST-SUFFIX,allizom.net,Mozilla

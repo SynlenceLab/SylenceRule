@@ -9,6 +9,7 @@
 # IP-CIDR: 2
 # TOTAL: 33
 # SOURCES: acl4ssr, fork, lmfirefly
+
 no_resolve: true
 domain_suffix_set:
   - cobeuz.fr

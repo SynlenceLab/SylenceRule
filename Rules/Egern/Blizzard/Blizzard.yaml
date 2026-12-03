@@ -9,6 +9,7 @@
 # IP-CIDR: 23
 # TOTAL: 64
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 no_resolve: true
 domain_suffix_set:
   - battle.net

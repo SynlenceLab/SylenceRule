@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 36
 # TOTAL: 36
 # SOURCES: dlc, fork
+
 payload:
   - '+.bfads.net'
   - '+.buyservices.com'

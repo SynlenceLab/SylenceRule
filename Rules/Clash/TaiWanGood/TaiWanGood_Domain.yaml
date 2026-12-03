@@ -9,6 +9,7 @@
 # DOMAIN-SUFFIX: 1
 # TOTAL: 2
 # SOURCES: acl4ssr, fork, lmfirefly
+
 payload:
   - 'hamifans.emome.net'
   - '+.skyking.com.tw'

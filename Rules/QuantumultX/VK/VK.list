@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 38
 # TOTAL: 38
 # SOURCES: dlc, fork
+
 HOST-SUFFIX,cdn-vk.net,VK
 HOST-SUFFIX,cdn-vk.ru,VK
 HOST-SUFFIX,mvk.com,VK

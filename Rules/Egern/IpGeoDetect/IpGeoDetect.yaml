@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 1583
 # TOTAL: 1703
 # SOURCES: dlc
+
 domain_set:
   - 2ip.kamensky-lab.ru
   - 2ip.telecom24.link

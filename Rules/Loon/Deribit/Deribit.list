@@ -8,5 +8,6 @@
 # DOMAIN-SUFFIX: 1
 # TOTAL: 2
 # SOURCES: dlc
+
 DOMAIN,deribit.cdn.prismic.io
 DOMAIN-SUFFIX,deribit.com

@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 22
 # TOTAL: 22
 # SOURCES: dlc, fork, lmfirefly
+
 domain_suffix_set:
   - bank-of-china.com
   - bankofchina.com

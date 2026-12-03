@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 20
 # TOTAL: 20
 # SOURCES: dlc
+
 payload:
   - DOMAIN-SUFFIX,kindle
   - DOMAIN-SUFFIX,kindle.cn

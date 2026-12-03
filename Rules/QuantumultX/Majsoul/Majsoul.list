@@ -7,6 +7,7 @@
 # HOST-SUFFIX: 11
 # TOTAL: 11
 # SOURCES: fork
+
 HOST-SUFFIX,game.maj-soul.com,Majsoul
 HOST-SUFFIX,gateway-cdn.maj-soul.com,Majsoul
 HOST-SUFFIX,gateway-hw.maj-soul.com,Majsoul

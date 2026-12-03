@@ -8,6 +8,7 @@
 # HOST-SUFFIX: 40
 # TOTAL: 115
 # SOURCES: dlc
+
 HOST,izattime.qcomgeo2.com,Ntp
 HOST,ntp-b.nist.gov,Ntp
 HOST,ntp-c.colorado.edu,Ntp

@@ -9,6 +9,7 @@
 # PROCESS-NAME: 1
 # TOTAL: 8
 # SOURCES: fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,chaba123.com
   - DOMAIN-SUFFIX,jjwxc.cn

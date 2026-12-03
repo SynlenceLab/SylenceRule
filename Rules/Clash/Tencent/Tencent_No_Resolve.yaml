@@ -9,6 +9,7 @@
 # IP-CIDR: 20
 # TOTAL: 2621
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,001dl.cn
   - DOMAIN-SUFFIX,002dl.cn

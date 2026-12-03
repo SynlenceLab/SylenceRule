@@ -10,6 +10,7 @@
 # IP-CIDR6: 1
 # TOTAL: 22
 # SOURCES: fork
+
 payload:
   - DOMAIN-SUFFIX,1npq4.tk
   - DOMAIN-SUFFIX,coastbyopera.com

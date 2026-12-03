@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 12
 # TOTAL: 12
 # SOURCES: dlc, fork, lmfirefly
+
 payload:
   - '+.zcmbc.com.cn'
   - '+.zdns.cn'

@@ -8,6 +8,7 @@
 # IP-CIDR6: 22979
 # TOTAL: 38106
 # SOURCES: geoip
+
 no_resolve: true
 ip_cidr_set:
   - 1.0.16.0/20

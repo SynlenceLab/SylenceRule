@@ -7,5 +7,6 @@
 # DOMAIN-SUFFIX: 1
 # TOTAL: 1
 # SOURCES: acl4ssr
+
 domain_suffix_set:
   - 58.com

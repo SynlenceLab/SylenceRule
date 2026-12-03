@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 359
 # TOTAL: 359
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
+
 payload:
   - DOMAIN-SUFFIX,26r9y.cn
   - DOMAIN-SUFFIX,2gkjr.cn

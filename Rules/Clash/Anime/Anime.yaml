@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 21
 # TOTAL: 21
 # SOURCES: dlc, fork
+
 payload:
   - DOMAIN-SUFFIX,9anime.cz
   - DOMAIN-SUFFIX,9anime.id

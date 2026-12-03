@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 23
 # TOTAL: 23
 # SOURCES: dlc, fork
+
 domain_suffix_set:
   - g-technology.com
   - sandisk.ae

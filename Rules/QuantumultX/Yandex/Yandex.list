@@ -11,6 +11,7 @@
 # IP6-CIDR: 2
 # TOTAL: 141
 # SOURCES: dlc, fork
+
 HOST,kp-config-smart-tv.akamaized.net,Yandex
 HOST,kp-configs-smart-tv.s3.eu-central-1.amazonaws.com,Yandex
 HOST,report.ap.yandex-net.ru,Yandex

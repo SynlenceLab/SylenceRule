@@ -7,6 +7,7 @@
 # DOMAIN-SUFFIX: 22
 # TOTAL: 22
 # SOURCES: fork, lmfirefly
+
 domain_suffix_set:
   - 91ruyu.com
   - bibikan.cn

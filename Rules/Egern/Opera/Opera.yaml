@@ -10,6 +10,7 @@
 # IP-CIDR6: 1
 # TOTAL: 22
 # SOURCES: fork
+
 no_resolve: true
 domain_suffix_set:
   - 1npq4.tk

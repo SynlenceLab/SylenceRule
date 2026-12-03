@@ -8,6 +8,7 @@
 # DOMAIN-SUFFIX: 247
 # TOTAL: 247
 # SOURCES: acl4ssr, dlc
+
 domain_suffix_set:
   - 1huizhan.com
   - 3.cn
