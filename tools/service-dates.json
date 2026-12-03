@@ -6569,6 +6569,11 @@
   "updated": "2026-12-01",
   "upstream": "2023-05-05"
  },
+ "RemoteDesktop": {
+  "rules_hash": "b81f07ffe1ad72e3",
+  "updated": "2026-12-02",
+  "upstream": "2026-12-02"
+ },
  "Renren": {
   "rules_hash": "2b53fc9312851eda",
   "updated": "2026-12-01",

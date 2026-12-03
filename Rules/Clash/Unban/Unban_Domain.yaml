@@ -3,7 +3,7 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Unban 相关域名规则
 # UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPSTREAM: 2026-07-23
 # DOMAIN-SUFFIX: 51
 # TOTAL: 51
 # SOURCES: acl4ssr

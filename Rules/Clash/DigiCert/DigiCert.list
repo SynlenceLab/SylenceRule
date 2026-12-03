@@ -3,8 +3,8 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: DigiCert 相关域名规则
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/7c/d7/167cd7ae-fb4b-3716-ad04-bced685e1e7d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
 # DOMAIN-SUFFIX: 74
 # TOTAL: 74
 # SOURCES: dlc, fork

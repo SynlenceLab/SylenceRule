@@ -3,8 +3,8 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Qobuz 相关域名与 IP规则
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/f1/80/f3f18035-496e-7a91-5c1d-a339eff46e7a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
 # DOMAIN-SUFFIX: 31
 # TOTAL: 31
 # SOURCES: acl4ssr, fork, lmfirefly

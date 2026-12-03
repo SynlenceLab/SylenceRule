@@ -2,8 +2,8 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 台湾 IP 地址段
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-11-08
 # IP-CIDR: 10823
 # TOTAL: 10823
 # SOURCES: geoip

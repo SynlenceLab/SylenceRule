@@ -2,8 +2,8 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: IpGeoDetect 相关域名规则
-# UPDATED: 2026-12-03
-# UPSTREAM: 2026-12-03
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-11-28
 # HOST: 120
 # HOST-SUFFIX: 1583
 # TOTAL: 1703
