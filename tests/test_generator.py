@@ -707,6 +707,47 @@ def test_desc_header():
     assert not any(l.startswith("# DESC:") for l in lines2)
 
 
+def test_service_desc():
+    meta = {
+        "tencent": {"chinese_name": "腾讯"},
+        "telegram": {"chinese_name": "Telegram"},
+        "apple": {"chinese_name": "Apple"},
+    }
+    dom = {gen.Rule("DOMAIN-SUFFIX", "example.com")}
+    ip = {gen.Rule("IP-CIDR", "1.2.3.0/24")}
+    mixed = dom | ip
+    ua = {gen.Rule("USER-AGENT", "Foo*")}
+    # Manual descriptions win.
+    assert gen.service_desc("Gemini", meta, dom).startswith("合并自")
+    assert gen.service_desc("Proxy", meta, mixed) == "全部需代理的域名与 IP 规则"
+    assert gen.service_desc("Games", meta, dom).startswith("原 CategoryGames!cn")
+    # Chinese name from meta.json.
+    assert gen.service_desc("Tencent", meta, dom) == "腾讯"
+    # A Chinese name identical to the service name adds nothing.
+    assert gen.service_desc("Telegram", meta, dom) == "Telegram 相关域名规则"
+    assert gen.service_desc("Apple", meta, dom) == "Apple 相关域名规则"
+    # GeoIP codes.
+    assert gen.service_desc("CN", meta, ip) == "中国 IP 地址段"
+    assert gen.service_desc("US", meta, ip) == "美国 IP 地址段"
+    # Region + topic composition.
+    assert gen.service_desc("BankCn", meta, dom) == "中国银行类域名"
+    assert gen.service_desc("MediaRu", meta, dom) == "俄罗斯媒体类域名"
+    assert gen.service_desc("ScholarHk", meta, dom) == "香港学术类域名"
+    assert gen.service_desc("TldCn", meta, dom) == "中国顶级域名"
+    assert gen.service_desc("Ntp", meta, dom) == "时间同步类域名"
+    assert gen.service_desc("Media", meta, dom) == "媒体类域名"
+    assert gen.service_desc("GameAccelerator", meta, dom) == "游戏加速器类域名"
+    # Single region word.
+    assert gen.service_desc("Russia", meta, dom) == "俄罗斯相关域名规则"
+    # Brand fallback is kind-aware: IP-only is never called a domain list.
+    assert gen.service_desc("ChinaASN", meta, ip) == "ChinaASN 相关IP规则"
+    assert gen.service_desc("MOOMusic", meta, ua) == "MOOMusic 相关规则"
+    assert gen.service_desc("1337x", meta, dom) == "1337x 相关域名规则"
+    assert gen.service_desc("1337x", meta, mixed) == "1337x 相关域名与 IP规则"
+    # A topic name with IP rules falls back to the brand form.
+    assert gen.service_desc("BankCn", meta, mixed) == "BankCn 相关域名与 IP规则"
+
+
 def test_verify_regression_rename():
     # A service renamed by the dedup (CategoryBankCn -> BankCn) is not
     # a regression when the new service covers all old rules. The
@@ -776,6 +817,7 @@ if __name__ == "__main__":
     test_dedup_aliases_and_short_names()
     test_load_base_dedup()
     test_desc_header()
+    test_service_desc()
     test_verify_regression_rename()
     test_verify_no_duplicate_services()
     print("ALL TESTS PASSED")
