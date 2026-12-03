@@ -3,8 +3,8 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Beats 相关域名规则
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/80/c9/01/80c901e2-22d3-f9f7-c51d-e3535bf6b7e7/AppIcon-1x_U007emarketing-85-220-0-7.png/512x512bb.jpg
-# UPDATED: 2026-12-03
-# UPSTREAM: 2026-12-03
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-02
 # HOST-SUFFIX: 716
 # TOTAL: 716
 # SOURCES: dlc, fork, lmfirefly
