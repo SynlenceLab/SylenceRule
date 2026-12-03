@@ -1,0 +1,18 @@
+# NAME: MobileRepair
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+payload:
+  - DOMAIN-SUFFIX,androidfilehost.com
+  - DOMAIN-SUFFIX,borneo.world
+  - DOMAIN-SUFFIX,borneoasia.com
+  - DOMAIN-SUFFIX,borneoschematic.com
+  - DOMAIN-SUFFIX,bosharso.net
+  - DOMAIN-SUFFIX,easy-jtag.com
+  - DOMAIN-SUFFIX,hostborneo.org
+  - DOMAIN-SUFFIX,unlocktool.net
+  - DOMAIN-SUFFIX,z3x-team.com

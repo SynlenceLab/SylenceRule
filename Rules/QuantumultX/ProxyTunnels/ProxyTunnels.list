@@ -1,0 +1,24 @@
+# NAME: ProxyTunnels
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: dlc
+HOST-SUFFIX,equinox.io,ProxyTunnels
+HOST-SUFFIX,ngrok-agent.com,ProxyTunnels
+HOST-SUFFIX,ngrok-free.app,ProxyTunnels
+HOST-SUFFIX,ngrok-free.dev,ProxyTunnels
+HOST-SUFFIX,ngrok-free.pizza,ProxyTunnels
+HOST-SUFFIX,ngrok.app,ProxyTunnels
+HOST-SUFFIX,ngrok.com,ProxyTunnels
+HOST-SUFFIX,ngrok.dev,ProxyTunnels
+HOST-SUFFIX,ngrok.io,ProxyTunnels
+HOST-SUFFIX,ngrok.pizza,ProxyTunnels
+HOST-SUFFIX,ngrok.pro,ProxyTunnels
+HOST-SUFFIX,pinggy.io,ProxyTunnels
+HOST-SUFFIX,pinggy.link,ProxyTunnels
+HOST-SUFFIX,tailscale.com,ProxyTunnels
+HOST-SUFFIX,tailscale.io,ProxyTunnels
+HOST-SUFFIX,ts.net,ProxyTunnels

@@ -1,0 +1,23 @@
+# NAME: ShoppingIr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 15
+# TOTAL: 15
+# SOURCES: dlc
+HOST-SUFFIX,digi-kala.com,ShoppingIr
+HOST-SUFFIX,digikala.com,ShoppingIr
+HOST-SUFFIX,digikalabusiness.com,ShoppingIr
+HOST-SUFFIX,digikalajet.com,ShoppingIr
+HOST-SUFFIX,digistyle.com,ShoppingIr
+HOST-SUFFIX,divar.cloud,ShoppingIr
+HOST-SUFFIX,divar.ir,ShoppingIr
+HOST-SUFFIX,divarcdn.com,ShoppingIr
+HOST-SUFFIX,emalls.ir,ShoppingIr
+HOST-SUFFIX,esam.ir,ShoppingIr
+HOST-SUFFIX,janebi.com,ShoppingIr
+HOST-SUFFIX,janebi.ir,ShoppingIr
+HOST-SUFFIX,sheypoor.com,ShoppingIr
+HOST-SUFFIX,torob.com,ShoppingIr
+HOST-SUFFIX,zanbil.ir,ShoppingIr

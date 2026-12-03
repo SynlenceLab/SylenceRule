@@ -1,0 +1,88 @@
+# NAME: RetailRu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST: 1
+# HOST-SUFFIX: 78
+# TOTAL: 79
+# SOURCES: dlc
+HOST,mvideo.edna.io,RetailRu
+HOST-SUFFIX,5ka.ru,RetailRu
+HOST-SUFFIX,5post.market,RetailRu
+HOST-SUFFIX,abonementx5.ru,RetailRu
+HOST-SUFFIX,acmvid.com,RetailRu
+HOST-SUFFIX,auchan.ru,RetailRu
+HOST-SUFFIX,audiohead.ru,RetailRu
+HOST-SUFFIX,av.ru,RetailRu
+HOST-SUFFIX,bristol.ru,RetailRu
+HOST-SUFFIX,chizhik.club,RetailRu
+HOST-SUFFIX,citilink.ru,RetailRu
+HOST-SUFFIX,clubx5.ru,RetailRu
+HOST-SUFFIX,coolera.ru,RetailRu
+HOST-SUFFIX,detmir.ru,RetailRu
+HOST-SUFFIX,dialogx5.ru,RetailRu
+HOST-SUFFIX,dixy.ru,RetailRu
+HOST-SUFFIX,dns-com.ru,RetailRu
+HOST-SUFFIX,dns-shop.ru,RetailRu
+HOST-SUFFIX,doctorhead.ru,RetailRu
+HOST-SUFFIX,dodois.com,RetailRu
+HOST-SUFFIX,dodois.io,RetailRu
+HOST-SUFFIX,dodopizza.com,RetailRu
+HOST-SUFFIX,dodopizza.ru,RetailRu
+HOST-SUFFIX,dodostatic.net,RetailRu
+HOST-SUFFIX,dostaevsky.ru,RetailRu
+HOST-SUFFIX,e5.ru,RetailRu
+HOST-SUFFIX,evrasia.rest,RetailRu
+HOST-SUFFIX,fivepost.ru,RetailRu
+HOST-SUFFIX,fix-price.com,RetailRu
+HOST-SUFFIX,idx5.ru,RetailRu
+HOST-SUFFIX,ilovesakura.ru,RetailRu
+HOST-SUFFIX,jx5.ru,RetailRu
+HOST-SUFFIX,kazanexpress.ru,RetailRu
+HOST-SUFFIX,keyx5.ru,RetailRu
+HOST-SUFFIX,krasnoeibeloe.ru,RetailRu
+HOST-SUFFIX,lamoda.ru,RetailRu
+HOST-SUFFIX,lenta.com,RetailRu
+HOST-SUFFIX,lenta.tech,RetailRu
+HOST-SUFFIX,magnit.com,RetailRu
+HOST-SUFFIX,magnit.ru,RetailRu
+HOST-SUFFIX,metro-cc.ru,RetailRu
+HOST-SUFFIX,mm.ru,RetailRu
+HOST-SUFFIX,mnogolososya.ru,RetailRu
+HOST-SUFFIX,mvideo.ru,RetailRu
+HOST-SUFFIX,myapelsin.ru,RetailRu
+HOST-SUFFIX,myspar.ru,RetailRu
+HOST-SUFFIX,notik.ru,RetailRu
+HOST-SUFFIX,okolo.app,RetailRu
+HOST-SUFFIX,oskelly.co,RetailRu
+HOST-SUFFIX,oskelly.ru,RetailRu
+HOST-SUFFIX,ostin.com,RetailRu
+HOST-SUFFIX,perekrestok.com,RetailRu
+HOST-SUFFIX,perekrestok.ru,RetailRu
+HOST-SUFFIX,regard.ru,RetailRu
+HOST-SUFFIX,rostics.ru,RetailRu
+HOST-SUFFIX,sokolov.io,RetailRu
+HOST-SUFFIX,sokolov.ru,RetailRu
+HOST-SUFFIX,sushiwok.ru,RetailRu
+HOST-SUFFIX,uni.rest,RetailRu
+HOST-SUFFIX,unirest.tech,RetailRu
+HOST-SUFFIX,vkusnoitochka.ru,RetailRu
+HOST-SUFFIX,vkusvill.ru,RetailRu
+HOST-SUFFIX,winelab.ru,RetailRu
+HOST-SUFFIX,x5.ai,RetailRu
+HOST-SUFFIX,x5.com,RetailRu
+HOST-SUFFIX,x5.digital,RetailRu
+HOST-SUFFIX,x5.group,RetailRu
+HOST-SUFFIX,x5.media,RetailRu
+HOST-SUFFIX,x5.ru,RetailRu
+HOST-SUFFIX,x5.team,RetailRu
+HOST-SUFFIX,x5.tech,RetailRu
+HOST-SUFFIX,x5club.ru,RetailRu
+HOST-SUFFIX,x5id.ru,RetailRu
+HOST-SUFFIX,x5l.ru,RetailRu
+HOST-SUFFIX,x5media.ru,RetailRu
+HOST-SUFFIX,x5paket.ru,RetailRu
+HOST-SUFFIX,x5q.ru,RetailRu
+HOST-SUFFIX,x5static.net,RetailRu
+HOST-SUFFIX,x5w.ru,RetailRu

@@ -1,0 +1,32 @@
+# NAME: NtpCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST: 19
+# HOST-SUFFIX: 4
+# TOTAL: 23
+# SOURCES: dlc
+HOST,izattime.qcomgeo2.com,NtpCn
+HOST,ntp.aliyun.com,NtpCn
+HOST,ntp.tencent.com,NtpCn
+HOST,ntp1.aliyun.com,NtpCn
+HOST,ntp1.tencent.com,NtpCn
+HOST,ntp2.aliyun.com,NtpCn
+HOST,ntp2.tencent.com,NtpCn
+HOST,ntp3.aliyun.com,NtpCn
+HOST,ntp3.tencent.com,NtpCn
+HOST,ntp4.aliyun.com,NtpCn
+HOST,ntp4.tencent.com,NtpCn
+HOST,ntp5.aliyun.com,NtpCn
+HOST,ntp5.tencent.com,NtpCn
+HOST,ntp6.aliyun.com,NtpCn
+HOST,ntp7.aliyun.com,NtpCn
+HOST,time.amazonaws.cn,NtpCn
+HOST,time.izatcloud.net,NtpCn
+HOST,time.xtracloud.net,NtpCn
+HOST,xtratime.qcomgeo2.com,NtpCn
+HOST-SUFFIX,cn.pool.ntp.org,NtpCn
+HOST-SUFFIX,ntp.neu.edu.cn,NtpCn
+HOST-SUFFIX,ntp.ntsc.ac.cn,NtpCn
+HOST-SUFFIX,ntp.org.cn,NtpCn

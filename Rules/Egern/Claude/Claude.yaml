@@ -1,12 +1,13 @@
 # NAME: Claude
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# DESC: 合并自 Anthropic、Claudeai（内容相同，仅保留 Claude）
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # DOMAIN: 3
 # DOMAIN-SUFFIX: 18
 # TOTAL: 21
-# SOURCES: dlc, fork
+# SOURCES: acl4ssr, dlc, fork
 domain_set:
   - http-intake.logs.us5.datadoghq.com
   - o1158394.ingest.us.sentry.io

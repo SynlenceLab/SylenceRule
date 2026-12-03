@@ -1,0 +1,18 @@
+# NAME: EducationIr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc
+HOST-SUFFIX,done.ir,EducationIr
+HOST-SUFFIX,faradars.org,EducationIr
+HOST-SUFFIX,git.ir,EducationIr
+HOST-SUFFIX,iranlms.org,EducationIr
+HOST-SUFFIX,learnby.ir,EducationIr
+HOST-SUFFIX,maktabkhooneh.org,EducationIr
+HOST-SUFFIX,melotar.com,EducationIr
+HOST-SUFFIX,newdars.com,EducationIr
+HOST-SUFFIX,toplearn.com,EducationIr
+HOST-SUFFIX,webinarplus.online,EducationIr

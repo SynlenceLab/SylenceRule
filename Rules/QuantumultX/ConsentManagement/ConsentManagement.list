@@ -1,0 +1,22 @@
+# NAME: ConsentManagement
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc
+HOST-SUFFIX,appconsent.io,ConsentManagement
+HOST-SUFFIX,axept.io,ConsentManagement
+HOST-SUFFIX,cdn-cookieyes.com,ConsentManagement
+HOST-SUFFIX,consentmanager.net,ConsentManagement
+HOST-SUFFIX,consentpro.com,ConsentManagement
+HOST-SUFFIX,cookiebot.com,ConsentManagement
+HOST-SUFFIX,cookielaw.org,ConsentManagement
+HOST-SUFFIX,cookiepro.com,ConsentManagement
+HOST-SUFFIX,cookieyes.com,ConsentManagement
+HOST-SUFFIX,onetrust.com,ConsentManagement
+HOST-SUFFIX,osano.com,ConsentManagement
+HOST-SUFFIX,termly.io,ConsentManagement
+HOST-SUFFIX,trustarc.com,ConsentManagement
+HOST-SUFFIX,usercentrics.eu,ConsentManagement

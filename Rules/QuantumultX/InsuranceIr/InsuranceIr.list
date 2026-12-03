@@ -1,0 +1,27 @@
+# NAME: InsuranceIr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 19
+# TOTAL: 19
+# SOURCES: dlc
+HOST-SUFFIX,alborzinsurance.ir,InsuranceIr
+HOST-SUFFIX,bimeh.com,InsuranceIr
+HOST-SUFFIX,bimehasia.com,InsuranceIr
+HOST-SUFFIX,bimeonline.com,InsuranceIr
+HOST-SUFFIX,dana-insurance.com,InsuranceIr
+HOST-SUFFIX,dayins.com,InsuranceIr
+HOST-SUFFIX,hafezinsurance.ir,InsuranceIr
+HOST-SUFFIX,ihio.gov.ir,InsuranceIr
+HOST-SUFFIX,iraninsurance.ir,InsuranceIr
+HOST-SUFFIX,karafarin-insurance.ir,InsuranceIr
+HOST-SUFFIX,mellatinsurance.com,InsuranceIr
+HOST-SUFFIX,novininsurance.com,InsuranceIr
+HOST-SUFFIX,omid-insurance.ir,InsuranceIr
+HOST-SUFFIX,parsianinsurance.ir,InsuranceIr
+HOST-SUFFIX,razi-insurance.ir,InsuranceIr
+HOST-SUFFIX,risc.ir,InsuranceIr
+HOST-SUFFIX,sinainsurance.com,InsuranceIr
+HOST-SUFFIX,tamin.ir,InsuranceIr
+HOST-SUFFIX,tins.ir,InsuranceIr

@@ -1,0 +1,17 @@
+# NAME: MobileRepair
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+HOST-SUFFIX,androidfilehost.com,MobileRepair
+HOST-SUFFIX,borneo.world,MobileRepair
+HOST-SUFFIX,borneoasia.com,MobileRepair
+HOST-SUFFIX,borneoschematic.com,MobileRepair
+HOST-SUFFIX,bosharso.net,MobileRepair
+HOST-SUFFIX,easy-jtag.com,MobileRepair
+HOST-SUFFIX,hostborneo.org,MobileRepair
+HOST-SUFFIX,unlocktool.net,MobileRepair
+HOST-SUFFIX,z3x-team.com,MobileRepair

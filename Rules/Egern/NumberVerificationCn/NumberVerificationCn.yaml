@@ -1,0 +1,20 @@
+# NAME: NumberVerificationCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 1
+# URL-REGEX: 1
+# TOTAL: 7
+# SOURCES: dlc
+domain_set:
+  - enrichgw.10010.com
+  - hap.10010.com
+  - hs.wosms.cn
+  - id6.me
+  - opencloud.wostore.cn
+domain_suffix_set:
+  - cmpassport.com
+url_regex_set:
+  - "^https?://nis.+\\.10010\\.com(?::\\d+)?(?:/|$)"

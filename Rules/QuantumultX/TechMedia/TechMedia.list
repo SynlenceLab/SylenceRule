@@ -1,0 +1,34 @@
+# NAME: TechMedia
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 26
+# TOTAL: 26
+# SOURCES: dlc
+HOST-SUFFIX,9to5google.com,TechMedia
+HOST-SUFFIX,9to5mac.com,TechMedia
+HOST-SUFFIX,9to5terminal.com,TechMedia
+HOST-SUFFIX,9to5toys.com,TechMedia
+HOST-SUFFIX,androidauthority.com,TechMedia
+HOST-SUFFIX,androidpolice.com,TechMedia
+HOST-SUFFIX,appleinsider.com,TechMedia
+HOST-SUFFIX,digitaltrends.com,TechMedia
+HOST-SUFFIX,dronedj.com,TechMedia
+HOST-SUFFIX,electrek.co,TechMedia
+HOST-SUFFIX,engadget.com,TechMedia
+HOST-SUFFIX,macrumors.com,TechMedia
+HOST-SUFFIX,slashdot.org,TechMedia
+HOST-SUFFIX,spaceexplored.com,TechMedia
+HOST-SUFFIX,startupschool.org,TechMedia
+HOST-SUFFIX,technews.tw,TechMedia
+HOST-SUFFIX,techradar.com,TechMedia
+HOST-SUFFIX,techspot.com,TechMedia
+HOST-SUFFIX,thetype.cloud,TechMedia
+HOST-SUFFIX,thetype.com,TechMedia
+HOST-SUFFIX,theverge.com,TechMedia
+HOST-SUFFIX,tomsguide.com,TechMedia
+HOST-SUFFIX,typeisbeautiful.com,TechMedia
+HOST-SUFFIX,ycombinator.com,TechMedia
+HOST-SUFFIX,zdnet.com,TechMedia
+HOST-SUFFIX,zdnet.redvideo.io,TechMedia

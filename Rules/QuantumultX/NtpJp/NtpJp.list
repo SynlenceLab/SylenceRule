@@ -1,0 +1,36 @@
+# NAME: NtpJp
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 28
+# TOTAL: 28
+# SOURCES: dlc
+HOST-SUFFIX,ats1.e-timing.ne.jp,NtpJp
+HOST-SUFFIX,ntp-os01.ocn.ad.jp,NtpJp
+HOST-SUFFIX,ntp-tk01.ocn.ad.jp,NtpJp
+HOST-SUFFIX,ntp-tk02.ocn.ad.jp,NtpJp
+HOST-SUFFIX,ntp.dnsbalance.ring.gr.jp,NtpJp
+HOST-SUFFIX,ntp.jst.mfeed.ad.jp,NtpJp
+HOST-SUFFIX,ntp.nc.u-tokyo.ac.jp,NtpJp
+HOST-SUFFIX,ntp.nict.jp,NtpJp
+HOST-SUFFIX,ntp.ring.gr.jp,NtpJp
+HOST-SUFFIX,ntp.t.ring.gr.jp,NtpJp
+HOST-SUFFIX,ntp.tohoku.ac.jp,NtpJp
+HOST-SUFFIX,ntp.tut.ac.jp,NtpJp
+HOST-SUFFIX,ntp0.ring.gr.jp,NtpJp
+HOST-SUFFIX,ntp1.jst.mfeed.ad.jp,NtpJp
+HOST-SUFFIX,ntp1.plala.or.jp,NtpJp
+HOST-SUFFIX,ntp1.ring.gr.jp,NtpJp
+HOST-SUFFIX,ntp1.tohoku.ac.jp,NtpJp
+HOST-SUFFIX,ntp1.v6.mfeed.ad.jp,NtpJp
+HOST-SUFFIX,ntp1.wakwak.com,NtpJp
+HOST-SUFFIX,ntp2.jst.mfeed.ad.jp,NtpJp
+HOST-SUFFIX,ntp2.plala.or.jp,NtpJp
+HOST-SUFFIX,ntp2.ring.gr.jp,NtpJp
+HOST-SUFFIX,ntp2.tohoku.ac.jp,NtpJp
+HOST-SUFFIX,ntp2.v6.mfeed.ad.jp,NtpJp
+HOST-SUFFIX,ntp2.wakwak.com,NtpJp
+HOST-SUFFIX,ntp3.jst.mfeed.ad.jp,NtpJp
+HOST-SUFFIX,ntp3.v6.mfeed.ad.jp,NtpJp
+HOST-SUFFIX,s2csntp.miz.nao.ac.jp,NtpJp

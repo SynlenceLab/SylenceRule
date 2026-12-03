@@ -1,0 +1,13 @@
+# NAME: Urlshortner
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+HOST-SUFFIX,bit.ly,Urlshortner
+HOST-SUFFIX,bitly.com,Urlshortner
+HOST-SUFFIX,bitly.is,Urlshortner
+HOST-SUFFIX,shorturl.at,Urlshortner
+HOST-SUFFIX,tinyurl.com,Urlshortner

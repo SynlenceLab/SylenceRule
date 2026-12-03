@@ -1,0 +1,60 @@
+# NAME: AutomobileCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 52
+# TOTAL: 52
+# SOURCES: dlc
+HOST-SUFFIX,12365auto.com,AutomobileCn
+HOST-SUFFIX,1hai.cn,AutomobileCn
+HOST-SUFFIX,autohome.com,AutomobileCn
+HOST-SUFFIX,autohome.com.cn,AutomobileCn
+HOST-SUFFIX,autohome.tel,AutomobileCn
+HOST-SUFFIX,autoimg.cn,AutomobileCn
+HOST-SUFFIX,autoimg.com.cn,AutomobileCn
+HOST-SUFFIX,bitauto.com,AutomobileCn
+HOST-SUFFIX,bitautoimg.com,AutomobileCn
+HOST-SUFFIX,byd.com,AutomobileCn
+HOST-SUFFIX,chery.cn,AutomobileCn
+HOST-SUFFIX,cheyisou.com,AutomobileCn
+HOST-SUFFIX,dcarapi.com,AutomobileCn
+HOST-SUFFIX,dcarimg.com,AutomobileCn
+HOST-SUFFIX,dcarlive.com,AutomobileCn
+HOST-SUFFIX,dcarstatic.com,AutomobileCn
+HOST-SUFFIX,dcarvod.com,AutomobileCn
+HOST-SUFFIX,dcdapp.com,AutomobileCn
+HOST-SUFFIX,dongchedi.com,AutomobileCn
+HOST-SUFFIX,dongchediapp.com,AutomobileCn
+HOST-SUFFIX,faw-vw.com,AutomobileCn
+HOST-SUFFIX,faw.cn,AutomobileCn
+HOST-SUFFIX,geely.com,AutomobileCn
+HOST-SUFFIX,guazi.com,AutomobileCn
+HOST-SUFFIX,guazi.net,AutomobileCn
+HOST-SUFFIX,guazistatic.com,AutomobileCn
+HOST-SUFFIX,gwm.com.cn,AutomobileCn
+HOST-SUFFIX,gzurl.cn,AutomobileCn
+HOST-SUFFIX,izuche.com,AutomobileCn
+HOST-SUFFIX,izuchebao.com,AutomobileCn
+HOST-SUFFIX,jac.com.cn,AutomobileCn
+HOST-SUFFIX,jiakaobaodian.com,AutomobileCn
+HOST-SUFFIX,kakamobi.com,AutomobileCn
+HOST-SUFFIX,lixiang.com,AutomobileCn
+HOST-SUFFIX,lynkco-test.com,AutomobileCn
+HOST-SUFFIX,lynkco.com,AutomobileCn
+HOST-SUFFIX,lynkco.com.cn,AutomobileCn
+HOST-SUFFIX,maiche.com,AutomobileCn
+HOST-SUFFIX,mc-cdn.cn,AutomobileCn
+HOST-SUFFIX,mucang.cn,AutomobileCn
+HOST-SUFFIX,nio.cn,AutomobileCn
+HOST-SUFFIX,nio.com,AutomobileCn
+HOST-SUFFIX,niohome.com,AutomobileCn
+HOST-SUFFIX,seres.cn,AutomobileCn
+HOST-SUFFIX,wkzuche.com,AutomobileCn
+HOST-SUFFIX,xiaopeng.com,AutomobileCn
+HOST-SUFFIX,yccdn.com,AutomobileCn
+HOST-SUFFIX,yiche.com,AutomobileCn
+HOST-SUFFIX,zeekrgroup.com,AutomobileCn
+HOST-SUFFIX,zeekrlife.com,AutomobileCn
+HOST-SUFFIX,zuche.com,AutomobileCn
+HOST-SUFFIX,zuchecdn.com,AutomobileCn

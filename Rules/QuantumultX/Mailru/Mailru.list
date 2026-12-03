@@ -1,8 +1,9 @@
 # NAME: Mailru
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# DESC: 合并自 MailruGroup（内容相同，仅保留 Mailru）
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # HOST-SUFFIX: 235
 # TOTAL: 235
 # SOURCES: dlc, fork

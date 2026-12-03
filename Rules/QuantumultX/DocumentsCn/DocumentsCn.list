@@ -1,0 +1,31 @@
+# NAME: DocumentsCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 23
+# TOTAL: 23
+# SOURCES: dlc
+HOST-SUFFIX,1ppt.com,DocumentsCn
+HOST-SUFFIX,360doc.com,DocumentsCn
+HOST-SUFFIX,51pptmoban.com,DocumentsCn
+HOST-SUFFIX,51wendang.com,DocumentsCn
+HOST-SUFFIX,52ppt.com,DocumentsCn
+HOST-SUFFIX,777ppt.com,DocumentsCn
+HOST-SUFFIX,badou.com,DocumentsCn
+HOST-SUFFIX,book118.com,DocumentsCn
+HOST-SUFFIX,daodoc.com,DocumentsCn
+HOST-SUFFIX,doc88.com,DocumentsCn
+HOST-SUFFIX,docin.com,DocumentsCn
+HOST-SUFFIX,douding.cn,DocumentsCn
+HOST-SUFFIX,goldhoe.com,DocumentsCn
+HOST-SUFFIX,haohaodoc.com,DocumentsCn
+HOST-SUFFIX,jinchutou.com,DocumentsCn
+HOST-SUFFIX,lazyer.net,DocumentsCn
+HOST-SUFFIX,renrendoc.com,DocumentsCn
+HOST-SUFFIX,safewk.com,DocumentsCn
+HOST-SUFFIX,taodocs.com,DocumentsCn
+HOST-SUFFIX,wenkeju.com,DocumentsCn
+HOST-SUFFIX,wenkub.com,DocumentsCn
+HOST-SUFFIX,ypppt.com,DocumentsCn
+HOST-SUFFIX,zhijidoc.com,DocumentsCn

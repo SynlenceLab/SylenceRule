@@ -1,0 +1,16 @@
+# NAME: ScholarIr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+HOST-SUFFIX,ac.ir,ScholarIr
+HOST-SUFFIX,edu.ir,ScholarIr
+HOST-SUFFIX,iranlms.ir,ScholarIr
+HOST-SUFFIX,jtt.ir,ScholarIr
+HOST-SUFFIX,sanjesh.org,ScholarIr
+HOST-SUFFIX,sharif.edu,ScholarIr
+HOST-SUFFIX,sharif.ir,ScholarIr
+HOST-SUFFIX,srttu.edu,ScholarIr

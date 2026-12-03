@@ -1,0 +1,18 @@
+# NAME: Acg
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://www.google.com/s2/favicons?domain_url=bestdori.com&sz=128
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+HOST-SUFFIX,bestdori.com,Acg
+HOST-SUFFIX,bowlroll.net,Acg
+HOST-SUFFIX,colorfulstage.com,Acg
+HOST-SUFFIX,crypton.co.jp,Acg
+HOST-SUFFIX,lapriere.jp,Acg
+HOST-SUFFIX,magicalmirai.com,Acg
+HOST-SUFFIX,mikuexpo.com,Acg
+HOST-SUFFIX,piapro.net,Acg
+HOST-SUFFIX,snowmiku.com,Acg

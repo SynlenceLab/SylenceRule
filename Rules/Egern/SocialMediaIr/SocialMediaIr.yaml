@@ -1,0 +1,20 @@
+# NAME: SocialMediaIr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc
+domain_suffix_set:
+  - bale.ai
+  - eitaa.com
+  - eitaa.ir
+  - gap.im
+  - gaplication.com
+  - mizito.ir
+  - niniban.com
+  - ninisite.com
+  - rubika.ir
+  - splus.ir
+  - virasty.com

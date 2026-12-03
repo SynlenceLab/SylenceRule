@@ -1,0 +1,25 @@
+# NAME: PaymentIr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 17
+# TOTAL: 17
+# SOURCES: dlc
+HOST-SUFFIX,asanpardakht.com,PaymentIr
+HOST-SUFFIX,asanpardakht.net,PaymentIr
+HOST-SUFFIX,behpardakht.com,PaymentIr
+HOST-SUFFIX,bitbarg.me,PaymentIr
+HOST-SUFFIX,iranicard.ir,PaymentIr
+HOST-SUFFIX,mydigipay.com,PaymentIr
+HOST-SUFFIX,pay.ir,PaymentIr
+HOST-SUFFIX,payping.ir,PaymentIr
+HOST-SUFFIX,pec.ir,PaymentIr
+HOST-SUFFIX,pep.co.ir,PaymentIr
+HOST-SUFFIX,sadadpsp.ir,PaymentIr
+HOST-SUFFIX,sep.ir,PaymentIr
+HOST-SUFFIX,shaparak.ir,PaymentIr
+HOST-SUFFIX,vandar.app,PaymentIr
+HOST-SUFFIX,vandar.io,PaymentIr
+HOST-SUFFIX,weswap.digital,PaymentIr
+HOST-SUFFIX,zarinpal.com,PaymentIr

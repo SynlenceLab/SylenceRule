@@ -1,0 +1,19 @@
+# NAME: SocialMediaIr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc
+HOST-SUFFIX,bale.ai,SocialMediaIr
+HOST-SUFFIX,eitaa.com,SocialMediaIr
+HOST-SUFFIX,eitaa.ir,SocialMediaIr
+HOST-SUFFIX,gap.im,SocialMediaIr
+HOST-SUFFIX,gaplication.com,SocialMediaIr
+HOST-SUFFIX,mizito.ir,SocialMediaIr
+HOST-SUFFIX,niniban.com,SocialMediaIr
+HOST-SUFFIX,ninisite.com,SocialMediaIr
+HOST-SUFFIX,rubika.ir,SocialMediaIr
+HOST-SUFFIX,splus.ir,SocialMediaIr
+HOST-SUFFIX,virasty.com,SocialMediaIr

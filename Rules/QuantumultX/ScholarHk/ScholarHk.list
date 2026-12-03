@@ -1,0 +1,30 @@
+# NAME: ScholarHk
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 22
+# TOTAL: 22
+# SOURCES: dlc
+HOST-SUFFIX,cityu.hk,ScholarHk
+HOST-SUFFIX,cuhk.hk,ScholarHk
+HOST-SUFFIX,edu.hk,ScholarHk
+HOST-SUFFIX,eduhk.hk,ScholarHk
+HOST-SUFFIX,hkbu.hk,ScholarHk
+HOST-SUFFIX,hku.hk,ScholarHk
+HOST-SUFFIX,hkust.hk,ScholarHk
+HOST-SUFFIX,polyu.hk,ScholarHk
+HOST-SUFFIX,xn--fiq80y.hk,ScholarHk
+HOST-SUFFIX,xn--fiq80y.xn--j6w193g,ScholarHk
+HOST-SUFFIX,xn--fiq80y3xbiwr.hk,ScholarHk
+HOST-SUFFIX,xn--fiq80y3xbiwr.xn--j6w193g,ScholarHk
+HOST-SUFFIX,xn--fiq80y3xbiwrs0kiu9d.hk,ScholarHk
+HOST-SUFFIX,xn--fiq80y3xbiwrs0kiu9d.xn--j6w193g,ScholarHk
+HOST-SUFFIX,xn--pssu7ci2j23mp9ny48b.hk,ScholarHk
+HOST-SUFFIX,xn--pssu7ci2j23mp9ny48b.xn--j6w193g,ScholarHk
+HOST-SUFFIX,xn--pssu7ci3q5oge0ai91q.xn--j6w193g,ScholarHk
+HOST-SUFFIX,xn--pssu7cv61af44b.hk,ScholarHk
+HOST-SUFFIX,xn--pssu7cv61af44b.xn--j6w193g,ScholarHk
+HOST-SUFFIX,xn--pssu7cz8nr8ibkx1e8a.xn--j6w193g,ScholarHk
+HOST-SUFFIX,xn--uis44a.xn--j6w193g,ScholarHk
+HOST-SUFFIX,xn--wcvs22d.xn--j6w193g,ScholarHk

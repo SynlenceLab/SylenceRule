@@ -1,0 +1,69 @@
+# NAME: Netdisk
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 原 CategoryNetdisk!cn（DLC @cn 属性分类）
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST: 3
+# HOST-SUFFIX: 56
+# TOTAL: 59
+# SOURCES: dlc
+HOST,dropbox.zendesk.com,Netdisk
+HOST,o4504926511693824.ingest.sentry.io,Netdisk
+HOST,paper-attachments.s3.amazonaws.com,Netdisk
+HOST-SUFFIX,1024terabox.com,Netdisk
+HOST-SUFFIX,1drv.com,Netdisk
+HOST-SUFFIX,1drv.ms,Netdisk
+HOST-SUFFIX,addtodropbox.com,Netdisk
+HOST-SUFFIX,bestclouddrive.com,Netdisk
+HOST-SUFFIX,dash.ai,Netdisk
+HOST-SUFFIX,db.tt,Netdisk
+HOST-SUFFIX,docsend.com,Netdisk
+HOST-SUFFIX,dropbox-dns.com,Netdisk
+HOST-SUFFIX,dropbox.com,Netdisk
+HOST-SUFFIX,dropbox.tech,Netdisk
+HOST-SUFFIX,dropboxapi.com,Netdisk
+HOST-SUFFIX,dropboxbusiness.com,Netdisk
+HOST-SUFFIX,dropboxcaptcha.com,Netdisk
+HOST-SUFFIX,dropboxexperiment.com,Netdisk
+HOST-SUFFIX,dropboxforum.com,Netdisk
+HOST-SUFFIX,dropboxforums.com,Netdisk
+HOST-SUFFIX,dropboxinsiders.com,Netdisk
+HOST-SUFFIX,dropboxlegal.com,Netdisk
+HOST-SUFFIX,dropboxmail.com,Netdisk
+HOST-SUFFIX,dropboxpartners.com,Netdisk
+HOST-SUFFIX,dropboxstatic.com,Netdisk
+HOST-SUFFIX,dropboxteam.com,Netdisk
+HOST-SUFFIX,dropboxusercontent.com,Netdisk
+HOST-SUFFIX,freeterabox.com,Netdisk
+HOST-SUFFIX,getdropbox.com,Netdisk
+HOST-SUFFIX,hellofax.com,Netdisk
+HOST-SUFFIX,hellosign.com,Netdisk
+HOST-SUFFIX,livefilestore.com,Netdisk
+HOST-SUFFIX,mega.co.nz,Netdisk
+HOST-SUFFIX,mega.io,Netdisk
+HOST-SUFFIX,mega.nz,Netdisk
+HOST-SUFFIX,megaad.nz,Netdisk
+HOST-SUFFIX,megapay.nz,Netdisk
+HOST-SUFFIX,megas4.com,Netdisk
+HOST-SUFFIX,mypikpak.com,Netdisk
+HOST-SUFFIX,mypikpak.net,Netdisk
+HOST-SUFFIX,nephobox.com,Netdisk
+HOST-SUFFIX,onedrive.co,Netdisk
+HOST-SUFFIX,onedrive.co.uk,Netdisk
+HOST-SUFFIX,onedrive.com,Netdisk
+HOST-SUFFIX,onedrive.eu,Netdisk
+HOST-SUFFIX,onedrive.live.com,Netdisk
+HOST-SUFFIX,onedrive.net,Netdisk
+HOST-SUFFIX,onedrive.org,Netdisk
+HOST-SUFFIX,pickpackapp.com,Netdisk
+HOST-SUFFIX,pikpak.io,Netdisk
+HOST-SUFFIX,pikpak.me,Netdisk
+HOST-SUFFIX,pikpakdrive.com,Netdisk
+HOST-SUFFIX,storage.live.com,Netdisk
+HOST-SUFFIX,terabox.com,Netdisk
+HOST-SUFFIX,terabox1024.com,Netdisk
+HOST-SUFFIX,teraboxcdn.com,Netdisk
+HOST-SUFFIX,transfer.it,Netdisk
+HOST-SUFFIX,userdrive.org,Netdisk
+HOST-SUFFIX,usersdrive.com,Netdisk

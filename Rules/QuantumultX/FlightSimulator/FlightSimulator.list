@@ -1,0 +1,90 @@
+# NAME: FlightSimulator
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST: 2
+# HOST-SUFFIX: 79
+# TOTAL: 81
+# SOURCES: dlc
+HOST,flightsimulator.azureedge.net,FlightSimulator
+HOST,fsdt.virtuali.s3.amazonaws.com,FlightSimulator
+HOST-SUFFIX,a2asimulations.com,FlightSimulator
+HOST-SUFFIX,aerosoft.com,FlightSimulator
+HOST-SUFFIX,apocfly.com,FlightSimulator
+HOST-SUFFIX,asobostudio.com,FlightSimulator
+HOST-SUFFIX,beyondatc.app,FlightSimulator
+HOST-SUFFIX,beyondatc.net,FlightSimulator
+HOST-SUFFIX,carenado.com,FlightSimulator
+HOST-SUFFIX,css.aero,FlightSimulator
+HOST-SUFFIX,digitalcombatsimulator.com,FlightSimulator
+HOST-SUFFIX,fenixsim.com,FlightSimulator
+HOST-SUFFIX,flight1.com,FlightSimulator
+HOST-SUFFIX,flightfactor.aero,FlightSimulator
+HOST-SUFFIX,flightsim.to,FlightSimulator
+HOST-SUFFIX,flightsimlabs.com,FlightSimulator
+HOST-SUFFIX,flightsimulator.com,FlightSimulator
+HOST-SUFFIX,flybywiresim.com,FlightSimulator
+HOST-SUFFIX,flyisfp.com,FlightSimulator
+HOST-SUFFIX,flytampa.org,FlightSimulator
+HOST-SUFFIX,fs2crew.com,FlightSimulator
+HOST-SUFFIX,fsdreamteam.com,FlightSimulator
+HOST-SUFFIX,hifisimtech.com,FlightSimulator
+HOST-SUFFIX,hifisimtech.zendesk.com,FlightSimulator
+HOST-SUFFIX,hoppie.nl,FlightSimulator
+HOST-SUFFIX,infiniteflight.com,FlightSimulator
+HOST-SUFFIX,infiniteflight.live,FlightSimulator
+HOST-SUFFIX,inibuilds.com,FlightSimulator
+HOST-SUFFIX,ivao.aero,FlightSimulator
+HOST-SUFFIX,justflight.com,FlightSimulator
+HOST-SUFFIX,navigraph.com,FlightSimulator
+HOST-SUFFIX,orbxdirect.com,FlightSimulator
+HOST-SUFFIX,orbxsystems.com,FlightSimulator
+HOST-SUFFIX,parallel42.com,FlightSimulator
+HOST-SUFFIX,pilotedge.net,FlightSimulator
+HOST-SUFFIX,pmdg.com,FlightSimulator
+HOST-SUFFIX,poscon.net,FlightSimulator
+HOST-SUFFIX,precisionmanuals.com,FlightSimulator
+HOST-SUFFIX,prepar3d.com,FlightSimulator
+HOST-SUFFIX,rexgamestudios.com,FlightSimulator
+HOST-SUFFIX,rexsimulations.com,FlightSimulator
+HOST-SUFFIX,rosscarlson.dev,FlightSimulator
+HOST-SUFFIX,sayintentions.ai,FlightSimulator
+HOST-SUFFIX,simbrief.com,FlightSimulator
+HOST-SUFFIX,simmarket.com,FlightSimulator
+HOST-SUFFIX,skylitefly.com,FlightSimulator
+HOST-SUFFIX,synapticsim.com,FlightSimulator
+HOST-SUFFIX,tfdidesign.com,FlightSimulator
+HOST-SUFFIX,thresholdx.net,FlightSimulator
+HOST-SUFFIX,vat-apac.com,FlightSimulator
+HOST-SUFFIX,vatca.org,FlightSimulator
+HOST-SUFFIX,vatcan.ca,FlightSimulator
+HOST-SUFFIX,vatcar.net,FlightSimulator
+HOST-SUFFIX,vateud.net,FlightSimulator
+HOST-SUFFIX,vathk.com,FlightSimulator
+HOST-SUFFIX,vatil.org.il,FlightSimulator
+HOST-SUFFIX,vatjpn.org,FlightSimulator
+HOST-SUFFIX,vatkor.net,FlightSimulator
+HOST-SUFFIX,vatmex.com.mx,FlightSimulator
+HOST-SUFFIX,vatnz.net,FlightSimulator
+HOST-SUFFIX,vatpac.org,FlightSimulator
+HOST-SUFFIX,vatprc.net,FlightSimulator
+HOST-SUFFIX,vatroc.net,FlightSimulator
+HOST-SUFFIX,vats.im,FlightSimulator
+HOST-SUFFIX,vatsea.org,FlightSimulator
+HOST-SUFFIX,vatsim-radar.com,FlightSimulator
+HOST-SUFFIX,vatsim.com.br,FlightSimulator
+HOST-SUFFIX,vatsim.dev,FlightSimulator
+HOST-SUFFIX,vatsim.me,FlightSimulator
+HOST-SUFFIX,vatsim.net,FlightSimulator
+HOST-SUFFIX,vatsim.uk,FlightSimulator
+HOST-SUFFIX,vatssa.com,FlightSimulator
+HOST-SUFFIX,vatsur.org,FlightSimulator
+HOST-SUFFIX,vatusa.net,FlightSimulator
+HOST-SUFFIX,vatwa.net,FlightSimulator
+HOST-SUFFIX,virtualisoftware.com,FlightSimulator
+HOST-SUFFIX,x-plane.com,FlightSimulator
+HOST-SUFFIX,x-plane.org,FlightSimulator
+HOST-SUFFIX,x-updater.com,FlightSimulator
+HOST-SUFFIX,xenviro.net,FlightSimulator
+HOST-SUFFIX,xpilot-project.org,FlightSimulator

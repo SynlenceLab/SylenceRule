@@ -1,26 +1,50 @@
 # NAME: Emby
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 合并自 CategoryEmby（公开 Emby 服务器）与 Emby（个人 Emby 实例）
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/16/45/38164523-e9ab-f817-5640-b8722021fd75/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-10-27
-# DOMAIN: 3
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# DOMAIN: 22
 # DOMAIN-KEYWORD: 2
-# DOMAIN-SUFFIX: 45
-# TOTAL: 50
-# SOURCES: fork
+# DOMAIN-SUFFIX: 74
+# TOTAL: 98
+# SOURCES: dlc, fork
 domain_set:
+  - agahk.odysseyplus.site
+  - agasg.odysseyplus.site
+  - az-hk.embyclub.com
+  - azsgp.embyclub.com
+  - cc.ccemby.tk
+  - cf.jmsooo.com
+  - cf.odysseyplus.site
+  - emby.aiyowei.ml
   - emby.enjoyit.eu.org
   - emby.lcloud.wiki
+  - emby.otakudrive.life
+  - emby.p-p.men
+  - emby.run
+  - emby2.otakudrive.life
+  - embyclub.com
+  - hk.jmsooo.com
+  - jmsooo.com
   - notnetflix.cos.cat
+  - play.charontv.com
+  - plex.llon.net
+  - ru.odysseyplus.site
+  - sg.jmsooo.com
 domain_suffix_set:
   - 123456.al
   - 285286.xyz
+  - 404.sb
+  - 4545.cf
   - agahk1.jmsooo.com
   - agajp1.jmsooo.com
   - agasg1.jmsooo.com
   - aws.jmsooo.com
+  - blueseacdn.com
   - cf1.jmsooo.com
+  - cn-music.mefun.vip
   - cristiamo.xyz
   - emby.cjpc.cc
   - emby.cjpc.tv
@@ -31,6 +55,7 @@ domain_suffix_set:
   - emby.maying.club
   - emby.mcwy.me
   - emby.mdss.cloud
+  - emby.ml
   - emby.neko.edu.rs
   - emby.nexitally.com
   - emby.nyancat.net
@@ -40,25 +65,49 @@ domain_suffix_set:
   - emby.wtf
   - emby.xeton.dev
   - emby.ytoo.li
+  - emby1.69yun69.com
   - embymv.tk
+  - embyplus.club
   - embyplus.org
   - embyserver.ga
+  - feverss.cloud
+  - gfwemby.org
   - hinet.jmsooo.com
+  - hongxingyunmovie.vip
   - imetyou.top
   - jellyfin.asia
   - jellyfin.xeton.dev
+  - ju.dog
   - line.emby.men
+  - loseremby.org
+  - media-1.co.uk
   - mickeycloud.com
+  - misakaf.org
+  - mius.uk
   - movie.xeton.dev
+  - nebula-emby.com
   - ntt1.jmsooo.com
+  - nvidia.rip
   - ohhhh.org
   - peachmv.me
   - pilipiliultra.com
+  - plex.direct
   - plusmedia.site
   - poloemby.xyz
+  - pololine.ml
   - pornemby.club
+  - server2.cn2gias.uk
   - servers.xeton.dev
+  - sfcj.org
+  - sgtv.ii00.cc
+  - singularity.deja-vu.beauty
+  - sptv.ii00.cc
+  - stream.ntrrr.top
+  - stream.synn.cc
+  - texon.fans
+  - uhdnow.com
   - xmsl.org
+  - yunti.online
 domain_keyword_set:
   - jmsooo
   - odysseyplus

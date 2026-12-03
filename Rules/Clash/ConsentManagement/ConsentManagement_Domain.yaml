@@ -1,0 +1,23 @@
+# NAME: ConsentManagement
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc
+payload:
+  - '+.appconsent.io'
+  - '+.axept.io'
+  - '+.cdn-cookieyes.com'
+  - '+.consentmanager.net'
+  - '+.consentpro.com'
+  - '+.cookiebot.com'
+  - '+.cookielaw.org'
+  - '+.cookiepro.com'
+  - '+.cookieyes.com'
+  - '+.onetrust.com'
+  - '+.osano.com'
+  - '+.termly.io'
+  - '+.trustarc.com'
+  - '+.usercentrics.eu'

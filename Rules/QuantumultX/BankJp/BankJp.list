@@ -1,0 +1,92 @@
+# NAME: BankJp
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 84
+# TOTAL: 84
+# SOURCES: dlc
+HOST-SUFFIX,114bank.co.jp,BankJp
+HOST-SUFFIX,77bank.co.jp,BankJp
+HOST-SUFFIX,82bank.co.jp,BankJp
+HOST-SUFFIX,a-bank.jp,BankJp
+HOST-SUFFIX,akita-bank.co.jp,BankJp
+HOST-SUFFIX,aozorabank.co.jp,BankJp
+HOST-SUFFIX,ashikagabank.co.jp,BankJp
+HOST-SUFFIX,awabank.co.jp,BankJp
+HOST-SUFFIX,bk.mufg.jp,BankJp
+HOST-SUFFIX,boj.or.jp,BankJp
+HOST-SUFFIX,chibabank.co.jp,BankJp
+HOST-SUFFIX,chibakogyo-bank.co.jp,BankJp
+HOST-SUFFIX,chikubank.co.jp,BankJp
+HOST-SUFFIX,chugokubank.co.jp,BankJp
+HOST-SUFFIX,citibank.co.jp,BankJp
+HOST-SUFFIX,daiichibank.co.jp,BankJp
+HOST-SUFFIX,fukuibank.co.jp,BankJp
+HOST-SUFFIX,fukuokabank.co.jp,BankJp
+HOST-SUFFIX,gunmabank.co.jp,BankJp
+HOST-SUFFIX,higobank.co.jp,BankJp
+HOST-SUFFIX,hiroshimabank.co.jp,BankJp
+HOST-SUFFIX,hokkoku.co.jp,BankJp
+HOST-SUFFIX,hokuetsubank.co.jp,BankJp
+HOST-SUFFIX,hokutobank.co.jp,BankJp
+HOST-SUFFIX,hokuyobank.co.jp,BankJp
+HOST-SUFFIX,hyakugo.co.jp,BankJp
+HOST-SUFFIX,ikedashinsen.co.jp,BankJp
+HOST-SUFFIX,iwatebank.co.jp,BankJp
+HOST-SUFFIX,iyobank.co.jp,BankJp
+HOST-SUFFIX,jfc.go.jp,BankJp
+HOST-SUFFIX,jibunbank.co.jp,BankJp
+HOST-SUFFIX,joyobank.co.jp,BankJp
+HOST-SUFFIX,jp-bank.japanpost.jp,BankJp
+HOST-SUFFIX,juhachibank.co.jp,BankJp
+HOST-SUFFIX,juroku.co.jp,BankJp
+HOST-SUFFIX,kagobank.co.jp,BankJp
+HOST-SUFFIX,kinki.co.jp,BankJp
+HOST-SUFFIX,kitakyushubank.co.jp,BankJp
+HOST-SUFFIX,kiyobank.co.jp,BankJp
+HOST-SUFFIX,kyotobank.co.jp,BankJp
+HOST-SUFFIX,michinokubank.co.jp,BankJp
+HOST-SUFFIX,mie.co.jp,BankJp
+HOST-SUFFIX,miyazakibank.co.jp,BankJp
+HOST-SUFFIX,mizuhobank.co.jp,BankJp
+HOST-SUFFIX,musashinobank.co.jp,BankJp
+HOST-SUFFIX,nantobank.co.jp,BankJp
+HOST-SUFFIX,nishinipponbank.co.jp,BankJp
+HOST-SUFFIX,nochubank.or.jp,BankJp
+HOST-SUFFIX,ogakikyoritsu.co.jp,BankJp
+HOST-SUFFIX,oitabank.co.jp,BankJp
+HOST-SUFFIX,okinawabank.co.jp,BankJp
+HOST-SUFFIX,paypay-bank.co.jp,BankJp
+HOST-SUFFIX,rakuten-bank.co.jp,BankJp
+HOST-SUFFIX,resonabank.co.jp,BankJp
+HOST-SUFFIX,ryukyubank.co.jp,BankJp
+HOST-SUFFIX,sagabank.co.jp,BankJp
+HOST-SUFFIX,saitama-resona.co.jp,BankJp
+HOST-SUFFIX,saninbank.co.jp,BankJp
+HOST-SUFFIX,sbishinseibank.co.jp,BankJp
+HOST-SUFFIX,sevenbank.co.jp,BankJp
+HOST-SUFFIX,shigagin.co.jp,BankJp
+HOST-SUFFIX,shikokubank.co.jp,BankJp
+HOST-SUFFIX,shimizubank.co.jp,BankJp
+HOST-SUFFIX,shinwabank.co.jp,BankJp
+HOST-SUFFIX,shizuokabank.co.jp,BankJp
+HOST-SUFFIX,shokochukin.co.jp,BankJp
+HOST-SUFFIX,shonai.co.jp,BankJp
+HOST-SUFFIX,smbc.co.jp,BankJp
+HOST-SUFFIX,smbctb.co.jp,BankJp
+HOST-SUFFIX,smtb.jp,BankJp
+HOST-SUFFIX,sonybank.jp,BankJp
+HOST-SUFFIX,surugabank.co.jp,BankJp
+HOST-SUFFIX,tajimabank.co.jp,BankJp
+HOST-SUFFIX,tochigibank.co.jp,BankJp
+HOST-SUFFIX,tohobank.co.jp,BankJp
+HOST-SUFFIX,tohoku-bank.co.jp,BankJp
+HOST-SUFFIX,tomibank.co.jp,BankJp
+HOST-SUFFIX,tottoribank.co.jp,BankJp
+HOST-SUFFIX,toyobank.co.jp,BankJp
+HOST-SUFFIX,tsukubabank.co.jp,BankJp
+HOST-SUFFIX,yamagatabank.co.jp,BankJp
+HOST-SUFFIX,yamaguchibank.co.jp,BankJp
+HOST-SUFFIX,yamanashibank.co.jp,BankJp
+HOST-SUFFIX,yokohamabank.co.jp,BankJp

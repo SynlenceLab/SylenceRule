@@ -1,9 +1,10 @@
 # NAME: CBS
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 合并自 ParamountPlus（内容相同，仅保留 CBS）
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/59/87/855987ef-f995-b45d-953a-73a19d393c9b/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 35
 # TOTAL: 36

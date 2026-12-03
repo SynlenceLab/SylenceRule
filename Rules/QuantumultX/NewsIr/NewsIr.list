@@ -1,0 +1,63 @@
+# NAME: NewsIr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 55
+# TOTAL: 55
+# SOURCES: dlc
+HOST-SUFFIX,7sobh.com,NewsIr
+HOST-SUFFIX,abrarnews.com,NewsIr
+HOST-SUFFIX,aftabeyazd.ir,NewsIr
+HOST-SUFFIX,aftabnews.ir,NewsIr
+HOST-SUFFIX,alef.ir,NewsIr
+HOST-SUFFIX,asianews.ir,NewsIr
+HOST-SUFFIX,asriran.com,NewsIr
+HOST-SUFFIX,bornanews.ir,NewsIr
+HOST-SUFFIX,donya-e-eqtesad.com,NewsIr
+HOST-SUFFIX,ebtekarnews.com,NewsIr
+HOST-SUFFIX,ecobourse.ir,NewsIr
+HOST-SUFFIX,eghtesadnews.com,NewsIr
+HOST-SUFFIX,entekhab.ir,NewsIr
+HOST-SUFFIX,ettelaat.com,NewsIr
+HOST-SUFFIX,fararu.com,NewsIr
+HOST-SUFFIX,farsnews.ir,NewsIr
+HOST-SUFFIX,financialtribune.com,NewsIr
+HOST-SUFFIX,hamshahrionline.ir,NewsIr
+HOST-SUFFIX,hawzahnews.com,NewsIr
+HOST-SUFFIX,ibena.ir,NewsIr
+HOST-SUFFIX,ibna.ir,NewsIr
+HOST-SUFFIX,ilna.ir,NewsIr
+HOST-SUFFIX,imna.ir,NewsIr
+HOST-SUFFIX,ipna.ir,NewsIr
+HOST-SUFFIX,iqna.ir,NewsIr
+HOST-SUFFIX,iran-newspaper.com,NewsIr
+HOST-SUFFIX,iraneconomist.com,NewsIr
+HOST-SUFFIX,irdiplomacy.ir,NewsIr
+HOST-SUFFIX,irib.ir,NewsIr
+HOST-SUFFIX,irna.ir,NewsIr
+HOST-SUFFIX,isna.ir,NewsIr
+HOST-SUFFIX,jamejamonline.ir,NewsIr
+HOST-SUFFIX,kayhan.ir,NewsIr
+HOST-SUFFIX,khabaronline.ir,NewsIr
+HOST-SUFFIX,khabarvarzeshi.com,NewsIr
+HOST-SUFFIX,khorasannews.com,NewsIr
+HOST-SUFFIX,mardomsalari.ir,NewsIr
+HOST-SUFFIX,mashreghnews.ir,NewsIr
+HOST-SUFFIX,mehrnews.com,NewsIr
+HOST-SUFFIX,newspaper.fdn.ir,NewsIr
+HOST-SUFFIX,pana.ir,NewsIr
+HOST-SUFFIX,parsine.com,NewsIr
+HOST-SUFFIX,qodsna.com,NewsIr
+HOST-SUFFIX,resalat-news.com,NewsIr
+HOST-SUFFIX,saat24.com,NewsIr
+HOST-SUFFIX,shabestan.ir,NewsIr
+HOST-SUFFIX,shana.ir,NewsIr
+HOST-SUFFIX,sharghdaily.ir,NewsIr
+HOST-SUFFIX,snn.ir,NewsIr
+HOST-SUFFIX,sobhanehonline.com,NewsIr
+HOST-SUFFIX,tabnak.ir,NewsIr
+HOST-SUFFIX,tasnimnews.com,NewsIr
+HOST-SUFFIX,tehrantimes.com,NewsIr
+HOST-SUFFIX,tejaratnews.com,NewsIr
+HOST-SUFFIX,yjc.ir,NewsIr

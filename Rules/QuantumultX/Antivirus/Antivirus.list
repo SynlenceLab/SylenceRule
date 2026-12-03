@@ -1,0 +1,79 @@
+# NAME: Antivirus
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/5e/8c/1c5e8c24-2259-eca8-930b-449f5e8041c3/AppIcon-0-1x_U007epad-0-1-0-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST: 2
+# HOST-SUFFIX: 67
+# TOTAL: 69
+# SOURCES: dlc
+HOST,epc-de-agent-proxy.germanywestcentral.cloudapp.azure.com,Antivirus
+HOST,eset-prod-ca48648d0ce7cadf.elb.eu-central-1.amazonaws.com,Antivirus
+HOST-SUFFIX,avast.com,Antivirus
+HOST-SUFFIX,avg.com,Antivirus
+HOST-SUFFIX,avira.com,Antivirus
+HOST-SUFFIX,bitdefender.com,Antivirus
+HOST-SUFFIX,clamwin.com,Antivirus
+HOST-SUFFIX,comodo.com,Antivirus
+HOST-SUFFIX,comodo.net,Antivirus
+HOST-SUFFIX,drweb-av.de,Antivirus
+HOST-SUFFIX,drweb-av.es,Antivirus
+HOST-SUFFIX,drweb-av.it,Antivirus
+HOST-SUFFIX,drweb-av.pl,Antivirus
+HOST-SUFFIX,drweb.by,Antivirus
+HOST-SUFFIX,drweb.cn,Antivirus
+HOST-SUFFIX,drweb.co.jp,Antivirus
+HOST-SUFFIX,drweb.com,Antivirus
+HOST-SUFFIX,drweb.fr,Antivirus
+HOST-SUFFIX,drweb.kz,Antivirus
+HOST-SUFFIX,drweb.ru,Antivirus
+HOST-SUFFIX,drweb.uz,Antivirus
+HOST-SUFFIX,e5.sk,Antivirus
+HOST-SUFFIX,eset.com,Antivirus
+HOST-SUFFIX,eset.eu,Antivirus
+HOST-SUFFIX,eset.sk,Antivirus
+HOST-SUFFIX,eset.systems,Antivirus
+HOST-SUFFIX,esetsoftware.com,Antivirus
+HOST-SUFFIX,f-secure.com,Antivirus
+HOST-SUFFIX,kaspersky-labs.com,Antivirus
+HOST-SUFFIX,kaspersky.be,Antivirus
+HOST-SUFFIX,kaspersky.ca,Antivirus
+HOST-SUFFIX,kaspersky.co.in,Antivirus
+HOST-SUFFIX,kaspersky.co.jp,Antivirus
+HOST-SUFFIX,kaspersky.co.kr,Antivirus
+HOST-SUFFIX,kaspersky.co.th,Antivirus
+HOST-SUFFIX,kaspersky.co.uk,Antivirus
+HOST-SUFFIX,kaspersky.co.za,Antivirus
+HOST-SUFFIX,kaspersky.com,Antivirus
+HOST-SUFFIX,kaspersky.com.au,Antivirus
+HOST-SUFFIX,kaspersky.com.br,Antivirus
+HOST-SUFFIX,kaspersky.com.cn,Antivirus
+HOST-SUFFIX,kaspersky.com.hk,Antivirus
+HOST-SUFFIX,kaspersky.com.pl,Antivirus
+HOST-SUFFIX,kaspersky.com.tr,Antivirus
+HOST-SUFFIX,kaspersky.com.tw,Antivirus
+HOST-SUFFIX,kaspersky.com.vn,Antivirus
+HOST-SUFFIX,kaspersky.cz,Antivirus
+HOST-SUFFIX,kaspersky.de,Antivirus
+HOST-SUFFIX,kaspersky.dk,Antivirus
+HOST-SUFFIX,kaspersky.dz,Antivirus
+HOST-SUFFIX,kaspersky.es,Antivirus
+HOST-SUFFIX,kaspersky.fi,Antivirus
+HOST-SUFFIX,kaspersky.fr,Antivirus
+HOST-SUFFIX,kaspersky.gr,Antivirus
+HOST-SUFFIX,kaspersky.it,Antivirus
+HOST-SUFFIX,kaspersky.kz,Antivirus
+HOST-SUFFIX,kaspersky.ma,Antivirus
+HOST-SUFFIX,kaspersky.my,Antivirus
+HOST-SUFFIX,kaspersky.nl,Antivirus
+HOST-SUFFIX,kaspersky.pt,Antivirus
+HOST-SUFFIX,kaspersky.ro,Antivirus
+HOST-SUFFIX,kaspersky.rs,Antivirus
+HOST-SUFFIX,kaspersky.ru,Antivirus
+HOST-SUFFIX,kaspersky.se,Antivirus
+HOST-SUFFIX,mcafee.com,Antivirus
+HOST-SUFFIX,norton.com,Antivirus
+HOST-SUFFIX,pandasecurity.com,Antivirus
+HOST-SUFFIX,symantec.com,Antivirus
+HOST-SUFFIX,symantecliveupdate.com,Antivirus

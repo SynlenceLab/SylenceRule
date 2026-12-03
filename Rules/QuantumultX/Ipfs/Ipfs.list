@@ -1,0 +1,29 @@
+# NAME: Ipfs
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 21
+# TOTAL: 21
+# SOURCES: dlc
+HOST-SUFFIX,4everland.io,Ipfs
+HOST-SUFFIX,c4rex.co,Ipfs
+HOST-SUFFIX,cf-ipfs.com,Ipfs
+HOST-SUFFIX,cloudflare-ipfs.com,Ipfs
+HOST-SUFFIX,crustwebsites.net,Ipfs
+HOST-SUFFIX,dweb.link,Ipfs
+HOST-SUFFIX,gateway.pinata.cloud,Ipfs
+HOST-SUFFIX,ipfs-gateway.cloud,Ipfs
+HOST-SUFFIX,ipfs.anonymize.com,Ipfs
+HOST-SUFFIX,ipfs.best-practice.se,Ipfs
+HOST-SUFFIX,ipfs.eternum.io,Ipfs
+HOST-SUFFIX,ipfs.eth.aragon.network,Ipfs
+HOST-SUFFIX,ipfs.fleek.co,Ipfs
+HOST-SUFFIX,ipfs.io,Ipfs
+HOST-SUFFIX,ipfs.lain.la,Ipfs
+HOST-SUFFIX,ipfs.runfission.com,Ipfs
+HOST-SUFFIX,ipfs.tech,Ipfs
+HOST-SUFFIX,ipns.co,Ipfs
+HOST-SUFFIX,jorropo.net,Ipfs
+HOST-SUFFIX,nftstorage.link,Ipfs
+HOST-SUFFIX,via0.com,Ipfs

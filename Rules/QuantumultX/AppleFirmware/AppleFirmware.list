@@ -1,8 +1,9 @@
 # NAME: AppleFirmware
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# DESC: 合并自 AppleUpdate（内容相同，仅保留 AppleFirmware）
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # HOST-SUFFIX: 21
 # TOTAL: 21
 # SOURCES: dlc

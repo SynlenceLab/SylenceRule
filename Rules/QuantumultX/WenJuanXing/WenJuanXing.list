@@ -1,9 +1,10 @@
 # NAME: WenJuanXing
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 合并自 Wjx（内容相同，仅保留 WenJuanXing）
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3c/44/6c/3c446cac-a2b7-0a6a-5314-6bba4f3987de/AppIcon-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # HOST-SUFFIX: 4
 # TOTAL: 4
 # SOURCES: dlc

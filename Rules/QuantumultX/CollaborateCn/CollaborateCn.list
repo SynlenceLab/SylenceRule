@@ -1,0 +1,34 @@
+# NAME: CollaborateCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 26
+# TOTAL: 26
+# SOURCES: dlc
+HOST-SUFFIX,asklink.com,CollaborateCn
+HOST-SUFFIX,easytier.cn,CollaborateCn
+HOST-SUFFIX,feihengip.com,CollaborateCn
+HOST-SUFFIX,ganjiangvpn.com,CollaborateCn
+HOST-SUFFIX,glxcc.net,CollaborateCn
+HOST-SUFFIX,nlark.com,CollaborateCn
+HOST-SUFFIX,oray.com,CollaborateCn
+HOST-SUFFIX,oray.net,CollaborateCn
+HOST-SUFFIX,orayer.com,CollaborateCn
+HOST-SUFFIX,orayimg.com,CollaborateCn
+HOST-SUFFIX,privateapi.xyz,CollaborateCn
+HOST-SUFFIX,shimo.im,CollaborateCn
+HOST-SUFFIX,shimonote.com,CollaborateCn
+HOST-SUFFIX,smgv.cn,CollaborateCn
+HOST-SUFFIX,sunlogin.net,CollaborateCn
+HOST-SUFFIX,todesk.cn,CollaborateCn
+HOST-SUFFIX,todesk.com,CollaborateCn
+HOST-SUFFIX,tower.im,CollaborateCn
+HOST-SUFFIX,tritoninfo.net,CollaborateCn
+HOST-SUFFIX,woodo.cn,CollaborateCn
+HOST-SUFFIX,worktile.com,CollaborateCn
+HOST-SUFFIX,xedge.cc,CollaborateCn
+HOST-SUFFIX,xiumi.us,CollaborateCn
+HOST-SUFFIX,xiumius.com,CollaborateCn
+HOST-SUFFIX,xn0.cc,CollaborateCn
+HOST-SUFFIX,yuque.com,CollaborateCn

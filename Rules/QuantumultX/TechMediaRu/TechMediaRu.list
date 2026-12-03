@@ -1,0 +1,42 @@
+# NAME: TechMediaRu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 34
+# TOTAL: 34
+# SOURCES: dlc
+HOST-SUFFIX,3dnews.ru,TechMediaRu
+HOST-SUFFIX,cnconf.ru,TechMediaRu
+HOST-SUFFIX,cnews.ru,TechMediaRu
+HOST-SUFFIX,cnewsforum.ru,TechMediaRu
+HOST-SUFFIX,durovscode.com,TechMediaRu
+HOST-SUFFIX,ferra.ru,TechMediaRu
+HOST-SUFFIX,hacksoft.ru,TechMediaRu
+HOST-SUFFIX,hardware.ru,TechMediaRu
+HOST-SUFFIX,iguides.ru,TechMediaRu
+HOST-SUFFIX,ixbt.com,TechMediaRu
+HOST-SUFFIX,ixbt.games,TechMediaRu
+HOST-SUFFIX,ixbt.market,TechMediaRu
+HOST-SUFFIX,ixbt.media,TechMediaRu
+HOST-SUFFIX,ixbt.pro,TechMediaRu
+HOST-SUFFIX,ixbt.ru,TechMediaRu
+HOST-SUFFIX,ixbt.shop,TechMediaRu
+HOST-SUFFIX,ixbt.site,TechMediaRu
+HOST-SUFFIX,ixbt.video,TechMediaRu
+HOST-SUFFIX,kod.ru,TechMediaRu
+HOST-SUFFIX,ovcl.ru,TechMediaRu
+HOST-SUFFIX,overclock.ru,TechMediaRu
+HOST-SUFFIX,overclocker.ru,TechMediaRu
+HOST-SUFFIX,overclockers.ru,TechMediaRu
+HOST-SUFFIX,overclocking.ru,TechMediaRu
+HOST-SUFFIX,overi.ru,TechMediaRu
+HOST-SUFFIX,seclab.lat,TechMediaRu
+HOST-SUFFIX,securitylab.ru,TechMediaRu
+HOST-SUFFIX,servernews.ru,TechMediaRu
+HOST-SUFFIX,xn--80aglfyfk.xn--p1ai,TechMediaRu
+HOST-SUFFIX,xn--80aglzei.xn--p1ai,TechMediaRu
+HOST-SUFFIX,xn--b1agatafrepfl.xn--p1ai,TechMediaRu
+HOST-SUFFIX,xn--b1agpaeoen.xn--p1ai,TechMediaRu
+HOST-SUFFIX,xn--b1agzk.xn--p1ai,TechMediaRu
+HOST-SUFFIX,xn--b1agzk9c.xn--p1ai,TechMediaRu

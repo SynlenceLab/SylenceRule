@@ -1,0 +1,21 @@
+# NAME: BettingRu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+HOST-SUFFIX,betboom.ru,BettingRu
+HOST-SUFFIX,bk6bba-resources.com,BettingRu
+HOST-SUFFIX,bk6bba-resources.ru,BettingRu
+HOST-SUFFIX,fon.bet,BettingRu
+HOST-SUFFIX,fon.promo,BettingRu
+HOST-SUFFIX,ligadobra.ru,BettingRu
+HOST-SUFFIX,ligastavok-csr.ru,BettingRu
+HOST-SUFFIX,ligastavok.ru,BettingRu
+HOST-SUFFIX,mobile-bb.com,BettingRu
+HOST-SUFFIX,sozvezdie-dobra.ru,BettingRu
+HOST-SUFFIX,win-line.ru,BettingRu
+HOST-SUFFIX,winline.ru,BettingRu
+HOST-SUFFIX,winlinebet.ru,BettingRu

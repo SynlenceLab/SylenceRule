@@ -1,0 +1,37 @@
+# NAME: GovIr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 29
+# TOTAL: 29
+# SOURCES: dlc
+HOST-SUFFIX,adliran.ir,GovIr
+HOST-SUFFIX,agrieng.org,GovIr
+HOST-SUFFIX,bazresi.ir,GovIr
+HOST-SUFFIX,bia-judiciary.ir,GovIr
+HOST-SUFFIX,budget.imo.org.ir,GovIr
+HOST-SUFFIX,dadiran.ir,GovIr
+HOST-SUFFIX,dadsara.ir,GovIr
+HOST-SUFFIX,dadsetani.ir,GovIr
+HOST-SUFFIX,divan-edalat.ir,GovIr
+HOST-SUFFIX,dmk.ir,GovIr
+HOST-SUFFIX,doe.ir,GovIr
+HOST-SUFFIX,dolat.ir,GovIr
+HOST-SUFFIX,eadl.ir,GovIr
+HOST-SUFFIX,enamad.ir,GovIr
+HOST-SUFFIX,gov.ir,GovIr
+HOST-SUFFIX,hadafmandi.ir,GovIr
+HOST-SUFFIX,intamedia.ir,GovIr
+HOST-SUFFIX,irimo.ir,GovIr
+HOST-SUFFIX,moi.ir,GovIr
+HOST-SUFFIX,mporg.ir,GovIr
+HOST-SUFFIX,parliran.ir,GovIr
+HOST-SUFFIX,post.ir,GovIr
+HOST-SUFFIX,president.ir,GovIr
+HOST-SUFFIX,refahi.ir,GovIr
+HOST-SUFFIX,sahamedalat.ir,GovIr
+HOST-SUFFIX,samandehi.ir,GovIr
+HOST-SUFFIX,samanese.ir,GovIr
+HOST-SUFFIX,sccr.ir,GovIr
+HOST-SUFFIX,shora-gc.ir,GovIr

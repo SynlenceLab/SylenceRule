@@ -1,0 +1,16 @@
+# NAME: NumberVerificationCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 1
+# TOTAL: 6
+# SOURCES: dlc
+payload:
+  - 'enrichgw.10010.com'
+  - 'hap.10010.com'
+  - 'hs.wosms.cn'
+  - 'id6.me'
+  - 'opencloud.wostore.cn'
+  - '+.cmpassport.com'

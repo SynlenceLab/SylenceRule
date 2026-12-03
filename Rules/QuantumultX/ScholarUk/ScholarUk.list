@@ -1,0 +1,47 @@
+# NAME: ScholarUk
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST: 1
+# HOST-SUFFIX: 37
+# TOTAL: 38
+# SOURCES: dlc
+HOST,imperial.insendi.com,ScholarUk
+HOST-SUFFIX,ac.uk,ScholarUk
+HOST-SUFFIX,amamanualofstyle.com,ScholarUk
+HOST-SUFFIX,anb.org,ScholarUk
+HOST-SUFFIX,blackstonespoliceservice.com,ScholarUk
+HOST-SUFFIX,cambridge.org,ScholarUk
+HOST-SUFFIX,cambridgedigital.net,ScholarUk
+HOST-SUFFIX,cambridgemaths.org,ScholarUk
+HOST-SUFFIX,cambridgeschoolshakespeare.com,ScholarUk
+HOST-SUFFIX,dlib.eastview.com,ScholarUk
+HOST-SUFFIX,epigeum.com,ScholarUk
+HOST-SUFFIX,imperialbusiness.school,ScholarUk
+HOST-SUFFIX,livinno.org,ScholarUk
+HOST-SUFFIX,oed.com,ScholarUk
+HOST-SUFFIX,omscr.com,ScholarUk
+HOST-SUFFIX,opac-project.eu,ScholarUk
+HOST-SUFFIX,oup.com,ScholarUk
+HOST-SUFFIX,ouplaw.com,ScholarUk
+HOST-SUFFIX,oxfordaasc.com,ScholarUk
+HOST-SUFFIX,oxfordartonline.com,ScholarUk
+HOST-SUFFIX,oxfordbibliographies.com,ScholarUk
+HOST-SUFFIX,oxfordclinicalpsych.com,ScholarUk
+HOST-SUFFIX,oxforddnb.com,ScholarUk
+HOST-SUFFIX,oxfordfirstsource.com,ScholarUk
+HOST-SUFFIX,oxfordhandbooks.com,ScholarUk
+HOST-SUFFIX,oxfordlawtrove.com,ScholarUk
+HOST-SUFFIX,oxfordmedicine.com,ScholarUk
+HOST-SUFFIX,oxfordmusiconline.com,ScholarUk
+HOST-SUFFIX,oxfordpoliticstrove.com,ScholarUk
+HOST-SUFFIX,oxfordre.com,ScholarUk
+HOST-SUFFIX,oxfordreference.com,ScholarUk
+HOST-SUFFIX,oxfordscholarlyeditions.com,ScholarUk
+HOST-SUFFIX,oxfordscholarship.com,ScholarUk
+HOST-SUFFIX,oxfordwesternmusic.com,ScholarUk
+HOST-SUFFIX,sipriyearbook.org,ScholarUk
+HOST-SUFFIX,ukwhoswho.com,ScholarUk
+HOST-SUFFIX,universitypressscholarship.com,ScholarUk
+HOST-SUFFIX,veryshortintroductions.com,ScholarUk

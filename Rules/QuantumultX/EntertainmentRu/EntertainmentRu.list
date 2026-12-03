@@ -1,0 +1,44 @@
+# NAME: EntertainmentRu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST: 2
+# HOST-SUFFIX: 33
+# TOTAL: 35
+# SOURCES: dlc
+HOST,kp-config-smart-tv.akamaized.net,EntertainmentRu
+HOST,kp-configs-smart-tv.s3.eu-central-1.amazonaws.com,EntertainmentRu
+HOST-SUFFIX,24h.tv,EntertainmentRu
+HOST-SUFFIX,amediateka.ru,EntertainmentRu
+HOST-SUFFIX,beeline.tv,EntertainmentRu
+HOST-SUFFIX,cdnvideo.ru,EntertainmentRu
+HOST-SUFFIX,cdnvideohub.com,EntertainmentRu
+HOST-SUFFIX,ivi.ru,EntertainmentRu
+HOST-SUFFIX,ivi.tv,EntertainmentRu
+HOST-SUFFIX,ivicdn.tv,EntertainmentRu
+HOST-SUFFIX,kinescopecdn.net,EntertainmentRu
+HOST-SUFFIX,kinopoisk-ru.clstorage.net,EntertainmentRu
+HOST-SUFFIX,kinopoisk.ru,EntertainmentRu
+HOST-SUFFIX,kinorium.com,EntertainmentRu
+HOST-SUFFIX,kp.yandex.net,EntertainmentRu
+HOST-SUFFIX,more.tv,EntertainmentRu
+HOST-SUFFIX,okko.sport,EntertainmentRu
+HOST-SUFFIX,okko.tv,EntertainmentRu
+HOST-SUFFIX,okkoapi.tv,EntertainmentRu
+HOST-SUFFIX,playfamily.ru,EntertainmentRu
+HOST-SUFFIX,premier.one,EntertainmentRu
+HOST-SUFFIX,promodj.com,EntertainmentRu
+HOST-SUFFIX,restream-media.net,EntertainmentRu
+HOST-SUFFIX,restream.ru,EntertainmentRu
+HOST-SUFFIX,rtbcdn.ru,EntertainmentRu
+HOST-SUFFIX,rutube.ru,EntertainmentRu
+HOST-SUFFIX,rutube.sport,EntertainmentRu
+HOST-SUFFIX,rutubelist.ru,EntertainmentRu
+HOST-SUFFIX,smotreshka.tv,EntertainmentRu
+HOST-SUFFIX,start.ru,EntertainmentRu
+HOST-SUFFIX,trbcdn.net,EntertainmentRu
+HOST-SUFFIX,tvigle.ru,EntertainmentRu
+HOST-SUFFIX,viju.ru,EntertainmentRu
+HOST-SUFFIX,wink.am,EntertainmentRu
+HOST-SUFFIX,wink.ru,EntertainmentRu

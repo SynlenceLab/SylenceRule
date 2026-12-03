@@ -1,15 +1,15 @@
 # NAME: Proxy
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # HOST: 98
 # HOST-KEYWORD: 22
-# HOST-SUFFIX: 29100
+# HOST-SUFFIX: 29102
 # IP-CIDR: 96
 # IP6-CIDR: 4
 # USER-AGENT: 8
-# TOTAL: 29328
+# TOTAL: 29330
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 HOST,1password.drift.click,Proxy
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,Proxy
@@ -26162,6 +26162,7 @@ HOST-SUFFIX,viacomcbspressexpress.com,Proxy
 HOST-SUFFIX,viber.co,Proxy
 HOST-SUFFIX,viber.com,Proxy
 HOST-SUFFIX,viber.me,Proxy
+HOST-SUFFIX,vibes.ai,Proxy
 HOST-SUFFIX,vica.info,Proxy
 HOST-SUFFIX,victimsofcommunism.org,Proxy
 HOST-SUFFIX,vid.me,Proxy
@@ -28555,6 +28556,7 @@ HOST-SUFFIX,yazhouse8.com,Proxy
 HOST-SUFFIX,yb-payment.ru,Proxy
 HOST-SUFFIX,yccdn.ru,Proxy
 HOST-SUFFIX,yclients.com,Proxy
+HOST-SUFFIX,yclients.ru,Proxy
 HOST-SUFFIX,ycombinator.com,Proxy
 HOST-SUFFIX,ydb.tech,Proxy
 HOST-SUFFIX,ydn.com.tw,Proxy

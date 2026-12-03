@@ -1,0 +1,24 @@
+# NAME: WikiCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST: 2
+# HOST-SUFFIX: 13
+# TOTAL: 15
+# SOURCES: dlc
+HOST,app.moegirl.org.cn,WikiCn
+HOST,storage.moegirl.org.cn,WikiCn
+HOST-SUFFIX,allhistory.com,WikiCn
+HOST-SUFFIX,chaz.fun,WikiCn
+HOST-SUFFIX,fgo.wiki,WikiCn
+HOST-SUFFIX,huijistatic.com,WikiCn
+HOST-SUFFIX,huijiwiki.com,WikiCn
+HOST-SUFFIX,mbalib.com,WikiCn
+HOST-SUFFIX,mcmod.cn,WikiCn
+HOST-SUFFIX,pwsannong.com,WikiCn
+HOST-SUFFIX,qiuwen.wiki,WikiCn
+HOST-SUFFIX,qiuwenbaike.cn,WikiCn
+HOST-SUFFIX,sec-wiki.com,WikiCn
+HOST-SUFFIX,shidianbaike.com,WikiCn
+HOST-SUFFIX,zdic.net,WikiCn

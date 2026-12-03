@@ -1,11 +1,11 @@
 # NAME: Proxy
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # DOMAIN: 98
-# DOMAIN-SUFFIX: 29100
-# TOTAL: 29198
+# DOMAIN-SUFFIX: 29102
+# TOTAL: 29200
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 payload:
   - '1password.drift.click'
@@ -26159,6 +26159,7 @@ payload:
   - '+.viber.co'
   - '+.viber.com'
   - '+.viber.me'
+  - '+.vibes.ai'
   - '+.vica.info'
   - '+.victimsofcommunism.org'
   - '+.vid.me'
@@ -28552,6 +28553,7 @@ payload:
   - '+.yb-payment.ru'
   - '+.yccdn.ru'
   - '+.yclients.com'
+  - '+.yclients.ru'
   - '+.ycombinator.com'
   - '+.ydb.tech'
   - '+.ydn.com.tw'

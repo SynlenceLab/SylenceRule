@@ -1,0 +1,53 @@
+# NAME: MedicineRu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 45
+# TOTAL: 45
+# SOURCES: dlc
+HOST-SUFFIX,apteka-april.ru,MedicineRu
+HOST-SUFFIX,apteka.ru,MedicineRu
+HOST-SUFFIX,aptekiplus.ru,MedicineRu
+HOST-SUFFIX,b17.ru,MedicineRu
+HOST-SUFFIX,emias.info,MedicineRu
+HOST-SUFFIX,emias.mos.ru,MedicineRu
+HOST-SUFFIX,emias.ru,MedicineRu
+HOST-SUFFIX,farmlend.ru,MedicineRu
+HOST-SUFFIX,gorzdrav.org,MedicineRu
+HOST-SUFFIX,gorzdrav.spb.ru,MedicineRu
+HOST-SUFFIX,hello-doc.ru,MedicineRu
+HOST-SUFFIX,hellodoc.app,MedicineRu
+HOST-SUFFIX,hellodoc.ru,MedicineRu
+HOST-SUFFIX,klinikabudzdorov.ru,MedicineRu
+HOST-SUFFIX,medflex.ru,MedicineRu
+HOST-SUFFIX,medlock.ru,MedicineRu
+HOST-SUFFIX,medrocket.me,MedicineRu
+HOST-SUFFIX,medrocket.ru,MedicineRu
+HOST-SUFFIX,medsi-premium.ru,MedicineRu
+HOST-SUFFIX,medsi.com,MedicineRu
+HOST-SUFFIX,medsi.pro,MedicineRu
+HOST-SUFFIX,medsi.ru,MedicineRu
+HOST-SUFFIX,medtochka.ru,MedicineRu
+HOST-SUFFIX,megapteka.ru,MedicineRu
+HOST-SUFFIX,mgfoms.ru,MedicineRu
+HOST-SUFFIX,mofoms.ru,MedicineRu
+HOST-SUFFIX,mosgorzdrav.ru,MedicineRu
+HOST-SUFFIX,oms.karelia.ru,MedicineRu
+HOST-SUFFIX,planetazdorovo.ru,MedicineRu
+HOST-SUFFIX,polyclinika.ru,MedicineRu
+HOST-SUFFIX,probolezny.ru,MedicineRu
+HOST-SUFFIX,prodoctorov.ru,MedicineRu
+HOST-SUFFIX,protabletky.ru,MedicineRu
+HOST-SUFFIX,pz.help,MedicineRu
+HOST-SUFFIX,reaviz.com,MedicineRu
+HOST-SUFFIX,reaviz.ru,MedicineRu
+HOST-SUFFIX,reso-med.com,MedicineRu
+HOST-SUFFIX,reso-med.ru,MedicineRu
+HOST-SUFFIX,smartmed.pro,MedicineRu
+HOST-SUFFIX,spboms.ru,MedicineRu
+HOST-SUFFIX,stolichki.ru,MedicineRu
+HOST-SUFFIX,uteka.ru,MedicineRu
+HOST-SUFFIX,vipmed.ru,MedicineRu
+HOST-SUFFIX,zdravcity.ru,MedicineRu
+HOST-SUFFIX,zub.ru,MedicineRu

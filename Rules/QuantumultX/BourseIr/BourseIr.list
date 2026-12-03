@@ -1,0 +1,56 @@
+# NAME: BourseIr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 48
+# TOTAL: 48
+# SOURCES: dlc
+HOST-SUFFIX,abanbroker.com,BourseIr
+HOST-SUFFIX,abantether.com,BourseIr
+HOST-SUFFIX,arman-ati.com,BourseIr
+HOST-SUFFIX,bahmanbroker.com,BourseIr
+HOST-SUFFIX,bit24.cash,BourseIr
+HOST-SUFFIX,bitpin.ir,BourseIr
+HOST-SUFFIX,bkisecurities.com,BourseIr
+HOST-SUFFIX,bmibourse.com,BourseIr
+HOST-SUFFIX,bourseiness.com,BourseIr
+HOST-SUFFIX,bt-broker.com,BourseIr
+HOST-SUFFIX,codal.ir,BourseIr
+HOST-SUFFIX,danabroker.com,BourseIr
+HOST-SUFFIX,emofid.com,BourseIr
+HOST-SUFFIX,etminansahm.com,BourseIr
+HOST-SUFFIX,exir.io,BourseIr
+HOST-SUFFIX,farasahm.ir,BourseIr
+HOST-SUFFIX,farhad-exchange.com,BourseIr
+HOST-SUFFIX,hafezbourse.com,BourseIr
+HOST-SUFFIX,ifb.ir,BourseIr
+HOST-SUFFIX,ime.co.ir,BourseIr
+HOST-SUFFIX,irenex.ir,BourseIr
+HOST-SUFFIX,irfarabi.com,BourseIr
+HOST-SUFFIX,jibitex.com,BourseIr
+HOST-SUFFIX,kmsco.ir,BourseIr
+HOST-SUFFIX,maskanbourse.com,BourseIr
+HOST-SUFFIX,mellatbroker.com,BourseIr
+HOST-SUFFIX,mofidonline.com,BourseIr
+HOST-SUFFIX,nobitex.ir,BourseIr
+HOST-SUFFIX,novinbourse.com,BourseIr
+HOST-SUFFIX,oibroker.com,BourseIr
+HOST-SUFFIX,ok-ex.io,BourseIr
+HOST-SUFFIX,omidsahm.com,BourseIr
+HOST-SUFFIX,ompfinex.com,BourseIr
+HOST-SUFFIX,ramzinex.com,BourseIr
+HOST-SUFFIX,rbc.ir,BourseIr
+HOST-SUFFIX,saderatbourse.com,BourseIr
+HOST-SUFFIX,sahandbroker.com,BourseIr
+HOST-SUFFIX,samanbourse.com,BourseIr
+HOST-SUFFIX,sdbhouse.com,BourseIr
+HOST-SUFFIX,sepahbourse.com,BourseIr
+HOST-SUFFIX,sukuk.ir,BourseIr
+HOST-SUFFIX,tabdeal.org,BourseIr
+HOST-SUFFIX,tadbirgar.com,BourseIr
+HOST-SUFFIX,talarebourse.com,BourseIr
+HOST-SUFFIX,tetherland.com,BourseIr
+HOST-SUFFIX,tse.ir,BourseIr
+HOST-SUFFIX,tsetmc.ir,BourseIr
+HOST-SUFFIX,wallex.ir,BourseIr

@@ -1,0 +1,20 @@
+# NAME: HospitalCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST: 2
+# HOST-SUFFIX: 9
+# TOTAL: 11
+# SOURCES: dlc
+HOST,hospital.pku.edu.cn,HospitalCn
+HOST,ss.bjmu.edu.cn,HospitalCn
+HOST-SUFFIX,ba-hospital.com,HospitalCn
+HOST-SUFFIX,cd120.com,HospitalCn
+HOST-SUFFIX,cd120.info,HospitalCn
+HOST-SUFFIX,fuwai.com,HospitalCn
+HOST-SUFFIX,hnxzctec.com,HospitalCn
+HOST-SUFFIX,pkuh6.cn,HospitalCn
+HOST-SUFFIX,puh3.net.cn,HospitalCn
+HOST-SUFFIX,smuszh.com,HospitalCn
+HOST-SUFFIX,yctdyy.com,HospitalCn

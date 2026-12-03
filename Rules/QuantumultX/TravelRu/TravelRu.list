@@ -1,0 +1,34 @@
+# NAME: TravelRu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST: 7
+# HOST-SUFFIX: 18
+# TOTAL: 25
+# SOURCES: dlc
+HOST,arenda.yandex.ru,TravelRu
+HOST,bilet.nspk.ru,TravelRu
+HOST,metro.spb.ru,TravelRu
+HOST,mos.transport.vtb.ru,TravelRu
+HOST,podorozhnik.spb.ru,TravelRu
+HOST,taxi.yandex.ru,TravelRu
+HOST,transport.mos.ru,TravelRu
+HOST-SUFFIX,2gis.ru,TravelRu
+HOST-SUFFIX,aviasales.com,TravelRu
+HOST-SUFFIX,aviasales.ru,TravelRu
+HOST-SUFFIX,avs.io,TravelRu
+HOST-SUFFIX,avtovokzaly.ru,TravelRu
+HOST-SUFFIX,blablacar.ru,TravelRu
+HOST-SUFFIX,fasten.ru,TravelRu
+HOST-SUFFIX,gorodpay.ru,TravelRu
+HOST-SUFFIX,greywallpass.com,TravelRu
+HOST-SUFFIX,mosmetro.ru,TravelRu
+HOST-SUFFIX,mosmetro.tech,TravelRu
+HOST-SUFFIX,ostrovok.ru,TravelRu
+HOST-SUFFIX,otello.ru,TravelRu
+HOST-SUFFIX,rrtp.ru,TravelRu
+HOST-SUFFIX,rzd-bonus.ru,TravelRu
+HOST-SUFFIX,rzd.ru,TravelRu
+HOST-SUFFIX,sber.ru,TravelRu
+HOST-SUFFIX,tutu.ru,TravelRu

@@ -1,0 +1,28 @@
+# NAME: EducationRu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 20
+# TOTAL: 20
+# SOURCES: dlc
+HOST-SUFFIX,altaiobr04.ru,EducationRu
+HOST-SUFFIX,chelyabinsk-sgo-edu-74.ru,EducationRu
+HOST-SUFFIX,gramotei.online,EducationRu
+HOST-SUFFIX,hse.ru,EducationRu
+HOST-SUFFIX,kakpishem.ru,EducationRu
+HOST-SUFFIX,kartaslov.ru,EducationRu
+HOST-SUFFIX,mel.fm,EducationRu
+HOST-SUFFIX,melfm.ru,EducationRu
+HOST-SUFFIX,obr03.ru,EducationRu
+HOST-SUFFIX,pishi-pravilno.ru,EducationRu
+HOST-SUFFIX,pravilno-pishem.ru,EducationRu
+HOST-SUFFIX,setevoygorodkrasnodar.ru,EducationRu
+HOST-SUFFIX,sgo-egov66.ru,EducationRu
+HOST-SUFFIX,sgo.tvobr.ru,EducationRu
+HOST-SUFFIX,sgo12.ru,EducationRu
+HOST-SUFFIX,sgo171.ru,EducationRu
+HOST-SUFFIX,sgo41.ru,EducationRu
+HOST-SUFFIX,sgoedu74.ru,EducationRu
+HOST-SUFFIX,tak-pravilno.com,EducationRu
+HOST-SUFFIX,ulyanovsk-sgo-cit73.ru,EducationRu

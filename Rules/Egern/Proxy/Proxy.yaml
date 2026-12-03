@@ -1,15 +1,15 @@
 # NAME: Proxy
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # DOMAIN: 98
 # DOMAIN-KEYWORD: 22
-# DOMAIN-SUFFIX: 29100
+# DOMAIN-SUFFIX: 29102
 # IP-CIDR: 96
 # IP-CIDR6: 4
 # USER-AGENT: 8
-# TOTAL: 29328
+# TOTAL: 29330
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 no_resolve: true
 domain_set:
@@ -26165,6 +26165,7 @@ domain_suffix_set:
   - viber.co
   - viber.com
   - viber.me
+  - vibes.ai
   - vica.info
   - victimsofcommunism.org
   - vid.me
@@ -28558,6 +28559,7 @@ domain_suffix_set:
   - yb-payment.ru
   - yccdn.ru
   - yclients.com
+  - yclients.ru
   - ycombinator.com
   - ydb.tech
   - ydn.com.tw

@@ -1,0 +1,77 @@
+# NAME: Vpnservices
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 69
+# TOTAL: 69
+# SOURCES: dlc
+HOST-SUFFIX,928.plus,Vpnservices
+HOST-SUFFIX,aaex.uk,Vpnservices
+HOST-SUFFIX,airport-gov-cn.com,Vpnservices
+HOST-SUFFIX,amytele.com,Vpnservices
+HOST-SUFFIX,ark.to,Vpnservices
+HOST-SUFFIX,baicaonetwork.com,Vpnservices
+HOST-SUFFIX,bighead.group,Vpnservices
+HOST-SUFFIX,blinkload.zone,Vpnservices
+HOST-SUFFIX,boslife.biz,Vpnservices
+HOST-SUFFIX,boslife.net,Vpnservices
+HOST-SUFFIX,cloudn.me,Vpnservices
+HOST-SUFFIX,cnix-gov-cn.com,Vpnservices
+HOST-SUFFIX,conair.me,Vpnservices
+HOST-SUFFIX,cordcloud.org,Vpnservices
+HOST-SUFFIX,ctyun.online,Vpnservices
+HOST-SUFFIX,cylink.pro,Vpnservices
+HOST-SUFFIX,cylink0122.icu,Vpnservices
+HOST-SUFFIX,dfvpn.com,Vpnservices
+HOST-SUFFIX,dlercloud.com,Vpnservices
+HOST-SUFFIX,dlercloud.me,Vpnservices
+HOST-SUFFIX,dlercloud.org,Vpnservices
+HOST-SUFFIX,dleris.best,Vpnservices
+HOST-SUFFIX,duyaoss.com,Vpnservices
+HOST-SUFFIX,duyaossr.com,Vpnservices
+HOST-SUFFIX,geph.io,Vpnservices
+HOST-SUFFIX,gfw.press,Vpnservices
+HOST-SUFFIX,hitun.io,Vpnservices
+HOST-SUFFIX,hutao.cloud,Vpnservices
+HOST-SUFFIX,justmysocks.net,Vpnservices
+HOST-SUFFIX,justmysocks1.net,Vpnservices
+HOST-SUFFIX,justmysocks2.net,Vpnservices
+HOST-SUFFIX,justmysocks4.net,Vpnservices
+HOST-SUFFIX,maying.co,Vpnservices
+HOST-SUFFIX,mocloudplus.com,Vpnservices
+HOST-SUFFIX,mray.club,Vpnservices
+HOST-SUFFIX,mudfish.net,Vpnservices
+HOST-SUFFIX,muncloud.dog,Vpnservices
+HOST-SUFFIX,n3ro.lol,Vpnservices
+HOST-SUFFIX,n3ro.net,Vpnservices
+HOST-SUFFIX,n3ro.wtf,Vpnservices
+HOST-SUFFIX,nexitally.com,Vpnservices
+HOST-SUFFIX,nexitallysafe.com,Vpnservices
+HOST-SUFFIX,nexitcore.com,Vpnservices
+HOST-SUFFIX,nordcdn.com,Vpnservices
+HOST-SUFFIX,nordvpn.com,Vpnservices
+HOST-SUFFIX,paofu.cloud,Vpnservices
+HOST-SUFFIX,paofuyun.me,Vpnservices
+HOST-SUFFIX,renzhe.cloud,Vpnservices
+HOST-SUFFIX,shadowsocks.com,Vpnservices
+HOST-SUFFIX,shadowsocks.nl,Vpnservices
+HOST-SUFFIX,squirrelgroup.net,Vpnservices
+HOST-SUFFIX,squirrelvpn.com,Vpnservices
+HOST-SUFFIX,ssplive.pw,Vpnservices
+HOST-SUFFIX,ssrpass.pw,Vpnservices
+HOST-SUFFIX,stc-server.com,Vpnservices
+HOST-SUFFIX,surflite.co,Vpnservices
+HOST-SUFFIX,surflite.net,Vpnservices
+HOST-SUFFIX,vilavpn.com,Vpnservices
+HOST-SUFFIX,vilavpn.xyz,Vpnservices
+HOST-SUFFIX,vilavpn1.xyz,Vpnservices
+HOST-SUFFIX,vilavpn2.xyz,Vpnservices
+HOST-SUFFIX,vilavpn3.xyz,Vpnservices
+HOST-SUFFIX,vilavpn4.xyz,Vpnservices
+HOST-SUFFIX,vilavpn5.xyz,Vpnservices
+HOST-SUFFIX,vilavpn6.xyz,Vpnservices
+HOST-SUFFIX,vilavpn7.xyz,Vpnservices
+HOST-SUFFIX,xn--90wwvt03e.com,Vpnservices
+HOST-SUFFIX,xn--d4ty0ojsqzfd.com,Vpnservices
+HOST-SUFFIX,zind.cloud,Vpnservices

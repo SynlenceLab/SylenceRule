@@ -1,0 +1,18 @@
+# NAME: Container
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+payload:
+  - '+.azurecr.io'
+  - '+.docker.io'
+  - '+.ecr.aws'
+  - '+.gcr.io'
+  - '+.ghcr.io'
+  - '+.mcr.microsoft.com'
+  - '+.quay.io'
+  - '+.registry.gitlab.com'
+  - '+.registry.k8s.io'

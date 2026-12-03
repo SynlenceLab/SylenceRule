@@ -1,24 +1,48 @@
 # NAME: Emby
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 合并自 CategoryEmby（公开 Emby 服务器）与 Emby（个人 Emby 实例）
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/16/45/38164523-e9ab-f817-5640-b8722021fd75/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-10-27
-# HOST: 3
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST: 22
 # HOST-KEYWORD: 2
-# HOST-SUFFIX: 45
-# TOTAL: 50
-# SOURCES: fork
+# HOST-SUFFIX: 74
+# TOTAL: 98
+# SOURCES: dlc, fork
+HOST,agahk.odysseyplus.site,Emby
+HOST,agasg.odysseyplus.site,Emby
+HOST,az-hk.embyclub.com,Emby
+HOST,azsgp.embyclub.com,Emby
+HOST,cc.ccemby.tk,Emby
+HOST,cf.jmsooo.com,Emby
+HOST,cf.odysseyplus.site,Emby
+HOST,emby.aiyowei.ml,Emby
 HOST,emby.enjoyit.eu.org,Emby
 HOST,emby.lcloud.wiki,Emby
+HOST,emby.otakudrive.life,Emby
+HOST,emby.p-p.men,Emby
+HOST,emby.run,Emby
+HOST,emby2.otakudrive.life,Emby
+HOST,embyclub.com,Emby
+HOST,hk.jmsooo.com,Emby
+HOST,jmsooo.com,Emby
 HOST,notnetflix.cos.cat,Emby
+HOST,play.charontv.com,Emby
+HOST,plex.llon.net,Emby
+HOST,ru.odysseyplus.site,Emby
+HOST,sg.jmsooo.com,Emby
 HOST-SUFFIX,123456.al,Emby
 HOST-SUFFIX,285286.xyz,Emby
+HOST-SUFFIX,404.sb,Emby
+HOST-SUFFIX,4545.cf,Emby
 HOST-SUFFIX,agahk1.jmsooo.com,Emby
 HOST-SUFFIX,agajp1.jmsooo.com,Emby
 HOST-SUFFIX,agasg1.jmsooo.com,Emby
 HOST-SUFFIX,aws.jmsooo.com,Emby
+HOST-SUFFIX,blueseacdn.com,Emby
 HOST-SUFFIX,cf1.jmsooo.com,Emby
+HOST-SUFFIX,cn-music.mefun.vip,Emby
 HOST-SUFFIX,cristiamo.xyz,Emby
 HOST-SUFFIX,emby.cjpc.cc,Emby
 HOST-SUFFIX,emby.cjpc.tv,Emby
@@ -29,6 +53,7 @@ HOST-SUFFIX,emby.immtel.com,Emby
 HOST-SUFFIX,emby.maying.club,Emby
 HOST-SUFFIX,emby.mcwy.me,Emby
 HOST-SUFFIX,emby.mdss.cloud,Emby
+HOST-SUFFIX,emby.ml,Emby
 HOST-SUFFIX,emby.neko.edu.rs,Emby
 HOST-SUFFIX,emby.nexitally.com,Emby
 HOST-SUFFIX,emby.nyancat.net,Emby
@@ -38,24 +63,48 @@ HOST-SUFFIX,emby.prprcloud.com,Emby
 HOST-SUFFIX,emby.wtf,Emby
 HOST-SUFFIX,emby.xeton.dev,Emby
 HOST-SUFFIX,emby.ytoo.li,Emby
+HOST-SUFFIX,emby1.69yun69.com,Emby
 HOST-SUFFIX,embymv.tk,Emby
+HOST-SUFFIX,embyplus.club,Emby
 HOST-SUFFIX,embyplus.org,Emby
 HOST-SUFFIX,embyserver.ga,Emby
+HOST-SUFFIX,feverss.cloud,Emby
+HOST-SUFFIX,gfwemby.org,Emby
 HOST-SUFFIX,hinet.jmsooo.com,Emby
+HOST-SUFFIX,hongxingyunmovie.vip,Emby
 HOST-SUFFIX,imetyou.top,Emby
 HOST-SUFFIX,jellyfin.asia,Emby
 HOST-SUFFIX,jellyfin.xeton.dev,Emby
+HOST-SUFFIX,ju.dog,Emby
 HOST-SUFFIX,line.emby.men,Emby
+HOST-SUFFIX,loseremby.org,Emby
+HOST-SUFFIX,media-1.co.uk,Emby
 HOST-SUFFIX,mickeycloud.com,Emby
+HOST-SUFFIX,misakaf.org,Emby
+HOST-SUFFIX,mius.uk,Emby
 HOST-SUFFIX,movie.xeton.dev,Emby
+HOST-SUFFIX,nebula-emby.com,Emby
 HOST-SUFFIX,ntt1.jmsooo.com,Emby
+HOST-SUFFIX,nvidia.rip,Emby
 HOST-SUFFIX,ohhhh.org,Emby
 HOST-SUFFIX,peachmv.me,Emby
 HOST-SUFFIX,pilipiliultra.com,Emby
+HOST-SUFFIX,plex.direct,Emby
 HOST-SUFFIX,plusmedia.site,Emby
 HOST-SUFFIX,poloemby.xyz,Emby
+HOST-SUFFIX,pololine.ml,Emby
 HOST-SUFFIX,pornemby.club,Emby
+HOST-SUFFIX,server2.cn2gias.uk,Emby
 HOST-SUFFIX,servers.xeton.dev,Emby
+HOST-SUFFIX,sfcj.org,Emby
+HOST-SUFFIX,sgtv.ii00.cc,Emby
+HOST-SUFFIX,singularity.deja-vu.beauty,Emby
+HOST-SUFFIX,sptv.ii00.cc,Emby
+HOST-SUFFIX,stream.ntrrr.top,Emby
+HOST-SUFFIX,stream.synn.cc,Emby
+HOST-SUFFIX,texon.fans,Emby
+HOST-SUFFIX,uhdnow.com,Emby
 HOST-SUFFIX,xmsl.org,Emby
+HOST-SUFFIX,yunti.online,Emby
 HOST-KEYWORD,jmsooo,Emby
 HOST-KEYWORD,odysseyplus,Emby

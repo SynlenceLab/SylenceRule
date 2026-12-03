@@ -1,0 +1,19 @@
+# NAME: Voip
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 合并自 CategoryVoip、Talkatone（内容相同，仅保留 Voip）
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+domain_suffix_set:
+  - agkn.com
+  - cohere.com
+  - inmobi.com
+  - ip-api.com
+  - kochava.com
+  - mobilefuse.com
+  - talkatone.com
+  - tktn.at
+  - tktn.be

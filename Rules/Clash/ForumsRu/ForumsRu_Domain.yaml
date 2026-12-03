@@ -1,0 +1,20 @@
+# NAME: ForumsRu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc
+payload:
+  - '+.dtf.ru'
+  - '+.joyreactor.cc'
+  - '+.opennet.dev'
+  - '+.opennet.ru'
+  - '+.pikabu.ru'
+  - '+.prodota.ru'
+  - '+.tischenko.su'
+  - '+.vc.ru'
+  - '+.yap.ru'
+  - '+.yapfiles.ru'
+  - '+.yaplakal.com'

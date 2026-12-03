@@ -1,0 +1,17 @@
+# NAME: ScholarIr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# DOMAIN-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+domain_suffix_set:
+  - ac.ir
+  - edu.ir
+  - iranlms.ir
+  - jtt.ir
+  - sanjesh.org
+  - sharif.edu
+  - sharif.ir
+  - srttu.edu

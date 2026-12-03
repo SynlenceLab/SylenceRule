@@ -1,0 +1,22 @@
+# NAME: AndroidAppDownload
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 10
+# TOTAL: 11
+# SOURCES: dlc
+domain_set:
+  - apkmirror.disqus.com
+domain_suffix_set:
+  - apkcombo.com
+  - apkmirror.com
+  - apkpure.com
+  - apkpure.net
+  - apkpures.xyz
+  - cdnpure.com
+  - pureapk.com
+  - uptodown.com
+  - utdstc.com
+  - winudf.com

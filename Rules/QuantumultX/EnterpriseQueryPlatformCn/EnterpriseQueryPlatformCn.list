@@ -1,0 +1,21 @@
+# NAME: EnterpriseQueryPlatformCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+HOST-SUFFIX,aiqicha.baidu.com,EnterpriseQueryPlatformCn
+HOST-SUFFIX,aiqicha.cn,EnterpriseQueryPlatformCn
+HOST-SUFFIX,aiqicha.com,EnterpriseQueryPlatformCn
+HOST-SUFFIX,jindidata.com,EnterpriseQueryPlatformCn
+HOST-SUFFIX,qcc.com,EnterpriseQueryPlatformCn
+HOST-SUFFIX,qichacha.com,EnterpriseQueryPlatformCn
+HOST-SUFFIX,qichamao.com,EnterpriseQueryPlatformCn
+HOST-SUFFIX,qixin.com,EnterpriseQueryPlatformCn
+HOST-SUFFIX,qyyjt.cn,EnterpriseQueryPlatformCn
+HOST-SUFFIX,tianyancha.com,EnterpriseQueryPlatformCn
+HOST-SUFFIX,x315.com,EnterpriseQueryPlatformCn
+HOST-SUFFIX,xcc.cn,EnterpriseQueryPlatformCn
+HOST-SUFFIX,xinchacha.com,EnterpriseQueryPlatformCn

@@ -1,0 +1,40 @@
+# NAME: BankIr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 32
+# TOTAL: 32
+# SOURCES: dlc
+HOST-SUFFIX,agri-bank.com,BankIr
+HOST-SUFFIX,ansarbank.com,BankIr
+HOST-SUFFIX,bank-maskan.ir,BankIr
+HOST-SUFFIX,bankmellat.ir,BankIr
+HOST-SUFFIX,banksepah.ir,BankIr
+HOST-SUFFIX,bim.ir,BankIr
+HOST-SUFFIX,blubank.com,BankIr
+HOST-SUFFIX,bmi.ir,BankIr
+HOST-SUFFIX,bpi.ir,BankIr
+HOST-SUFFIX,bsi.ir,BankIr
+HOST-SUFFIX,cbi.ir,BankIr
+HOST-SUFFIX,day24.ir,BankIr
+HOST-SUFFIX,edbi.ir,BankIr
+HOST-SUFFIX,enbank.ir,BankIr
+HOST-SUFFIX,ghbi.ir,BankIr
+HOST-SUFFIX,hibank24.com,BankIr
+HOST-SUFFIX,izbank.ir,BankIr
+HOST-SUFFIX,karafarinbank.ir,BankIr
+HOST-SUFFIX,mebank.ir,BankIr
+HOST-SUFFIX,mresalat.ir,BankIr
+HOST-SUFFIX,parsian-bank.com,BankIr
+HOST-SUFFIX,postbank.ir,BankIr
+HOST-SUFFIX,qmb.ir,BankIr
+HOST-SUFFIX,rb24.ir,BankIr
+HOST-SUFFIX,refah-bank.ir,BankIr
+HOST-SUFFIX,rqbank.ir,BankIr
+HOST-SUFFIX,sb24.com,BankIr
+HOST-SUFFIX,sbank.ir,BankIr
+HOST-SUFFIX,shahr-bank.ir,BankIr
+HOST-SUFFIX,shaparak.ir,BankIr
+HOST-SUFFIX,sinabank.ir,BankIr
+HOST-SUFFIX,tejaratbank.ir,BankIr

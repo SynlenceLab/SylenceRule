@@ -1,0 +1,38 @@
+# NAME: BankMm
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 30
+# TOTAL: 30
+# SOURCES: dlc
+HOST-SUFFIX,abank.com.mm,BankMm
+HOST-SUFFIX,ablmm.com,BankMm
+HOST-SUFFIX,agdbank.com,BankMm
+HOST-SUFFIX,ayabank.com,BankMm
+HOST-SUFFIX,cbbank.com.mm,BankMm
+HOST-SUFFIX,cbm.com.mm,BankMm
+HOST-SUFFIX,chid.com.mm,BankMm
+HOST-SUFFIX,firstprivatebank.com.mm,BankMm
+HOST-SUFFIX,gbank.com.mm,BankMm
+HOST-SUFFIX,kbzbank.com,BankMm
+HOST-SUFFIX,kbzpay.com,BankMm
+HOST-SUFFIX,mabbank.com,BankMm
+HOST-SUFFIX,mcb.com.mm,BankMm
+HOST-SUFFIX,mdbankpublic.com,BankMm
+HOST-SUFFIX,meb.gov.mm,BankMm
+HOST-SUFFIX,micb.gov.mm,BankMm
+HOST-SUFFIX,mmbbank.com.mm,BankMm
+HOST-SUFFIX,mmftb.gov.mm,BankMm
+HOST-SUFFIX,mminsurance.gov.mm,BankMm
+HOST-SUFFIX,mmtourismbank.com,BankMm
+HOST-SUFFIX,mobmyanmar.com,BankMm
+HOST-SUFFIX,mwdbank.com,BankMm
+HOST-SUFFIX,nptsibinbank.com,BankMm
+HOST-SUFFIX,shwebank.com,BankMm
+HOST-SUFFIX,smedevelopmentbank.com.mm,BankMm
+HOST-SUFFIX,tuncommercialbank.com,BankMm
+HOST-SUFFIX,uab.com.mm,BankMm
+HOST-SUFFIX,waveomoney.com.mm,BankMm
+HOST-SUFFIX,yomabank.com,BankMm
+HOST-SUFFIX,ysx-mm.com,BankMm

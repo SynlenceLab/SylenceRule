@@ -1,0 +1,36 @@
+# NAME: MediaIr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST-SUFFIX: 28
+# TOTAL: 28
+# SOURCES: dlc
+HOST-SUFFIX,aparat.com,MediaIr
+HOST-SUFFIX,aparatkids.com,MediaIr
+HOST-SUFFIX,aparatsport.com,MediaIr
+HOST-SUFFIX,cinematicket.org,MediaIr
+HOST-SUFFIX,filimo.com,MediaIr
+HOST-SUFFIX,filimo.school,MediaIr
+HOST-SUFFIX,filmnet.ir,MediaIr
+HOST-SUFFIX,irib.ir,MediaIr
+HOST-SUFFIX,iribtv.ir,MediaIr
+HOST-SUFFIX,irinn.ir,MediaIr
+HOST-SUFFIX,jjtvn.ir,MediaIr
+HOST-SUFFIX,melodify.app,MediaIr
+HOST-SUFFIX,melodify.pw,MediaIr
+HOST-SUFFIX,namava.ir,MediaIr
+HOST-SUFFIX,qurantv.ir,MediaIr
+HOST-SUFFIX,radio.ir,MediaIr
+HOST-SUFFIX,radioiran.ir,MediaIr
+HOST-SUFFIX,radiojavan.ir,MediaIr
+HOST-SUFFIX,radiomaaref.ir,MediaIr
+HOST-SUFFIX,radiopayam.ir,MediaIr
+HOST-SUFFIX,radioquran.ir,MediaIr
+HOST-SUFFIX,radiotehran.ir,MediaIr
+HOST-SUFFIX,radiovarzesh.ir,MediaIr
+HOST-SUFFIX,telewebion.net,MediaIr
+HOST-SUFFIX,tmk.ir,MediaIr
+HOST-SUFFIX,tv3.ir,MediaIr
+HOST-SUFFIX,tv5.ir,MediaIr
+HOST-SUFFIX,tv7.ir,MediaIr

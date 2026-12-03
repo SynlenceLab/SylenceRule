@@ -1,0 +1,47 @@
+# NAME: Browser
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 原 CategoryBrowser!cn（DLC @cn 属性分类）
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# HOST: 2
+# HOST-SUFFIX: 35
+# TOTAL: 37
+# SOURCES: dlc
+HOST,mozilla-ohttp.fastly-edge.com,Browser
+HOST,mozilla.map.fastly.net,Browser
+HOST-SUFFIX,basilisk-browser.org,Browser
+HOST-SUFFIX,brave.com,Browser
+HOST-SUFFIX,bromite.org,Browser
+HOST-SUFFIX,browser.kagi.com,Browser
+HOST-SUFFIX,ceno.app,Browser
+HOST-SUFFIX,censorship.no,Browser
+HOST-SUFFIX,chrome,Browser
+HOST-SUFFIX,chrome.com,Browser
+HOST-SUFFIX,chromium.org,Browser
+HOST-SUFFIX,cromite.org,Browser
+HOST-SUFFIX,decentr.net,Browser
+HOST-SUFFIX,dothq.org,Browser
+HOST-SUFFIX,epicbrowser.com,Browser
+HOST-SUFFIX,extendfirefox.com,Browser
+HOST-SUFFIX,firefox-portal-detection.com,Browser
+HOST-SUFFIX,firefox.com,Browser
+HOST-SUFFIX,firefox.hu,Browser
+HOST-SUFFIX,firefoxtweetmachine.com,Browser
+HOST-SUFFIX,firefoxusercontent.com,Browser
+HOST-SUFFIX,floorp.app,Browser
+HOST-SUFFIX,iridiumbrowser.de,Browser
+HOST-SUFFIX,kiwibrowser.com,Browser
+HOST-SUFFIX,kmeleonbrowser.org,Browser
+HOST-SUFFIX,librewolf.dev,Browser
+HOST-SUFFIX,librewolf.net,Browser
+HOST-SUFFIX,minbrowser.org,Browser
+HOST-SUFFIX,netsurf-browser.org,Browser
+HOST-SUFFIX,opera.com,Browser
+HOST-SUFFIX,palemoon.org,Browser
+HOST-SUFFIX,pulsebrowser.app,Browser
+HOST-SUFFIX,qutebrowser.org,Browser
+HOST-SUFFIX,torproject.org,Browser
+HOST-SUFFIX,vivaldi.com,Browser
+HOST-SUFFIX,waterfox.net,Browser
+HOST-SUFFIX,zen-browser.app,Browser

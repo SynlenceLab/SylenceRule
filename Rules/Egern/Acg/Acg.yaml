@@ -1,0 +1,19 @@
+# NAME: Acg
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# ICON: https://www.google.com/s2/favicons?domain_url=bestdori.com&sz=128
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+domain_suffix_set:
+  - bestdori.com
+  - bowlroll.net
+  - colorfulstage.com
+  - crypton.co.jp
+  - lapriere.jp
+  - magicalmirai.com
+  - mikuexpo.com
+  - piapro.net
+  - snowmiku.com
