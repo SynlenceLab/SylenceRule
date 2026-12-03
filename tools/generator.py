@@ -2824,8 +2824,48 @@ def _rules_match_dir(dir_path, rendered):
     return True
 
 
+def _rules_hash(rules):
+    """Content hash of a service's canonical rule set (first 16 hex of
+    SHA-256 over the sorted (rtype, value) pairs, IP-CIDR6 folded to
+    IP-CIDR so the two renderings of one v6 rule hash the same). The
+    hash is what decides whether a service's rules changed: a
+    header-only change (DESC, icon, blank line) leaves it untouched,
+    so it never resets the service's dates."""
+    items = sorted({("IP-CIDR" if r.rtype == "IP-CIDR6" else r.rtype,
+                     r.value) for r in rules})
+    blob = "\n".join(f"{t},{v}" for t, v in items)
+    return hashlib.sha256(blob.encode("utf-8")).hexdigest()[:16]
+
+
+def _load_service_dates(path):
+    """Load tools/service-dates.json ({service: {updated, upstream,
+    rules_hash}}); missing or broken file means 'no stored dates'."""
+    if not path or not os.path.isfile(path):
+        return {}
+    try:
+        with open(path, encoding="utf-8") as fh:
+            data = json.load(fh)
+        return data if isinstance(data, dict) else {}
+    except Exception as exc:  # noqa: BLE001 - dates are best-effort
+        print(f"warning: service dates not loaded ({path}): {exc}",
+              file=sys.stderr)
+        return {}
+
+
+def _save_service_dates(path, dates):
+    if not path:
+        return
+    parent = os.path.dirname(path)
+    if parent:
+        os.makedirs(parent, exist_ok=True)
+    with open(path, "w", encoding="utf-8", newline="\n") as fh:
+        json.dump(dates, fh, ensure_ascii=False, indent=1, sort_keys=True)
+        fh.write("\n")
+
+
 def build(services, out_dir, platforms, date, stats, only=None,
-          base_date=None, meta=None, old_dir=None, date_dir=None):
+          base_date=None, meta=None, old_dir=None, date_dir=None,
+          dates_file=None, dates_out=None):
     """Dedup, fold sub-rules and emit every service for every platform.
     Returns (services_built, files_written, per_service_report).
     `base_date` is the frozen fork snapshot date; a service whose rules
@@ -2837,7 +2877,15 @@ def build(services, out_dir, platforms, date, stats, only=None,
     produce zero git diff. `date_dir`, when given, is a build known to
     carry accurate dates (one-time recovery after the 2026-12-03 DESC
     rollout reset every date): a service whose rules still match it
-    takes its dates from there instead of from old_dir."""
+    takes its dates from there instead of from old_dir.
+    `dates_file` (tools/service-dates.json) is the durable source of
+    truth for both dates: a service whose content hash matches its
+    stored hash keeps its stored UPDATED/UPSTREAM, whatever the header
+    or the build date; a changed service gets UPDATED=date and
+    UPSTREAM=date (the date the change was observed -- the rebuild runs
+    daily, so this is within a day of the true upstream change) and the
+    stored entry is refreshed. The refreshed map is written to
+    `dates_out` when given, so the workflow can commit it."""
     # Drop excluded services (case-insensitive) before anything else, so
     # they are neither emitted nor listed in the index, and do not take
     # part in composite/difference or sub-service folding.
@@ -2886,6 +2934,8 @@ def build(services, out_dir, platforms, date, stats, only=None,
     service_platforms = {}
     unchanged_services = 0
     any_service_changed = False
+    stored_dates = (_load_service_dates(dates_file)
+                    if dates_file else None)
     for name in sorted(services):
         if only and name not in only:
             continue
@@ -2907,31 +2957,54 @@ def build(services, out_dir, platforms, date, stats, only=None,
         service_platforms[name] = {
             rel.split(os.sep)[0] for rel in rendered
         }
-        # Date preservation: keep the previous dates when the RULES are
-        # unchanged (header-only changes do not reset them). Prefer
-        # date_dir when the rules still match it -- its dates are the
-        # last known accurate ones.
-        kept = None
-        unchanged = False
-        if date_dir and _rules_match_dir(date_dir, rendered):
+        # Dates: the stored service-dates.json entry wins when the
+        # content hash matches (the durable, history-accurate dates);
+        # otherwise fall back to old_dir/date_dir comparison, and
+        # finally to the build date for a genuinely changed service.
+        svc_hash = _rules_hash(rules)
+        stored = stored_dates.get(name) if stored_dates else None
+        svc_upd, svc_ups = date, upstream_date
+        if stored and stored.get("rules_hash") == svc_hash:
+            svc_upd = stored.get("updated") or date
+            svc_ups = stored.get("upstream") or upstream_date
+            unchanged_services += 1
+        elif date_dir and _rules_match_dir(date_dir, rendered):
             kept = _read_old_service_dates(date_dir, name, platforms)
-            unchanged = True
+            if kept and kept[0]:
+                svc_upd, svc_ups = kept[0], kept[1] or upstream_date
+            unchanged_services += 1
         elif old_dir and _rules_match_dir(old_dir, rendered):
             kept = _read_old_service_dates(old_dir, name, platforms)
-            unchanged = True
-        if unchanged:
             if kept and kept[0]:
-                rendered = _render_service_files(
-                    name, rules, platforms, kept[0], svc["sources"],
-                    kept[1] or upstream_date, icon_url, desc)
+                svc_upd, svc_ups = kept[0], kept[1] or upstream_date
             unchanged_services += 1
         else:
             any_service_changed = True
+        if (svc_upd, svc_ups) != (date, upstream_date):
+            rendered = _render_service_files(
+                name, rules, platforms, svc_upd, svc["sources"],
+                svc_ups, icon_url, desc)
+        if stored_dates is not None:
+            stored_dates[name] = {
+                "updated": svc_upd,
+                "upstream": svc_ups,
+                "rules_hash": svc_hash,
+            }
         for rel, lines in rendered.items():
             _write(os.path.join(out_dir, rel), lines)
             files_written += 1
 
     stats["unchanged_services"] = unchanged_services
+    if stored_dates is not None:
+        # Prune entries for services no longer built (a full build
+        # only; a filtered --services run must not drop the rest).
+        if only is None:
+            for stale in set(stored_dates) - set(built_services):
+                del stored_dates[stale]
+        if dates_out:
+            _save_service_dates(dates_out, stored_dates)
+            print(f"service dates written: {dates_out} "
+                  f"({len(stored_dates)} services)")
     files_written += _emit_rules_index(
         out_dir, platforms, built_services, date, meta,
         old_dir=old_dir, preserve_date=(not any_service_changed),
@@ -2968,6 +3041,14 @@ def main(argv=None):
                              "accurate dates (one-time recovery); a service "
                              "whose rules still match it takes its dates "
                              "from there instead of from --old-dir.")
+    parser.add_argument("--dates-file", default=None,
+                        help="Service dates JSON (tools/service-dates.json): "
+                             "the durable UPDATED/UPSTREAM dates plus the "
+                             "content hash; a service whose hash matches "
+                             "keeps its stored dates.")
+    parser.add_argument("--dates-out", default=None,
+                        help="Write the refreshed service dates JSON here "
+                             "(the workflow commits it).")
     parser.add_argument("--platforms", default=",".join(PLATFORMS),
                         help="Comma-separated platforms to emit.")
     parser.add_argument("--date", default=None,
@@ -3027,7 +3108,8 @@ def main(argv=None):
     built, files_written, report = build(
         services, args.out_dir, platforms, date, stats, only,
         base_date=args.base_date, meta=load_meta(args.meta_file),
-        old_dir=args.old_dir, date_dir=args.date_dir)
+        old_dir=args.old_dir, date_dir=args.date_dir,
+        dates_file=args.dates_file, dates_out=args.dates_out)
     print(f"services built: {built} "
           f"(unchanged preserved: {stats.get('unchanged_services', 0)})")
     print(f"files written: {files_written}")
