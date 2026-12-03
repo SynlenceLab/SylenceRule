@@ -695,6 +695,25 @@ def test_load_base_dedup():
         shutil.rmtree(tmp, ignore_errors=True)
 
 
+def test_header_blank_line():
+    rules = {gen.Rule("DOMAIN-SUFFIX", "example.com")}
+    lines = gen.emit_list(rules, "Gemini", "Shadowrocket", False,
+                          "2026-12-03", {"dlc"}, None, None,
+                          gen.SERVICE_DESCRIPTIONS["Gemini"])
+    hdr_end = max(i for i, l in enumerate(lines) if l.startswith("#"))
+    assert lines[hdr_end + 1] == ""
+    assert lines[hdr_end + 2] == "DOMAIN-SUFFIX,example.com"
+    qx = gen.emit_qx(rules, "Gemini", "2026-12-03", {"dlc"})
+    hdr_end = max(i for i, l in enumerate(qx) if l.startswith("#"))
+    assert qx[hdr_end + 1] == ""
+    assert qx[hdr_end + 2] == "HOST-SUFFIX,example.com,Gemini"
+    yaml_lines = gen.emit_clash_yaml(rules, "Gemini", False, "2026-12-03",
+                                     {"dlc"}, "classical")
+    hdr_end = max(i for i, l in enumerate(yaml_lines) if l.startswith("#"))
+    assert yaml_lines[hdr_end + 1] == ""
+    assert yaml_lines[hdr_end + 2] == "payload:"
+
+
 def test_desc_header():
     rules = {gen.Rule("DOMAIN-SUFFIX", "example.com")}
     lines = gen.emit_list(rules, "Gemini", "Shadowrocket", False,
@@ -818,6 +837,7 @@ if __name__ == "__main__":
     test_load_base_dedup()
     test_desc_header()
     test_service_desc()
+    test_header_blank_line()
     test_verify_regression_rename()
     test_verify_no_duplicate_services()
     print("ALL TESTS PASSED")
