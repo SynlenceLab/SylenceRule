@@ -200,19 +200,6 @@ jobs:
       - name: Run generator self-tests
         run: python3 synlencerule/tests/test_generator.py
 
-      - name: Extract the last accurate-dates ruleset (one-time recovery)
-        run: |
-          # The 2026-12-03 DESC rollout reset every service's UPDATED /
-          # UPSTREAM to the build date (the old comparison included the
-          # header). d97ac3bb is the last build whose dates reflect real
-          # rule changes; the generator restores them for services whose
-          # rules still match it. Remove this step and the --date-dir
-          # flag after the recovery rebuild lands.
-          git -C synlencerule fetch --unshallow origin main
-          mkdir -p /tmp/Rules-date-ref
-          git -C synlencerule archive d97ac3bb Rules | tar -x -C /tmp/Rules-date-ref
-          ls /tmp/Rules-date-ref/Rules/Shadowrocket | wc -l
-
       - name: Run generator
         run: |
           python3 synlencerule/tools/generator.py \
@@ -222,7 +209,8 @@ jobs:
             --source-dir synlencerule/source \
             --out-dir /tmp/Rules-new \
             --old-dir synlencerule/Rules \
-            --date-dir /tmp/Rules-date-ref/Rules \
+            --dates-file synlencerule/tools/service-dates.json \
+            --dates-out /tmp/service-dates-new.json \
             --base-date "$BASE_DATE" \
             $META_ARGS
 
@@ -269,13 +257,18 @@ jobs:
           git -C synlencerule fetch origin main
           git -C synlencerule rebase origin/main
           rsync -a --delete /tmp/Rules-new/ synlencerule/Rules/
+          # The generator refreshed tools/service-dates.json (dates +
+          # content hashes); stage it alongside Rules/ so the dates
+          # stay the durable source of truth.
+          cp /tmp/service-dates-new.json \
+             synlencerule/tools/service-dates.json
 
       - name: Commit and push only if changed
         run: |
           cd synlencerule
           git config user.name "SynlenceLab"
           git config user.email "synlencelab@gmail.com"
-          git add -A Rules/
+          git add -A Rules/ tools/service-dates.json
           if git diff --cached --quiet; then
             echo "No changes to rules."
             exit 0
