@@ -652,6 +652,15 @@ def test_dedup_aliases_and_short_names():
     assert gen.normalize_service("category-ads") == "CategoryAds"
     assert gen.normalize_service("category-telemetry") == "CategoryTelemetry"
     assert gen.normalize_service("category-httpdns-cn") == "CategoryHttpdnsCn"
+    # Joined spellings (old service names) normalise to the same kept
+    # name as the hyphenated DLC stem.
+    assert gen.normalize_service("CategoryAcg") == "Acg"
+    assert gen.normalize_service("CategoryCas") == "Cas"
+    assert gen.normalize_service("CategoryRu") == "Russia"
+    assert gen.normalize_service("CategoryIr") == "Iran"
+    assert gen.normalize_service("CategoryTm") == "Turkmenistan"
+    assert gen.normalize_service("CategoryBankCn") == "Bankcn"
+    assert gen.normalize_service("CategoryGames!cn") == "Games"
 
 
 def test_load_base_dedup():
@@ -696,6 +705,29 @@ def test_desc_header():
     lines2 = gen.emit_list(rules, "Apple", "Shadowrocket", False,
                            "2026-12-03", {"dlc"}, None, None, None)
     assert not any(l.startswith("# DESC:") for l in lines2)
+
+
+def test_verify_regression_rename():
+    # A service renamed by the dedup (CategoryBankCn -> BankCn) is not
+    # a regression when the new service covers all old rules. The
+    # joined spelling normalises to "Bankcn", so the lookup is
+    # case-insensitive.
+    tmp = tempfile.mkdtemp(prefix="synlence_test_regr_")
+    try:
+        old_dir = os.path.join(tmp, "old")
+        new_dir = os.path.join(tmp, "new")
+        _write_lines(os.path.join(old_dir, "Shadowrocket/CategoryBankCn/CategoryBankCn.list"), [
+            "# NAME: CategoryBankCn", "# TOTAL: 2", "# SOURCES: dlc",
+            "DOMAIN-SUFFIX,example.com", "DOMAIN-SUFFIX,other.org",
+        ])
+        _write_lines(os.path.join(new_dir, "Shadowrocket/BankCn/BankCn.list"), [
+            "# NAME: BankCn", "# TOTAL: 2", "# SOURCES: dlc",
+            "DOMAIN-SUFFIX,example.com", "DOMAIN-SUFFIX,other.org",
+        ])
+        failures, _report = ver.check_regression(new_dir, old_dir)
+        assert not failures, f"renamed service must not regress: {failures}"
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
 
 
 def test_verify_no_duplicate_services():
@@ -744,5 +776,6 @@ if __name__ == "__main__":
     test_dedup_aliases_and_short_names()
     test_load_base_dedup()
     test_desc_header()
+    test_verify_regression_rename()
     test_verify_no_duplicate_services()
     print("ALL TESTS PASSED")
