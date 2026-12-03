@@ -1,9 +1,10 @@
 # NAME: Telegram
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Telegram 相关域名与 IP规则
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/b4/86/a2b486e2-ce24-b4d9-7ead-e339530a125b/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.jpeg/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # DOMAIN: 3
 # DOMAIN-SUFFIX: 27
 # TOTAL: 30

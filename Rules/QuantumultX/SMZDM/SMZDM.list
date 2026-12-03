@@ -1,9 +1,10 @@
 # NAME: SMZDM
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 什么值得买
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/59/11/14591191-03b3-092e-95b1-b667b270d4c2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # HOST-SUFFIX: 9
 # TOTAL: 9
 # SOURCES: dlc, fork, lmfirefly

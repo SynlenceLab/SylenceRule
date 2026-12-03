@@ -1,9 +1,10 @@
 # NAME: Anime
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 动漫媒体
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/82/5d/f9825d70-7a88-993c-f1c4-12e391470a10/AppIcon-0-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # HOST-SUFFIX: 21
 # TOTAL: 21
 # SOURCES: dlc, fork

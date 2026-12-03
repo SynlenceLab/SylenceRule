@@ -1,8 +1,9 @@
 # NAME: SG
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# DESC: 新加坡 IP 地址段
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # IP-CIDR: 10981
 # IP6-CIDR: 51711
 # TOTAL: 62692

@@ -1,8 +1,9 @@
 # NAME: ThomsonReuters
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# DESC: 汤森路透
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # HOST-SUFFIX: 32
 # TOTAL: 32
 # SOURCES: dlc, fork

@@ -1,9 +1,10 @@
 # NAME: UC
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: UC浏览器
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/65/a6/47/65a6477d-88b4-1205-238c-cd24d7180955/AppIcon-0-0-1x_U007emarketing-0-5-0-0-sRGB-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # HOST-SUFFIX: 40
 # TOTAL: 40
 # SOURCES: dlc, fork, lmfirefly

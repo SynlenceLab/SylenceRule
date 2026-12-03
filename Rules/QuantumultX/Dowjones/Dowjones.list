@@ -1,9 +1,10 @@
 # NAME: Dowjones
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 道琼斯
 # ICON: https://www.google.com/s2/favicons?domain_url=djreprints.com&sz=256
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # HOST-SUFFIX: 4
 # TOTAL: 4
 # SOURCES: dlc

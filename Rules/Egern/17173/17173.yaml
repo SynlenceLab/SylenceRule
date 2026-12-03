@@ -1,9 +1,10 @@
 # NAME: 17173
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 17173 相关域名规则
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/cc/95/d1cc9509-d377-5c9b-23d6-be2ea39cf563/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # DOMAIN-SUFFIX: 57
 # TOTAL: 57
 # SOURCES: fork, lmfirefly

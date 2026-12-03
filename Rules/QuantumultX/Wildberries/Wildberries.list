@@ -1,9 +1,10 @@
 # NAME: Wildberries
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Wildberries 相关域名规则
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/44/17/15441774-2f88-ef1f-7ec9-24b3bfd8ae6c/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # HOST-SUFFIX: 99
 # TOTAL: 99
 # SOURCES: dlc

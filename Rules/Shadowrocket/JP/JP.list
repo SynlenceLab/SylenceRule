@@ -1,8 +1,9 @@
 # NAME: JP
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# DESC: 日本 IP 地址段
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # IP-CIDR: 38106
 # TOTAL: 38106
 # SOURCES: geoip

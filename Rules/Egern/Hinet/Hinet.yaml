@@ -1,9 +1,10 @@
 # NAME: Hinet
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Hinet 相关域名规则
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/b5/65/57b5653c-12d6-e76a-0377-88cacd835988/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # DOMAIN-SUFFIX: 6
 # TOTAL: 6
 # SOURCES: dlc

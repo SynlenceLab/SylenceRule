@@ -1,9 +1,10 @@
 # NAME: Xbox
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Xbox 相关域名规则
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/19/2a/90/192a9094-542e-db6b-5fd3-944c4e83320c/AppIcon-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # DOMAIN: 5
 # DOMAIN-SUFFIX: 44
 # TOTAL: 49

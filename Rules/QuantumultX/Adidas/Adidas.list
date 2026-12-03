@@ -1,9 +1,10 @@
 # NAME: Adidas
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 阿迪达斯
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/b3/5c/cfb35cd4-f449-9855-fe27-4eb83416c1fc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # HOST-SUFFIX: 90
 # TOTAL: 90
 # SOURCES: dlc, fork

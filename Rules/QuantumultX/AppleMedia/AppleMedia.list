@@ -1,9 +1,10 @@
 # NAME: AppleMedia
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Apple媒体服务
 # ICON: https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/apple.svg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # HOST-SUFFIX: 52
 # TOTAL: 52
 # SOURCES: fork, lmfirefly

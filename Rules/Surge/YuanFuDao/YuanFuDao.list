@@ -1,9 +1,10 @@
 # NAME: YuanFuDao
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 猿辅导
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/77/2b/1a772b53-1450-686e-af2e-877e944a435d/TutoriPhoneAppIcon-1x_U007emarketing-0-5-0-85-220-0.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # DOMAIN-SUFFIX: 92
 # TOTAL: 92
 # SOURCES: dlc, fork, lmfirefly

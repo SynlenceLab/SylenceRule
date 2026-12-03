@@ -1,8 +1,9 @@
 # NAME: Unext
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# DESC: Unext 相关域名规则
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # HOST-SUFFIX: 4
 # TOTAL: 4
 # SOURCES: dlc

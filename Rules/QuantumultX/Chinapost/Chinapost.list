@@ -1,9 +1,10 @@
 # NAME: Chinapost
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 中国邮政
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/7d/4f/cc7d4fae-0e97-0440-e006-b423117ca9c6/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # HOST-SUFFIX: 20
 # TOTAL: 20
 # SOURCES: dlc

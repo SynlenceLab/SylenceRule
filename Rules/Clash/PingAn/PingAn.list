@@ -1,9 +1,10 @@
 # NAME: PingAn
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 平安
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/37/22/93/37229340-42e6-a2b7-b1e1-4eda33bf801f/AppIcon-0-0-1x_U007ephone-0-11-0-0-P3-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # DOMAIN-SUFFIX: 38
 # TOTAL: 38
 # SOURCES: dlc, fork, lmfirefly

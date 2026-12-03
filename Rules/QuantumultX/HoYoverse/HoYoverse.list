@@ -1,9 +1,10 @@
 # NAME: HoYoverse
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 米哈游HoYoverse
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/cd/b7/b3cdb7ac-7057-1361-987d-cdbe9f1fa6ac/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # HOST-SUFFIX: 12
 # TOTAL: 12
 # SOURCES: dlc, fork, lmfirefly

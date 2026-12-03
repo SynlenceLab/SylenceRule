@@ -1,9 +1,10 @@
 # NAME: ChinaTelecom
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 中国电信
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/e7/85/d8e785a9-0eaa-1ac2-012a-1ab8fb3da96b/AppIcon-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # DOMAIN-SUFFIX: 93
 # TOTAL: 93
 # SOURCES: dlc, fork, lmfirefly

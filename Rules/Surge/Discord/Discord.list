@@ -1,9 +1,10 @@
 # NAME: Discord
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Discord 相关域名规则
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/ca/56/46ca56db-00ed-204f-8da4-4090670b5446/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # DOMAIN-SUFFIX: 29
 # TOTAL: 29
 # SOURCES: acl4ssr, dlc, fork

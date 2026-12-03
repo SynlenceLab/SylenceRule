@@ -1,9 +1,10 @@
 # NAME: Sogou
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 搜狗
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/e1/24/56e12414-15fa-f23d-106e-bedb69e3ce39/AppIcon-1x_U007emarketing-0-7-0-sRGB-85-220-0.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # HOST-SUFFIX: 32
 # TOTAL: 32
 # SOURCES: dlc

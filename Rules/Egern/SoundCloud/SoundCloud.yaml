@@ -1,9 +1,10 @@
 # NAME: SoundCloud
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: SoundCloud 相关域名规则
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/6a/3d/896a3db9-77eb-d7c4-90b3-e5d906811af5/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # DOMAIN-SUFFIX: 4
 # USER-AGENT: 1
 # TOTAL: 5

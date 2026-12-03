@@ -1,8 +1,9 @@
 # NAME: ProxyGFWlist
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# DESC: ProxyGFWlist 相关域名规则
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # HOST-SUFFIX: 4390
 # TOTAL: 4390
 # SOURCES: acl4ssr

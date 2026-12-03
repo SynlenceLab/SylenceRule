@@ -1,8 +1,9 @@
 # NAME: LanSpecialApps
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# DESC: LanSpecialApps 相关IP规则
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # IP-CIDR: 1
 # TOTAL: 1
 # SOURCES: lmfirefly

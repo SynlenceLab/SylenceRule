@@ -1,9 +1,10 @@
 # NAME: Sina
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 新浪
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/42/e5/8542e52a-823d-dcd4-8ed0-683a8f37ce94/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # DOMAIN-SUFFIX: 112
 # TOTAL: 112
 # SOURCES: acl4ssr, dlc, fork, lmfirefly

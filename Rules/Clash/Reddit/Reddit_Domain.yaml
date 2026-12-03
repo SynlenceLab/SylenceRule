@@ -1,9 +1,10 @@
 # NAME: Reddit
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Reddit 相关域名规则
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/d6/48/90d64816-fefe-5c21-57d7-cfa373f8d64c/AppIcon-0-0-1x_U007ephone-0-1-85-220.jpeg/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # DOMAIN-SUFFIX: 15
 # TOTAL: 15
 # SOURCES: acl4ssr, dlc, fork

@@ -1,9 +1,10 @@
 # NAME: HP
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 惠普
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/1a/48/651a4848-cf24-9a5e-0bb7-4f506cbbb5da/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-12-03
 # HOST-SUFFIX: 158
 # TOTAL: 158
 # SOURCES: dlc, fork
