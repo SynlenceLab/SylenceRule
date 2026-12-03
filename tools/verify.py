@@ -62,7 +62,7 @@ SAMPLE_MAX = 3000           # per-service sample cap
 # Core refine sources that must never silently drop out; empty or
 # missing fails Check 1. Best-effort sources (lmfirefly, fmz200) emit
 # a prominent ::warning:: when empty (AI still stays complete via
-# CategoryAi!cn + per-vendor DLC services + source/AI.list).
+# the DLC AI categories + per-vendor DLC services + source/AI.list).
 REQUIRED_REFINE_SOURCES = frozenset({
     "acl4ssr",
     "loyalsoldier",
@@ -396,6 +396,14 @@ def check_coverage(new_dir, live):
     output_names = set(all_output_services(new_dir))
     lower_to_canonical = {n.lower(): n for n in output_names}
     composite_targets_lower = {k.lower() for k in gen.SERVICE_COMPOSITES}
+    # Drop targets (2026-12-03 dedup) behave like the old
+    # single-component composites: their own-source rules are replaced
+    # by the designated live components by design, so they are exempt
+    # from coverage the same way (e.g. LM-Firefly's AppleFirmware.list
+    # with appleid.com is dropped from the pure-OTA AppleFirmware).
+    composite_targets_lower |= {
+        s.lower() for s in gen.DROP_FORK_SNAPSHOT
+    }
     output_cache = {}
     surge_cache = {}
 
@@ -1081,6 +1089,46 @@ def check_ai_watchlists(new_dir, watch_ai_dir):
 # Entry
 # ---------------------------------------------------------------------------
 
+# Designed identical-content pairs that are NOT duplicates: ChinaMaxNoIP
+# is China with its IP/ASN rules stripped (15 IP rules in production);
+# it is a deliberate IP-strip variant, not an accidental duplicate.
+ALLOWED_IDENTICAL_PAIRS = frozenset({
+    frozenset({"China", "ChinaMaxNoIP"}),
+})
+
+
+def check_no_duplicate_services(new_dir):
+    """Check 6: no two services may have identical rule sets.
+    (2026-12-03 dedup: one file per rule set, different sources merge
+    into a single file.) Empty services are skipped."""
+    failures = []
+    report = []
+    groups = {}
+    for s in all_output_services(new_dir):
+        parsed = read_output_rules(new_dir, s)
+        if parsed is None or not parsed["rules"]:
+            continue
+        groups.setdefault(frozenset(parsed["rules"]), []).append(s)
+    dupes = sorted(
+        (names for names in groups.values() if len(names) > 1),
+        key=lambda names: names[0])
+    for names in dupes:
+        if frozenset(names) in ALLOWED_IDENTICAL_PAIRS:
+            report.append(
+                f"  allowed identical pair (designed variant): "
+                f"{', '.join(sorted(names))}")
+            continue
+        failures.append(
+            f"duplicate rule sets: {', '.join(sorted(names))}")
+        report.append(
+            f"  FAIL: identical rule sets: {', '.join(sorted(names))}")
+    if not dupes:
+        report.append("  no duplicate rule sets")
+    elif not failures:
+        report.append("  no unexpected duplicate rule sets")
+    return failures, report
+
+
 def main(argv=None):
     global COVERAGE_THRESHOLD, DROP_THRESHOLD
     parser = argparse.ArgumentParser(
@@ -1144,6 +1192,11 @@ def main(argv=None):
     print("== Check 5: AI watchlist cross-validation (advisory) ==")
     w_report = check_ai_watchlists(args.new_dir, args.watch_ai_dir)
     print("\n".join(w_report))
+
+    print("== Check 6: no duplicate rule sets ==")
+    failures, report = check_no_duplicate_services(args.new_dir)
+    print("\n".join(report))
+    all_failures += failures
 
     print()
     if all_failures:
