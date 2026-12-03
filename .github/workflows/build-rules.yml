@@ -200,6 +200,19 @@ jobs:
       - name: Run generator self-tests
         run: python3 synlencerule/tests/test_generator.py
 
+      - name: Extract the last accurate-dates ruleset (one-time recovery)
+        run: |
+          # The 2026-12-03 DESC rollout reset every service's UPDATED /
+          # UPSTREAM to the build date (the old comparison included the
+          # header). d97ac3bb is the last build whose dates reflect real
+          # rule changes; the generator restores them for services whose
+          # rules still match it. Remove this step and the --date-dir
+          # flag after the recovery rebuild lands.
+          git -C synlencerule fetch --unshallow origin main
+          mkdir -p /tmp/Rules-date-ref
+          git -C synlencerule archive d97ac3bb Rules | tar -x -C /tmp/Rules-date-ref
+          ls /tmp/Rules-date-ref/Rules/Shadowrocket | wc -l
+
       - name: Run generator
         run: |
           python3 synlencerule/tools/generator.py \
@@ -209,6 +222,7 @@ jobs:
             --source-dir synlencerule/source \
             --out-dir /tmp/Rules-new \
             --old-dir synlencerule/Rules \
+            --date-dir /tmp/Rules-date-ref/Rules \
             --base-date "$BASE_DATE" \
             $META_ARGS
 
