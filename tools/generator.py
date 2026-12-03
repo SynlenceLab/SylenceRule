@@ -385,7 +385,116 @@ SERVICE_DESCRIPTIONS = {
     "SocialMedia": "原 CategorySocialMedia!cn（DLC @cn 属性分类）",
     "Geolocation": "原 Geolocation!cn（DLC @cn 属性分类）",
     "Tld": "原 Tld!cn（DLC @cn 属性分类）",
+    # Flagship services without a Chinese name in meta.json (their
+    # content is not self-evident from the name alone).
+    "Proxy": "全部需代理的域名与 IP 规则",
+    "GFW": "GFW 封锁的域名",
+    "ChinaMax": "中国直连域名与 IP 规则全集（含 GeoIP）",
+    "ChinaMaxNoIP": "中国直连域名（不含 IP 规则）",
+    "ChinaNoMedia": "中国直连域名（不含流媒体）",
+    "ChinaMaxNoMedia": "中国直连域名与 IP 规则（不含流媒体）",
+    "CHT": "中华电信 HiNet 与 Litv 合集",
+    "USMedia": "美国流媒体合集（Hulu、CBS、Disney）",
 }
+
+# Words for auto-generated "# DESC:" lines (2026-12-03, full-DESC
+# rollout). Region words map a name suffix to a region; topic words
+# map a CamelCase name part to its Chinese meaning. Both maps are
+# keyed by lowercase word. Only words listed here are translated; any
+# other word falls back to the brand form, so a new upstream name
+# never produces a wrong translation.
+REGION_WORDS = {
+    "cn": "中国", "ru": "俄罗斯", "ir": "伊朗", "jp": "日本",
+    "hk": "香港", "uk": "英国", "mm": "缅甸", "tm": "土库曼斯坦",
+    "sg": "新加坡", "kr": "韩国", "tw": "台湾", "us": "美国",
+    "nl": "荷兰",
+    "china": "中国", "russia": "俄罗斯", "iran": "伊朗",
+    "japan": "日本", "korea": "韩国", "taiwan": "台湾",
+    "hongkong": "香港", "singapore": "新加坡",
+    "turkmenistan": "土库曼斯坦",
+}
+TOPIC_WORDS = {
+    "media": "媒体", "bank": "银行", "scholar": "学术",
+    "education": "教育", "ai": "AI", "entertainment": "娱乐",
+    "forums": "论坛", "gov": "政府", "ntp": "时间同步",
+    "social": "社交", "tech": "科技", "tld": "顶级域名",
+    "travel": "旅行", "automobile": "汽车", "betting": "博彩",
+    "blog": "博客", "bourse": "证券交易所", "cdn": "CDN",
+    "collaborate": "协作", "dev": "开发", "documents": "文档",
+    "ecommerce": "电商", "electronic": "电子", "enterprise": "企业",
+    "query": "查询", "platform": "平台", "food": "美食",
+    "game": "游戏", "games": "游戏", "accelerator": "加速器",
+    "geolocation": "地理位置", "hospital": "医院",
+    "insurance": "保险", "logistics": "物流", "medicine": "医药",
+    "mooc": "慕课", "netdisk": "网盘", "network": "网络",
+    "security": "安全", "news": "新闻", "number": "号码",
+    "verification": "验证", "outsource": "外包",
+    "payment": "支付", "retail": "零售", "securities": "证券",
+    "shopping": "购物",
+}
+COUNTRY_NAMES = {  # GEOIP_ALLOWED_CODES -> Chinese name
+    "CN": "中国", "HK": "香港", "TW": "台湾", "JP": "日本",
+    "SG": "新加坡", "KR": "韩国", "US": "美国",
+}
+_DOMAIN_RULE_TYPES = frozenset({
+    "DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-REGEX",
+    "DOMAIN-WILDCARD",
+})
+_IP_RULE_TYPES = frozenset({"IP-CIDR", "IP-CIDR6", "IP-ASN"})
+
+
+def _split_service_words(name):
+    """Split a CamelCase service name into words (acronyms kept whole)."""
+    return re.findall(r"[A-Z]+(?![a-z])|[A-Z][a-z0-9]*|[a-z0-9]+|[0-9]+",
+                      name)
+
+
+def service_desc(name, meta, rules):
+    """One-line "# DESC:" for a service, from stable sources only.
+    Priority: manual SERVICE_DESCRIPTIONS (merged/renamed/flagship),
+    then the Chinese name in meta.json, then a name-derived fallback
+    (region + topic words, or "{name} 相关…规则"). Rule CONTENT is
+    never used for the wording (it would churn the header on every
+    rebuild); only the rule TYPE mix decides whether the fallback says
+    域名 / IP / 规则, so an IP-only service is never called a domain
+    list. A Chinese name identical to the service name is skipped: it
+    adds nothing, and the fallback ("{name} 相关域名规则") says more.
+    """
+    if name in SERVICE_DESCRIPTIONS:
+        return SERVICE_DESCRIPTIONS[name]
+    cn = (meta or {}).get(name.lower(), {}).get("chinese_name")
+    if cn and cn.lower() != name.lower():
+        return cn
+    upper = name.upper()
+    if upper in GEOIP_ALLOWED_CODES:
+        return f"{COUNTRY_NAMES.get(upper, upper)} IP 地址段"
+    has_domain = any(r.rtype in _DOMAIN_RULE_TYPES for r in rules)
+    has_ip = any(r.rtype in _IP_RULE_TYPES for r in rules)
+    if has_domain and not has_ip:
+        kind = "域名"
+    elif has_ip and not has_domain:
+        kind = "IP"
+    elif has_domain and has_ip:
+        kind = "域名与 IP"
+    else:
+        kind = ""  # No domain/IP rules: "{name} 相关规则".
+    words = _split_service_words(name)
+    lower = [w.lower() for w in words]
+    # Region-suffixed topic name, domain-only: BankCn -> 中国银行类域名.
+    if (len(lower) > 1 and lower[-1] in REGION_WORDS
+            and all(w in TOPIC_WORDS for w in lower[:-1]) and not has_ip):
+        topic = "".join(TOPIC_WORDS[w] for w in lower[:-1])
+        tail = "" if topic.endswith("域名") else "类域名"
+        return f"{REGION_WORDS[lower[-1]]}{topic}{tail}"
+    # All-topic name, domain-only: Games -> 游戏类域名.
+    if (lower and all(w in TOPIC_WORDS for w in lower) and not has_ip):
+        topic = "".join(TOPIC_WORDS[w] for w in lower)
+        tail = "" if topic.endswith("域名") else "类域名"
+        return f"{topic}{tail}"
+    # Single region word: Russia -> 俄罗斯相关域名.
+    if len(lower) == 1 and lower[0] in REGION_WORDS:
+        return f"{REGION_WORDS[lower[0]]}相关{kind}规则"
+    return f"{name} 相关{kind}规则"
 
 # Anti-pollution guard for the AI service: blocks shared internet
 # infrastructure root suffixes, non-AI general endpoints, Apple system
@@ -2769,9 +2878,10 @@ def build(services, out_dir, platforms, date, stats, only=None,
         upstream_date = (base_date if svc["sources"] == {"fork"}
                          else date)
         icon_url = (meta or {}).get(name.lower(), {}).get("icon_url")
+        desc = service_desc(name, meta, rules)
         rendered = _render_service_files(
             name, rules, platforms, date, svc["sources"],
-            upstream_date, icon_url, SERVICE_DESCRIPTIONS.get(name))
+            upstream_date, icon_url, desc)
         if not rendered:
             continue
         built += 1
@@ -2785,8 +2895,7 @@ def build(services, out_dir, platforms, date, stats, only=None,
             if old_upd:
                 rendered = _render_service_files(
                     name, rules, platforms, old_upd, svc["sources"],
-                    old_ups or upstream_date, icon_url,
-                    SERVICE_DESCRIPTIONS.get(name))
+                    old_ups or upstream_date, icon_url, desc)
             unchanged_services += 1
         else:
             any_service_changed = True
