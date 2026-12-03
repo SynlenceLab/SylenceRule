@@ -222,57 +222,83 @@ EXCLUDED_SERVICES = frozenset({
     # unreachable, HTTP 500, and the service has a single rule
     # DOMAIN-SUFFIX,0x0.st from DLC only).
     "0x0",
+    # Dropped duplicate names (2026-12-03, user decision: one file per
+    # rule set, keep the fork name). These fork names merge into their
+    # kept service (BardAI -> Gemini, ChunYou -> 4399, Cryptocurrency
+    # -> Crypto, HBOUSA -> HBO, HuluUSA -> Hulu, ParamountPlus -> CBS,
+    # HKOpenTV -> CableTV); their fork snapshots were already dropped
+    # by the old single-component composites, so excluding them loses
+    # no rules. Their live stems still resolve via SERVICE_ALIASES so
+    # the regression check recognises the merge.
+    "BardAI",
+    "ChunYou",
+    "Cryptocurrency",
+    "HBOUSA",
+    "HuluUSA",
+    "ParamountPlus",
+    "HKOpenTV",
 })
 EXCLUDED_SERVICES_LOWER = frozenset(s.lower() for s in EXCLUDED_SERVICES)
 
-# Composite services (2026-12-01, user decision: rebuild the >=90%
-# fork-only services from live sources, accepting the bloat where a
-# component is a much larger parent service). A composite target's
-# fork snapshot is skipped; its rules are the union of the listed
-# component services' rules (each component is itself a live service
-# built from the same inputs). Component names are the generator's
-# normalized service names. "CN" is the geoip service (IP rules
-# only) and supplies the IP part for ChinaMax / ChinaMaxNoMedia.
+# Composite services: genuine multi-service combinations whose rules
+# are the union of the listed component services (each component is
+# itself a live service built from the same inputs). Component names
+# are the generator's normalized service names. "CN" is the geoip
+# service (IP rules only) and supplies the IP part for ChinaMax /
+# ChinaMaxNoMedia.
+# Single-component composites were removed 2026-12-03 (user decision:
+# one file per rule set, keep the fork name). Their job is now done by
+# SERVICE_ALIASES (live stems route to the kept name) plus
+# DROP_FORK_SNAPSHOT below (the kept name's own fork snapshot and any
+# file named after it are skipped, so its rules come only from the
+# designated live components, exactly as the old composite did).
 SERVICE_COMPOSITES = {
-    # Pure OTA firmware domains from dlc:apple-update so REJECTing
-    # AppleFirmware blocks iOS/macOS updates without breaking Apple ID or
-    # App Store. AppleHardware uses its own LM-Firefly + fork rules.
-    "AppleFirmware": ["AppleUpdate"],
-    "BardAI": ["GoogleGemini"],
-    "BiliBiliIntl": ["Bilibilihmt"],
-    "Bootcss": ["Bootcdn"],
-    "CEB": ["Everbright"],
     "CHT": ["Hinet", "Litv"],
     "ChinaMax": ["China", "CN"],
+    # ChinaMaxNoIP: China without IP/ASN rules (the IP-strip variant,
+    # not a duplicate: it differs from China by its 15 IP rules).
     "ChinaMaxNoIP": ["China"],
-    "ChunYou": ["4399"],
-    "Claude": ["Anthropic"],
-    "Claudeai": ["Anthropic"],
-    "Cryptocurrency": ["Crypto"],
-    "DiLianWangLuo": ["Dwion"],
-    "Game": ["CategoryGames"],
-    "GaoDe": ["Amap"],
-    "Gemini": ["GoogleGemini"],
-    "HBOAsia": ["HboGoHkg"],
-    "HBOUSA": ["Hbo"],
-    "HKOpenTV": ["Cabletv"],
-    "HuluUSA": ["Hulu"],
-    "JiGuangTuiSong": ["Jiguang"],
-    "JingDong": ["Jd"],
-    "Lan": ["Private"],
-    "MOMOShop": ["Momo"],
-    "ParamountPlus": ["Cbs"],
-    "ShiJiChaoXing": ["Chaoxing"],
-    "UBI": ["Ubisoft"],
     "USMedia": ["Hulu", "Cbs", "Disney"],
-    "VOA": ["Voanews"],
-    "VipShop": ["Vip"],
-    "WenJuanXing": ["Wjx"],
-    "XieCheng": ["Ctrip"],
-    "XingKongWuXian": ["Xingkongwuxianmedia"],
-    "YiChe": ["Bitauto"],
-    "ZhongGuoShiHua": ["Sinopec"],
 }
+
+# Services whose own fork snapshot (and any input file named after
+# them) is skipped, so their rules come only from their designated
+# live components via SERVICE_ALIASES. This preserves the old
+# single-component composite behaviour exactly: the fork snapshot was
+# already dropped for these targets (e.g. AppleFirmware's 174 fork
+# rules and Game's 207 fork-only rules must not come back), and a
+# refinement file named after the target (e.g. LM-Firefly's
+# AppleFirmware.list with appleid.com) was dropped the same way.
+# A file whose raw name is an ALIAS of the target (e.g. "apple-update"
+# for AppleFirmware, "anthropic" for Claude, "ubisoft" for UBI) still
+# flows in: only the target's own name is skipped.
+DROP_FORK_SNAPSHOT = frozenset({
+    "AppleFirmware",
+    "BiliBiliIntl",
+    "Bootcss",
+    "CEB",
+    "Claude",
+    "DiLianWangLuo",
+    "Game",
+    "GaoDe",
+    "Gemini",
+    "HBOAsia",
+    "JiGuangTuiSong",
+    "JingDong",
+    "Lan",
+    "MOMOShop",
+    "ShiJiChaoXing",
+    "UBI",
+    "VOA",
+    "VipShop",
+    "WenJuanXing",
+    "XieCheng",
+    "XingKongWuXian",
+    "YiChe",
+    "ZhongGuoShiHua",
+})
+DROP_FORK_SNAPSHOT_LOWER = frozenset(
+    s.lower() for s in DROP_FORK_SNAPSHOT)
 
 # Additive service augmentation: unlike SERVICE_COMPOSITES (which replaces
 # a fork snapshot), SERVICE_AUGMENTS preserves the target service's own
@@ -280,10 +306,12 @@ SERVICE_COMPOSITES = {
 # for iQIYIIntl) and unions the listed live component services into it.
 SERVICE_AUGMENTS = {
     "AI": [
-        "CategoryAi!cn",
+        # CategoryAi!cn / CategoryAiChat!cn no longer listed: their DLC
+        # rules flow into AI directly via SERVICE_ALIASES (2026-12-03
+        # dedup), so the augment would find a missing component.
         "OpenAI",
         "Anthropic",
-        "GoogleGemini",
+        "Gemini",
         "Xai",
         "Perplexity",
         "Cursor",
@@ -297,6 +325,66 @@ SERVICE_AUGMENTS = {
     ],
     "Copilot": ["GitHubCopilot"],
     "iQIYIIntl": ["Iqiyihmt"],
+}
+
+# Short "# DESC:" lines for services whose name changed in the
+# 2026-12-03 deduplication / rename, so subscribers can see what was
+# merged or renamed. Only merged and renamed services are listed;
+# unchanged services carry no DESC line (adding one for all ~1,800
+# services would produce a ~14k-file diff).
+SERVICE_DESCRIPTIONS = {
+    # Identical duplicates merged into the fork name.
+    "Gemini": "合并自 GoogleGemini、GoogleDeepmind、BardAI（内容相同，仅保留 Gemini）",
+    "Game": "合并自 CategoryGames（内容相同，仅保留 Game）",
+    "JingDong": "合并自 Jd（内容相同，仅保留 JingDong）",
+    "Mailru": "合并自 MailruGroup（内容相同，仅保留 Mailru）",
+    "GovCN": "合并自 GovernmentCn（内容相同，仅保留 GovCN）",
+    "Archive": "合并自 CategoryWebArchive（内容相同，仅保留 Archive）",
+    "Lan": "合并自 Private（内容相同，仅保留 Lan）",
+    "VOA": "合并自 Voanews（内容相同，仅保留 VOA）",
+    "XieCheng": "合并自 Ctrip（内容相同，仅保留 XieCheng）",
+    "ShiJiChaoXing": "合并自 Chaoxing（内容相同，仅保留 ShiJiChaoXing）",
+    "UBI": "合并自 Ubisoft（内容相同，仅保留 UBI）",
+    "Claude": "合并自 Anthropic、Claudeai（内容相同，仅保留 Claude）",
+    "AppleFirmware": "合并自 AppleUpdate（内容相同，仅保留 AppleFirmware）",
+    "BiliBiliIntl": "合并自 Bilibilihmt（内容相同，仅保留 BiliBiliIntl）",
+    "HBOAsia": "合并自 HboGoHkg（内容相同，仅保留 HBOAsia）",
+    "XingKongWuXian": "合并自 Xingkongwuxianmedia（内容相同，仅保留 XingKongWuXian）",
+    "JiGuangTuiSong": "合并自 Jiguang（内容相同，仅保留 JiGuangTuiSong）",
+    "CEB": "合并自 Everbright（内容相同，仅保留 CEB）",
+    "DiLianWangLuo": "合并自 Dwion（内容相同，仅保留 DiLianWangLuo）",
+    "GaoDe": "合并自 Amap（内容相同，仅保留 GaoDe）",
+    "YiChe": "合并自 Bitauto（内容相同，仅保留 YiChe）",
+    "ZhongGuoShiHua": "合并自 Sinopec（内容相同，仅保留 ZhongGuoShiHua）",
+    "Bootcss": "合并自 Bootcdn（内容相同，仅保留 Bootcss）",
+    "MOMOShop": "合并自 Momo（内容相同，仅保留 MOMOShop）",
+    "VipShop": "合并自 Vip（内容相同，仅保留 VipShop）",
+    "WenJuanXing": "合并自 Wjx（内容相同，仅保留 WenJuanXing）",
+    "HBO": "合并自 HBOUSA（内容相同，仅保留 HBO）",
+    "Hulu": "合并自 HuluUSA（内容相同，仅保留 Hulu）",
+    "CBS": "合并自 ParamountPlus（内容相同，仅保留 CBS）",
+    "CableTV": "合并自 HKOpenTV（内容相同，仅保留 CableTV）",
+    "4399": "4399小游戏；合并自 ChunYou（内容相同，仅保留 4399）",
+    "Voip": "合并自 CategoryVoip、Talkatone（内容相同，仅保留 Voip）",
+    # Colliding Category pairs merged into one file (different content,
+    # union of both sources).
+    "AI": "合并自 CategoryAi!cn、CategoryAiChat!cn（DLC 的 AI 分类）",
+    "CAS": "合并自 CategoryCas（证书服务）与 CAS（中国科学院域名）",
+    "Crypto": "合并自 Cryptocurrency 与 CategoryCryptocurrency（加密货币分类）",
+    "Emby": "合并自 CategoryEmby（公开 Emby 服务器）与 Emby（个人 Emby 实例）",
+    "Porn": "合并自 CategoryPorn（完整域名清单）与 Porn（关键词规则）",
+    "Speedtest": "合并自 CategorySpeedtest（各地测速节点）与 Speedtest（主流测速）",
+    "STUN": "合并自 CategoryStun 与 STUN（两份 STUN 服务器清单）",
+    "CDN": "合并自 CategoryCdn!cn（CDN 厂商域名）与 CDN（代理镜像域名）",
+    "Scholar": "合并自 CategoryScholar!cn（学术域名全集）与 Scholar（精修学术清单）",
+    # Renamed "!cn" services (old name kept here for reference).
+    "Games": "原 CategoryGames!cn（DLC @cn 属性分类：游戏）",
+    "BytedanceAi": "原 BytedanceAi!cn（DLC @cn 属性分类）",
+    "Browser": "原 CategoryBrowser!cn（DLC @cn 属性分类）",
+    "Netdisk": "原 CategoryNetdisk!cn（DLC @cn 属性分类）",
+    "SocialMedia": "原 CategorySocialMedia!cn（DLC @cn 属性分类）",
+    "Geolocation": "原 Geolocation!cn（DLC @cn 属性分类）",
+    "Tld": "原 Tld!cn（DLC @cn 属性分类）",
 }
 
 # Anti-pollution guard for the AI service: blocks shared internet
@@ -695,7 +783,7 @@ SERVICE_ALIASES = {
     "cn": "China",
     "gfw": "GFW",
     "proxy": "Proxy",
-    "private": "Private",
+    "private": "Lan",
     "advertising": "Advertising",
     "ai": "AI",
     "ios": "iOS",
@@ -721,6 +809,63 @@ SERVICE_ALIASES = {
     "disneyplus": "Disney",
     "x": "Twitter",
     "proxygfwlist": "ProxyGFWlist",
+    # Deduplication aliases (2026-12-03, user decision: one file per
+    # rule set, keep the fork name on conflict; colliding Category pairs
+    # merge into a single file). Keys are lowercased names; both the
+    # hyphenated DLC stem and the joined service spelling are listed
+    # where they differ, so the alias holds no matter which form the
+    # input arrives in. Consulted by normalize_service (DLC/refine
+    # stems and service names) and by load_base (fork directory names).
+    # Excluded names (BardAI, ChunYou, Cryptocurrency, HBOUSA, HuluUSA,
+    # ParamountPlus, HKOpenTV) are listed here too so the regression
+    # check recognises them as merged, not lost; load_base still skips
+    # their fork snapshots via the EXCLUDED check first.
+    "google-gemini": "Gemini",
+    "googlegemini": "Gemini",
+    "google-deepmind": "Gemini",
+    "googledeepmind": "Gemini",
+    "mailru-group": "Mailru",
+    "mailrugroup": "Mailru",
+    "category-games": "Game",
+    "categorygames": "Game",
+    "category-ai-chat-!cn": "AI",
+    "categoryaichat!cn": "AI",
+    "category-web-archive": "Archive",
+    "categorywebarchive": "Archive",
+    "talkatone": "Voip",
+    "governmentcn": "GovCN",
+    "government-cn": "GovCN",
+    "apple-update": "AppleFirmware",
+    "appleupdate": "AppleFirmware",
+    "bilibilihmt": "BiliBiliIntl",
+    "bilibili-hmt": "BiliBiliIntl",
+    "hbogohkg": "HBOAsia",
+    "hbo-go-hkg": "HBOAsia",
+    "xingkongwuxianmedia": "XingKongWuXian",
+    "jiguang": "JiGuangTuiSong",
+    "everbright": "CEB",
+    "dwion": "DiLianWangLuo",
+    "amap": "GaoDe",
+    "bitauto": "YiChe",
+    "sinopec": "ZhongGuoShiHua",
+    "bootcdn": "Bootcss",
+    "momo": "MOMOShop",
+    "vip": "VipShop",
+    "wjx": "WenJuanXing",
+    "voanews": "VOA",
+    "ctrip": "XieCheng",
+    "chaoxing": "ShiJiChaoXing",
+    "claudeai": "Claude",
+    "claude-ai": "Claude",
+    "anthropic": "Claude",
+    "ubisoft": "UBI",
+    "jd": "JingDong",
+    "cryptocurrency": "Crypto",
+    "hbousa": "HBO",
+    "huluusa": "Hulu",
+    "hkopentv": "CableTV",
+    "paramountplus": "CBS",
+    "chunyou": "4399",
 }
 
 # Two-letter country suffixes used to detect sub-services
@@ -892,6 +1037,23 @@ def normalize_service(name):
     # survives as a separate AppleTvplus service.
     if out and out.lower() in SERVICE_ALIASES:
         return SERVICE_ALIASES[out.lower()]
+    # Short names (2026-12-03, user decision): drop the DLC "Category"
+    # prefix (CategoryGames -> Games) and the "!cn" attribute suffix
+    # (CategoryGames!cn -> Games, Tld!cn -> Tld). Colliding pairs merge
+    # into one file instead of keeping the prefix (CategoryCas merges
+    # into CAS, CategoryStun into STUN, CategoryAi!cn into AI, ...).
+    # Excluded names keep their full form so the exclusion still
+    # applies: without this guard "category-ads" would strip to "Ads"
+    # and the ad rules (removed 2026-12-01) would come back.
+    if out and out.lower() not in EXCLUDED_SERVICES_LOWER:
+        if out.startswith("Category") and len(out) > len("Category"):
+            out = out[len("Category"):]
+        if out.endswith("!cn"):
+            out = out[: -len("!cn")]
+        # Re-check aliases after stripping: e.g. CategoryCryptocurrency
+        # strips to Cryptocurrency, which aliases to Crypto.
+        if out and out.lower() in SERVICE_ALIASES:
+            return SERVICE_ALIASES[out.lower()]
     return out or None
 
 
@@ -1638,20 +1800,23 @@ def _header_counts(rules, platform):
 
 
 def _header(service, rules, sources, date, platform, upstream_date=None,
-            icon_url=None):
+            icon_url=None, desc=None):
     """blackmatrix7-style header comment block.
     UPDATED is the generation date; UPSTREAM is the date the upstream
     data for this service is current as of (the frozen fork snapshot
     date for base-only services, the generation date when a live
     source contributed). ICON is the service icon URL (from MagicRule
     metadata) when one is known, so a proxy client can display the
-    service icon for the rule file."""
+    service icon for the rule file. DESC is a short note for merged or
+    renamed services (see SERVICE_DESCRIPTIONS)."""
     counts = _header_counts(rules, platform)
     lines = [
         f"# NAME: {service}",
         f"# AUTHOR: {AUTHOR}",
         f"# REPO: {REPO}",
     ]
+    if desc:
+        lines.append(f"# DESC: {desc}")
     if icon_url:
         lines.append(f"# ICON: {icon_url}")
     lines.append(f"# UPDATED: {date}")
@@ -1681,7 +1846,7 @@ def _list_line(rule, platform, resolve):
 
 
 def emit_list(rules, service, platform, resolve, date, sources,
-              upstream_date=None, icon_url=None):
+              upstream_date=None, icon_url=None, desc=None):
     """Emit a .list file for Shadowrocket, Surge, Loon or Clash.
     `resolve=False` is the default (IP lines carry ,no-resolve)."""
     supported = PLATFORM_TYPES[platform]
@@ -1691,7 +1856,7 @@ def emit_list(rules, service, platform, resolve, date, sources,
         usable = {r for r in rules if r.rtype in supported}
     order = PLATFORM_ORDER[platform]
     lines = _header(service, usable, sources, date, platform, upstream_date,
-                    icon_url)
+                    icon_url, desc)
     asns = sorted(
         (r for r in usable if r.rtype == "IP-ASN"),
         key=lambda r: int(r.value))
@@ -1708,14 +1873,14 @@ def emit_list(rules, service, platform, resolve, date, sources,
 
 
 def emit_qx(rules, service, date, sources, upstream_date=None,
-            icon_url=None):
+            icon_url=None, desc=None):
     """Emit a QuantumultX .list file: HOST/HOST-SUFFIX/... lines with the
     service name appended as the policy. No no-resolve, no PROCESS-NAME."""
     supported = PLATFORM_TYPES["QuantumultX"]
     usable = {r for r in rules if r.rtype in supported}
     order = PLATFORM_ORDER["QuantumultX"]
     lines = _header(service, usable, sources, date, "QuantumultX",
-                    upstream_date, icon_url)
+                    upstream_date, icon_url, desc)
     for rule in sort_rules(usable, order):
         qtype = QX_TYPE_NAMES[rule.rtype]
         lines.append(f"{qtype},{rule.value},{service}")
@@ -1732,7 +1897,7 @@ def _format_yaml_payload_line(text):
 
 
 def emit_clash_yaml(rules, service, resolve, date, sources, behaviour,
-                    upstream_date=None, icon_url=None):
+                    upstream_date=None, icon_url=None, desc=None):
     """Emit a Clash yaml payload.
     behaviour 'classical': all rules as `  - TYPE,value` lines.
     behaviour 'domain': only DOMAIN / DOMAIN-SUFFIX as domain-set items."""
@@ -1740,7 +1905,7 @@ def emit_clash_yaml(rules, service, resolve, date, sources, behaviour,
         usable = {r for r in rules
                   if r.rtype in ("DOMAIN", "DOMAIN-SUFFIX")}
         lines = _header(service, usable, sources, date, "Clash",
-                        upstream_date, icon_url)
+                        upstream_date, icon_url, desc)
         if not usable:
             lines.append("payload: []")
             return lines
@@ -1754,7 +1919,7 @@ def emit_clash_yaml(rules, service, resolve, date, sources, behaviour,
     usable = _normalize_clash_rules(rules, PLATFORM_TYPES["Clash"])
     order = PLATFORM_ORDER["Clash"]
     lines = _header(service, usable, sources, date, "Clash", upstream_date,
-                    icon_url)
+                    icon_url, desc)
     if not usable:
         lines.append("payload: []")
         return lines
@@ -1780,14 +1945,14 @@ def emit_clash_domain_txt(rules, service):
 
 
 def emit_stash(rules, service, resolve, date, sources,
-               upstream_date=None, icon_url=None):
+               upstream_date=None, icon_url=None, desc=None):
     """Emit a Stash yaml payload. Identical to Clash classical, except
     USER-AGENT rules are kept (MultiClientProxyCore emits Clash without
     USER-AGENT and Stash with it)."""
     usable = _normalize_clash_rules(rules, PLATFORM_TYPES["Stash"])
     order = PLATFORM_ORDER["Stash"]
     lines = _header(service, usable, sources, date, "Stash", upstream_date,
-                    icon_url)
+                    icon_url, desc)
     if not usable:
         lines.append("payload: []")
         return lines
@@ -1887,7 +2052,7 @@ def _egern_quote(value, set_name):
 
 
 def emit_egern(rules, service, date, sources,
-               upstream_date=None, icon_url=None):
+               upstream_date=None, icon_url=None, desc=None):
     """Emit an Egern rule-set YAML. Mirrors MultiClientProxyCore's
     emitter; PROCESS-NAME is dropped (not supported by Egern rule
     sets). `no_resolve: true` is written when the service has IP or
@@ -1895,7 +2060,7 @@ def emit_egern(rules, service, date, sources,
     supported = PLATFORM_TYPES["Egern"]
     usable = {r for r in rules if r.rtype in supported}
     lines = _header(service, usable, sources, date, "Egern", upstream_date,
-                    icon_url)
+                    icon_url, desc)
     if any(r.rtype in ("IP-CIDR", "IP-CIDR6", "IP-ASN") for r in usable):
         lines.append("no_resolve: true")
     for rtype, set_name in EGERN_SETS:
@@ -1963,6 +2128,20 @@ def load_base(services, base_dir, stats):
             sdir = os.path.join(pdir, service)
             if not os.path.isdir(sdir):
                 continue
+            # Deduplication (2026-12-03): excluded names are dropped
+            # entirely; a drop-target's own fork snapshot is skipped
+            # (its rules come only from its designated live components);
+            # any other name resolves through SERVICE_ALIASES so a
+            # dropped name's fork snapshot merges into its kept service
+            # (Ubisoft -> UBI, Anthropic -> Claude, ChunYou is excluded
+            # first so it never merges). The DROP check reads the raw
+            # directory name, not the aliased one, so "Ubisoft" still
+            # flows into UBI while "UBI" itself is skipped.
+            if service.lower() in EXCLUDED_SERVICES_LOWER:
+                continue
+            if service.lower() in DROP_FORK_SNAPSHOT_LOWER:
+                continue
+            service = SERVICE_ALIASES.get(service.lower(), service)
             typed = []
             domain_files = []
             for fname in sorted(os.listdir(sdir)):
@@ -2048,6 +2227,13 @@ def load_skeleton(services, skeleton_dir, stats):
             if not fname.endswith(".list"):
                 continue
             stem = fname[:-len(".list")]
+            # Deduplication (2026-12-03): a stem named after a
+            # drop-target service is skipped (its rules come only
+            # from its designated live components); a stem that is an
+            # ALIAS of the target (e.g. "apple-update" for
+            # AppleFirmware) still flows in via normalize_service.
+            if stem.strip().lower() in DROP_FORK_SNAPSHOT_LOWER:
+                continue
             service = normalize_service(stem)
             fpath = os.path.join(gdir, fname)
             try:
@@ -2101,6 +2287,14 @@ def load_refine(services, refine_dir, stats):
                   else os.path.basename(refine_dir.rstrip(os.sep)))
         for fname in sorted(files):
             fpath = os.path.join(root, fname)
+            # Deduplication (2026-12-03): a file named after a
+            # drop-target service is skipped (e.g. LM-Firefly's
+            # AppleFirmware.list must not bring appleid.com back into
+            # the pure-OTA AppleFirmware); a file named after an alias
+            # of the target still flows in via service_from_filename.
+            stem = os.path.splitext(fname)[0].strip().lower()
+            if stem in DROP_FORK_SNAPSHOT_LOWER:
+                continue
             service = service_from_filename(fname)
             if not service or service.lower() in EXCLUDED_SERVICES_LOWER:
                 continue
@@ -2124,6 +2318,10 @@ def load_source(services, source_dir, stats):
         if not os.path.isfile(fpath):
             continue
         stem = os.path.splitext(fname)[0]
+        # Deduplication (2026-12-03): same drop-target rule as the
+        # other loaders (a file named after a drop target is skipped).
+        if stem.strip().lower() in DROP_FORK_SNAPSHOT_LOWER:
+            continue
         service = normalize_service(stem)
         if not service:
             continue
@@ -2408,7 +2606,7 @@ def _read_old_service_dates(old_dir, name, platforms):
 
 
 def _render_service_files(name, rules, platforms, date, sources,
-                          upstream_date, icon_url):
+                          upstream_date, icon_url, desc=None):
     """Render non-empty platform files for one service into {rel_path: lines}.
     A platform or sub-variant (`_Resolve`, `_No_Resolve`, `_Domain`) whose
     usable rule subset is empty is omitted so zero-rule shell files are
@@ -2423,18 +2621,18 @@ def _render_service_files(name, rules, platforms, date, sources,
                 continue
             rendered[os.path.join(pdir, f"{name}.list")] = emit_list(
                 rules, name, platform, False, date, sources,
-                upstream_date, icon_url)
+                upstream_date, icon_url, desc)
             if any(r.rtype in ("IP-CIDR", "IP-CIDR6", "IP-ASN")
                    for r in usable):
                 rendered[os.path.join(pdir, f"{name}_Resolve.list")] = emit_list(
                     rules, name, platform, True, date, sources,
-                    upstream_date, icon_url)
+                    upstream_date, icon_url, desc)
         elif platform == "QuantumultX":
             usable = {r for r in rules if r.rtype in supported}
             if not usable:
                 continue
             rendered[os.path.join(pdir, f"{name}.list")] = emit_qx(
-                rules, name, date, sources, upstream_date, icon_url)
+                rules, name, date, sources, upstream_date, icon_url, desc)
         elif platform == "Clash":
             usable_classical = _normalize_clash_rules(rules, supported)
             usable_domain = {r for r in rules
@@ -2442,19 +2640,19 @@ def _render_service_files(name, rules, platforms, date, sources,
             if usable_classical:
                 rendered[os.path.join(pdir, f"{name}.list")] = emit_list(
                     rules, name, "Clash", False, date, sources,
-                    upstream_date, icon_url)
+                    upstream_date, icon_url, desc)
                 rendered[os.path.join(pdir, f"{name}.yaml")] = emit_clash_yaml(
                     rules, name, True, date, sources, "classical",
-                    upstream_date, icon_url)
+                    upstream_date, icon_url, desc)
                 if any(r.rtype in ("IP-CIDR", "IP-CIDR6", "IP-ASN")
                        for r in usable_classical):
                     rendered[os.path.join(pdir, f"{name}_No_Resolve.yaml")] = (
                         emit_clash_yaml(rules, name, False, date, sources,
-                                        "classical", upstream_date, icon_url))
+                                        "classical", upstream_date, icon_url, desc))
             if usable_domain:
                 rendered[os.path.join(pdir, f"{name}_Domain.yaml")] = (
                     emit_clash_yaml(rules, name, True, date, sources,
-                                    "domain", upstream_date, icon_url))
+                                    "domain", upstream_date, icon_url, desc))
                 rendered[os.path.join(pdir, f"{name}_Domain.txt")] = (
                     emit_clash_domain_txt(rules, name))
         elif platform == "Stash":
@@ -2462,7 +2660,7 @@ def _render_service_files(name, rules, platforms, date, sources,
             if not usable:
                 continue
             rendered[os.path.join(pdir, f"{name}.yaml")] = emit_stash(
-                rules, name, True, date, sources, upstream_date, icon_url)
+                rules, name, True, date, sources, upstream_date, icon_url, desc)
         elif platform == "SingBox":
             usable = {r for r in rules if r.rtype in supported}
             if not usable:
@@ -2474,7 +2672,7 @@ def _render_service_files(name, rules, platforms, date, sources,
             if not usable:
                 continue
             rendered[os.path.join(pdir, f"{name}.yaml")] = emit_egern(
-                rules, name, date, sources, upstream_date, icon_url)
+                rules, name, date, sources, upstream_date, icon_url, desc)
     return rendered
 
 
@@ -2567,7 +2765,7 @@ def build(services, out_dir, platforms, date, stats, only=None,
         icon_url = (meta or {}).get(name.lower(), {}).get("icon_url")
         rendered = _render_service_files(
             name, rules, platforms, date, svc["sources"],
-            upstream_date, icon_url)
+            upstream_date, icon_url, SERVICE_DESCRIPTIONS.get(name))
         if not rendered:
             continue
         built += 1
@@ -2581,7 +2779,8 @@ def build(services, out_dir, platforms, date, stats, only=None,
             if old_upd:
                 rendered = _render_service_files(
                     name, rules, platforms, old_upd, svc["sources"],
-                    old_ups or upstream_date, icon_url)
+                    old_ups or upstream_date, icon_url,
+                    SERVICE_DESCRIPTIONS.get(name))
             unchanged_services += 1
         else:
             any_service_changed = True
