@@ -602,6 +602,132 @@ def test_end_to_end_pipeline_and_verifier():
         shutil.rmtree(tmp, ignore_errors=True)
 
 
+def test_dedup_aliases_and_short_names():
+    # Dedup aliases (2026-12-03): dropped names resolve to the kept
+    # fork name, in both hyphenated-stem and joined spellings.
+    assert gen.normalize_service("google-gemini") == "Gemini"
+    assert gen.normalize_service("googlegemini") == "Gemini"
+    assert gen.normalize_service("google-deepmind") == "Gemini"
+    assert gen.normalize_service("googledeepmind") == "Gemini"
+    assert gen.normalize_service("GoogleGemini") == "Gemini"
+    assert gen.normalize_service("GoogleDeepmind") == "Gemini"
+    assert gen.normalize_service("mailru-group") == "Mailru"
+    assert gen.normalize_service("category-ai-chat-!cn") == "AI"
+    assert gen.normalize_service("category-web-archive") == "Archive"
+    assert gen.normalize_service("talkatone") == "Voip"
+    assert gen.normalize_service("governmentcn") == "GovCN"
+    assert gen.normalize_service("government-cn") == "GovCN"
+    assert gen.normalize_service("apple-update") == "AppleFirmware"
+    assert gen.normalize_service("anthropic") == "Claude"
+    assert gen.normalize_service("claudeai") == "Claude"
+    assert gen.normalize_service("ubisoft") == "UBI"
+    assert gen.normalize_service("jd") == "JingDong"
+    assert gen.normalize_service("cryptocurrency") == "Crypto"
+    assert gen.normalize_service("hbousa") == "HBO"
+    assert gen.normalize_service("huluusa") == "Hulu"
+    assert gen.normalize_service("hkopentv") == "CableTV"
+    assert gen.normalize_service("paramountplus") == "CBS"
+    assert gen.normalize_service("chunyou") == "4399"
+    assert gen.normalize_service("private") == "Lan"
+    # Category prefix strip (no alias needed: the stripped name is the
+    # kept service, merged case-insensitively by _add_rules).
+    assert gen.normalize_service("category-games-!cn") == "Games"
+    assert gen.normalize_service("category-cas") == "Cas"
+    assert gen.normalize_service("category-stun") == "Stun"
+    assert gen.normalize_service("category-emby") == "Emby"
+    assert gen.normalize_service("category-porn") == "Porn"
+    assert gen.normalize_service("category-speedtest") == "Speedtest"
+    assert gen.normalize_service("category-bank-cn") == "BankCn"
+    assert gen.normalize_service("category-voip") == "Voip"
+    assert gen.normalize_service("category-cdn-!cn") == "Cdn"
+    assert gen.normalize_service("category-scholar-!cn") == "Scholar"
+    # "!cn" suffix strip.
+    assert gen.normalize_service("bytedance-ai-!cn") == "BytedanceAi"
+    assert gen.normalize_service("category-ai-!cn") == "AI"
+    assert gen.normalize_service("geolocation-!cn") == "Geolocation"
+    assert gen.normalize_service("tld-!cn") == "Tld"
+    assert gen.normalize_service("category-netdisk-!cn") == "Netdisk"
+    # Excluded names keep their full form (no strip): the ad removal
+    # must not come back as "Ads".
+    assert gen.normalize_service("category-ads") == "CategoryAds"
+    assert gen.normalize_service("category-telemetry") == "CategoryTelemetry"
+    assert gen.normalize_service("category-httpdns-cn") == "CategoryHttpdnsCn"
+
+
+def test_load_base_dedup():
+    # A kept target's own fork snapshot is skipped, its component's
+    # fork snapshot merges in, and an excluded name is dropped.
+    tmp = tempfile.mkdtemp(prefix="synlence_test_base_")
+    try:
+        base_dir = os.path.join(tmp, "base")
+        _write_lines(os.path.join(base_dir, "Shadowrocket/UBI/UBI.list"), [
+            "DOMAIN-SUFFIX,ubi.com",
+        ])
+        _write_lines(os.path.join(base_dir, "Shadowrocket/Ubisoft/Ubisoft.list"), [
+            "DOMAIN-SUFFIX,ubisoft.com",
+        ])
+        _write_lines(os.path.join(base_dir, "Shadowrocket/ChunYou/ChunYou.list"), [
+            "DOMAIN-SUFFIX,4399.com",
+        ])
+        _write_lines(os.path.join(base_dir, "Shadowrocket/4399/4399.list"), [
+            "DOMAIN-SUFFIX,4399.com",
+        ])
+        services = {}
+        stats = collections.Counter()
+        gen.load_base(services, base_dir, stats)
+        assert "UBI" in services
+        vals = {r.value for r in services["UBI"]["rules"]}
+        assert "ubisoft.com" in vals
+        assert "ubi.com" not in vals
+        assert "ChunYou" not in services
+        assert "4399" in services
+        assert "4399.com" in {r.value for r in services["4399"]["rules"]}
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def test_desc_header():
+    rules = {gen.Rule("DOMAIN-SUFFIX", "example.com")}
+    lines = gen.emit_list(rules, "Gemini", "Shadowrocket", False,
+                          "2026-12-03", {"dlc"}, None, None,
+                          gen.SERVICE_DESCRIPTIONS["Gemini"])
+    assert any(l.startswith("# DESC:") and "GoogleGemini" in l
+               for l in lines)
+    lines2 = gen.emit_list(rules, "Apple", "Shadowrocket", False,
+                           "2026-12-03", {"dlc"}, None, None, None)
+    assert not any(l.startswith("# DESC:") for l in lines2)
+
+
+def test_verify_no_duplicate_services():
+    tmp = tempfile.mkdtemp(prefix="synlence_test_dup_")
+    try:
+        # Two identical services -> failure; two different -> pass.
+        _write_lines(os.path.join(tmp, "Shadowrocket/A/A.list"), [
+            "# NAME: A", "DOMAIN-SUFFIX,example.com",
+        ])
+        _write_lines(os.path.join(tmp, "Shadowrocket/B/B.list"), [
+            "# NAME: B", "DOMAIN-SUFFIX,example.com",
+        ])
+        failures, _report = ver.check_no_duplicate_services(tmp)
+        assert failures, "identical services must fail Check 6"
+        _write_lines(os.path.join(tmp, "Shadowrocket/B/B.list"), [
+            "# NAME: B", "DOMAIN-SUFFIX,other.org",
+        ])
+        failures2, _report2 = ver.check_no_duplicate_services(tmp)
+        assert not failures2, f"different services must pass: {failures2}"
+        # The designed China/ChinaMaxNoIP pair is allowed.
+        _write_lines(os.path.join(tmp, "Shadowrocket/China/China.list"), [
+            "# NAME: China", "DOMAIN-SUFFIX,baidu.com",
+        ])
+        _write_lines(os.path.join(tmp, "Shadowrocket/ChinaMaxNoIP/ChinaMaxNoIP.list"), [
+            "# NAME: ChinaMaxNoIP", "DOMAIN-SUFFIX,baidu.com",
+        ])
+        failures3, _report3 = ver.check_no_duplicate_services(tmp)
+        assert not failures3, f"allowed pair must pass: {failures3}"
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
 if __name__ == "__main__":
     test_sniff_domainset_and_domain_chars()
     test_sukkaw_removal_exemption()
@@ -615,4 +741,8 @@ if __name__ == "__main__":
     test_verify_singbox_domain_regex()
     test_sample_limit()
     test_end_to_end_pipeline_and_verifier()
+    test_dedup_aliases_and_short_names()
+    test_load_base_dedup()
+    test_desc_header()
+    test_verify_no_duplicate_services()
     print("ALL TESTS PASSED")
