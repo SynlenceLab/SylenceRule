@@ -695,6 +695,86 @@ def test_load_base_dedup():
         shutil.rmtree(tmp, ignore_errors=True)
 
 
+def test_rules_match_ignores_header():
+    tmp = tempfile.mkdtemp()
+    try:
+        old_dir = os.path.join(tmp, "old")
+        _write_lines(os.path.join(old_dir, "Shadowrocket/Alpha/Alpha.list"), [
+            "# NAME: Alpha",
+            "# UPDATED: 2026-12-02",
+            "# TOTAL: 1",
+            "DOMAIN-SUFFIX,a.com",
+        ])
+        base = [
+            "# NAME: Alpha",
+            "# DESC: something new",
+            "# UPDATED: 2026-12-03",
+            "# TOTAL: 1",
+            "",
+            "DOMAIN-SUFFIX,a.com",
+        ]
+        key = os.path.join("Shadowrocket", "Alpha", "Alpha.list")
+        # Same rules, different header (new DESC, blank line, new dates).
+        assert gen._rules_match_dir(old_dir, {key: base})
+        # A rule change is still detected.
+        assert not gen._rules_match_dir(old_dir, {key: base + [
+            "DOMAIN-SUFFIX,b.com",
+        ]})
+        # A missing file is still detected.
+        assert not gen._rules_match_dir(old_dir, {
+            key: base,
+            os.path.join("Shadowrocket", "Alpha", "Alpha_Resolve.list"): [
+                "DOMAIN-SUFFIX,a.com",
+            ],
+        })
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def test_dates_follow_rules_not_header():
+    tmp = tempfile.mkdtemp()
+    try:
+        def svc():
+            return {"Alpha": {"rules": {gen.Rule("DOMAIN-SUFFIX", "a.com")},
+                              "sources": {"dlc"}}}
+        stats = collections.Counter()
+        d1 = os.path.join(tmp, "d1")
+        gen.build(svc(), d1, ["Shadowrocket"], "2026-12-02", stats,
+                  base_date="2026-10-27", meta={})
+        p1 = os.path.join(d1, "Shadowrocket/Alpha/Alpha.list")
+        assert "# UPDATED: 2026-12-02" in open(p1, encoding="utf-8").read()
+        # Header-only change (new DESC) on day +1: dates must stay.
+        gen.SERVICE_DESCRIPTIONS["Alpha"] = "a new description"
+        try:
+            d2 = os.path.join(tmp, "d2")
+            gen.build(svc(), d2, ["Shadowrocket"], "2026-12-03", stats,
+                      base_date="2026-10-27", meta={}, old_dir=d1)
+            txt2 = open(os.path.join(d2, "Shadowrocket/Alpha/Alpha.list"),
+                        encoding="utf-8").read()
+            assert "# UPDATED: 2026-12-02" in txt2
+            assert "# DESC: a new description" in txt2
+            # Recovery: build without old_dir (dates reset to the build
+            # date), then rebuild with date-dir pointing at d1: the
+            # accurate dates come back.
+            d3 = os.path.join(tmp, "d3")
+            gen.build(svc(), d3, ["Shadowrocket"], "2026-12-03", stats,
+                      base_date="2026-10-27", meta={})
+            txt3 = open(os.path.join(d3, "Shadowrocket/Alpha/Alpha.list"),
+                        encoding="utf-8").read()
+            assert "# UPDATED: 2026-12-03" in txt3
+            d4 = os.path.join(tmp, "d4")
+            gen.build(svc(), d4, ["Shadowrocket"], "2026-12-04", stats,
+                      base_date="2026-10-27", meta={}, old_dir=d3,
+                      date_dir=d1)
+            txt4 = open(os.path.join(d4, "Shadowrocket/Alpha/Alpha.list"),
+                        encoding="utf-8").read()
+            assert "# UPDATED: 2026-12-02" in txt4
+        finally:
+            gen.SERVICE_DESCRIPTIONS.pop("Alpha", None)
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
 def test_header_blank_line():
     rules = {gen.Rule("DOMAIN-SUFFIX", "example.com")}
     lines = gen.emit_list(rules, "Gemini", "Shadowrocket", False,
@@ -837,6 +917,8 @@ if __name__ == "__main__":
     test_load_base_dedup()
     test_desc_header()
     test_service_desc()
+    test_rules_match_ignores_header()
+    test_dates_follow_rules_not_header()
     test_header_blank_line()
     test_verify_regression_rename()
     test_verify_no_duplicate_services()
