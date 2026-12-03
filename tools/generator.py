@@ -1917,13 +1917,15 @@ def _header_counts(rules, platform):
 def _header(service, rules, sources, date, platform, upstream_date=None,
             icon_url=None, desc=None):
     """blackmatrix7-style header comment block.
-    UPDATED is the generation date; UPSTREAM is the date the upstream
-    data for this service is current as of (the frozen fork snapshot
-    date for base-only services, the generation date when a live
-    source contributed). ICON is the service icon URL (from MagicRule
-    metadata) when one is known, so a proxy client can display the
-    service icon for the rule file. DESC is a short note for merged or
-    renamed services (see SERVICE_DESCRIPTIONS)."""
+    UPDATED is the date the service's rules last changed (kept across
+    header-only rebuilds, so it is not the file generation date);
+    UPSTREAM is the date the upstream data for this service is current
+    as of (the frozen fork snapshot date for base-only services, the
+    generation date when a live source contributed). ICON is the service
+    icon URL (from MagicRule metadata) when one is known, so a proxy
+    client can display the service icon for the rule file. DESC is a
+    short note for merged or renamed services (see
+    SERVICE_DESCRIPTIONS)."""
     counts = _header_counts(rules, platform)
     lines = [
         f"# NAME: {service}",
@@ -2685,13 +2687,19 @@ def load_meta(path):
         return {}
 
 
-def _strip_date_headers(text):
-    """Strip `# UPDATED:` and `# UPSTREAM:` header lines so two renders
-    of the same service can be compared on content alone."""
-    return "\n".join(
-        ln for ln in text.splitlines()
-        if not ln.startswith(("# UPDATED:", "# UPSTREAM:"))
-    )
+def _strip_header(text):
+    """Drop the leading header block (``# ...`` comment lines and blank
+    lines) and return the rule content below it. Two renders of the
+    same service are compared on this content alone, so a header-only
+    change (a new DESC, a new icon, the blank line) never resets the
+    service's UPDATED/UPSTREAM dates. Files without a header (Sing-box
+    JSON, Clash _Domain.txt) pass through unchanged."""
+    lines = text.splitlines()
+    i = 0
+    while i < len(lines) and (not lines[i].strip()
+                              or lines[i].lstrip().startswith("#")):
+        i += 1
+    return "\n".join(lines[i:])
 
 
 def _read_old_service_dates(old_dir, name, platforms):
@@ -2795,13 +2803,15 @@ def _render_service_files(name, rules, platforms, date, sources,
     return rendered
 
 
-def _service_unchanged_in_old(old_dir, rendered):
-    """Return True if every rendered file exists in old_dir and matches
-    byte-for-byte once `# UPDATED:` and `# UPSTREAM:` lines are masked."""
-    if not old_dir:
+def _rules_match_dir(dir_path, rendered):
+    """Return True if every rendered file exists in dir_path and its
+    rule content (header stripped) matches. Header-only differences
+    are ignored, so UPDATED/UPSTREAM dates follow rule changes, not
+    file generation."""
+    if not dir_path:
         return False
     for rel, lines in rendered.items():
-        old_path = os.path.join(old_dir, rel)
+        old_path = os.path.join(dir_path, rel)
         if not os.path.isfile(old_path):
             return False
         try:
@@ -2809,21 +2819,25 @@ def _service_unchanged_in_old(old_dir, rendered):
         except OSError:
             return False
         new_text = "\n".join(lines) + "\n"
-        if _strip_date_headers(old_text) != _strip_date_headers(new_text):
+        if _strip_header(old_text) != _strip_header(new_text):
             return False
     return True
 
 
 def build(services, out_dir, platforms, date, stats, only=None,
-          base_date=None, meta=None, old_dir=None):
+          base_date=None, meta=None, old_dir=None, date_dir=None):
     """Dedup, fold sub-rules and emit every service for every platform.
     Returns (services_built, files_written, per_service_report).
     `base_date` is the frozen fork snapshot date; a service whose rules
     come only from the fork gets UPSTREAM=base_date, otherwise
     UPSTREAM=date (a live source contributed). When `old_dir` is given,
-    services whose rendered content is unchanged (ignoring date headers)
-    keep their previous UPDATED/UPSTREAM dates so unchanged runs produce
-    zero git diff."""
+    services whose RULES are unchanged (ignoring the header) keep their
+    previous UPDATED/UPSTREAM dates, so a header-only change (a new
+    DESC, an icon, the blank line) never resets a date and no-op runs
+    produce zero git diff. `date_dir`, when given, is a build known to
+    carry accurate dates (one-time recovery after the 2026-12-03 DESC
+    rollout reset every date): a service whose rules still match it
+    takes its dates from there instead of from old_dir."""
     # Drop excluded services (case-insensitive) before anything else, so
     # they are neither emitted nor listed in the index, and do not take
     # part in composite/difference or sub-service folding.
@@ -2893,13 +2907,23 @@ def build(services, out_dir, platforms, date, stats, only=None,
         service_platforms[name] = {
             rel.split(os.sep)[0] for rel in rendered
         }
-        if old_dir and _service_unchanged_in_old(old_dir, rendered):
-            old_upd, old_ups = _read_old_service_dates(
-                old_dir, name, platforms)
-            if old_upd:
+        # Date preservation: keep the previous dates when the RULES are
+        # unchanged (header-only changes do not reset them). Prefer
+        # date_dir when the rules still match it -- its dates are the
+        # last known accurate ones.
+        kept = None
+        unchanged = False
+        if date_dir and _rules_match_dir(date_dir, rendered):
+            kept = _read_old_service_dates(date_dir, name, platforms)
+            unchanged = True
+        elif old_dir and _rules_match_dir(old_dir, rendered):
+            kept = _read_old_service_dates(old_dir, name, platforms)
+            unchanged = True
+        if unchanged:
+            if kept and kept[0]:
                 rendered = _render_service_files(
-                    name, rules, platforms, old_upd, svc["sources"],
-                    old_ups or upstream_date, icon_url, desc)
+                    name, rules, platforms, kept[0], svc["sources"],
+                    kept[1] or upstream_date, icon_url, desc)
             unchanged_services += 1
         else:
             any_service_changed = True
@@ -2939,6 +2963,11 @@ def main(argv=None):
                         help="Previous Rules/ directory; when given, unchanged "
                              "services keep their prior UPDATED/UPSTREAM dates "
                              "so no-op rebuilds produce zero git diff.")
+    parser.add_argument("--date-dir", default=None,
+                        help="Previous Rules/ directory known to carry "
+                             "accurate dates (one-time recovery); a service "
+                             "whose rules still match it takes its dates "
+                             "from there instead of from --old-dir.")
     parser.add_argument("--platforms", default=",".join(PLATFORMS),
                         help="Comma-separated platforms to emit.")
     parser.add_argument("--date", default=None,
@@ -2998,7 +3027,7 @@ def main(argv=None):
     built, files_written, report = build(
         services, args.out_dir, platforms, date, stats, only,
         base_date=args.base_date, meta=load_meta(args.meta_file),
-        old_dir=args.old_dir)
+        old_dir=args.old_dir, date_dir=args.date_dir)
     print(f"services built: {built} "
           f"(unchanged preserved: {stats.get('unchanged_services', 0)})")
     print(f"files written: {files_written}")
