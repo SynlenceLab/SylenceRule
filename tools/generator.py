@@ -1942,6 +1942,10 @@ def _header(service, rules, sources, date, platform, upstream_date=None,
     lines.append(f"# TOTAL: {sum(counts.values())}")
     if sources:
         lines.append(f"# SOURCES: {', '.join(sorted(sources))}")
+    # One blank line separates the header (the rule set's description)
+    # from the rule content below. All six emitters share _header, so
+    # the blank line lands in every header-bearing file.
+    lines.append("")
     return lines
 
 
