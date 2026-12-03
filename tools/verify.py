@@ -496,6 +496,7 @@ def check_regression(new_dir, old_dir):
         return failures, report
     new_services = all_output_services(new_dir)
     old_set, new_set = set(old_services), set(new_services)
+    new_lower = {n.lower(): n for n in new_set}
     pruned_geoip = {s for s in (old_set - new_set)
                     if _is_pruned_geoip_service(old_dir, s)}
     if pruned_geoip:
@@ -520,9 +521,12 @@ def check_regression(new_dir, old_dir):
             # Alias-merged services (e.g. AppleTvplus -> AppleTV,
             # X -> Twitter, Kugou&kuwo -> KugouKuwo): not lost when
             # every old rule is covered in the merge target.
+            # Case-insensitive: normalize_service returns the joined
+            # spelling's casing ("CategoryBankCn" -> "Bankcn") while
+            # the output service is "BankCn".
             canon = gen.normalize_service(s)
-            if canon and canon != s and canon in new_set:
-                parent = canon
+            if canon and canon != s:
+                parent = new_lower.get(canon.lower())
         if parent:
             old_sub = read_output_rules(old_dir, s)
             new_par = read_output_rules(new_dir, parent)
