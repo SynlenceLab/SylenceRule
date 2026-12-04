@@ -2,15 +2,15 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-03
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-04
+# UPSTREAM: 2026-12-04
 # DOMAIN: 98
 # DOMAIN-KEYWORD: 22
-# DOMAIN-SUFFIX: 29102
+# DOMAIN-SUFFIX: 29103
 # IP-CIDR: 96
 # IP-CIDR6: 4
 # USER-AGENT: 8
-# TOTAL: 29330
+# TOTAL: 29331
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 DOMAIN,1password.drift.click
@@ -19784,6 +19784,7 @@ DOMAIN-SUFFIX,paysitesreviews.net
 DOMAIN-SUFFIX,paywb.com
 DOMAIN-SUFFIX,paywb.ru
 DOMAIN-SUFFIX,payypal.com
+DOMAIN-SUFFIX,payzonaecom.com
 DOMAIN-SUFFIX,pbabes.com
 DOMAIN-SUFFIX,pbjar1205.pro
 DOMAIN-SUFFIX,pbs.org

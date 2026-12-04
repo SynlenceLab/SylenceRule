@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国地理位置类域名
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-04
+# UPSTREAM: 2026-12-04
 # DOMAIN: 14
-# DOMAIN-SUFFIX: 8105
+# DOMAIN-SUFFIX: 8128
 # URL-REGEX: 3
-# TOTAL: 8122
+# TOTAL: 8145
 # SOURCES: dlc
 
 domain_set:
@@ -485,6 +485,7 @@ domain_suffix_set:
   - 95598pay.com
   - 95ykf.com
   - 962.net
+  - 96225.com
   - 9718.com
   - 97973.com
   - 97ting.com
@@ -2203,6 +2204,8 @@ domain_suffix_set:
   - cy.com
   - cyagen.com
   - cybtc.com
+  - cyctapp.cn
+  - cyctapp.com
   - cydiabc.top
   - cyol.com
   - cyol.net
@@ -2458,6 +2461,7 @@ domain_suffix_set:
   - dongchediapp.com
   - dongdianqiu.com
   - dongguantoday.com
+  - dongguantong.com.cn
   - dongjiao.cc
   - dongjiaoapp.com
   - dongqiudi.com
@@ -2863,6 +2867,7 @@ domain_suffix_set:
   - flyme.com
   - flymeauto.com
   - fm365.com
+  - fmetro.net
   - fn-mart.com
   - fnjiasu.com
   - fnnas.com
@@ -3003,6 +3008,7 @@ domain_suffix_set:
   - fymallqa9.com
   - fzaqjy.com
   - fzfinancing.com
+  - fzmtr.com
   - fzwqq.com
   - gaapqcloud.com
   - gaishitongshu.com
@@ -3257,6 +3263,8 @@ domain_suffix_set:
   - gztv.com
   - gzurl.cn
   - gzwanju.com
+  - gzyct.com
+  - gzyctyxgs.cn
   - gzyowin.com
   - h2os.com
   - h3c.com
@@ -3421,6 +3429,7 @@ domain_suffix_set:
   - hktheone.com
   - hlgdata.com
   - hlzqgs.com
+  - hmhpay.com
   - hmxs.cn
   - hn-cbec.com
   - hnacargo.com
@@ -3640,6 +3649,11 @@ domain_suffix_set:
   - hzchengdun.net
   - hzdtv.tv
   - hzman.net
+  - hzmetro.cn
+  - hzmetro.com
+  - hzmetro.com.cn
+  - hzmetro.net
+  - i-amtr.com
   - i2oo.cn
   - i360mall.com
   - i3839.com
@@ -5038,6 +5052,8 @@ domain_suffix_set:
   - mtime.cn
   - mtime.com
   - mting.info
+  - mtr.bj.cn
+  - mtrsz.com.cn
   - mtyun.com
   - mucang.cn
   - mucfc.com
@@ -5938,6 +5954,7 @@ domain_suffix_set:
   - shanbay.com
   - shang360.com
   - shangc.net
+  - shanghaipass.com.cn
   - shanghairc.com
   - shanghongbei.com
   - shangshi360.com
@@ -6259,6 +6276,7 @@ domain_suffix_set:
   - szhk.com
   - szjlc.cn
   - szlcsc.com
+  - szlhtram.com
   - szmc.net
   - sznews.com
   - szpgm.com
@@ -7490,7 +7508,6 @@ domain_suffix_set:
   - xiguashipin.net
   - xiguavideo.cn
   - xiguavideo.net
-  - xihuan
   - xilu.com
   - ximalaya.com
   - xin.xin
@@ -7538,10 +7555,15 @@ domain_suffix_set:
   - xlcx.cn
   - xmcdn.com
   - xmcimg.com
+  - xmecard.com
+  - xmgdjt.com.cn
+  - xmgdjt.net
+  - xmgdjt.net.cn
   - xmhouse.com
   - xmoj.tech
   - xn--8y0a063a
   - xn--9krt00a
+  - xn--ces58mzziik1c.com
   - xn--fiq53l6wcx3kp9bc7joo6apn8a.cn
   - xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s
   - xn--fiq53l90et9fpncc7joo6apn8a.cn
@@ -7609,6 +7631,7 @@ domain_suffix_set:
   - yaduo.com
   - yahui.cc
   - yamibo.com
+  - yangct.cn
   - yangkeduo.com
   - yangshipin.cn
   - yangtse.com

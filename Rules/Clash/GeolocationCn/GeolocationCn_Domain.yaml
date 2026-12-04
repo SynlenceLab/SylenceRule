@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国地理位置类域名
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-02
+# UPDATED: 2026-12-04
+# UPSTREAM: 2026-12-04
 # DOMAIN: 14
-# DOMAIN-SUFFIX: 8105
-# TOTAL: 8119
+# DOMAIN-SUFFIX: 8128
+# TOTAL: 8142
 # SOURCES: dlc
 
 payload:
@@ -483,6 +483,7 @@ payload:
   - '+.95598pay.com'
   - '+.95ykf.com'
   - '+.962.net'
+  - '+.96225.com'
   - '+.9718.com'
   - '+.97973.com'
   - '+.97ting.com'
@@ -2201,6 +2202,8 @@ payload:
   - '+.cy.com'
   - '+.cyagen.com'
   - '+.cybtc.com'
+  - '+.cyctapp.cn'
+  - '+.cyctapp.com'
   - '+.cydiabc.top'
   - '+.cyol.com'
   - '+.cyol.net'
@@ -2456,6 +2459,7 @@ payload:
   - '+.dongchediapp.com'
   - '+.dongdianqiu.com'
   - '+.dongguantoday.com'
+  - '+.dongguantong.com.cn'
   - '+.dongjiao.cc'
   - '+.dongjiaoapp.com'
   - '+.dongqiudi.com'
@@ -2861,6 +2865,7 @@ payload:
   - '+.flyme.com'
   - '+.flymeauto.com'
   - '+.fm365.com'
+  - '+.fmetro.net'
   - '+.fn-mart.com'
   - '+.fnjiasu.com'
   - '+.fnnas.com'
@@ -3001,6 +3006,7 @@ payload:
   - '+.fymallqa9.com'
   - '+.fzaqjy.com'
   - '+.fzfinancing.com'
+  - '+.fzmtr.com'
   - '+.fzwqq.com'
   - '+.gaapqcloud.com'
   - '+.gaishitongshu.com'
@@ -3255,6 +3261,8 @@ payload:
   - '+.gztv.com'
   - '+.gzurl.cn'
   - '+.gzwanju.com'
+  - '+.gzyct.com'
+  - '+.gzyctyxgs.cn'
   - '+.gzyowin.com'
   - '+.h2os.com'
   - '+.h3c.com'
@@ -3419,6 +3427,7 @@ payload:
   - '+.hktheone.com'
   - '+.hlgdata.com'
   - '+.hlzqgs.com'
+  - '+.hmhpay.com'
   - '+.hmxs.cn'
   - '+.hn-cbec.com'
   - '+.hnacargo.com'
@@ -3638,6 +3647,11 @@ payload:
   - '+.hzchengdun.net'
   - '+.hzdtv.tv'
   - '+.hzman.net'
+  - '+.hzmetro.cn'
+  - '+.hzmetro.com'
+  - '+.hzmetro.com.cn'
+  - '+.hzmetro.net'
+  - '+.i-amtr.com'
   - '+.i2oo.cn'
   - '+.i360mall.com'
   - '+.i3839.com'
@@ -5036,6 +5050,8 @@ payload:
   - '+.mtime.cn'
   - '+.mtime.com'
   - '+.mting.info'
+  - '+.mtr.bj.cn'
+  - '+.mtrsz.com.cn'
   - '+.mtyun.com'
   - '+.mucang.cn'
   - '+.mucfc.com'
@@ -5936,6 +5952,7 @@ payload:
   - '+.shanbay.com'
   - '+.shang360.com'
   - '+.shangc.net'
+  - '+.shanghaipass.com.cn'
   - '+.shanghairc.com'
   - '+.shanghongbei.com'
   - '+.shangshi360.com'
@@ -6257,6 +6274,7 @@ payload:
   - '+.szhk.com'
   - '+.szjlc.cn'
   - '+.szlcsc.com'
+  - '+.szlhtram.com'
   - '+.szmc.net'
   - '+.sznews.com'
   - '+.szpgm.com'
@@ -7488,7 +7506,6 @@ payload:
   - '+.xiguashipin.net'
   - '+.xiguavideo.cn'
   - '+.xiguavideo.net'
-  - '+.xihuan'
   - '+.xilu.com'
   - '+.ximalaya.com'
   - '+.xin.xin'
@@ -7536,10 +7553,15 @@ payload:
   - '+.xlcx.cn'
   - '+.xmcdn.com'
   - '+.xmcimg.com'
+  - '+.xmecard.com'
+  - '+.xmgdjt.com.cn'
+  - '+.xmgdjt.net'
+  - '+.xmgdjt.net.cn'
   - '+.xmhouse.com'
   - '+.xmoj.tech'
   - '+.xn--8y0a063a'
   - '+.xn--9krt00a'
+  - '+.xn--ces58mzziik1c.com'
   - '+.xn--fiq53l6wcx3kp9bc7joo6apn8a.cn'
   - '+.xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s'
   - '+.xn--fiq53l90et9fpncc7joo6apn8a.cn'
@@ -7607,6 +7629,7 @@ payload:
   - '+.yaduo.com'
   - '+.yahui.cc'
   - '+.yamibo.com'
+  - '+.yangct.cn'
   - '+.yangkeduo.com'
   - '+.yangshipin.cn'
   - '+.yangtse.com'

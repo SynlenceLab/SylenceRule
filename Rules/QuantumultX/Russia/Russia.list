@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯相关域名规则
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-11-30
+# UPDATED: 2026-12-04
+# UPSTREAM: 2026-12-04
 # HOST: 3
-# HOST-SUFFIX: 892
-# TOTAL: 895
+# HOST-SUFFIX: 893
+# TOTAL: 896
 # SOURCES: dlc
 
 HOST,kp-config-smart-tv.akamaized.net,Russia
@@ -481,6 +481,7 @@ HOST-SUFFIX,ozonru.eu,Russia
 HOST-SUFFIX,ozonru.me,Russia
 HOST-SUFFIX,ozonusercontent.com,Russia
 HOST-SUFFIX,paywb.com,Russia
+HOST-SUFFIX,payzonaecom.com,Russia
 HOST-SUFFIX,perekrestok.com,Russia
 HOST-SUFFIX,pixonic.com,Russia
 HOST-SUFFIX,pobeda.page,Russia

@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯银行类域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-11-16
-# HOST-SUFFIX: 353
-# TOTAL: 353
+# UPDATED: 2026-12-04
+# UPSTREAM: 2026-12-04
+# HOST-SUFFIX: 354
+# TOTAL: 354
 # SOURCES: dlc
 
 HOST-SUFFIX,2w.ru,BankRu
@@ -189,6 +189,7 @@ HOST-SUFFIX,okbank.ru,BankRu
 HOST-SUFFIX,orbank.ru,BankRu
 HOST-SUFFIX,otpbank.ru,BankRu
 HOST-SUFFIX,payment.ru,BankRu
+HOST-SUFFIX,payzonaecom.com,BankRu
 HOST-SUFFIX,pervbank.ru,BankRu
 HOST-SUFFIX,phoenix-ca.ru,BankRu
 HOST-SUFFIX,pikhtabank.ru,BankRu

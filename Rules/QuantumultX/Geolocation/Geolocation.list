@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-11-24
+# UPDATED: 2026-12-04
+# UPSTREAM: 2026-12-04
 # HOST: 137
-# HOST-SUFFIX: 24088
+# HOST-SUFFIX: 24089
 # URL-REGEX: 158
-# TOTAL: 24383
+# TOTAL: 24384
 # SOURCES: dlc
 
 HOST,1password.drift.click,Geolocation
@@ -16729,6 +16729,7 @@ HOST-SUFFIX,paysitesreviews.net,Geolocation
 HOST-SUFFIX,paywb.com,Geolocation
 HOST-SUFFIX,paywb.ru,Geolocation
 HOST-SUFFIX,payypal.com,Geolocation
+HOST-SUFFIX,payzonaecom.com,Geolocation
 HOST-SUFFIX,pbabes.com,Geolocation
 HOST-SUFFIX,pbiwebcontent.cn,Geolocation
 HOST-SUFFIX,pbjar1205.pro,Geolocation

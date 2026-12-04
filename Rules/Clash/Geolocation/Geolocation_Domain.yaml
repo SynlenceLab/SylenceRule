@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-11-24
+# UPDATED: 2026-12-04
+# UPSTREAM: 2026-12-04
 # DOMAIN: 137
-# DOMAIN-SUFFIX: 24088
-# TOTAL: 24225
+# DOMAIN-SUFFIX: 24089
+# TOTAL: 24226
 # SOURCES: dlc
 
 payload:
@@ -16729,6 +16729,7 @@ payload:
   - '+.paywb.com'
   - '+.paywb.ru'
   - '+.payypal.com'
+  - '+.payzonaecom.com'
   - '+.pbabes.com'
   - '+.pbiwebcontent.cn'
   - '+.pbjar1205.pro'

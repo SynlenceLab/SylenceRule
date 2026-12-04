@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯银行类域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-11-16
-# DOMAIN-SUFFIX: 353
-# TOTAL: 353
+# UPDATED: 2026-12-04
+# UPSTREAM: 2026-12-04
+# DOMAIN-SUFFIX: 354
+# TOTAL: 354
 # SOURCES: dlc
 
 payload:
@@ -190,6 +190,7 @@ payload:
   - '+.orbank.ru'
   - '+.otpbank.ru'
   - '+.payment.ru'
+  - '+.payzonaecom.com'
   - '+.pervbank.ru'
   - '+.phoenix-ca.ru'
   - '+.pikhtabank.ru'

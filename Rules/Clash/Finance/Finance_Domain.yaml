@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Finance 相关域名规则
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-11-04
+# UPDATED: 2026-12-04
+# UPSTREAM: 2026-12-04
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 656
-# TOTAL: 658
+# DOMAIN-SUFFIX: 657
+# TOTAL: 659
 # SOURCES: dlc
 
 payload:
@@ -419,6 +419,7 @@ payload:
   - '+.parsian-bank.com'
   - '+.payment.ru'
   - '+.paypay-bank.co.jp'
+  - '+.payzonaecom.com'
   - '+.pervbank.ru'
   - '+.phoenix-ca.ru'
   - '+.pikhtabank.ru'

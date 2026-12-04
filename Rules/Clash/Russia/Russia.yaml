@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯相关域名规则
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-11-30
+# UPDATED: 2026-12-04
+# UPSTREAM: 2026-12-04
 # DOMAIN: 3
-# DOMAIN-SUFFIX: 892
-# TOTAL: 895
+# DOMAIN-SUFFIX: 893
+# TOTAL: 896
 # SOURCES: dlc
 
 payload:
@@ -482,6 +482,7 @@ payload:
   - DOMAIN-SUFFIX,ozonru.me
   - DOMAIN-SUFFIX,ozonusercontent.com
   - DOMAIN-SUFFIX,paywb.com
+  - DOMAIN-SUFFIX,payzonaecom.com
   - DOMAIN-SUFFIX,perekrestok.com
   - DOMAIN-SUFFIX,pixonic.com
   - DOMAIN-SUFFIX,pobeda.page

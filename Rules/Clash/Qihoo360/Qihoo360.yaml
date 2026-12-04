@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Qihoo360 相关域名规则
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 113
-# TOTAL: 113
+# UPDATED: 2026-12-04
+# UPSTREAM: 2026-12-04
+# DOMAIN-SUFFIX: 112
+# TOTAL: 112
 # SOURCES: dlc, lmfirefly
 
 payload:
@@ -114,7 +114,6 @@ payload:
   - DOMAIN-SUFFIX,wztsy.com
   - DOMAIN-SUFFIX,xiaoluyouxuan.com
   - DOMAIN-SUFFIX,xiaoluzhidian.com
-  - DOMAIN-SUFFIX,xihuan
   - DOMAIN-SUFFIX,xjietiao.com
   - DOMAIN-SUFFIX,yiwanzhushou.com
   - DOMAIN-SUFFIX,youhua.com

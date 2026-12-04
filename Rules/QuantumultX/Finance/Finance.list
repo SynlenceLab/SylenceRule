@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Finance 相关域名规则
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-11-04
+# UPDATED: 2026-12-04
+# UPSTREAM: 2026-12-04
 # HOST: 2
-# HOST-SUFFIX: 656
-# TOTAL: 658
+# HOST-SUFFIX: 657
+# TOTAL: 659
 # SOURCES: dlc
 
 HOST,standchartbank.sc.omtrdc.net,Finance
@@ -418,6 +418,7 @@ HOST-SUFFIX,otpbank.ru,Finance
 HOST-SUFFIX,parsian-bank.com,Finance
 HOST-SUFFIX,payment.ru,Finance
 HOST-SUFFIX,paypay-bank.co.jp,Finance
+HOST-SUFFIX,payzonaecom.com,Finance
 HOST-SUFFIX,pervbank.ru,Finance
 HOST-SUFFIX,phoenix-ca.ru,Finance
 HOST-SUFFIX,pikhtabank.ru,Finance

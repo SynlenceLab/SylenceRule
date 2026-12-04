@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-11-24
+# UPDATED: 2026-12-04
+# UPSTREAM: 2026-12-04
 # DOMAIN: 137
-# DOMAIN-SUFFIX: 24088
-# TOTAL: 24225
+# DOMAIN-SUFFIX: 24089
+# TOTAL: 24226
 # SOURCES: dlc
 
 DOMAIN,1password.drift.click
@@ -16728,6 +16728,7 @@ DOMAIN-SUFFIX,paysitesreviews.net
 DOMAIN-SUFFIX,paywb.com
 DOMAIN-SUFFIX,paywb.ru
 DOMAIN-SUFFIX,payypal.com
+DOMAIN-SUFFIX,payzonaecom.com
 DOMAIN-SUFFIX,pbabes.com
 DOMAIN-SUFFIX,pbiwebcontent.cn
 DOMAIN-SUFFIX,pbjar1205.pro

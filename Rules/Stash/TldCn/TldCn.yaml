@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国顶级域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-07-04
-# DOMAIN-SUFFIX: 49
-# TOTAL: 49
+# UPDATED: 2026-12-04
+# UPSTREAM: 2026-12-04
+# DOMAIN-SUFFIX: 48
+# TOTAL: 48
 # SOURCES: dlc
 
 payload:
@@ -23,7 +23,6 @@ payload:
   - DOMAIN-SUFFIX,tmall
   - DOMAIN-SUFFIX,unicom
   - DOMAIN-SUFFIX,weibo
-  - DOMAIN-SUFFIX,xihuan
   - DOMAIN-SUFFIX,xn--1qqw23a
   - DOMAIN-SUFFIX,xn--3bst00m
   - DOMAIN-SUFFIX,xn--3ds443g

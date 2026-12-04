@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Tld!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-11-04
-# HOST-SUFFIX: 829
-# TOTAL: 829
+# UPDATED: 2026-12-04
+# UPSTREAM: 2026-12-04
+# HOST-SUFFIX: 817
+# TOTAL: 817
 # SOURCES: dlc
 
 HOST-SUFFIX,aaa,Tld
@@ -90,7 +90,6 @@ HOST-SUFFIX,bcn,Tld
 HOST-SUFFIX,bd,Tld
 HOST-SUFFIX,be,Tld
 HOST-SUFFIX,beats,Tld
-HOST-SUFFIX,bentley,Tld
 HOST-SUFFIX,berlin,Tld
 HOST-SUFFIX,bestbuy,Tld
 HOST-SUFFIX,bf,Tld
@@ -174,7 +173,6 @@ HOST-SUFFIX,cx,Tld
 HOST-SUFFIX,cy,Tld
 HOST-SUFFIX,cymru,Tld
 HOST-SUFFIX,cz,Tld
-HOST-SUFFIX,dabur,Tld
 HOST-SUFFIX,dad,Tld
 HOST-SUFFIX,dating,Tld
 HOST-SUFFIX,datsun,Tld
@@ -197,7 +195,6 @@ HOST-SUFFIX,do,Tld
 HOST-SUFFIX,domains,Tld
 HOST-SUFFIX,dtv,Tld
 HOST-SUFFIX,dubai,Tld
-HOST-SUFFIX,dunlop,Tld
 HOST-SUFFIX,dupont,Tld
 HOST-SUFFIX,durban,Tld
 HOST-SUFFIX,dvag,Tld
@@ -295,7 +292,6 @@ HOST-SUFFIX,hangout,Tld
 HOST-SUFFIX,hbo,Tld
 HOST-SUFFIX,hdfc,Tld
 HOST-SUFFIX,hdfcbank,Tld
-HOST-SUFFIX,helsinki,Tld
 HOST-SUFFIX,hermes,Tld
 HOST-SUFFIX,hisamitsu,Tld
 HOST-SUFFIX,hitachi,Tld
@@ -357,7 +353,6 @@ HOST-SUFFIX,jo,Tld
 HOST-SUFFIX,joburg,Tld
 HOST-SUFFIX,jp,Tld
 HOST-SUFFIX,jprs,Tld
-HOST-SUFFIX,juniper,Tld
 HOST-SUFFIX,kddi,Tld
 HOST-SUFFIX,ke,Tld
 HOST-SUFFIX,kerryhotels,Tld
@@ -387,7 +382,6 @@ HOST-SUFFIX,la,Tld
 HOST-SUFFIX,lacaixa,Tld
 HOST-SUFFIX,lamborghini,Tld
 HOST-SUFFIX,lamer,Tld
-HOST-SUFFIX,lancaster,Tld
 HOST-SUFFIX,landrover,Tld
 HOST-SUFFIX,lanxess,Tld
 HOST-SUFFIX,lasalle,Tld
@@ -404,7 +398,6 @@ HOST-SUFFIX,li,Tld
 HOST-SUFFIX,lidl,Tld
 HOST-SUFFIX,lilly,Tld
 HOST-SUFFIX,lincoln,Tld
-HOST-SUFFIX,lipsy,Tld
 HOST-SUFFIX,lk,Tld
 HOST-SUFFIX,locker,Tld
 HOST-SUFFIX,locus,Tld
@@ -470,7 +463,6 @@ HOST-SUFFIX,mz,Tld
 HOST-SUFFIX,na,Tld
 HOST-SUFFIX,nab,Tld
 HOST-SUFFIX,nagoya,Tld
-HOST-SUFFIX,natura,Tld
 HOST-SUFFIX,nba,Tld
 HOST-SUFFIX,nc,Tld
 HOST-SUFFIX,ne,Tld
@@ -543,7 +535,6 @@ HOST-SUFFIX,pnc,Tld
 HOST-SUFFIX,pohl,Tld
 HOST-SUFFIX,porn,Tld
 HOST-SUFFIX,pr,Tld
-HOST-SUFFIX,pramerica,Tld
 HOST-SUFFIX,praxi,Tld
 HOST-SUFFIX,prof,Tld
 HOST-SUFFIX,progressive,Tld
@@ -556,7 +547,6 @@ HOST-SUFFIX,py,Tld
 HOST-SUFFIX,qa,Tld
 HOST-SUFFIX,quebec,Tld
 HOST-SUFFIX,re,Tld
-HOST-SUFFIX,redstone,Tld
 HOST-SUFFIX,redumbrella,Tld
 HOST-SUFFIX,reliance,Tld
 HOST-SUFFIX,rexroth,Tld
@@ -606,7 +596,6 @@ HOST-SUFFIX,sg,Tld
 HOST-SUFFIX,sh,Tld
 HOST-SUFFIX,shangrila,Tld
 HOST-SUFFIX,sharp,Tld
-HOST-SUFFIX,shaw,Tld
 HOST-SUFFIX,shell,Tld
 HOST-SUFFIX,shia,Tld
 HOST-SUFFIX,si,Tld
@@ -728,7 +717,6 @@ HOST-SUFFIX,williamhill,Tld
 HOST-SUFFIX,windows,Tld
 HOST-SUFFIX,wine,Tld
 HOST-SUFFIX,wme,Tld
-HOST-SUFFIX,wolterskluwer,Tld
 HOST-SUFFIX,woodside,Tld
 HOST-SUFFIX,ws,Tld
 HOST-SUFFIX,wtc,Tld

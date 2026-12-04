@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国顶级域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-07-04
-# HOST-SUFFIX: 49
-# TOTAL: 49
+# UPDATED: 2026-12-04
+# UPSTREAM: 2026-12-04
+# HOST-SUFFIX: 48
+# TOTAL: 48
 # SOURCES: dlc
 
 HOST-SUFFIX,alibaba,TldCn
@@ -22,7 +22,6 @@ HOST-SUFFIX,taobao,TldCn
 HOST-SUFFIX,tmall,TldCn
 HOST-SUFFIX,unicom,TldCn
 HOST-SUFFIX,weibo,TldCn
-HOST-SUFFIX,xihuan,TldCn
 HOST-SUFFIX,xn--1qqw23a,TldCn
 HOST-SUFFIX,xn--3bst00m,TldCn
 HOST-SUFFIX,xn--3ds443g,TldCn
