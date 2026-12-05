@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国地理位置类域名
-# UPDATED: 2026-12-04
-# UPSTREAM: 2026-12-04
+# UPDATED: 2026-12-05
+# UPSTREAM: 2026-12-05
 # DOMAIN: 14
-# DOMAIN-SUFFIX: 8128
-# TOTAL: 8142
+# DOMAIN-SUFFIX: 8125
+# TOTAL: 8139
 # SOURCES: dlc
 
 payload:
@@ -750,7 +750,6 @@ payload:
   - DOMAIN-SUFFIX,amzndns-cn.com
   - DOMAIN-SUFFIX,amzndns-cn.net
   - DOMAIN-SUFFIX,analog.com
-  - DOMAIN-SUFFIX,analytics.tiktok.com
   - DOMAIN-SUFFIX,anav.com
   - DOMAIN-SUFFIX,ancientbooks.cn
   - DOMAIN-SUFFIX,andfx.cn
@@ -2519,7 +2518,6 @@ payload:
   - DOMAIN-SUFFIX,drp321.com
   - DOMAIN-SUFFIX,druid.vip
   - DOMAIN-SUFFIX,drvceo.com
-  - DOMAIN-SUFFIX,dt.dbankcloud.ru
   - DOMAIN-SUFFIX,dtsbc.com.cn
   - DOMAIN-SUFFIX,dtstatic.com
   - DOMAIN-SUFFIX,du8.ltd
@@ -3488,7 +3486,6 @@ payload:
   - DOMAIN-SUFFIX,hteacher.net
   - DOMAIN-SUFFIX,htjsq.com
   - DOMAIN-SUFFIX,htjsq.mobi
-  - DOMAIN-SUFFIX,htrace.wetvinfo.com
   - DOMAIN-SUFFIX,htsc.com.cn
   - DOMAIN-SUFFIX,htsec.com
   - DOMAIN-SUFFIX,httpdns-api.aliyuncs.com

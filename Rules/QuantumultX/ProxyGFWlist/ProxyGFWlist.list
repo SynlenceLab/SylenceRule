@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: ProxyGFWlist 相关域名规则
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-11-29
-# HOST-SUFFIX: 4390
-# TOTAL: 4390
+# UPDATED: 2026-12-05
+# UPSTREAM: 2026-12-05
+# HOST-SUFFIX: 4393
+# TOTAL: 4393
 # SOURCES: acl4ssr
 
 HOST-SUFFIX,000webhost.com,ProxyGFWlist
@@ -3023,6 +3023,7 @@ HOST-SUFFIX,putty.org,ProxyGFWlist
 HOST-SUFFIX,pximg.net,ProxyGFWlist
 HOST-SUFFIX,python.com.tw,ProxyGFWlist
 HOST-SUFFIX,qbittorrent.org,ProxyGFWlist
+HOST-SUFFIX,qgcmz.com,ProxyGFWlist
 HOST-SUFFIX,qgirl.com.tw,ProxyGFWlist
 HOST-SUFFIX,qi-gong.me,ProxyGFWlist
 HOST-SUFFIX,qianbai.tw,ProxyGFWlist
@@ -4027,6 +4028,7 @@ HOST-SUFFIX,vultryhw.com,ProxyGFWlist
 HOST-SUFFIX,w-pool.com,ProxyGFWlist
 HOST-SUFFIX,w3s.link,ProxyGFWlist
 HOST-SUFFIX,waffle1999.com,ProxyGFWlist
+HOST-SUFFIX,waifulabs.com,ProxyGFWlist
 HOST-SUFFIX,wainao.me,ProxyGFWlist
 HOST-SUFFIX,walletconnect.com,ProxyGFWlist
 HOST-SUFFIX,walletconnect.org,ProxyGFWlist
@@ -4243,6 +4245,7 @@ HOST-SUFFIX,xn--ngstr-lra8j.com,ProxyGFWlist
 HOST-SUFFIX,xn--noss43i.com,ProxyGFWlist
 HOST-SUFFIX,xn--oiq.cc,ProxyGFWlist
 HOST-SUFFIX,xn--p8j9a0d9c9a.xn--q9jyb4c,ProxyGFWlist
+HOST-SUFFIX,xn--tiq30f9x7a5ym3tz.com,ProxyGFWlist
 HOST-SUFFIX,xn--u2u927b.com,ProxyGFWlist
 HOST-SUFFIX,xn--vuqv2cf7wzyig79c.com,ProxyGFWlist
 HOST-SUFFIX,xnpool.com,ProxyGFWlist

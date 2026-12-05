@@ -2,15 +2,15 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-04
-# UPSTREAM: 2026-12-04
+# UPDATED: 2026-12-05
+# UPSTREAM: 2026-12-05
 # HOST: 98
 # HOST-KEYWORD: 22
-# HOST-SUFFIX: 29103
+# HOST-SUFFIX: 29108
 # IP-CIDR: 96
 # IP6-CIDR: 4
 # USER-AGENT: 8
-# TOTAL: 29331
+# TOTAL: 29336
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 HOST,1password.drift.click,Proxy
@@ -19251,6 +19251,7 @@ HOST-SUFFIX,opac-project.eu,Proxy
 HOST-SUFFIX,open.com.hk,Proxy
 HOST-SUFFIX,openai.com,Proxy
 HOST-SUFFIX,openai.org,Proxy
+HOST-SUFFIX,openaimerge.com,Proxy
 HOST-SUFFIX,openallweb.com,Proxy
 HOST-SUFFIX,openamt.com,Proxy
 HOST-SUFFIX,openapiplatform.com,Proxy
@@ -21048,6 +21049,7 @@ HOST-SUFFIX,qcmod.xyz,Proxy
 HOST-SUFFIX,qcomgeo2.com,Proxy
 HOST-SUFFIX,qctconnect.com,Proxy
 HOST-SUFFIX,qdiehzz7.me,Proxy
+HOST-SUFFIX,qgcmz.com,Proxy
 HOST-SUFFIX,qgirl.com.tw,Proxy
 HOST-SUFFIX,qhigh.com,Proxy
 HOST-SUFFIX,qi-gong.me,Proxy
@@ -22203,6 +22205,7 @@ HOST-SUFFIX,seaporn.org,Proxy
 HOST-SUFFIX,seapuff.com,Proxy
 HOST-SUFFIX,search.com,Proxy
 HOST-SUFFIX,search.xxx,Proxy
+HOST-SUFFIX,searchgpt.com,Proxy
 HOST-SUFFIX,searchlightpictures.com,Proxy
 HOST-SUFFIX,searchtruth.com,Proxy
 HOST-SUFFIX,searx.me,Proxy
@@ -26894,6 +26897,7 @@ HOST-SUFFIX,waccas.com,Proxy
 HOST-SUFFIX,wadax.ne.jp,Proxy
 HOST-SUFFIX,waffle1999.com,Proxy
 HOST-SUFFIX,wahas.com,Proxy
+HOST-SUFFIX,waifulabs.com,Proxy
 HOST-SUFFIX,waigaobu.com,Proxy
 HOST-SUFFIX,waikeung.org,Proxy
 HOST-SUFFIX,wailaike.net,Proxy
@@ -27968,6 +27972,7 @@ HOST-SUFFIX,xn--r8jwklh769hk43amcfoyl3z3a.com,Proxy
 HOST-SUFFIX,xn--ruq8a011kt6y.xn--hxt814e,Proxy
 HOST-SUFFIX,xn--sgt856gbjl.cc,Proxy
 HOST-SUFFIX,xn--sjqr38j.com,Proxy
+HOST-SUFFIX,xn--tiq30f9x7a5ym3tz.com,Proxy
 HOST-SUFFIX,xn--tkry91n.com,Proxy
 HOST-SUFFIX,xn--u2u927b.com,Proxy
 HOST-SUFFIX,xn--ubt498knmf.com,Proxy

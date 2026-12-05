@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-04
-# UPSTREAM: 2026-12-04
+# UPDATED: 2026-12-05
+# UPSTREAM: 2026-12-05
 # DOMAIN: 137
-# DOMAIN-SUFFIX: 24089
+# DOMAIN-SUFFIX: 24097
 # URL-REGEX: 158
-# TOTAL: 24384
+# TOTAL: 24392
 # SOURCES: dlc
 
 domain_set:
@@ -4704,6 +4704,9 @@ domain_suffix_set:
   - bybit.biz
   - bybit.cloud
   - bybit.com
+  - bybit.eu
+  - bybit.kz
+  - bybit.org
   - bybitglobal.com
   - bycbe.com
   - bycsi.com
@@ -8338,7 +8341,9 @@ domain_suffix_set:
   - fetishshrine.com
   - fetlife.com
   - ffacebook.com
+  - ffbbbdc6d3c353211fe2ba39c9f744cd.com
   - ffddff.com
+  - ffe390afd658c19dcbf707e0597b846d.de
   - fffdm.com
   - fffucked.com
   - fflick.com
@@ -16277,6 +16282,7 @@ domain_suffix_set:
   - opac-project.eu
   - openai.com
   - openai.org
+  - openaimerge.com
   - openamt.com
   - openapiplatform.com
   - openapiservice.com
@@ -18744,6 +18750,7 @@ domain_suffix_set:
   - seaofsolitude.com
   - seaporn.org
   - search.xxx
+  - searchgpt.com
   - searchlightpictures.com
   - seasidestory.tokyo
   - seattlespheres.com
@@ -22844,6 +22851,7 @@ domain_suffix_set:
   - wsjplus.com
   - wsjshop.com
   - wsjwine.com
+  - wsot2022.com
   - wtfpeople.com
   - wtmobile.com
   - wto.org

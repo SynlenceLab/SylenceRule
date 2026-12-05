@@ -2,15 +2,15 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-04
-# UPSTREAM: 2026-12-04
+# UPDATED: 2026-12-05
+# UPSTREAM: 2026-12-05
 # DOMAIN: 98
 # DOMAIN-KEYWORD: 22
-# DOMAIN-SUFFIX: 29103
+# DOMAIN-SUFFIX: 29108
 # IP-CIDR: 96
 # IP-CIDR6: 4
 # USER-AGENT: 8
-# TOTAL: 29331
+# TOTAL: 29336
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 payload:
@@ -19252,6 +19252,7 @@ payload:
   - DOMAIN-SUFFIX,open.com.hk
   - DOMAIN-SUFFIX,openai.com
   - DOMAIN-SUFFIX,openai.org
+  - DOMAIN-SUFFIX,openaimerge.com
   - DOMAIN-SUFFIX,openallweb.com
   - DOMAIN-SUFFIX,openamt.com
   - DOMAIN-SUFFIX,openapiplatform.com
@@ -21049,6 +21050,7 @@ payload:
   - DOMAIN-SUFFIX,qcomgeo2.com
   - DOMAIN-SUFFIX,qctconnect.com
   - DOMAIN-SUFFIX,qdiehzz7.me
+  - DOMAIN-SUFFIX,qgcmz.com
   - DOMAIN-SUFFIX,qgirl.com.tw
   - DOMAIN-SUFFIX,qhigh.com
   - DOMAIN-SUFFIX,qi-gong.me
@@ -22204,6 +22206,7 @@ payload:
   - DOMAIN-SUFFIX,seapuff.com
   - DOMAIN-SUFFIX,search.com
   - DOMAIN-SUFFIX,search.xxx
+  - DOMAIN-SUFFIX,searchgpt.com
   - DOMAIN-SUFFIX,searchlightpictures.com
   - DOMAIN-SUFFIX,searchtruth.com
   - DOMAIN-SUFFIX,searx.me
@@ -26895,6 +26898,7 @@ payload:
   - DOMAIN-SUFFIX,wadax.ne.jp
   - DOMAIN-SUFFIX,waffle1999.com
   - DOMAIN-SUFFIX,wahas.com
+  - DOMAIN-SUFFIX,waifulabs.com
   - DOMAIN-SUFFIX,waigaobu.com
   - DOMAIN-SUFFIX,waikeung.org
   - DOMAIN-SUFFIX,wailaike.net
@@ -27969,6 +27973,7 @@ payload:
   - DOMAIN-SUFFIX,xn--ruq8a011kt6y.xn--hxt814e
   - DOMAIN-SUFFIX,xn--sgt856gbjl.cc
   - DOMAIN-SUFFIX,xn--sjqr38j.com
+  - DOMAIN-SUFFIX,xn--tiq30f9x7a5ym3tz.com
   - DOMAIN-SUFFIX,xn--tkry91n.com
   - DOMAIN-SUFFIX,xn--u2u927b.com
   - DOMAIN-SUFFIX,xn--ubt498knmf.com

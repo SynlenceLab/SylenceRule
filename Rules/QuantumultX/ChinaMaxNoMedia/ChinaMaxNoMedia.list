@@ -2,17 +2,17 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国直连域名与 IP 规则（不含流媒体）
-# UPDATED: 2026-12-04
-# UPSTREAM: 2026-12-04
+# UPDATED: 2026-12-05
+# UPSTREAM: 2026-12-05
 # HOST: 309
 # HOST-KEYWORD: 5
-# HOST-SUFFIX: 110047
+# HOST-SUFFIX: 110046
 # HOST-WILDCARD: 1
 # IP-CIDR: 8165
 # IP6-CIDR: 7032
 # URL-REGEX: 3
 # USER-AGENT: 27
-# TOTAL: 125589
+# TOTAL: 125588
 # SOURCES: acl4ssr, dlc, fork, geoip, handmade, loyalsoldier, minus ChinaMedia, quixoticheart
 
 HOST,2mdn-cn.net,ChinaMaxNoMedia
@@ -11589,7 +11589,6 @@ HOST-SUFFIX,analogfoundries.com,ChinaMaxNoMedia
 HOST-SUFFIX,analyscloud1.com,ChinaMaxNoMedia
 HOST-SUFFIX,analysysdata.com,ChinaMaxNoMedia
 HOST-SUFFIX,analytics.strava.com,ChinaMaxNoMedia
-HOST-SUFFIX,analytics.tiktok.com,ChinaMaxNoMedia
 HOST-SUFFIX,anan123.vip,ChinaMaxNoMedia
 HOST-SUFFIX,anan666.com,ChinaMaxNoMedia
 HOST-SUFFIX,anandoor.com,ChinaMaxNoMedia

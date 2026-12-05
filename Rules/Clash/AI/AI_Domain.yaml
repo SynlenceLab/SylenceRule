@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 CategoryAi!cn、CategoryAiChat!cn（DLC 的 AI 分类）
-# UPDATED: 2026-12-03
-# UPSTREAM: 2026-12-02
-# DOMAIN: 50
-# DOMAIN-SUFFIX: 203
-# TOTAL: 253
+# UPDATED: 2026-12-05
+# UPSTREAM: 2026-12-05
+# DOMAIN: 52
+# DOMAIN-SUFFIX: 205
+# TOTAL: 257
 # SOURCES: acl4ssr, dlc, fmz200, fork, handmade
 
 payload:
@@ -45,6 +45,8 @@ payload:
   - 'notebooklm-pa.googleapis.com'
   - 'notebooklm.googleapis.com'
   - 'o1158394.ingest.us.sentry.io'
+  - 'o207216.ingest.sentry.io'
+  - 'o207216.ingest.us.sentry.io'
   - 'o33249.ingest.sentry.io'
   - 'o33249.ingest.us.sentry.io'
   - 'openai-api.arkoselabs.com'
@@ -228,6 +230,7 @@ payload:
   - '+.openai.org'
   - '+.openaiapi-site.azureedge.net'
   - '+.openaicom.imgix.net'
+  - '+.openaimerge.com'
   - '+.openart.ai'
   - '+.openclaw.ai'
   - '+.opencode.ai'
@@ -243,6 +246,7 @@ payload:
   - '+.proactivebackend-pa.googleapis.com'
   - '+.qoder.com'
   - '+.robinfrontend-pa.googleapis.com'
+  - '+.searchgpt.com'
   - '+.sider.ai'
   - '+.sora.com'
   - '+.spicywriter.com'

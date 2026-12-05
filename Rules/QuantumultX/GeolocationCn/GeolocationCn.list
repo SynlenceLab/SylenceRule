@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国地理位置类域名
-# UPDATED: 2026-12-04
-# UPSTREAM: 2026-12-04
+# UPDATED: 2026-12-05
+# UPSTREAM: 2026-12-05
 # HOST: 14
-# HOST-SUFFIX: 8128
+# HOST-SUFFIX: 8125
 # URL-REGEX: 3
-# TOTAL: 8145
+# TOTAL: 8142
 # SOURCES: dlc
 
 HOST,account-cn.alibabacloud.com,GeolocationCn
@@ -750,7 +750,6 @@ HOST-SUFFIX,amzndns-cn.cn,GeolocationCn
 HOST-SUFFIX,amzndns-cn.com,GeolocationCn
 HOST-SUFFIX,amzndns-cn.net,GeolocationCn
 HOST-SUFFIX,analog.com,GeolocationCn
-HOST-SUFFIX,analytics.tiktok.com,GeolocationCn
 HOST-SUFFIX,anav.com,GeolocationCn
 HOST-SUFFIX,ancientbooks.cn,GeolocationCn
 HOST-SUFFIX,andfx.cn,GeolocationCn
@@ -2519,7 +2518,6 @@ HOST-SUFFIX,drivergenius.com,GeolocationCn
 HOST-SUFFIX,drp321.com,GeolocationCn
 HOST-SUFFIX,druid.vip,GeolocationCn
 HOST-SUFFIX,drvceo.com,GeolocationCn
-HOST-SUFFIX,dt.dbankcloud.ru,GeolocationCn
 HOST-SUFFIX,dtsbc.com.cn,GeolocationCn
 HOST-SUFFIX,dtstatic.com,GeolocationCn
 HOST-SUFFIX,du8.ltd,GeolocationCn
@@ -3488,7 +3486,6 @@ HOST-SUFFIX,htcases.com,GeolocationCn
 HOST-SUFFIX,hteacher.net,GeolocationCn
 HOST-SUFFIX,htjsq.com,GeolocationCn
 HOST-SUFFIX,htjsq.mobi,GeolocationCn
-HOST-SUFFIX,htrace.wetvinfo.com,GeolocationCn
 HOST-SUFFIX,htsc.com.cn,GeolocationCn
 HOST-SUFFIX,htsec.com,GeolocationCn
 HOST-SUFFIX,httpdns-api.aliyuncs.com,GeolocationCn

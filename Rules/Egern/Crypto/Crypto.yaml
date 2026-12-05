@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 Cryptocurrency 与 CategoryCryptocurrency（加密货币分类）
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-11-15
+# UPDATED: 2026-12-05
+# UPSTREAM: 2026-12-05
 # DOMAIN: 9
 # DOMAIN-KEYWORD: 4
-# DOMAIN-SUFFIX: 403
-# TOTAL: 416
+# DOMAIN-SUFFIX: 409
+# TOTAL: 422
 # SOURCES: acl4ssr, dlc, fork, quixoticheart
 
 domain_set:
@@ -133,6 +133,9 @@ domain_suffix_set:
   - bybit.biz
   - bybit.cloud
   - bybit.com
+  - bybit.eu
+  - bybit.kz
+  - bybit.org
   - bybitglobal.com
   - bycbe.com
   - bycsi.com
@@ -225,6 +228,8 @@ domain_suffix_set:
   - f2pool.com
   - fantom.foundation
   - fantom.network
+  - ffbbbdc6d3c353211fe2ba39c9f744cd.com
+  - ffe390afd658c19dcbf707e0597b846d.de
   - fiat24.com
   - filecoin.io
   - flare.network
@@ -412,6 +417,7 @@ domain_suffix_set:
   - wisekey.com
   - wisekey.com.hk
   - wmtransfer.com
+  - wsot2022.com
   - wynd.network
   - wyndlabs.ai
   - xhpjc6-cdn-settings.appsflyersdk.com

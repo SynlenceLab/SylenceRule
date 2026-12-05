@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 Cryptocurrency 与 CategoryCryptocurrency（加密货币分类）
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-11-15
+# UPDATED: 2026-12-05
+# UPSTREAM: 2026-12-05
 # HOST: 9
 # HOST-KEYWORD: 4
-# HOST-SUFFIX: 403
-# TOTAL: 416
+# HOST-SUFFIX: 409
+# TOTAL: 422
 # SOURCES: acl4ssr, dlc, fork, quixoticheart
 
 HOST,bybit-exchange.github.io,Crypto
@@ -131,6 +131,9 @@ HOST-SUFFIX,bybit-global.com,Crypto
 HOST-SUFFIX,bybit.biz,Crypto
 HOST-SUFFIX,bybit.cloud,Crypto
 HOST-SUFFIX,bybit.com,Crypto
+HOST-SUFFIX,bybit.eu,Crypto
+HOST-SUFFIX,bybit.kz,Crypto
+HOST-SUFFIX,bybit.org,Crypto
 HOST-SUFFIX,bybitglobal.com,Crypto
 HOST-SUFFIX,bycbe.com,Crypto
 HOST-SUFFIX,bycsi.com,Crypto
@@ -223,6 +226,8 @@ HOST-SUFFIX,ewapool.net,Crypto
 HOST-SUFFIX,f2pool.com,Crypto
 HOST-SUFFIX,fantom.foundation,Crypto
 HOST-SUFFIX,fantom.network,Crypto
+HOST-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com,Crypto
+HOST-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de,Crypto
 HOST-SUFFIX,fiat24.com,Crypto
 HOST-SUFFIX,filecoin.io,Crypto
 HOST-SUFFIX,flare.network,Crypto
@@ -410,6 +415,7 @@ HOST-SUFFIX,wiseid.com,Crypto
 HOST-SUFFIX,wisekey.com,Crypto
 HOST-SUFFIX,wisekey.com.hk,Crypto
 HOST-SUFFIX,wmtransfer.com,Crypto
+HOST-SUFFIX,wsot2022.com,Crypto
 HOST-SUFFIX,wynd.network,Crypto
 HOST-SUFFIX,wyndlabs.ai,Crypto
 HOST-SUFFIX,xhpjc6-cdn-settings.appsflyersdk.com,Crypto

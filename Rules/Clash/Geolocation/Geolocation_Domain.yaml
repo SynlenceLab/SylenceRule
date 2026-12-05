@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-04
-# UPSTREAM: 2026-12-04
+# UPDATED: 2026-12-05
+# UPSTREAM: 2026-12-05
 # DOMAIN: 137
-# DOMAIN-SUFFIX: 24089
-# TOTAL: 24226
+# DOMAIN-SUFFIX: 24097
+# TOTAL: 24234
 # SOURCES: dlc
 
 payload:
@@ -4702,6 +4702,9 @@ payload:
   - '+.bybit.biz'
   - '+.bybit.cloud'
   - '+.bybit.com'
+  - '+.bybit.eu'
+  - '+.bybit.kz'
+  - '+.bybit.org'
   - '+.bybitglobal.com'
   - '+.bycbe.com'
   - '+.bycsi.com'
@@ -8336,7 +8339,9 @@ payload:
   - '+.fetishshrine.com'
   - '+.fetlife.com'
   - '+.ffacebook.com'
+  - '+.ffbbbdc6d3c353211fe2ba39c9f744cd.com'
   - '+.ffddff.com'
+  - '+.ffe390afd658c19dcbf707e0597b846d.de'
   - '+.fffdm.com'
   - '+.fffucked.com'
   - '+.fflick.com'
@@ -16275,6 +16280,7 @@ payload:
   - '+.opac-project.eu'
   - '+.openai.com'
   - '+.openai.org'
+  - '+.openaimerge.com'
   - '+.openamt.com'
   - '+.openapiplatform.com'
   - '+.openapiservice.com'
@@ -18742,6 +18748,7 @@ payload:
   - '+.seaofsolitude.com'
   - '+.seaporn.org'
   - '+.search.xxx'
+  - '+.searchgpt.com'
   - '+.searchlightpictures.com'
   - '+.seasidestory.tokyo'
   - '+.seattlespheres.com'
@@ -22842,6 +22849,7 @@ payload:
   - '+.wsjplus.com'
   - '+.wsjshop.com'
   - '+.wsjwine.com'
+  - '+.wsot2022.com'
   - '+.wtfpeople.com'
   - '+.wtmobile.com'
   - '+.wto.org'

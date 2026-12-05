@@ -2,15 +2,15 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 CategoryAi!cn、CategoryAiChat!cn（DLC 的 AI 分类）
-# UPDATED: 2026-12-03
-# UPSTREAM: 2026-12-02
-# DOMAIN: 50
+# UPDATED: 2026-12-05
+# UPSTREAM: 2026-12-05
+# DOMAIN: 52
 # DOMAIN-KEYWORD: 2
-# DOMAIN-SUFFIX: 203
+# DOMAIN-SUFFIX: 205
 # IP-ASN: 1
 # IP-CIDR: 3
 # IP-CIDR6: 1
-# TOTAL: 260
+# TOTAL: 264
 # SOURCES: acl4ssr, dlc, fmz200, fork, handmade
 
 payload:
@@ -49,6 +49,8 @@ payload:
   - DOMAIN,notebooklm-pa.googleapis.com
   - DOMAIN,notebooklm.googleapis.com
   - DOMAIN,o1158394.ingest.us.sentry.io
+  - DOMAIN,o207216.ingest.sentry.io
+  - DOMAIN,o207216.ingest.us.sentry.io
   - DOMAIN,o33249.ingest.sentry.io
   - DOMAIN,o33249.ingest.us.sentry.io
   - DOMAIN,openai-api.arkoselabs.com
@@ -232,6 +234,7 @@ payload:
   - DOMAIN-SUFFIX,openai.org
   - DOMAIN-SUFFIX,openaiapi-site.azureedge.net
   - DOMAIN-SUFFIX,openaicom.imgix.net
+  - DOMAIN-SUFFIX,openaimerge.com
   - DOMAIN-SUFFIX,openart.ai
   - DOMAIN-SUFFIX,openclaw.ai
   - DOMAIN-SUFFIX,opencode.ai
@@ -247,6 +250,7 @@ payload:
   - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
   - DOMAIN-SUFFIX,qoder.com
   - DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
+  - DOMAIN-SUFFIX,searchgpt.com
   - DOMAIN-SUFFIX,sider.ai
   - DOMAIN-SUFFIX,sora.com
   - DOMAIN-SUFFIX,spicywriter.com

@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 Cryptocurrency 与 CategoryCryptocurrency（加密货币分类）
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-11-15
+# UPDATED: 2026-12-05
+# UPSTREAM: 2026-12-05
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 403
-# TOTAL: 412
+# DOMAIN-SUFFIX: 409
+# TOTAL: 418
 # SOURCES: acl4ssr, dlc, fork, quixoticheart
 
 payload:
@@ -131,6 +131,9 @@ payload:
   - '+.bybit.biz'
   - '+.bybit.cloud'
   - '+.bybit.com'
+  - '+.bybit.eu'
+  - '+.bybit.kz'
+  - '+.bybit.org'
   - '+.bybitglobal.com'
   - '+.bycbe.com'
   - '+.bycsi.com'
@@ -223,6 +226,8 @@ payload:
   - '+.f2pool.com'
   - '+.fantom.foundation'
   - '+.fantom.network'
+  - '+.ffbbbdc6d3c353211fe2ba39c9f744cd.com'
+  - '+.ffe390afd658c19dcbf707e0597b846d.de'
   - '+.fiat24.com'
   - '+.filecoin.io'
   - '+.flare.network'
@@ -410,6 +415,7 @@ payload:
   - '+.wisekey.com'
   - '+.wisekey.com.hk'
   - '+.wmtransfer.com'
+  - '+.wsot2022.com'
   - '+.wynd.network'
   - '+.wyndlabs.ai'
   - '+.xhpjc6-cdn-settings.appsflyersdk.com'

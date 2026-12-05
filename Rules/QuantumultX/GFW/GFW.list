@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: GFW 封锁的域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
-# HOST-SUFFIX: 4466
-# TOTAL: 4466
+# UPDATED: 2026-12-05
+# UPSTREAM: 2026-12-05
+# HOST-SUFFIX: 4469
+# TOTAL: 4469
 # SOURCES: gfwlist, handmade, loyalsoldier
 
 HOST-SUFFIX,000webhost.com,GFW
@@ -3085,6 +3085,7 @@ HOST-SUFFIX,putty.org,GFW
 HOST-SUFFIX,pximg.net,GFW
 HOST-SUFFIX,python.com.tw,GFW
 HOST-SUFFIX,qbittorrent.org,GFW
+HOST-SUFFIX,qgcmz.com,GFW
 HOST-SUFFIX,qgirl.com.tw,GFW
 HOST-SUFFIX,qi-gong.me,GFW
 HOST-SUFFIX,qianbai.tw,GFW
@@ -4088,6 +4089,7 @@ HOST-SUFFIX,vultryhw.com,GFW
 HOST-SUFFIX,w-pool.com,GFW
 HOST-SUFFIX,w3s.link,GFW
 HOST-SUFFIX,waffle1999.com,GFW
+HOST-SUFFIX,waifulabs.com,GFW
 HOST-SUFFIX,wainao.me,GFW
 HOST-SUFFIX,walletconnect.com,GFW
 HOST-SUFFIX,walletconnect.org,GFW
@@ -4320,6 +4322,7 @@ HOST-SUFFIX,xn--ngstr-lra8j.com,GFW
 HOST-SUFFIX,xn--noss43i.com,GFW
 HOST-SUFFIX,xn--oiq.cc,GFW
 HOST-SUFFIX,xn--p8j9a0d9c9a.xn--q9jyb4c,GFW
+HOST-SUFFIX,xn--tiq30f9x7a5ym3tz.com,GFW
 HOST-SUFFIX,xn--u2u927b.com,GFW
 HOST-SUFFIX,xn--vuqv2cf7wzyig79c.com,GFW
 HOST-SUFFIX,xnpool.com,GFW

@@ -2,15 +2,15 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国直连域名（不含 IP 规则）
-# UPDATED: 2026-12-04
-# UPSTREAM: 2026-12-04
+# UPDATED: 2026-12-05
+# UPSTREAM: 2026-12-05
 # HOST: 309
 # HOST-KEYWORD: 5
-# HOST-SUFFIX: 110168
+# HOST-SUFFIX: 110167
 # HOST-WILDCARD: 1
 # URL-REGEX: 3
 # USER-AGENT: 31
-# TOTAL: 110517
+# TOTAL: 110516
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, quixoticheart
 
 HOST,2mdn-cn.net,ChinaMaxNoIP
@@ -11601,7 +11601,6 @@ HOST-SUFFIX,analogfoundries.com,ChinaMaxNoIP
 HOST-SUFFIX,analyscloud1.com,ChinaMaxNoIP
 HOST-SUFFIX,analysysdata.com,ChinaMaxNoIP
 HOST-SUFFIX,analytics.strava.com,ChinaMaxNoIP
-HOST-SUFFIX,analytics.tiktok.com,ChinaMaxNoIP
 HOST-SUFFIX,anan123.vip,ChinaMaxNoIP
 HOST-SUFFIX,anan666.com,ChinaMaxNoIP
 HOST-SUFFIX,anandoor.com,ChinaMaxNoIP

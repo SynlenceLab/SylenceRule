@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国直连域名（不含流媒体）
-# UPDATED: 2026-12-04
-# UPSTREAM: 2026-12-04
+# UPDATED: 2026-12-05
+# UPSTREAM: 2026-12-05
 # DOMAIN: 309
-# DOMAIN-SUFFIX: 110047
-# TOTAL: 110356
+# DOMAIN-SUFFIX: 110046
+# TOTAL: 110355
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, minus ChinaMedia, quixoticheart
 
 payload:
@@ -11584,7 +11584,6 @@ payload:
   - '+.analyscloud1.com'
   - '+.analysysdata.com'
   - '+.analytics.strava.com'
-  - '+.analytics.tiktok.com'
   - '+.anan123.vip'
   - '+.anan666.com'
   - '+.anandoor.com'

@@ -180,9 +180,9 @@
   "upstream": "2026-10-27"
  },
  "AI": {
-  "rules_hash": "bf187c975f3348a5",
-  "updated": "2026-12-03",
-  "upstream": "2026-12-02"
+  "rules_hash": "801992aaa91d7655",
+  "updated": "2026-12-05",
+  "upstream": "2026-12-05"
  },
  "ALJazeera": {
   "rules_hash": "d60741d94edce55e",
@@ -1245,9 +1245,9 @@
   "upstream": "2026-10-27"
  },
  "Bybit": {
-  "rules_hash": "1fbf47df81899f29",
-  "updated": "2026-12-01",
-  "upstream": "2025-01-24"
+  "rules_hash": "f9f4957d615c7629",
+  "updated": "2026-12-05",
+  "upstream": "2026-12-05"
  },
  "ByteDance": {
   "rules_hash": "4e857a27f74a0701",
@@ -1515,9 +1515,9 @@
   "upstream": "2026-07-30"
  },
  "China": {
-  "rules_hash": "3e3e44b924b33e1b",
-  "updated": "2026-12-04",
-  "upstream": "2026-12-04"
+  "rules_hash": "9e14655b82da412c",
+  "updated": "2026-12-05",
+  "upstream": "2026-12-05"
  },
  "ChinaASN": {
   "rules_hash": "b65d1468bf5d88af",
@@ -1540,19 +1540,19 @@
   "upstream": "2026-10-27"
  },
  "ChinaMax": {
-  "rules_hash": "eaec8c1df6dc9655",
-  "updated": "2026-12-04",
-  "upstream": "2026-12-04"
+  "rules_hash": "83960b56c5b61cfa",
+  "updated": "2026-12-05",
+  "upstream": "2026-12-05"
  },
  "ChinaMaxNoIP": {
-  "rules_hash": "7309b13fdcc22efc",
-  "updated": "2026-12-04",
-  "upstream": "2026-12-04"
+  "rules_hash": "4c0067d52111dc1d",
+  "updated": "2026-12-05",
+  "upstream": "2026-12-05"
  },
  "ChinaMaxNoMedia": {
-  "rules_hash": "24ea75ea4217252b",
-  "updated": "2026-12-04",
-  "upstream": "2026-12-04"
+  "rules_hash": "e863c2f4f4febc60",
+  "updated": "2026-12-05",
+  "upstream": "2026-12-05"
  },
  "ChinaMedia": {
   "rules_hash": "cadf2c3f54722f69",
@@ -1570,9 +1570,9 @@
   "upstream": "2026-10-27"
  },
  "ChinaNoMedia": {
-  "rules_hash": "52356e7451831972",
-  "updated": "2026-12-04",
-  "upstream": "2026-12-04"
+  "rules_hash": "0658f271c98b7325",
+  "updated": "2026-12-05",
+  "upstream": "2026-12-05"
  },
  "ChinaTelecom": {
   "rules_hash": "86515603ea447da2",
@@ -1935,9 +1935,9 @@
   "upstream": "2020-08-06"
  },
  "Crypto": {
-  "rules_hash": "4be007064618b261",
-  "updated": "2026-12-01",
-  "upstream": "2026-11-15"
+  "rules_hash": "c1ec893463c634b2",
+  "updated": "2026-12-05",
+  "upstream": "2026-12-05"
  },
  "Csis": {
   "rules_hash": "87036d1d6bb4c6e2",
@@ -3070,9 +3070,9 @@
   "upstream": "2021-07-27"
  },
  "GFW": {
-  "rules_hash": "108ca211332cf5d5",
-  "updated": "2026-12-01",
-  "upstream": "2026-12-01"
+  "rules_hash": "06e39781c5301236",
+  "updated": "2026-12-05",
+  "upstream": "2026-12-05"
  },
  "Gaijin": {
   "rules_hash": "8ecebd2dd623582a",
@@ -3175,14 +3175,14 @@
   "upstream": "2026-07-14"
  },
  "Geolocation": {
-  "rules_hash": "3857c37cf8e125ad",
-  "updated": "2026-12-04",
-  "upstream": "2026-12-04"
+  "rules_hash": "72282ca33671a487",
+  "updated": "2026-12-05",
+  "upstream": "2026-12-05"
  },
  "GeolocationCn": {
-  "rules_hash": "17d24ec37a3a475b",
-  "updated": "2026-12-04",
-  "upstream": "2026-12-04"
+  "rules_hash": "e6028a772823ff60",
+  "updated": "2026-12-05",
+  "upstream": "2026-12-05"
  },
  "Gettyimages": {
   "rules_hash": "00c658f8c44a8e2d",
@@ -5820,9 +5820,9 @@
   "upstream": "2026-10-23"
  },
  "OpenAI": {
-  "rules_hash": "fbdcb079130ae1ef",
-  "updated": "2026-12-01",
-  "upstream": "2026-11-21"
+  "rules_hash": "b51e54ceaf029f43",
+  "updated": "2026-12-05",
+  "upstream": "2026-12-05"
  },
  "Opencollective": {
   "rules_hash": "10059e4dc5783e5c",
@@ -6290,14 +6290,14 @@
   "upstream": "2026-10-27"
  },
  "Proxy": {
-  "rules_hash": "10727815bacbaf1c",
-  "updated": "2026-12-04",
-  "upstream": "2026-12-04"
+  "rules_hash": "9bd466f22b2ee579",
+  "updated": "2026-12-05",
+  "upstream": "2026-12-05"
  },
  "ProxyGFWlist": {
-  "rules_hash": "24036a65fb15586d",
-  "updated": "2026-12-02",
-  "upstream": "2026-11-29"
+  "rules_hash": "72b17b8def657a61",
+  "updated": "2026-12-05",
+  "upstream": "2026-12-05"
  },
  "ProxyTunnels": {
   "rules_hash": "b4a6d933576b3c85",

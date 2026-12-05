@@ -3,11 +3,11 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Bybit交易所
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/29/1c/92291cad-4ae7-1d20-3853-43565a688636/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-01
-# UPSTREAM: 2025-01-24
+# UPDATED: 2026-12-05
+# UPSTREAM: 2026-12-05
 # HOST: 2
-# HOST-SUFFIX: 14
-# TOTAL: 16
+# HOST-SUFFIX: 20
+# TOTAL: 22
 # SOURCES: dlc
 
 HOST,bybit-exchange.github.io,Bybit
@@ -20,9 +20,15 @@ HOST-SUFFIX,bybit-global.com,Bybit
 HOST-SUFFIX,bybit.biz,Bybit
 HOST-SUFFIX,bybit.cloud,Bybit
 HOST-SUFFIX,bybit.com,Bybit
+HOST-SUFFIX,bybit.eu,Bybit
+HOST-SUFFIX,bybit.kz,Bybit
+HOST-SUFFIX,bybit.org,Bybit
 HOST-SUFFIX,bybitglobal.com,Bybit
 HOST-SUFFIX,bycbe.com,Bybit
 HOST-SUFFIX,bycsi.com,Bybit
 HOST-SUFFIX,byd3c3.com,Bybit
 HOST-SUFFIX,bymj.io,Bybit
 HOST-SUFFIX,bytick.com,Bybit
+HOST-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com,Bybit
+HOST-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de,Bybit
+HOST-SUFFIX,wsot2022.com,Bybit

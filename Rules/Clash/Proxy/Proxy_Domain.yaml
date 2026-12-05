@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-04
-# UPSTREAM: 2026-12-04
+# UPDATED: 2026-12-05
+# UPSTREAM: 2026-12-05
 # DOMAIN: 98
-# DOMAIN-SUFFIX: 29103
-# TOTAL: 29201
+# DOMAIN-SUFFIX: 29108
+# TOTAL: 29206
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 payload:
@@ -19248,6 +19248,7 @@ payload:
   - '+.open.com.hk'
   - '+.openai.com'
   - '+.openai.org'
+  - '+.openaimerge.com'
   - '+.openallweb.com'
   - '+.openamt.com'
   - '+.openapiplatform.com'
@@ -21045,6 +21046,7 @@ payload:
   - '+.qcomgeo2.com'
   - '+.qctconnect.com'
   - '+.qdiehzz7.me'
+  - '+.qgcmz.com'
   - '+.qgirl.com.tw'
   - '+.qhigh.com'
   - '+.qi-gong.me'
@@ -22200,6 +22202,7 @@ payload:
   - '+.seapuff.com'
   - '+.search.com'
   - '+.search.xxx'
+  - '+.searchgpt.com'
   - '+.searchlightpictures.com'
   - '+.searchtruth.com'
   - '+.searx.me'
@@ -26891,6 +26894,7 @@ payload:
   - '+.wadax.ne.jp'
   - '+.waffle1999.com'
   - '+.wahas.com'
+  - '+.waifulabs.com'
   - '+.waigaobu.com'
   - '+.waikeung.org'
   - '+.wailaike.net'
@@ -27965,6 +27969,7 @@ payload:
   - '+.xn--ruq8a011kt6y.xn--hxt814e'
   - '+.xn--sgt856gbjl.cc'
   - '+.xn--sjqr38j.com'
+  - '+.xn--tiq30f9x7a5ym3tz.com'
   - '+.xn--tkry91n.com'
   - '+.xn--u2u927b.com'
   - '+.xn--ubt498knmf.com'

@@ -3,11 +3,11 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Bybit交易所
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/29/1c/92291cad-4ae7-1d20-3853-43565a688636/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-01
-# UPSTREAM: 2025-01-24
+# UPDATED: 2026-12-05
+# UPSTREAM: 2026-12-05
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 14
-# TOTAL: 16
+# DOMAIN-SUFFIX: 20
+# TOTAL: 22
 # SOURCES: dlc
 
 domain_set:
@@ -22,9 +22,15 @@ domain_suffix_set:
   - bybit.biz
   - bybit.cloud
   - bybit.com
+  - bybit.eu
+  - bybit.kz
+  - bybit.org
   - bybitglobal.com
   - bycbe.com
   - bycsi.com
   - byd3c3.com
   - bymj.io
   - bytick.com
+  - ffbbbdc6d3c353211fe2ba39c9f744cd.com
+  - ffe390afd658c19dcbf707e0597b846d.de
+  - wsot2022.com

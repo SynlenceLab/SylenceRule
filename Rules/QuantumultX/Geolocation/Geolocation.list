@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-04
-# UPSTREAM: 2026-12-04
+# UPDATED: 2026-12-05
+# UPSTREAM: 2026-12-05
 # HOST: 137
-# HOST-SUFFIX: 24089
+# HOST-SUFFIX: 24097
 # URL-REGEX: 158
-# TOTAL: 24384
+# TOTAL: 24392
 # SOURCES: dlc
 
 HOST,1password.drift.click,Geolocation
@@ -4702,6 +4702,9 @@ HOST-SUFFIX,bybit-global.com,Geolocation
 HOST-SUFFIX,bybit.biz,Geolocation
 HOST-SUFFIX,bybit.cloud,Geolocation
 HOST-SUFFIX,bybit.com,Geolocation
+HOST-SUFFIX,bybit.eu,Geolocation
+HOST-SUFFIX,bybit.kz,Geolocation
+HOST-SUFFIX,bybit.org,Geolocation
 HOST-SUFFIX,bybitglobal.com,Geolocation
 HOST-SUFFIX,bycbe.com,Geolocation
 HOST-SUFFIX,bycsi.com,Geolocation
@@ -8336,7 +8339,9 @@ HOST-SUFFIX,fetishpornonly.com,Geolocation
 HOST-SUFFIX,fetishshrine.com,Geolocation
 HOST-SUFFIX,fetlife.com,Geolocation
 HOST-SUFFIX,ffacebook.com,Geolocation
+HOST-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com,Geolocation
 HOST-SUFFIX,ffddff.com,Geolocation
+HOST-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de,Geolocation
 HOST-SUFFIX,fffdm.com,Geolocation
 HOST-SUFFIX,fffucked.com,Geolocation
 HOST-SUFFIX,fflick.com,Geolocation
@@ -16275,6 +16280,7 @@ HOST-SUFFIX,op7979.com,Geolocation
 HOST-SUFFIX,opac-project.eu,Geolocation
 HOST-SUFFIX,openai.com,Geolocation
 HOST-SUFFIX,openai.org,Geolocation
+HOST-SUFFIX,openaimerge.com,Geolocation
 HOST-SUFFIX,openamt.com,Geolocation
 HOST-SUFFIX,openapiplatform.com,Geolocation
 HOST-SUFFIX,openapiservice.com,Geolocation
@@ -18742,6 +18748,7 @@ HOST-SUFFIX,seancody.com,Geolocation
 HOST-SUFFIX,seaofsolitude.com,Geolocation
 HOST-SUFFIX,seaporn.org,Geolocation
 HOST-SUFFIX,search.xxx,Geolocation
+HOST-SUFFIX,searchgpt.com,Geolocation
 HOST-SUFFIX,searchlightpictures.com,Geolocation
 HOST-SUFFIX,seasidestory.tokyo,Geolocation
 HOST-SUFFIX,seattlespheres.com,Geolocation
@@ -22842,6 +22849,7 @@ HOST-SUFFIX,wsjmediakit.com,Geolocation
 HOST-SUFFIX,wsjplus.com,Geolocation
 HOST-SUFFIX,wsjshop.com,Geolocation
 HOST-SUFFIX,wsjwine.com,Geolocation
+HOST-SUFFIX,wsot2022.com,Geolocation
 HOST-SUFFIX,wtfpeople.com,Geolocation
 HOST-SUFFIX,wtmobile.com,Geolocation
 HOST-SUFFIX,wto.org,Geolocation

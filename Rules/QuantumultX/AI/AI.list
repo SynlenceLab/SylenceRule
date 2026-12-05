@@ -2,16 +2,16 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 CategoryAi!cn、CategoryAiChat!cn（DLC 的 AI 分类）
-# UPDATED: 2026-12-03
-# UPSTREAM: 2026-12-02
-# HOST: 50
+# UPDATED: 2026-12-05
+# UPSTREAM: 2026-12-05
+# HOST: 52
 # HOST-KEYWORD: 2
-# HOST-SUFFIX: 203
+# HOST-SUFFIX: 205
 # IP-ASN: 1
 # IP-CIDR: 3
 # IP6-CIDR: 1
 # URL-REGEX: 1
-# TOTAL: 261
+# TOTAL: 265
 # SOURCES: acl4ssr, dlc, fmz200, fork, handmade
 
 HOST,ai.google.dev,AI
@@ -49,6 +49,8 @@ HOST,node.hatch.one,AI
 HOST,notebooklm-pa.googleapis.com,AI
 HOST,notebooklm.googleapis.com,AI
 HOST,o1158394.ingest.us.sentry.io,AI
+HOST,o207216.ingest.sentry.io,AI
+HOST,o207216.ingest.us.sentry.io,AI
 HOST,o33249.ingest.sentry.io,AI
 HOST,o33249.ingest.us.sentry.io,AI
 HOST,openai-api.arkoselabs.com,AI
@@ -232,6 +234,7 @@ HOST-SUFFIX,openai.com.cdn.cloudflare.net,AI
 HOST-SUFFIX,openai.org,AI
 HOST-SUFFIX,openaiapi-site.azureedge.net,AI
 HOST-SUFFIX,openaicom.imgix.net,AI
+HOST-SUFFIX,openaimerge.com,AI
 HOST-SUFFIX,openart.ai,AI
 HOST-SUFFIX,openclaw.ai,AI
 HOST-SUFFIX,opencode.ai,AI
@@ -247,6 +250,7 @@ HOST-SUFFIX,pplx.ai,AI
 HOST-SUFFIX,proactivebackend-pa.googleapis.com,AI
 HOST-SUFFIX,qoder.com,AI
 HOST-SUFFIX,robinfrontend-pa.googleapis.com,AI
+HOST-SUFFIX,searchgpt.com,AI
 HOST-SUFFIX,sider.ai,AI
 HOST-SUFFIX,sora.com,AI
 HOST-SUFFIX,spicywriter.com,AI

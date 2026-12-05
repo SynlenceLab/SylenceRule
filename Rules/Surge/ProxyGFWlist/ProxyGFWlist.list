@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: ProxyGFWlist 相关域名规则
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-11-29
-# DOMAIN-SUFFIX: 4390
-# TOTAL: 4390
+# UPDATED: 2026-12-05
+# UPSTREAM: 2026-12-05
+# DOMAIN-SUFFIX: 4393
+# TOTAL: 4393
 # SOURCES: acl4ssr
 
 DOMAIN-SUFFIX,000webhost.com
@@ -3023,6 +3023,7 @@ DOMAIN-SUFFIX,putty.org
 DOMAIN-SUFFIX,pximg.net
 DOMAIN-SUFFIX,python.com.tw
 DOMAIN-SUFFIX,qbittorrent.org
+DOMAIN-SUFFIX,qgcmz.com
 DOMAIN-SUFFIX,qgirl.com.tw
 DOMAIN-SUFFIX,qi-gong.me
 DOMAIN-SUFFIX,qianbai.tw
@@ -4027,6 +4028,7 @@ DOMAIN-SUFFIX,vultryhw.com
 DOMAIN-SUFFIX,w-pool.com
 DOMAIN-SUFFIX,w3s.link
 DOMAIN-SUFFIX,waffle1999.com
+DOMAIN-SUFFIX,waifulabs.com
 DOMAIN-SUFFIX,wainao.me
 DOMAIN-SUFFIX,walletconnect.com
 DOMAIN-SUFFIX,walletconnect.org
@@ -4243,6 +4245,7 @@ DOMAIN-SUFFIX,xn--ngstr-lra8j.com
 DOMAIN-SUFFIX,xn--noss43i.com
 DOMAIN-SUFFIX,xn--oiq.cc
 DOMAIN-SUFFIX,xn--p8j9a0d9c9a.xn--q9jyb4c
+DOMAIN-SUFFIX,xn--tiq30f9x7a5ym3tz.com
 DOMAIN-SUFFIX,xn--u2u927b.com
 DOMAIN-SUFFIX,xn--vuqv2cf7wzyig79c.com
 DOMAIN-SUFFIX,xnpool.com

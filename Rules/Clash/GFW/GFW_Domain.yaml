@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: GFW 封锁的域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 4466
-# TOTAL: 4466
+# UPDATED: 2026-12-05
+# UPSTREAM: 2026-12-05
+# DOMAIN-SUFFIX: 4469
+# TOTAL: 4469
 # SOURCES: gfwlist, handmade, loyalsoldier
 
 payload:
@@ -3086,6 +3086,7 @@ payload:
   - '+.pximg.net'
   - '+.python.com.tw'
   - '+.qbittorrent.org'
+  - '+.qgcmz.com'
   - '+.qgirl.com.tw'
   - '+.qi-gong.me'
   - '+.qianbai.tw'
@@ -4089,6 +4090,7 @@ payload:
   - '+.w-pool.com'
   - '+.w3s.link'
   - '+.waffle1999.com'
+  - '+.waifulabs.com'
   - '+.wainao.me'
   - '+.walletconnect.com'
   - '+.walletconnect.org'
@@ -4321,6 +4323,7 @@ payload:
   - '+.xn--noss43i.com'
   - '+.xn--oiq.cc'
   - '+.xn--p8j9a0d9c9a.xn--q9jyb4c'
+  - '+.xn--tiq30f9x7a5ym3tz.com'
   - '+.xn--u2u927b.com'
   - '+.xn--vuqv2cf7wzyig79c.com'
   - '+.xnpool.com'

@@ -2,14 +2,14 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国直连域名（不含 IP 规则）
-# UPDATED: 2026-12-04
-# UPSTREAM: 2026-12-04
+# UPDATED: 2026-12-05
+# UPSTREAM: 2026-12-05
 # DOMAIN: 309
 # DOMAIN-KEYWORD: 5
-# DOMAIN-SUFFIX: 110168
+# DOMAIN-SUFFIX: 110167
 # DOMAIN-WILDCARD: 1
 # USER-AGENT: 31
-# TOTAL: 110514
+# TOTAL: 110513
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, quixoticheart
 
 payload:
@@ -11601,7 +11601,6 @@ payload:
   - DOMAIN-SUFFIX,analyscloud1.com
   - DOMAIN-SUFFIX,analysysdata.com
   - DOMAIN-SUFFIX,analytics.strava.com
-  - DOMAIN-SUFFIX,analytics.tiktok.com
   - DOMAIN-SUFFIX,anan123.vip
   - DOMAIN-SUFFIX,anan666.com
   - DOMAIN-SUFFIX,anandoor.com

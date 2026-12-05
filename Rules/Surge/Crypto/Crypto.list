@@ -2,13 +2,13 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 Cryptocurrency 与 CategoryCryptocurrency（加密货币分类）
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-11-15
+# UPDATED: 2026-12-05
+# UPSTREAM: 2026-12-05
 # DOMAIN: 9
 # DOMAIN-KEYWORD: 4
-# DOMAIN-SUFFIX: 403
+# DOMAIN-SUFFIX: 409
 # PROCESS-NAME: 3
-# TOTAL: 419
+# TOTAL: 425
 # SOURCES: acl4ssr, dlc, fork, quixoticheart
 
 DOMAIN,bybit-exchange.github.io
@@ -132,6 +132,9 @@ DOMAIN-SUFFIX,bybit-global.com
 DOMAIN-SUFFIX,bybit.biz
 DOMAIN-SUFFIX,bybit.cloud
 DOMAIN-SUFFIX,bybit.com
+DOMAIN-SUFFIX,bybit.eu
+DOMAIN-SUFFIX,bybit.kz
+DOMAIN-SUFFIX,bybit.org
 DOMAIN-SUFFIX,bybitglobal.com
 DOMAIN-SUFFIX,bycbe.com
 DOMAIN-SUFFIX,bycsi.com
@@ -224,6 +227,8 @@ DOMAIN-SUFFIX,ewapool.net
 DOMAIN-SUFFIX,f2pool.com
 DOMAIN-SUFFIX,fantom.foundation
 DOMAIN-SUFFIX,fantom.network
+DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
+DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
 DOMAIN-SUFFIX,fiat24.com
 DOMAIN-SUFFIX,filecoin.io
 DOMAIN-SUFFIX,flare.network
@@ -411,6 +416,7 @@ DOMAIN-SUFFIX,wiseid.com
 DOMAIN-SUFFIX,wisekey.com
 DOMAIN-SUFFIX,wisekey.com.hk
 DOMAIN-SUFFIX,wmtransfer.com
+DOMAIN-SUFFIX,wsot2022.com
 DOMAIN-SUFFIX,wynd.network
 DOMAIN-SUFFIX,wyndlabs.ai
 DOMAIN-SUFFIX,xhpjc6-cdn-settings.appsflyersdk.com

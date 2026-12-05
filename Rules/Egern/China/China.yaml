@@ -2,17 +2,17 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国
-# UPDATED: 2026-12-04
-# UPSTREAM: 2026-12-04
+# UPDATED: 2026-12-05
+# UPSTREAM: 2026-12-05
 # DOMAIN: 309
 # DOMAIN-KEYWORD: 5
-# DOMAIN-SUFFIX: 110168
+# DOMAIN-SUFFIX: 110167
 # DOMAIN-WILDCARD: 1
 # IP-CIDR: 11
 # IP-CIDR6: 4
 # URL-REGEX: 3
 # USER-AGENT: 31
-# TOTAL: 110532
+# TOTAL: 110531
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, quixoticheart
 
 no_resolve: true
@@ -11606,7 +11606,6 @@ domain_suffix_set:
   - analyscloud1.com
   - analysysdata.com
   - analytics.strava.com
-  - analytics.tiktok.com
   - anan123.vip
   - anan666.com
   - anandoor.com

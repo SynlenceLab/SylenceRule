@@ -2,16 +2,16 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国直连域名与 IP 规则（不含流媒体）
-# UPDATED: 2026-12-04
-# UPSTREAM: 2026-12-04
+# UPDATED: 2026-12-05
+# UPSTREAM: 2026-12-05
 # DOMAIN: 309
 # DOMAIN-KEYWORD: 5
-# DOMAIN-SUFFIX: 110047
+# DOMAIN-SUFFIX: 110046
 # DOMAIN-WILDCARD: 1
 # IP-CIDR: 8165
 # IP-CIDR6: 7032
 # USER-AGENT: 27
-# TOTAL: 125586
+# TOTAL: 125585
 # SOURCES: acl4ssr, dlc, fork, geoip, handmade, loyalsoldier, minus ChinaMedia, quixoticheart
 
 payload:
@@ -11589,7 +11589,6 @@ payload:
   - DOMAIN-SUFFIX,analyscloud1.com
   - DOMAIN-SUFFIX,analysysdata.com
   - DOMAIN-SUFFIX,analytics.strava.com
-  - DOMAIN-SUFFIX,analytics.tiktok.com
   - DOMAIN-SUFFIX,anan123.vip
   - DOMAIN-SUFFIX,anan666.com
   - DOMAIN-SUFFIX,anandoor.com

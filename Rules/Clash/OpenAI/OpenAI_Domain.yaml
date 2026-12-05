@@ -3,11 +3,11 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: OpenAI 相关域名与 IP规则
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e6/c7/eb/e6c7eb69-ade8-00b8-3454-d359249c6a0a/AppIcon-0-0-1x_U007epad-0-0-0-1-0-P3-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-11-21
+# UPDATED: 2026-12-05
+# UPSTREAM: 2026-12-05
 # DOMAIN: 8
-# DOMAIN-SUFFIX: 32
-# TOTAL: 40
+# DOMAIN-SUFFIX: 34
+# TOTAL: 42
 # SOURCES: acl4ssr, dlc, fork
 
 payload:
@@ -46,6 +46,8 @@ payload:
   - '+.openai.org'
   - '+.openaiapi-site.azureedge.net'
   - '+.openaicom.imgix.net'
+  - '+.openaimerge.com'
+  - '+.searchgpt.com'
   - '+.segment.io'
   - '+.sentry.io'
   - '+.sora.com'
